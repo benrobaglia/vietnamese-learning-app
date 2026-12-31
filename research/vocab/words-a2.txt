@@ -1,0 +1,331 @@
+# Vocabulary for A2, stops 6 to 10. Same layout as words-a1.txt.
+
+## 6 | Tuy Hòa | A2 | Getting around
+@ xe máy | motorbike | motorcycle; scooter | travel | xe gắn máy=older, Southern | The family car of Vietnam. A ride on the back of one with a driver is xe ôm, "hug vehicle".
+Xe máy này chở được cả tủ lạnh và bà nội. => This motorbike can carry a fridge and Grandma too.
+Con chó ngồi phía trước trên xe máy và tưởng nó đang lái. => The dog sits at the front of the motorbike and thinks it's driving.
+Tôi có xe máy mới. Con mèo có chỗ ngủ mới. => I have a new motorbike. The cat has a new place to sleep.
+@ xe đạp | bicycle | bike; cycle | travel | - | Đạp means "to pedal" or "to kick with the sole", so it's the vehicle you pedal.
+Tôi mua xe đạp để tập thể dục. Bây giờ nó dùng để treo quần áo. => I bought a bicycle to exercise. Now it's used for hanging clothes.
+Ông tôi đi xe đạp, và xe hơi phải chờ ông. => My grandfather rides a bicycle, and the cars have to wait for him.
+Xe đạp không cần xăng, chỉ cần hai tô phở. => A bicycle doesn't need petrol, just two bowls of phở.
+@ xe buýt | bus | a bus | travel | - | From French autobus. The stop is trạm xe buýt.
+Tôi vừa đi mua nước thì xe buýt tới. => The moment I go to buy water, the bus comes.
+Trên xe buýt, tôi ngủ trên vai người lạ. Bây giờ chúng tôi là bạn. => On the bus I fell asleep on a stranger's shoulder. Now we're friends.
+Con vịt lên xe buýt và không trả tiền. => The duck got on the bus and didn't pay.
+@ xe lửa | train | a train | travel | tàu hỏa=Northern; tàu lửa=also common; tàu=short form | Word for word "fire vehicle", from the steam days. It runs all the way from Sài Gòn to Hà Nội.
+Xe lửa đi chậm, nên tôi ăn được ba bữa trưa. => The train is slow, so I managed three lunches.
+Tôi yêu xe lửa: ngủ ở Sài Gòn, dậy ở Nha Trang. => I love the train: fall asleep in Sài Gòn, wake up in Nha Trang.
+Trên xe lửa, bà Sáu mở giỏ, và cả toa có bữa tiệc. => On the train, Mrs Sáu opens her basket, and the whole carriage has a party.
+@ vé | ticket | a ticket | travel | - | "Ticket". Một vé đi Đà Nẵng is "one ticket to Đà Nẵng". Return is khứ hồi.
+Tôi có vé, nhưng con mèo ăn góc có số ghế rồi. => I have a ticket, but the cat ate the corner with the seat number.
+Cho tôi một vé đi thật xa sếp của tôi. => One ticket, please, to somewhere very far from my boss.
+Anh Tèo mua vé đi Huế, rồi lên xe đi Cần Thơ. => Tèo bought a ticket to Huế, then got on the bus to Cần Thơ.
+@ ga | train station | station; railway station; gas | place | nhà ga=full form | From French gare. Only for trains (and airport terminals): buses leave from a bến xe.
+Ga nhỏ tới mức xe lửa quên dừng. => The station is so small that the train forgot to stop.
+Tôi chờ ở ga, con mèo chờ ở nhà, cơm chờ trên bàn. => I'm waiting at the station, the cat is waiting at home, dinner is waiting on the table.
+Ga này bán bánh mì ngon, nên tôi lỡ ba chuyến tàu. => This station sells good bánh mì, so I missed three trains.
+@ sân bay | airport | an airport | place | phi trường=older, Southern | Sân is "yard" and bay is "to fly", so an airport is a flying yard.
+Má tới sân bay sớm sáu tiếng, "cho chắc". => Mum gets to the airport six hours early, "to be safe".
+Ở sân bay, bánh mì mắc như vé máy bay. => At the airport, a bánh mì costs as much as the plane ticket.
+Cả làng ra sân bay đón một người. => The whole village came to the airport to pick up one person.
+@ đường | road | street; way; sugar | place | phố=Northern for street | "Road", and also "sugar". Ít đường in a café is "less sugar", not a short road.
+Tôi biết đường mà! Chúng tôi đang ở giữa ruộng lúa. => I know the way! We are now in the middle of a rice field.
+Con trâu nằm giữa đường và không vội. => The buffalo is lying in the middle of the road and is in no hurry.
+Qua đường ở Sài Gòn: đi chậm, đừng dừng, cầu nguyện. => Crossing the road in Sài Gòn: walk slowly, don't stop, pray.
+@ đi thẳng | go straight | straight; straight ahead; keep straight | phrase | chạy thẳng=when driving | Thẳng is "straight". With a driver you can also say chạy thẳng, since vehicles "run".
+Đi thẳng, đi thẳng, đi thẳng... Dừng! Đó là con sông! => Go straight, go straight, go straight... Stop! That's a river!
+Bản đồ nói đi thẳng, bức tường nói không. => The map says go straight, the wall says no.
+Con mèo đi thẳng tới con cá, không nhìn ai. => The cat goes straight to the fish, looking at no one.
+@ quẹo | to turn | turn | action | rẽ=Northern | "To turn" in the South: quẹo trái, turn left; quẹo phải, turn right.
+Tôi nói quẹo trái, anh ấy quẹo phải. Bây giờ chúng tôi ở Campuchia. => I said turn left, he turned right. Now we're in Cambodia.
+Quẹo ở đâu? Quẹo ở quán cà phê. Quán nào? Có một trăm quán! => Turn where? Turn at the café. Which one? There are a hundred!
+Tới nhà bà Sáu thì quẹo, nghe tiếng bà là biết. => Turn at Mrs Sáu's house, you'll know it by her voice.
+@ bên trái | left | on the left; left side; the left | place | - | Bên is "side". Trái also means "fruit" in the South, so trái cây is fruit, not a left tree.
+Nhà tôi ở bên trái. Không, bên trái kia! => My house is on the left. No, the other left!
+Bên trái là biển, bên phải là hải sản. Tôi nhìn bên phải. => On the left is the sea, on the right is seafood. I look right.
+Mít ngủ bên trái, tôi ngủ bên trái của bên trái. => Mít sleeps on the left, I sleep to the left of the left.
+@ bên phải | right | on the right; right side; the right | place | tay phải=right-hand side | Phải is "right" as a side, "correct", and "must". All three at once: Phải quẹo phải, phải không? "Must turn right, right?"
+Ở Việt Nam, xe chạy bên phải, và đôi khi bên nào cũng chạy. => In Vietnam, traffic drives on the right, and sometimes on every side.
+Vợ tôi nói bên phải, bản đồ nói bên trái. Tôi đi bên phải. => My wife says right, the map says left. I go right.
+Quán phở ở bên phải. Mũi tôi biết đường. => The phở place is on the right. My nose knows the way.
+@ gần | near | close; nearby; close to | describing | - | "Near". Gần đây means "near here". When a local says gần lắm, bring water anyway.
+"Gần lắm," anh Tèo nói. Chúng tôi đi bộ hai tiếng. => "It's really near," said Tèo. We walked for two hours.
+Tôi ngồi gần quạt, và không ai lấy được chỗ này. => I'm sitting near the fan, and nobody is getting this seat.
+Nhà tôi gần chợ, gần trường, và gần con gà ồn nhất. => My house is near the market, near the school, and near the loudest rooster.
+@ xa | far | far away; distant | describing | - | "Far". Có xa không? asks if it's far, a smart question before you start walking.
+Có xa không? Không xa, chỉ một ngọn núi thôi. => Is it far? Not far, just one mountain.
+Tủ lạnh xa quá, tôi kêu con đi lấy giùm. => The fridge is too far, so I ask my kid to go and get it for me.
+Tôi đi thật xa để tìm chính mình, và tìm thấy một quán chè. => I travelled very far to find myself, and found a dessert shop.
+@ kẹt xe | traffic jam | stuck in traffic; traffic; jam | travel | tắc đường=Northern | Kẹt is "stuck". The most believable excuse in Sài Gòn, at any hour.
+Kẹt xe lâu tới mức tôi biết tên con của tài xế. => The traffic jam lasted so long I know the names of the driver's children.
+Con ốc sên qua mặt tôi. Kẹt xe thật rồi. => A snail overtook me. This is a real traffic jam.
+Anh Tèo nói "kẹt xe", nhưng anh ấy đi bộ. => Tèo says "traffic jam", but he came on foot.
+@ dừng lại | to stop | stop | action | ngừng lại=also Southern | "To stop". On a bus or a xe ôm, calling Dừng ở đây! gets you out here.
+Dừng lại! Tôi thấy chữ "giảm giá"! => Stop! I see the word "sale"!
+Tôi chạy mãi, và dừng lại trước tiệm bánh. => I ran and ran, and stopped in front of the bakery.
+Dừng lại đi, con mèo còn ở trên nóc xe! => Stop, the cat is still on the roof!
+
+## 7 | Diêu Trì | A2 | Shopping and describing
+@ mua | to buy | buy; purchase | action | - | "To buy". Take care with the marks: mua is buy, mưa is rain, múa is dance.
+Tôi vào mua một cây bút và ra với một cái tủ. => I went in to buy a pen and came out with a wardrobe.
+Đừng mua nữa! Câu này tôi tự nói với mình. => Stop buying things! I'm saying this to myself.
+Bà Sáu mua giá năm ngàn, bán giá năm chục ngàn. => Mrs Sáu buys for five thousand and sells for fifty thousand.
+@ bán | to sell | sell; for sale | action | - | "To sell". Buying and selling together, mua bán, means trading.
+Ông ấy bán dù khi trời nắng, và bán kem khi trời mưa. => He sells umbrellas when it's sunny, and ice cream when it rains.
+Anh Tèo muốn bán con gà, nhưng con gà không đồng ý. => Tèo wants to sell the chicken, but the chicken doesn't agree.
+Tiệm này bán mọi thứ, trừ thứ tôi cần. => This shop sells everything except what I need.
+@ bớt | to reduce the price | reduce; discount; lower the price; knock off; give a discount | action | giảm giá=the word on sale signs | The key bargaining word: Bớt chút đi chị! "Come down a little!" Say it with a smile.
+Bớt chút đi chị! Tôi có ba con mèo phải nuôi. => Come down a bit! I have three cats to feed.
+Bà Sáu bớt một ngàn và khóc cả tiếng đồng hồ. => Mrs Sáu knocks off one thousand and cries for a whole hour.
+Chị bớt năm ngàn, em bớt nói. => You take off five thousand, and I'll take off some of the talking.
+@ thử | to try | try; try on; test | action | - | "To try". Before a verb or after it: ăn thử is to taste, mặc thử is to try on.
+Tôi chỉ ăn thử thôi. Bây giờ dĩa sạch rồi. => I was only tasting it. Now the plate is clean.
+Mặc thử cái quần này đi! Ủa, sao anh không thở? => Try these trousers on! Wait, why aren't you breathing?
+Thử sầu riêng một lần, nhớ cả đời. => Try durian once, remember it all your life.
+@ áo | shirt | top; clothes | clothes | - | Anything worn on the top half. Áo dài, "long shirt", is the national dress; áo mưa is a raincoat.
+Áo trắng gặp bún bò: chuyện tình buồn. => White shirt meets beef noodle soup: a sad love story.
+Tôi có năm mươi cái áo và không có gì để mặc. => I have fifty shirts and nothing to wear.
+Con mèo ngủ trên áo đen, vì lông nó màu trắng. => The cat sleeps on black shirts, because its fur is white.
+@ quần | trousers | pants | clothes | - | Anything worn on the bottom half with legs. Quần áo together means "clothes".
+Quần này nhỏ lại hay tôi lớn lên? => Did these trousers shrink or did I grow?
+Anh Tèo mặc quần ngược cả ngày, không ai dám nói. => Tèo wore his trousers backwards all day, and nobody dared say so.
+Quần có túi! Tôi mua ngay. => Trousers with pockets! I'm buying them right now.
+@ giày | shoes | shoe | clothes | dép=sandals | "Shoes". They come off at the door of almost every home, so wear good socks.
+Con chó thích giày của tôi. Nhất là chiếc bên trái. => The dog loves my shoes. Especially the left one.
+Giày mới đẹp quá, tôi không mang, tôi chỉ nhìn. => My new shoes are so pretty that I don't wear them, I just look at them.
+Trước cửa có hai mươi đôi giày, tôi về nhà với đôi của người khác. => There were twenty pairs of shoes at the door, and I went home in someone else's.
+@ nón | hat | cap; helmet; conical hat | clothes | mũ=Northern | Any hat in the South. Nón lá is the conical leaf hat, nón bảo hiểm the helmet you must wear on a motorbike.
+Con mèo ngủ trong nón của tôi. Tôi không có nón nữa. => The cat sleeps in my hat. I no longer have a hat.
+Gió lấy nón của tôi và tặng cho con bò. => The wind took my hat and gave it to a cow.
+Bà Sáu dùng nón lá để che nắng, quạt mát và đuổi gà. => Mrs Sáu uses her leaf hat for shade, for fanning, and for chasing chickens.
+@ đỏ | red | - | colour | - | "Red", the colour of luck and of Tết envelopes. Đèn đỏ is a red light.
+Mặt tôi đỏ. Không phải vì yêu, mà vì ớt. => My face is red. Not from love, from chilli.
+Anh Tèo mặc áo đỏ, và con bò nhìn anh ấy. => Tèo is wearing a red shirt, and the cow is looking at him.
+Đèn đỏ sáu mươi giây: đủ để mua một ổ bánh mì. => A sixty-second red light: long enough to buy a bánh mì.
+@ xanh | blue or green | blue; green | colour | xanh dương=blue; xanh lá=green | One word for both blue and green. Add dương, "ocean", for blue or lá, "leaf", for green.
+Trời xanh, cây cũng xanh. Tiếng Việt nói: vậy là đủ rồi. => The sky is xanh, the tree is xanh too. Vietnamese says: that's good enough.
+Tôi nhuộm tóc xanh, và bà tôi tưới nước cho tôi. => I dyed my hair green, and my grandma watered me.
+Xoài xanh chấm muối ớt: chua, cay, hạnh phúc. => Green mango dipped in chilli salt: sour, spicy, happy.
+@ đen | black | - | colour | - | "Black". Cà phê đen is black coffee. Đen can also mean "unlucky", mostly in the North; Southerners say xui.
+Con mèo đen ngồi trong phòng tối. Tôi tìm nó bằng chân. => The black cat sits in the dark room. I find it with my foot.
+Tôi mặc đồ đen để nhìn ốm hơn, rồi ăn thêm tô nữa. => I wear black to look slimmer, then eat another bowl.
+Cà phê đen như đêm, ngọt như bà Sáu lúc bán hàng. => Coffee black as night, sweet as Mrs Sáu when she's selling.
+@ trắng | white | - | colour | - | "White". Rice, clouds, and the school áo dài. Cơm trắng is plain rice.
+Con chó trắng gặp bùn, và bây giờ là con chó nâu. => The white dog met some mud, and is now a brown dog.
+Áo này màu trắng. Trước bữa trưa. => This shirt is white. Before lunch, that is.
+Ba sơn tường trắng, em tôi thấy một tờ giấy lớn. => Dad painted the wall white, and my little brother saw a big sheet of paper.
+@ lớn | big | large; great | describing | to=general; bự=Southern, casual | "Big". Growing up is lớn lên. In casual talk Southerners also say bự.
+Con cá lớn lắm! Mỗi lần kể, nó lớn hơn. => The fish was very big! Each time he tells it, it gets bigger.
+Nhà nhỏ, ti vi lớn, tôi ngồi trong bếp để xem. => Small house, big TV, I sit in the kitchen to watch it.
+Con chó lớn sợ con mèo nhỏ. => The big dog is afraid of the small cat.
+@ nhỏ | small | little; tiny | describing | bé=Northern | "Small". Nói nhỏ is to speak quietly, a rare skill on a Vietnamese phone call.
+Tôi ăn một phần nhỏ. Rồi thêm năm phần nhỏ. => I had a small portion. Then five more small portions.
+Con kiến nhỏ mang miếng bánh lớn và không than. => The small ant carries a big piece of cake and doesn't complain.
+Bà Sáu nói nhỏ, và cả chợ nghe thấy. => Mrs Sáu speaks quietly, and the whole market hears it.
+@ đẹp | beautiful | pretty; handsome; nice; good-looking | describing | - | "Beautiful", for people, places, weather and motorbikes. Đẹp trai is "handsome", đẹp gái "pretty".
+Đẹp quá! Bao nhiêu? Hết đẹp rồi. => So beautiful! How much? Not beautiful any more.
+Mít biết mình đẹp, nên không làm việc nhà. => Mít knows it's beautiful, so it does no housework.
+Anh Tèo soi gương và nói: "Đẹp trai quá!" => Tèo looks in the mirror and says "So handsome!"
+@ tiền mặt | cash | - | thing | - | "Cash". Small stalls may not take cards, though many have a QR code to scan.
+Tôi không có tiền mặt. Tôi có một cái kẹo và nụ cười. => I have no cash. I have a sweet and a smile.
+Bà Sáu chỉ thích tiền mặt, và đếm nhanh hơn máy. => Mrs Sáu only likes cash, and counts faster than a machine.
+Tiền mặt trong quần, quần trong máy giặt. Trời ơi! => The cash is in the trousers, the trousers are in the washing machine. Oh no!
+
+## 8 | Quảng Ngãi | A2 | A place to stay
+@ nhà | house | home; family | place | - | "House" and "home", and even "my family" or "my spouse". Về nhà is "go home".
+Nhà này là của con mèo. Tôi chỉ trả tiền điện. => This house belongs to the cat. I just pay the electricity.
+Nhà tôi nhỏ: tôi ngồi trên giường và mở tủ lạnh bằng chân. => My house is small: I sit on the bed and open the fridge with my foot.
+Về nhà là vui nhất, nhất là khi có mùi cơm. => Going home is the best, especially when it smells of dinner.
+@ phòng | room | a room | place | căn phòng=with its counter word | "Room". A hotel asks if you want phòng đơn, a single, or phòng đôi, a double.
+Còn phòng không? Còn một phòng, và một con thằn lằn. => Any rooms left? One room, and one gecko.
+Phòng tôi rất gọn. Đừng mở tủ. => My room is very tidy. Don't open the wardrobe.
+Phòng này nhìn ra biển, nếu bạn đứng trên ghế. => This room has a sea view, if you stand on the chair.
+@ thuê | to rent | rent; hire | action | mướn=Southern | "To rent" a room, a motorbike or a wedding dress. Southerners also say mướn.
+Tôi thuê phòng một người, và hai mươi con kiến ở miễn phí. => I rented a room for one, and twenty ants live there free.
+Chúng tôi thuê xe máy và đẩy nó mười cây số. => We rented a motorbike and pushed it for ten kilometres.
+Anh Tèo thuê áo đẹp để chụp hình với xe của người khác. => Tèo rents a nice shirt to take photos with someone else's car.
+@ giường | bed | a bed | thing | - | "Bed". Don't mix it up with gương, "mirror": giường starts with a y sound in the South and has a falling tone, gương starts with a g sound and has a level tone.
+Giường ơi, anh nhớ em cả ngày. => Oh bed, I've missed you all day.
+Giường cho hai người, nhưng con mèo ngủ ở giữa. => It's a bed for two, but the cat sleeps in the middle.
+Buổi sáng, giường của tôi nói: "Đừng đi!" => In the morning my bed says "Don't go!"
+@ chìa khóa | key | keys; a key | thing | - | "Key". Khóa alone is a lock, or "to lock".
+Chìa khóa ở trong nhà, còn tôi ở ngoài. => The key is inside the house, and I'm outside.
+Tôi tìm chìa khóa một tiếng. Nó ở trong tay tôi. => I looked for my key for an hour. It was in my hand.
+Con mèo giấu chìa khóa vì không muốn tôi đi làm. => The cat hides the key because it doesn't want me to go to work.
+@ cửa | door | a door; opening | thing | cửa chính=front door | "Door", and part of many places: cửa hàng is a shop. Đóng cửa is "closed", mở cửa is "open".
+Con mèo muốn ra. Tôi mở cửa. Con mèo không muốn ra nữa. => The cat wants to go out. I open the door. The cat no longer wants to go out.
+Tôi đẩy cửa mười lần. Trên cửa có chữ "kéo". => I pushed the door ten times. The door says "pull".
+Bà Sáu gõ cửa lúc sáu giờ, tay cầm mười trái chuối. => Mrs Sáu knocks on the door at six with ten bananas.
+@ cửa sổ | window | a window | thing | - | "Window". On a train or plane, ghế cạnh cửa sổ is the window seat.
+Tôi mở cửa sổ cho mát, và một con chim vào ăn sáng. => I opened the window for some air, and a bird came in for breakfast.
+Hàng xóm biết hết, vì nhà tôi có cửa sổ lớn. => The neighbours know everything, because my house has a big window.
+Mít ngồi ở cửa sổ và chấm điểm người đi qua. => Mít sits at the window and grades the people passing by.
+@ nhà vệ sinh | toilet | bathroom; restroom; wc; washroom; loo | place | toilet=also understood | The phrase to learn first: Nhà vệ sinh ở đâu? Nam is men, nữ is women.
+Nhà vệ sinh ở đâu? Nhanh lên, đừng kể chuyện! => Where's the toilet? Quick, don't tell me a story!
+Em tôi mang điện thoại vào nhà vệ sinh và sống ở đó. => My little brother took his phone into the bathroom and lives there now.
+Trong nhà vệ sinh có một con ếch. Nó tới trước. => There's a frog in the toilet. It was here first.
+@ nước nóng | hot water | - | thing | - | "Hot water". Worth asking about before you pay for a room in the mountains: Có nước nóng không?
+Khách sạn có nước nóng, nhưng chỉ vào buổi trưa. => The hotel has hot water, but only at noon.
+Không có nước nóng, tôi tắm trong ba giây. => No hot water, so I showered in three seconds.
+Anh Tèo tắm nước nóng một tiếng. Cả nhà tắm nước lạnh. => Tèo has a hot shower for an hour. The rest of the family has a cold one.
+@ máy lạnh | air conditioner | air conditioning; ac; aircon; air con | thing | điều hòa=Northern | "Cold machine", which is exactly what it is. Hotel prices are often listed with or without it.
+Tôi vào ngân hàng chỉ vì máy lạnh. => I go into the bank only for the air conditioning.
+Ba mở máy lạnh, má tắt. Ba mở, má tắt. => Dad turns the air conditioner on, Mum turns it off. On, off.
+Máy lạnh lạnh tới mức tôi mặc áo len ở Sài Gòn. => The air conditioner is so cold I'm wearing a jumper in Sài Gòn.
+@ tủ lạnh | fridge | refrigerator; a fridge | thing | - | "Cold cupboard". Tủ alone is any cupboard or wardrobe.
+Tôi mở tủ lạnh mười lần. Vẫn không có gì mới. => I opened the fridge ten times. Still nothing new.
+Trong tủ lạnh của anh Tèo chỉ có ánh sáng. => In Tèo's fridge there is only light.
+Ai ăn bánh của tôi trong tủ lạnh? Con mèo nhìn đi chỗ khác. => Who ate my cake in the fridge? The cat looks away.
+@ bàn | table | desk; a table | thing | - | "Table" or "desk". In a restaurant, bàn cho hai người is a table for two.
+Con mèo đẩy ly khỏi bàn, từ từ, và nhìn tôi. => The cat pushes the glass off the table, slowly, while looking at me.
+Bàn làm việc của tôi có mười ly cà phê và không có việc. => My desk has ten coffee cups and no work on it.
+Bàn cho hai người. Tôi và cái bụng của tôi. => A table for two. Me and my belly.
+@ bếp | kitchen | stove; cooker | place | nhà bếp=full form | "Kitchen", and also the stove itself. Đầu bếp, "kitchen head", is a chef.
+Đừng vào bếp! Má đang nấu ăn và đang giận. => Don't go in the kitchen! Mum is cooking, and she's angry.
+Anh Tèo vào bếp, và năm phút sau có xe cứu hỏa. => Tèo goes into the kitchen, and five minutes later there's a fire engine.
+Nửa đêm, tôi và con chuột gặp nhau trong bếp. => At midnight, the mouse and I meet in the kitchen.
+@ ngủ | to sleep | sleep; asleep | action | - | "To sleep". Đi ngủ is to go to bed, buồn ngủ to be sleepy, and ngủ ngon "sleep well".
+Tôi ngủ tám tiếng: bốn tiếng ở nhà, bốn tiếng ở công ty. => I sleep eight hours: four at home, four at the office.
+Con mèo ngủ cả ngày để có sức ngủ ban đêm. => The cat sleeps all day to have the energy to sleep at night.
+Đừng ngủ trong rạp phim! Anh ngáy to hơn phim. => Don't sleep in the cinema! You snore louder than the film.
+@ hư | broken | out of order; broken down; spoiled; naughty | describing | hỏng=Northern | "Broken" in the South: Máy lạnh hư rồi. About a child or a cat it means "naughty".
+Cái quạt hư, cái đèn hư, chỉ có con muỗi là khỏe. => The fan is broken, the lamp is broken, only the mosquito is in good health.
+Đồng hồ của tôi hư, nhưng nó đúng hai lần một ngày. => My clock is broken, but it's right twice a day.
+Anh Tèo sửa cái ti vi. Bây giờ cái tủ lạnh cũng hư. => Tèo fixed the TV. Now the fridge is broken too.
+@ ồn | noisy | loud | describing | ồn ào=stronger | "Noisy". Useful at the front desk: Phòng này ồn quá, "This room is too noisy".
+Phòng này ồn quá! Hàng xóm đang có đám cưới. => This room is too noisy! The neighbours are having a wedding.
+Con gà ồn, xe ồn, loa ồn. À, tôi đang ở quê. => Noisy rooster, noisy motorbikes, noisy speakers. Ah, I'm back home.
+Em ăn snack khoai tây ồn quá, cả lớp quay lại nhìn. => You're eating crisps so noisily that the whole class turned round to look.
+
+## 9 | Tam Kỳ | A2 | Work and study
+@ làm việc | to work | work | action | làm=short form | "To work". Đi làm is "go to work". Bạn làm nghề gì? asks what someone does for a living.
+Tôi đang làm việc. Con mèo đang ngồi trên bàn phím. => I'm working. The cat is sitting on the keyboard.
+Anh Tèo làm việc rất nhanh: năm phút là mệt rồi. => Tèo works very fast: he's tired in five minutes.
+Tôi làm việc ở nhà, tủ lạnh là đồng nghiệp của tôi. => I work from home, and the fridge is my colleague.
+@ học | to study | study; learn; to learn | action | - | "To study" and "to learn". Đi học is to go to school. Học tiếng Việt is what you're doing right now.
+Tôi học một từ mới và quên hai từ cũ. => I learn one new word and forget two old ones.
+Con vẹt học nói, và bây giờ nó cãi với bà Sáu. => The parrot learned to talk, and now it argues with Mrs Sáu.
+Học trên xe buýt vui lắm, chỉ hay đi lố trạm thôi. => Studying on the bus is great, you just often miss your stop.
+@ sinh viên | university student | student; college student | people | học sinh=school pupil | Only for university or college. A pupil at school is học sinh.
+Sinh viên có ba bữa một ngày: mì, mì và mì. => University students have three meals a day: noodles, noodles and noodles.
+Sinh viên ngủ trong lớp, thầy giáo nói nhỏ lại. => The student sleeps in class, and the teacher lowers his voice.
+Hồi sinh viên, tôi có nhiều tóc và ít tiền. Bây giờ ngược lại. => As a student I had lots of hair and little money. Now it's the reverse.
+@ giáo viên | teacher | a teacher | people | thầy=how you address a male teacher; cô=how you address a female teacher | The job title. To a teacher's face you say thầy for a man and cô for a woman. Teachers' Day is 20 November.
+Giáo viên hỏi, và cả lớp nhìn xuống bàn. => The teacher asks, and the whole class looks down at the desks.
+Giáo viên của tôi có mắt sau lưng. => My teacher has eyes in the back of her head.
+Con tôi là giáo viên: nó dạy tôi dùng điện thoại. => My child is a teacher: she teaches me to use my phone.
+@ bác sĩ | doctor | a doctor; physician | people | - | "Doctor", as a job and as a form of address: Chào bác sĩ!
+Bác sĩ nói bớt cà phê. Tôi đổi bác sĩ. => The doctor said to cut down on coffee. I changed doctors.
+Bác sĩ viết gì đây? Không ai biết, kể cả bác sĩ. => What did the doctor write? Nobody knows, not even the doctor.
+Bà Sáu không cần bác sĩ, bà có dầu gió. => Mrs Sáu doesn't need a doctor, she has medicated oil.
+@ kỹ sư | engineer | an engineer | people | - | "Engineer". You'll also see kĩ sư, the same word with i instead of y.
+Kỹ sư sửa máy tính bằng cách tắt rồi mở lại. => The engineer fixes the computer by turning it off and on again.
+Tôi là kỹ sư, nhưng không biết mở hộp cá này. => I'm an engineer, but I can't open this tin of fish.
+Cô kỹ sư xây cầu, con trai cô xây nhà cho kiến. => The engineer builds bridges, and her son builds houses for ants.
+@ công ty | company | firm; a company; business | place | - | "Company". People often say it for the office itself: Tôi đang ở công ty.
+Công ty tôi có máy lạnh tốt và cà phê dở. => My company has good air conditioning and bad coffee.
+Anh Tèo mở công ty: một người, một ghế, ba giám đốc. => Tèo starts a company: one person, one chair, three directors.
+Tôi yêu công ty nhất vào lúc năm giờ chiều. => I love my company most at five in the afternoon.
+@ văn phòng | office | an office | place | - | "Office". Dân văn phòng, "office people", are famous for bubble tea orders at three o'clock.
+Trong văn phòng, ai nói "có bánh" là sếp thật. => In the office, whoever says "there's cake" is the real boss.
+Văn phòng lạnh như Hà Nội, ngoài đường nóng như lò. => The office is as cold as Hà Nội, the street is as hot as an oven.
+Con chim bay vào văn phòng và làm việc giỏi hơn anh Tèo. => A bird flew into the office and works better than Tèo.
+@ sếp | boss | a boss; manager | people | - | From French chef. Friendly enough to use to the boss's face: Dạ, sếp!
+Sếp nói "họp nhanh thôi". Hai tiếng sau, sếp vẫn còn nói. => The boss said "just a quick meeting". Two hours later, still talking.
+Ở công ty tôi là sếp. Ở nhà, con mèo là sếp. => At the office I'm the boss. At home, the cat is the boss.
+Sếp ơi, máy tính ngủ rồi, em cũng ngủ nha? => Boss, the computer is asleep, may I sleep too?
+@ họp | to have a meeting | meeting; meet; to meet; hold a meeting | action | cuộc họp=a meeting | "To hold a meeting". The meeting itself, as a noun, is cuộc họp.
+Chúng tôi họp để chọn giờ họp. => We have a meeting to choose a time for the meeting.
+Tôi đang họp online thì cả công ty thấy quần ngủ của tôi. => I was in an online meeting when the whole company saw my pyjama trousers.
+Bà Sáu và các cô họp mỗi sáng ở chợ. Tin rất nóng. => Mrs Sáu and the ladies meet every morning at the market. The news is hot.
+@ bận | busy | occupied | describing | - | "Busy". Tôi bận rồi is a polite way out of nearly anything.
+Tôi bận lắm! Tôi đang nhìn trần nhà. => I'm very busy! I'm looking at the ceiling.
+Con mèo bận cả ngày: ngủ, ăn, ngủ, nhìn tường. => The cat is busy all day: sleep, eat, sleep, stare at the wall.
+Anh Tèo bận khi phải rửa chén, và rảnh khi có đồ ăn. => Tèo is busy when there are dishes to wash, and free when there's food.
+@ mệt | tired | exhausted | describing | - | "Tired". Mệt quá! is the national sigh at the top of any staircase.
+Mệt quá! Tôi mới mang giày thôi. => So tired! I've only just put my shoes on.
+Tôi mệt vì nghĩ tới việc tập thể dục. => I'm tired from thinking about exercise.
+Con chó mệt, tôi mệt, trái banh vẫn khỏe. => The dog is tired, I'm tired, the ball is still fine.
+@ thi | to take an exam | exam; test; take a test; take an exam; compete | action | bài thi=an exam paper | "To take an exam" or "to compete". Before an exam, people avoid bananas: slipping on a peel means failing.
+Ngày mai thi, tối nay tôi dọn phòng rất sạch. => The exam is tomorrow, so tonight I'm cleaning my room very thoroughly.
+Trước khi thi, tôi ăn trứng. Bà nói đừng, giống số không! => Before the exam I ate an egg. Grandma said don't, it looks like a zero!
+Anh Tèo thi lái xe năm lần, thầy giáo xin nghỉ việc. => Tèo took his driving test five times, and the instructor quit.
+@ dễ | easy | simple | describing | - | "Easy". Before a verb it means "easy to": dễ thương, "easy to love", is "cute".
+"Dễ lắm," anh kỹ sư nói, rồi nói suốt ba tiếng. => "It's easy," said the engineer, then talked for three hours.
+Nấu mì gói dễ, nhưng anh Tèo vẫn làm cháy nồi. => Instant noodles are easy, but Tèo still burned the pot.
+Dậy sớm dễ lắm, nếu bạn là con gà. => Getting up early is easy, if you're a rooster.
+@ khó | difficult | hard | describing | - | "Difficult". A strict or picky person is khó tính, "difficult by nature".
+Tiếng Việt không khó. Nói "không" với bà Sáu mới khó. => Vietnamese isn't difficult. Saying no to Mrs Sáu is what's difficult.
+Câu này khó quá, tôi hỏi con mèo. Nó cũng không biết. => This question is so hard that I asked the cat. It didn't know either.
+Khó nhất buổi sáng là đưa chân đầu tiên ra khỏi giường. => The hardest part of the morning is getting the first foot out of bed.
+@ giúp | to help | help | action | giùm=after a verb, "as a favour" | "To help". Giúp tôi với! is "Help me!" and always gets a crowd.
+Con mèo giúp tôi gấp quần áo bằng cách nằm lên. => The cat helps me fold the clothes by lying on them.
+Giúp tôi với! Tôi bị kẹt trong cái áo này! => Help! I'm stuck in this shirt!
+Anh Tèo giúp tôi chuyển nhà: anh ấy ngồi canh cái ghế. => Tèo helps me move house: he sits and guards the chair.
+
+## 10 | Đà Nẵng | A2 | Weather, plans and the news
+@ thời tiết | weather | the weather | weather | trời=in everyday sentences | "Weather" as a topic. To say what it's like, use trời, "sky": Trời nóng, Trời mưa.
+Thời tiết ở Đà Lạt có bốn mùa, trong một ngày. => The weather in Đà Lạt has four seasons, in one day.
+Tôi không xem thời tiết, tôi hỏi đầu gối của bà. => I don't check the weather, I ask Grandma's knee.
+Khi không biết nói gì, chúng tôi nói về thời tiết và con mèo. => When we don't know what to say, we talk about the weather and the cat.
+@ nắng | sunny | sun; sunshine; sunlight | weather | - | "Sunny" or "sunshine". Locals cover every centimetre from it, hence the hoodies at 35 degrees.
+Trời nắng tới mức tôi chiên trứng trên xe máy. => It's so sunny I fried an egg on my motorbike.
+Mít tìm chỗ nắng, rồi nằm như bánh tráng. => Mít finds a sunny spot, then lies there like a sheet of rice paper.
+Trời nắng, má giặt đồ. Má giặt xong, trời mưa. => It's sunny, so Mum does the laundry. Mum finishes, it rains.
+@ mưa | rain | to rain; rainy; raining | weather | - | "Rain" and "to rain". Áo mưa is a raincoat, mùa mưa the rainy season, roughly May to November in the South.
+Mưa rồi! Cả Sài Gòn mặc áo mưa trong ba giây. => Rain! All of Sài Gòn puts on raincoats in three seconds.
+Tôi rửa xe, nên trời mưa. => I washed the motorbike, so it rained.
+Con vịt thích mưa, con mèo viết thư khiếu nại. => The duck loves the rain, the cat writes a letter of complaint.
+@ gió | wind | windy | weather | - | "Wind". Quạt máy, an electric fan, makes it at home, and dầu gió, "wind oil", is the green cure for everything.
+Gió mạnh quá, tóc giả của sếp bay rồi! => The wind is so strong, the boss's wig has flown away!
+Gió đóng cửa, tôi tưởng là ma. => The wind shut the door, and I thought it was a ghost.
+Con chó thò đầu ra khỏi xe và ăn gió. => The dog sticks its head out of the car and eats the wind.
+@ bão | storm | typhoon; a storm; hurricane | weather | - | "Storm" or "typhoon". The central coast gets them mostly in autumn. Fans flooding the streets after a football win is đi bão.
+Bão sắp tới, má mua năm mươi gói mì. => A storm is coming, so Mum bought fifty packs of noodles.
+Em bé ngủ dậy. Bão tới rồi! => The baby has woken up. The storm is here!
+Việt Nam thắng, cả thành phố đi bão, không cần mưa. => Vietnam won, and the whole city goes out to "storm", no rain needed.
+@ nóng | hot | - | weather | nóng nực=hot and sticky | "Hot" to the touch or in the air, not hot as in chilli: that's cay. Nóng tính is hot-tempered.
+Nóng quá! Tôi ngồi trong tủ lạnh nói chuyện với trứng. => So hot! I'm sitting in the fridge talking to the eggs.
+Trời nóng, con gà đẻ trứng luộc. => It's so hot the hen is laying boiled eggs.
+Trà nóng, trời nóng, bà Sáu cũng nóng. Chạy đi! => Hot tea, hot weather, and Mrs Sáu is hot-tempered too. Run!
+@ lạnh | cold | - | weather | rét=Northern, bitter cold | "Cold". In Sài Gòn anything under 22 degrees counts, and out come the winter coats.
+Hai mươi độ! Lạnh quá! Sài Gòn mặc áo len. => Twenty degrees! So cold! Sài Gòn is wearing jumpers.
+Chân vợ tôi lạnh như hai con cá trong tủ đá. => My wife's feet are as cold as two fish in the freezer.
+Con mèo lạnh, nên nó ngồi lên mặt tôi. => The cat is cold, so it sits on my face.
+@ mát | cool | refreshing | weather | mát mẻ=pleasantly cool | "Cool" in the pleasant way. It's the highest praise for a breeze, a drink or a shady seat.
+Dưới cây này mát, nhưng có trái dừa. Cẩn thận cái đầu! => It's cool under this tree, but there are coconuts. Mind your head!
+Sàn nhà mát, cả nhà nằm như cá khô. => The floor is cool, so the whole family lies there like dried fish.
+Uống nước mía mát quá, tôi quên tên mình. => The sugarcane juice is so refreshing I forgot my own name.
+@ biển | sea | beach; ocean; sign | place | - | "Sea", and "the beach" in everyday talk: đi biển is to go to the seaside. It can also mean a sign, as in biển số, a number plate, though Southerners often say bảng for a sign.
+Tôi đi biển để bơi, và ăn hải sản bảy ngày. => I went to the beach to swim, and ate seafood for seven days.
+Biển lớn quá! Con mèo nhìn và thấy một tô súp cá. => The sea is so big! The cat looks and sees a bowl of fish soup.
+Anh Tèo ngủ ở biển, bây giờ anh ấy giống con tôm luộc. => Tèo fell asleep on the beach, and now he looks like a boiled prawn.
+@ núi | mountain | a mountain; hill | place | - | "Mountain". Leo núi is to climb one. Counted with ngọn: một ngọn núi.
+Tôi leo núi bốn tiếng, và trên đó có bà Sáu bán nước mía. => I climbed the mountain for four hours, and at the top Mrs Sáu was selling sugarcane juice.
+Núi quần áo trên ghế của tôi cao hơn hôm qua. => The mountain of clothes on my chair is higher than yesterday.
+Lên núi thì khóc, xuống núi thì kể chuyện. => Going up the mountain you cry, coming down you tell stories.
+@ du lịch | to travel | travel; tourism; trip | action | đi du lịch=full form | "Travel" for fun, and "tourism". Usually with đi: Tôi đi du lịch. A tourist is khách du lịch.
+Tôi đi du lịch ba ngày với năm cái va li. => I'm going on a three-day trip with five suitcases.
+Gia đình tôi đi du lịch để cãi nhau ở chỗ đẹp hơn. => My family travels in order to argue somewhere prettier.
+Con mèo không thích du lịch. Nó thích cái va li. => The cat doesn't like travelling. It likes the suitcase.
+@ bơi | to swim | swim; swimming | action | - | "To swim". Hồ bơi is a swimming pool in the South, bể bơi in the North.
+Tôi bơi như cá. Như cá chiên. => I swim like a fish. Like a fried fish.
+Anh Tèo học bơi trên giường, rất an toàn. => Tèo is learning to swim on the bed, very safely.
+Con chó bơi giỏi, con mèo ngồi trên con chó. => The dog swims well, and the cat sits on the dog.
+@ kế hoạch | plan | a plan; plans | thing | - | "Plan" as a noun. Cuối tuần bạn có kế hoạch gì? asks about weekend plans.
+Kế hoạch cuối tuần: ngủ. Kế hoạch dự phòng: ngủ tiếp. => Weekend plan: sleep. Backup plan: sleep some more.
+Bà Sáu có kế hoạch, và trong đó tôi rửa chén. => Mrs Sáu has a plan, and in it I wash the dishes.
+Kế hoạch của con mèo là ăn hai bữa sáng ở hai nhà. => The cat's plan is to eat two breakfasts at two houses.
+@ tin tức | news | the news | thing | tin=short form | "News". Tin alone can be one news item or a text message, and as a verb it means "to believe".
+Tin tức mới: bà Sáu đổi kiểu tóc. Cả chợ đóng cửa. => Breaking news: Mrs Sáu has a new hairstyle. The whole market has closed.
+Ba nhắm mắt xem tin tức. => Dad watches the news with his eyes closed.
+Không cần đọc tin tức, tôi ngồi ở tiệm tóc. => I don't need to read the news, I sit at the hair salon.
+@ điện thoại | phone | telephone; mobile phone; cell phone; mobile | thing | - | "Phone". Gọi điện thoại, or just gọi điện, is to make a call. A smartphone is điện thoại thông minh.
+Điện thoại còn một phần trăm pin, tôi sợ một trăm phần trăm. => The phone has one percent battery left, and I'm one hundred percent scared.
+Tôi dùng điện thoại để tìm điện thoại. => I'm using my phone to look for my phone.
+Bà Sáu nói chuyện điện thoại, cả xóm không cần điện thoại. => When Mrs Sáu is on the phone, the neighbourhood doesn't need one.
+@ nhắn tin | to text | text; send a message; message; to send a message | action | - | "To send a message". One message is tin nhắn, the same two words swapped round.
+Má nhắn tin: "Ăn cơm chưa?" Mỗi ngày, ba lần. => Mum texts "Have you eaten yet?" Every day, three times.
+Tôi nhắn tin cho người yêu, nhưng gửi nhầm cho sếp. => I texted my sweetheart, but sent it to the boss by mistake.
+Con mèo đi trên điện thoại và nhắn tin cho bác sĩ: "gggggg". => The cat walked on the phone and texted the doctor "gggggg".

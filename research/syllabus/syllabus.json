@@ -1,0 +1,915 @@
+{
+ "title": "Đi syllabus: Sài Gòn to Hà Nội",
+ "updated": "2026-12-30",
+ "lessons_per_stop": 6,
+ "notes": [
+  "Level bands (A0 to B2) are an estimate made for this app. None of the sources labels itself with these levels.",
+  "Stations are real stops on the North–South railway, listed south to north from general knowledge of the line. The two A0 stops, Bến Thành and Chợ Lớn, are not on the railway: they are the market district and the old Chinese quarter of Sài Gòn, used here as the places you set out from.",
+  "Unit themes and can-do lines are written for this app. The A0 stops and stops 1 to 5 are built from the FSI recordings; for the other stops only chapter titles have been read."
+ ],
+ "status_legend": {
+  "cut": "Audio clips cut and labelled",
+  "tape": "On tape, not downloaded yet",
+  "titles": "Chapter title read, contents not yet",
+  "unread": "Contents not read yet",
+  "recalled": "Section names not re-read today",
+  "read": "Vocabulary and conversations read"
+ },
+ "sources": {
+  "msu-basic": {
+   "name": "Basic Vietnamese",
+   "by": "Tung Hoang, Michigan State University",
+   "licence": "CC BY-NC",
+   "url": "https://openbooks.lib.msu.edu/vietnamese/",
+   "own_level": "True novice to Novice High or Intermediate Low (ACTFL), by its own description",
+   "contents": "9 pronunciation sections and 15 chapters, each with conversation, vocabulary, grammar and practice",
+   "dialect": "Not checked",
+   "audio": "The book says it has multimedia made with native speakers. Not checked.",
+   "checked": "Contents list read on 2026-12-28"
+  },
+  "fsi": {
+   "name": "FSI Vietnamese Basic Course",
+   "by": "Foreign Service Institute, 1967",
+   "licence": "Public domain (US government)",
+   "url": "https://fsi-languages.yojik.eu/languages/FSI/fsi-vietnamese",
+   "own_level": "None stated",
+   "contents": "Pronunciation guide with 8 tapes; volume 1 has lessons 1 to 10; volume 2 has lessons 11 to 15",
+   "dialect": "Southern (Sài Gòn), stated in the pronunciation guide",
+   "audio": "Native-speaker tapes for every lesson. Lessons 1 to 8 and 11 to 15 and the tone drills are cut; lessons 9 and 10 are not downloaded.",
+   "checked": "Volume 1 contents pages read from the scan. Volume 2, lessons 11 to 15: every page read once and compared with the Mac's text recognition."
+  },
+  "wikivoyage": {
+   "name": "Wikivoyage Vietnamese phrasebook",
+   "by": "Wikivoyage contributors",
+   "licence": "CC BY-SA",
+   "url": "https://en.wikivoyage.org/wiki/Vietnamese_phrasebook",
+   "own_level": "None stated",
+   "contents": "Travel phrases by situation",
+   "dialect": "Southern pronunciation, by its own statement",
+   "audio": "None",
+   "checked": "Read earlier in this project. The site refused automated reading on 2026-12-28, so section names follow the standard phrasebook layout."
+  },
+  "vietoer": {
+   "name": "Intermediate Vietnamese: A Task-based Journey",
+   "by": "Viet-OER (Sakach, Nguyen, Phung, Nguyen)",
+   "licence": "CC BY-NC-SA 4.0",
+   "url": "https://sites.google.com/view/vietoer/the-book",
+   "own_level": "Intermediate",
+   "contents": "Task sets in modules, latest version dated 10 January 2025. Module list not read.",
+   "dialect": "Not checked",
+   "audio": "Not checked",
+   "checked": "Book page read on 2026-12-28. The file store refused automated reading, so the task list is unread."
+  },
+  "msu-advanced": {
+   "name": "Advanced Vietnamese",
+   "by": "Tung Hoang, Michigan State University",
+   "licence": "CC BY-NC",
+   "url": "https://openbooks.lib.msu.edu/advancedvietnamese/",
+   "own_level": "Intermediate Mid to High (ACTFL), by its own description",
+   "contents": "7 chapters listed, each with reading, listening, speaking and writing. Its appendices refer to chapters 8 and 9.",
+   "dialect": "Northern and Southern, by its own description",
+   "audio": "Listening sections with transcripts. Not checked.",
+   "checked": "Contents list read on 2026-12-28"
+  },
+  "storybooks": {
+   "name": "Storybooks Canada, Vietnamese",
+   "by": "Storybooks Canada, from the African Storybook collection",
+   "licence": "Creative Commons, set per story",
+   "url": "https://storybookscanada.ca/stories/vi/",
+   "own_level": "Its own levels 1 to 5, by story length",
+   "contents": "40 stories: 15 at level 1, 11 at level 2, 8 at level 3, 4 at level 4, 2 at level 5",
+   "dialect": "Not checked",
+   "audio": "Not checked",
+   "checked": "Story list read and counted on 2026-12-28"
+  }
+ },
+ "levels": [
+  {
+   "id": "A0",
+   "name": "Sounds and letters",
+   "from": "Bến Thành",
+   "to": "Chợ Lớn",
+   "goal": "Before the first phrase: hear the five Southern tones, read their marks, and sound out any written syllable, with its ending and its vowel pairs.",
+   "backbone": "FSI Guide to Pronunciation: tone drills, vowel charts 2 to 10, consonant charts 12 to 25, final-consonant charts 27 to 36 and the four groups of vowel combinations",
+   "audio": "FSI pronunciation tapes 1 to 4, 6 and 7, cut into single syllables and words and checked by measurement."
+  },
+  {
+   "id": "A1",
+   "name": "Survival",
+   "from": "Sài Gòn",
+   "to": "Nha Trang",
+   "goal": "Get through a day in Vietnam with set phrases: greet, count, pay, tell the time, order.",
+   "backbone": "Basic Vietnamese chapters 1 to 6 and 12, with FSI lessons 1 to 8 for Southern audio",
+   "audio": "FSI tapes cover every stop. Lessons 1 to 8 are all cut."
+  },
+  {
+   "id": "A2",
+   "name": "Everyday life",
+   "from": "Tuy Hòa",
+   "to": "Đà Nẵng",
+   "goal": "Handle routine situations in full sentences: travel, shop, rent a room, talk about work.",
+   "backbone": "Basic Vietnamese chapters 7 to 11 and 13 to 15, with FSI lessons 9 to 15",
+   "audio": "FSI tapes for lessons 9 and 10. Lessons 11 to 15 are in volume 2, which is unread."
+  },
+  {
+   "id": "B1",
+   "name": "Independent",
+   "from": "Huế",
+   "to": "Vinh",
+   "goal": "Follow and tell longer accounts on familiar topics, and complete real tasks in Vietnamese.",
+   "backbone": "Intermediate Vietnamese task sets, then the two most concrete chapters of Advanced Vietnamese",
+   "audio": "No Southern course audio found for this level."
+  },
+  {
+   "id": "B2",
+   "name": "Fluent on real topics",
+   "from": "Thanh Hóa",
+   "to": "Hà Nội",
+   "goal": "Read, hear and discuss work, the economy, education, society and culture in both accents.",
+   "backbone": "Advanced Vietnamese chapters 1, 2 and 5 to 7",
+   "audio": "The book's own listening sections, in Northern and Southern voices. Not checked."
+  }
+ ],
+ "stops": [
+  {
+   "n": 0,
+   "station": "Bến Thành",
+   "level": "A0",
+   "title": "Sounds, tones and letters",
+   "can_do": "Tell the five tones apart, read the tone marks, sound out any open syllable, and read eleven real words.",
+   "refs": [
+    {
+     "source": "fsi",
+     "part": "Guide to Pronunciation, tones (tapes 2 and 3)",
+     "grammar": [
+      "five Southern tones",
+      "tone marks"
+     ],
+     "status": "cut",
+     "note": "179 single syllables, each checked by its pitch curve. The clips used here are not used in stops 1 and 2."
+    },
+    {
+     "source": "fsi",
+     "part": "Guide to Pronunciation, vowels (tape 1, charts 2 to 10)",
+     "grammar": [
+      "i ê e a o ô ơ u ư",
+      "m ph x n l d gi h"
+     ],
+     "status": "cut",
+     "note": "174 clips, 169 of them confirmed by the vowel's measured resonances"
+    },
+    {
+     "source": "fsi",
+     "part": "Guide to Pronunciation, initial consonants (tape 4, charts 12 to 25)",
+     "grammar": [
+      "b v t th đ ch tr nh s r c k kh g gh ng ngh"
+     ],
+     "status": "cut",
+     "note": "214 clips, 194 confirmed by pitch and by a second reading of the spelling"
+    },
+    {
+     "source": "fsi",
+     "part": "Lessons 1, 2, 4, 6, 11, 12 and 14: eleven short words",
+     "status": "cut",
+     "note": "Only words made of open syllables: cô, bà, chị, xa, chợ, phố, đi chợ, cà phê, nhà ga, xe đò, kỹ sư"
+    },
+    {
+     "source": "msu-basic",
+     "part": "Getting Started, sections 1 to 9",
+     "status": "titles",
+     "note": "Alphabet, tone marks, vowels, consonants. Not used: titles only."
+    }
+   ],
+   "built": {
+    "lessons": 15,
+    "date": "2026-12-29",
+    "data": "research/lessons/stop00/lessons.json",
+    "url": "https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo"
+   }
+  },
+  {
+   "n": "0b",
+   "station": "Chợ Lớn",
+   "level": "A0",
+   "title": "Endings and vowel pairs",
+   "can_do": "Read a syllable that ends in a consonant, tell the short vowels ă and â, read vowels written together, and read twelve more real words.",
+   "refs": [
+    {
+     "source": "fsi",
+     "part": "Guide to Pronunciation, final consonants and short vowels (tape 6, charts 27 to 36)",
+     "grammar": [
+      "-m -nh -ng -p -ch -c",
+      "ă â",
+      "-n that sounds like -ng, -t that sounds like -c"
+     ],
+     "status": "cut",
+     "note": "196 clips of 98 printed words. Pitch fits the printed tone on all but a few; 92 words have a usable clip."
+    },
+    {
+     "source": "fsi",
+     "part": "Guide to Pronunciation, vowel combinations (tape 7, diphthong groups 1 to 4)",
+     "grammar": [
+      "ai ay ây oi ôi ơi ui",
+      "ia ua ưa, uô ươ iê",
+      "ao au âu eo êu iêu ưu",
+      "oa oe uy uê, qu"
+     ],
+     "status": "cut",
+     "note": "222 clips of 111 printed words; 103 words have a usable clip. The second speaker of the qu- drill is left out."
+    },
+    {
+     "source": "fsi",
+     "part": "Lessons 2 to 15: twelve short words",
+     "status": "cut",
+     "note": "người, bạn, tên, nói, biết, mua, đến, hai, năm, tám, khách sạn, xe hơi"
+    }
+   ],
+   "built": {
+    "lessons": 14,
+    "date": "2026-12-30",
+    "data": "research/lessons/stop00b/lessons.json",
+    "url": "https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo"
+   }
+  },
+  {
+   "n": 1,
+   "station": "Sài Gòn",
+   "level": "A1",
+   "title": "Survival basics",
+   "can_do": "Greet someone, ask how they are, say where you are going.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 1: Greetings and Introduction",
+     "status": "titles"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 1",
+     "grammar": [
+      "đi and lại",
+      "cũng (too)"
+     ],
+     "status": "cut",
+     "note": "75 clips"
+    },
+    {
+     "source": "wikivoyage",
+     "part": "Basics",
+     "status": "recalled"
+    }
+   ],
+   "built": {
+    "lessons": 7,
+    "date": "2026-12-29",
+    "data": "research/lessons/stop01/lessons.json",
+    "url": "https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo"
+   }
+  },
+  {
+   "n": 2,
+   "station": "Biên Hòa",
+   "level": "A1",
+   "title": "Finding places, meeting people",
+   "can_do": "Ask what and where something is, say your name and nationality, say when you arrived, and name your family.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 2: Countries and Languages",
+     "status": "read"
+    },
+    {
+     "source": "msu-basic",
+     "part": "Chapter 6: Family",
+     "status": "titles",
+     "note": "This chapter's own recordings are not used. The family lesson is built from FSI lesson 14."
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 2",
+     "grammar": [
+      "là (to be)",
+      "describing words as verbs",
+      "có … không questions",
+      "phải không questions"
+     ],
+     "status": "cut",
+     "note": "231 clips"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 3",
+     "grammar": [
+      "nationalities and languages",
+      "verb with a time word",
+      "mới (just)"
+     ],
+     "status": "cut",
+     "note": "199 clips"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 14 (volume 2), family words only",
+     "grammar": [
+      "family terms"
+     ],
+     "status": "cut",
+     "note": "539 clips. One lesson, My family, uses them."
+    }
+   ],
+   "built": {
+    "lessons": 8,
+    "date": "2026-12-29",
+    "data": "research/lessons/stop02/lessons.json",
+    "url": "https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo"
+   }
+  },
+  {
+   "n": 3,
+   "station": "Bình Thuận",
+   "level": "A1",
+   "title": "Numbers and money",
+   "can_do": "Count, say what you want to buy, ask a price, compare, find out where to pay, and ask someone's age.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 3: Numbers and Counting",
+     "status": "titles"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 7",
+     "grammar": [
+      "counters",
+      "trăm and chục",
+      "gì and nào",
+      "comparing two things"
+     ],
+     "status": "cut",
+     "note": "302 clips"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 8",
+     "grammar": [
+      "cho (give)",
+      "ngàn and short numbers",
+      "cũng and nữa"
+     ],
+     "status": "cut",
+     "note": "277 clips."
+    },
+    {
+     "source": "wikivoyage",
+     "part": "Numbers, Money",
+     "status": "recalled"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 4, the hours one to twelve",
+     "grammar": [
+      "numbers one to twelve"
+     ],
+     "status": "cut",
+     "note": "Used for a lesson that plays every number clearly."
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 14 (volume 2), ages",
+     "grammar": [
+      "counting ages"
+     ],
+     "status": "cut",
+     "note": "Used for the lesson How old?"
+    }
+   ],
+   "built": {
+    "lessons": 9,
+    "date": "2026-12-29",
+    "data": "research/lessons/stop03/lessons.json",
+    "url": "https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo"
+   }
+  },
+  {
+   "n": 4,
+   "station": "Tháp Chàm",
+   "level": "A1",
+   "title": "Clock and calendar",
+   "can_do": "Ask and tell the time, say whether something has happened yet, name the days, parts of the day, months and dates, and excuse yourself for being late.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 4: Telling the Time",
+     "status": "titles"
+    },
+    {
+     "source": "msu-basic",
+     "part": "Chapter 5: Days and Dates",
+     "status": "titles",
+     "note": "This chapter's own recordings are not used. Days, months and dates are built from FSI lessons 11, 13 and 15."
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 4",
+     "grammar": [
+      "chưa and rồi",
+      "telling time",
+      "mới (not until)",
+      "chừng (about)",
+      "sao … vậy",
+      "còn … nữa",
+      "hôm qua and mai"
+     ],
+     "status": "cut",
+     "note": "452 clips"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 5",
+     "grammar": [
+      "minutes and thiếu (to the hour)",
+      "sắp (about to)",
+      "chắc (probably)",
+      "nên (so)",
+      "kìa",
+      "anh ấy, chị ấy, các ông"
+     ],
+     "status": "cut",
+     "note": "439 clips"
+    },
+    {
+     "source": "wikivoyage",
+     "part": "Time",
+     "status": "recalled"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 11 (volume 2)",
+     "grammar": [
+      "days of the week",
+      "parts of the day",
+      "this, next and last week"
+     ],
+     "status": "cut",
+     "note": "495 clips"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 13 (volume 2), months only",
+     "grammar": [
+      "month names",
+      "hồi (a past time)"
+     ],
+     "status": "cut",
+     "note": "577 clips. No clip of September could be cut."
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 15 (volume 2), dates only",
+     "grammar": [
+      "dates with tây",
+      "this month and next month"
+     ],
+     "status": "cut",
+     "note": "622 clips. Dates use the 1967 word tây."
+    }
+   ],
+   "built": {
+    "lessons": 11,
+    "date": "2026-12-29",
+    "data": "research/lessons/stop04/lessons.json",
+    "url": "https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo"
+   }
+  },
+  {
+   "n": 5,
+   "station": "Nha Trang",
+   "level": "A1",
+   "title": "Going out to eat",
+   "can_do": "Say you are hungry, agree where to eat and how to get there, order drinks and food, ask for what is missing, and say how it tastes.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 12: Food and Drinks",
+     "status": "titles",
+     "note": "Moved forward from late in the book. Its own recordings are not used: ordering is built from FSI lesson 12."
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 6",
+     "grammar": [
+      "muốn (want)",
+      "định (intend)",
+      "với and bằng",
+      "chớ and đi",
+      "được",
+      "một giờ nữa"
+     ],
+     "status": "cut",
+     "note": "334 clips"
+    },
+    {
+     "source": "wikivoyage",
+     "part": "Eating, Bars",
+     "status": "recalled"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 12 (volume 2)",
+     "grammar": [
+      "thôi (just)",
+      "và (and)",
+      "đừng (don't)",
+      "nghe",
+      "containers as counting words",
+      "có … không"
+     ],
+     "status": "cut",
+     "note": "442 clips"
+    }
+   ],
+   "built": {
+    "lessons": 9,
+    "date": "2026-12-29",
+    "data": "research/lessons/stop05/lessons.json",
+    "url": "https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo"
+   }
+  },
+  {
+   "n": 6,
+   "station": "Tuy Hòa",
+   "level": "A2",
+   "title": "Getting around",
+   "can_do": "Ask the way, buy a ticket, tell a driver where to go.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 14: Traffic and Transport",
+     "status": "titles"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 10",
+     "grammar": [
+      "giùm",
+      "được không?",
+      "thêm or lại",
+      "approximate numbers"
+     ],
+     "status": "tape"
+    },
+    {
+     "source": "wikivoyage",
+     "part": "Transportation, Directions, Taxi",
+     "status": "recalled"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "station": "Diêu Trì",
+   "level": "A2",
+   "title": "Shopping and describing",
+   "can_do": "Describe what you want, compare items and bargain.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 13: Shopping",
+     "status": "titles"
+    },
+    {
+     "source": "msu-basic",
+     "part": "Chapter 11: Colors and Descriptions",
+     "status": "titles"
+    },
+    {
+     "source": "fsi",
+     "part": "Lesson 9",
+     "grammar": [
+      "đó and này",
+      "have you ever",
+      "verb + thử (try)",
+      "superlatives",
+      "thì"
+     ],
+     "status": "tape"
+    },
+    {
+     "source": "wikivoyage",
+     "part": "Shopping, Colors",
+     "status": "recalled"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "station": "Quảng Ngãi",
+   "level": "A2",
+   "title": "A place to stay",
+   "can_do": "Book a room, describe a home, report a problem.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 7: Accommodation",
+     "status": "titles"
+    },
+    {
+     "source": "wikivoyage",
+     "part": "Lodging",
+     "status": "recalled"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "station": "Tam Kỳ",
+   "level": "A2",
+   "title": "Work and study",
+   "can_do": "Talk about your job, your studies and your daily routine.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 9: School and Study",
+     "status": "titles"
+    },
+    {
+     "source": "msu-basic",
+     "part": "Chapter 10: Occupations",
+     "status": "titles"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "station": "Đà Nẵng",
+   "level": "A2",
+   "title": "Weather, plans and the news",
+   "can_do": "Talk about the weather and your plans, and follow a simple news item.",
+   "refs": [
+    {
+     "source": "msu-basic",
+     "part": "Chapter 8: Weather",
+     "status": "titles"
+    },
+    {
+     "source": "msu-basic",
+     "part": "Chapter 15: News and the Media",
+     "status": "titles"
+    },
+    {
+     "source": "fsi",
+     "part": "Lessons 11 to 15 (volume 2), the rest",
+     "status": "cut",
+     "note": "Read and cut: 2,675 clips in all. Days, ordering, months, family and dates are already used in stops 2 to 5; the remaining material (visits, trips, hotel rooms) is not yet assigned to a stop."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "station": "Huế",
+   "level": "B1",
+   "title": "Real-life tasks, part 1",
+   "can_do": "To be written once the task list is read.",
+   "open": true,
+   "refs": [
+    {
+     "source": "vietoer",
+     "part": "First half of the task sets",
+     "status": "unread"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "station": "Đông Hà",
+   "level": "B1",
+   "title": "Real-life tasks, part 2",
+   "can_do": "To be written once the task list is read.",
+   "open": true,
+   "refs": [
+    {
+     "source": "vietoer",
+     "part": "Second half of the task sets",
+     "status": "unread"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "station": "Đồng Hới",
+   "level": "B1",
+   "title": "Trips and the coast",
+   "can_do": "Read about a destination, follow a travel report, write an itinerary.",
+   "refs": [
+    {
+     "source": "msu-advanced",
+     "part": "Chapter 3: The Country by the Sea",
+     "status": "titles",
+     "note": "Reading: Những vùng biển đẹp nhất Việt Nam. Listening: Du lịch Cát Bà."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "station": "Vinh",
+   "level": "B1",
+   "title": "Health and habits",
+   "can_do": "Discuss health, diet and habits, and describe a treatment.",
+   "refs": [
+    {
+     "source": "msu-advanced",
+     "part": "Chapter 4: Health and Well-being",
+     "status": "titles",
+     "note": "Reading: Sức khoẻ tinh thần. Listening: Chế độ ăn chay."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "station": "Thanh Hóa",
+   "level": "B2",
+   "title": "Jobs and the workplace",
+   "can_do": "Discuss ways of working and write a job application letter.",
+   "refs": [
+    {
+     "source": "msu-advanced",
+     "part": "Chapter 1: In the Workplace",
+     "status": "titles",
+     "note": "Reading: Chế độ làm việc linh hoạt. Writing: Thư xin việc."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "station": "Ninh Bình",
+   "level": "B2",
+   "title": "School and education",
+   "can_do": "Follow a report on schooling and argue which subjects matter.",
+   "refs": [
+    {
+     "source": "msu-advanced",
+     "part": "Chapter 5: For a Better Education",
+     "status": "titles",
+     "note": "Reading: Để trẻ vùng cao được tới trường. Listening: Trường học hạnh phúc."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "station": "Nam Định",
+   "level": "B2",
+   "title": "Money and the economy",
+   "can_do": "Read economic news and describe a chart.",
+   "refs": [
+    {
+     "source": "msu-advanced",
+     "part": "Chapter 2: The Rising Economy",
+     "status": "titles",
+     "note": "Reading: Kinh tế Việt Nam sau Covid. Writing: Mô tả biểu đồ."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "station": "Phủ Lý",
+   "level": "B2",
+   "title": "Women in society",
+   "can_do": "Discuss equality and stereotypes, and write a short biography.",
+   "refs": [
+    {
+     "source": "msu-advanced",
+     "part": "Chapter 6: Women in Society",
+     "status": "titles",
+     "note": "Listening: Bình đẳng giới từ những điều nhỏ nhất. Writing: Giới thiệu tiểu sử."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "station": "Hà Nội",
+   "level": "B2",
+   "title": "Culture and heritage",
+   "can_do": "Present a folk art or a heritage site and describe a work of art.",
+   "refs": [
+    {
+     "source": "msu-advanced",
+     "part": "Chapter 7: Culture and Heritages",
+     "status": "titles",
+     "note": "Reading: Nghệ thuật biểu diễn dân gian Việt Nam. Listening: Tranh dân gian Đông Hồ."
+    },
+    {
+     "source": "msu-advanced",
+     "part": "Chapters 8 and 9",
+     "status": "unread",
+     "note": "Named only in the book's appendices"
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "id": "tones",
+   "name": "Tone gym",
+   "runs": "A0 and A1, with tone pairs continuing into A2",
+   "what": "Five Southern tones, then two-tone words, then the full sound system.",
+   "feeds": [
+    {
+     "source": "fsi",
+     "part": "Pronunciation tapes 1 to 8",
+     "status": "cut",
+     "note": "Tapes 2, 3 and 5: 333 clips (179 single syllables and 154 two-word phrases). Tapes 1 and 4: 388 vowel and consonant syllables. Tapes 6 and 7: 418 words with endings and vowel combinations. Tape 8 (longer tone sequences) is not cut."
+    },
+    {
+     "source": "msu-basic",
+     "part": "Getting Started, sections 1 to 9",
+     "status": "titles",
+     "note": "Alphabet, tone marks, vowels, consonants"
+    }
+   ]
+  },
+  {
+   "id": "stories",
+   "name": "Stories",
+   "runs": "A1 to B1",
+   "what": "A story at the end of every ride, chosen so you already know most of the words.",
+   "feeds": [
+    {
+     "source": "storybooks",
+     "part": "Level 1, 15 stories",
+     "status": "titles",
+     "note": "A1"
+    },
+    {
+     "source": "storybooks",
+     "part": "Level 2, 11 stories",
+     "status": "titles",
+     "note": "A2"
+    },
+    {
+     "source": "storybooks",
+     "part": "Level 3, 8 stories",
+     "status": "titles",
+     "note": "A2 to B1"
+    },
+    {
+     "source": "storybooks",
+     "part": "Levels 4 and 5, 6 stories",
+     "status": "titles",
+     "note": "B1"
+    }
+   ]
+  },
+  {
+   "id": "watch",
+   "name": "Watch shelf",
+   "runs": "All levels",
+   "what": "Chosen YouTube videos in the official player, counted toward your input hours.",
+   "feeds": []
+  },
+  {
+   "id": "lookup",
+   "name": "Look-up and review",
+   "runs": "All levels",
+   "what": "Tap-to-translate and extra example sentences, from the Kaikki dictionary and Tatoeba.",
+   "feeds": []
+  }
+ ],
+ "gaps": [
+  {
+   "where": "A0",
+   "what": "Both stops are built: 29 lessons on tones, tone marks, every letter, the final consonants, the short vowels and the vowel combinations. Left out: 14 printed words whose recording did not pass a check (among them ít, bác and lụa), the drills that exist only on tape, the second speaker of the qu- drill, and two-syllable tone practice (tape 5, cut but unused here). No Vietnamese speaker has checked the clips by ear."
+  },
+  {
+   "where": "A1",
+   "what": "All five stops are built: 44 lessons, the last of each stop a checkpoint, followed by one A1 review of 30 questions that mixes all five stops. Still missing: a recording of September, any present-day wording for dates (the tapes say mười lăm tây), and review by a Vietnamese speaker."
+  },
+  {
+   "where": "A2, stops 8 to 10",
+   "what": "FSI volume 2 is now read and cut, but only its A1 topics are used. The rest is not yet assigned to stops."
+  },
+  {
+   "where": "B1, stops 11 and 12",
+   "what": "The intermediate book's task list is unread, so these two stops have no themes yet. Reading it means downloading its files."
+  },
+  {
+   "where": "B2",
+   "what": "One book carries the whole level, and no graded stories exist past B1. Extra input here has to come from YouTube and from stories written for the app."
+  },
+  {
+   "where": "B1 and B2",
+   "what": "No Southern course audio. FSI stops at about A2; Advanced Vietnamese says it mixes Northern and Southern voices."
+  },
+  {
+   "where": "All stops",
+   "what": "Only chapter titles have been read for the two Michigan State books. Whether a chapter fits its stop is unconfirmed until it is converted."
+  },
+  {
+   "where": "A1 and A2",
+   "what": "Basic Vietnamese's accent is unchecked, and FSI's vocabulary dates from 1967. Both need Southern, present-day wording checked by a Vietnamese speaker."
+  },
+  {
+   "where": "Stories",
+   "what": "The stories are translated children's tales, so their words overlap only partly with the lessons."
+  }
+ ]
+}

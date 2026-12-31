@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đi vocabulary</title>
+<meta name="claude:search" content="A Vietnamese vocabulary trainer for beginners, with words grouped into ten stops of a course laid out as a train line. Every word has its own page with sound, meaning, a note on when to use it and three silly example sentences, and about a hundred have a drawing. You choose which words go into your quiz, then test yourself by listening or reading at three levels: two choices, four choices (pictures where possible), or typing the answer. A phone-sized app in jade and yellow. Also a flashcard, word list or language quiz app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+<style>
+:root{ /* same tokens as the lesson player */
+  color-scheme:light;
+  --bg:#F3F6F4; --surface:#FFFFFF; --ink:#0F2420; --muted:#51645F; --line:#D5DFDB;
+  --jade:#0A7C5C; --jade-ink:#075E46; --jade-tint:#DDF1E9; --on-jade:#FFFFFF;
+  --lantern:#FFC53D; --lantern-tint:#FFF3D1;
+  --bad:#C2410C; --bad-ink:#9A3412; --bad-tint:#FDE9DD;
+  --deep:#0F2420; --on-deep:#FFFFFF; --on-deep-muted:#B9CCC6;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ color-scheme:dark;
+  --bg:#0D1917; --surface:#172823; --ink:#E9F1EE; --muted:#9FB4AD; --line:#2C453F;
+  --jade:#2FA57F; --jade-ink:#8BE3C4; --jade-tint:#143A2F; --on-jade:#06231A;
+  --lantern-tint:#3A2F0E; --bad:#F0703C; --bad-ink:#FFA57D; --bad-tint:#40210F;
+  --deep:#06110F; --on-deep-muted:#9FB4AD; } }
+:root[data-theme="dark"]{ color-scheme:dark;
+  --bg:#0D1917; --surface:#172823; --ink:#E9F1EE; --muted:#9FB4AD; --line:#2C453F;
+  --jade:#2FA57F; --jade-ink:#8BE3C4; --jade-tint:#143A2F; --on-jade:#06231A;
+  --lantern-tint:#3A2F0E; --bad:#F0703C; --bad-ink:#FFA57D; --bad-tint:#40210F;
+  --deep:#06110F; --on-deep-muted:#9FB4AD; }
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-text-size-adjust:100%;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;text-align:inherit;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--lantern);outline-offset:2px}
+h1,h2,h3,p,ul{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit;text-decoration:none}
+h1{font-size:32px;line-height:1.1;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;font-weight:800;text-wrap:balance}
+h3{font-size:16px;font-weight:800}
+#app{max-width:460px;min-height:100%;margin:0 auto;display:flex;flex-direction:column}
+main{flex:1;padding:24px 20px 28px;display:flex;flex-direction:column;gap:20px}
+.sub{color:var(--muted);font-size:15px}
+.small{color:var(--muted);font-size:13px}
+.main{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:8px 16px;border-radius:18px;background:var(--jade);color:var(--on-jade);font-size:17px;font-weight:700;text-align:center}
+.main[disabled]{background:var(--line);color:var(--muted);cursor:default}
+.main.sun{background:var(--lantern);color:#0F2420}
+.ghost{min-height:44px;padding:6px 14px;border-radius:14px;font-weight:700;font-size:15px;color:var(--jade-ink);text-align:center}
+.ghost.line{border:2px solid var(--line)}
+/* tab bar */
+nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border-top:1px solid var(--line);padding:6px 8px max(6px,env(safe-area-inset-bottom,0px));z-index:2}
+nav a{min-height:50px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;font-weight:700;color:var(--muted)}
+nav a[aria-current]{color:var(--jade-ink);background:var(--jade-tint)}
+/* quiz ticket on the home screen */
+.ticket{background:var(--deep);color:var(--on-deep);border-radius:26px;padding:20px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.ticket p{color:var(--on-deep-muted);font-size:15px}
+.ticket .big{display:flex;align-items:baseline;gap:10px;color:var(--on-deep);font-size:17px;font-weight:700}
+.ticket .big b{font-size:52px;line-height:1;font-weight:800;color:var(--lantern);font-variant-numeric:tabular-nums}
+.search{width:100%;height:50px;border-radius:16px;border:2px solid var(--line);background:var(--surface);padding:0 16px;font-size:16px}
+/* stops hang on the rail */
+.rail li{position:relative;padding:5px 0 5px 34px}
+.rail li::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:4px;background:var(--jade)}
+.rail li:first-child::before{top:50%}.rail li:last-child::before{bottom:50%}
+.rail li::after{content:"";position:absolute;left:3px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--bg);border:4px solid var(--jade)}
+.rail li.some::after{background:var(--lantern)}
+.rail a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:20px}
+.rail b{display:block;font-size:17px;line-height:1.25}
+.pill{font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.some .pill{color:var(--jade-ink)}
+/* word rows */
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:54px minmax(0,1fr) auto 44px;gap:10px;justify-items:start;align-items:center;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:18px}
+.row>.play{justify-self:center}
+.row a{display:block;padding:4px 0;width:100%}
+.shot{position:relative;width:54px;height:54px}
+.shot>span>svg,.photo svg{display:block;width:100%;height:100%;border-radius:14px}
+.shot i{position:absolute;right:-4px;bottom:-4px;width:22px;height:22px;border-radius:50%;background:var(--jade);color:var(--surface);border:2px solid var(--surface);display:grid;place-items:center}
+.shot i svg{width:9px;height:9px}
+.photo{flex:none;border-radius:14px;overflow:hidden}
+.row a b{display:block;font-size:18px;line-height:1.25}
+.play{width:64px;height:64px;border-radius:50%;background:var(--lantern);color:#0F2420;display:flex;align-items:center;justify-content:center;flex:none}
+.play.sm{width:44px;height:44px;background:var(--jade-tint);color:var(--jade-ink)}
+.play.sm svg{width:20px;height:20px}
+.add{width:44px;height:44px;border-radius:14px;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.add[aria-pressed="true"]{background:var(--jade);border-color:var(--jade);color:var(--on-jade)}
+.dots{display:flex;gap:3px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--lantern)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.back{align-self:flex-start;display:flex;align-items:center;gap:6px;min-height:44px;margin:-8px 0 -8px -4px;padding-right:10px;font-weight:700;font-size:15px;color:var(--jade-ink)}
+/* word page */
+.hero{background:var(--deep);color:var(--on-deep);border-radius:28px;padding:24px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.hero .photo{width:clamp(116px,18vh,150px);height:clamp(116px,18vh,150px);border-radius:26px}
+.hero h1{font-size:clamp(36px,12vw,52px)}
+.hero .en{font-size:20px;color:var(--on-deep);font-weight:600}
+.syl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px}
+.syl div{display:flex;flex-direction:column;align-items:center;font-size:13px;color:var(--on-deep-muted)}
+.syl path.mid{stroke:#51645F;stroke-width:1.5;stroke-dasharray:3 4;fill:none}
+.syl path.cv{stroke:var(--lantern);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}
+.chip{min-height:44px;padding:4px 14px;border-radius:14px;background:rgba(255,255,255,.12);color:var(--on-deep);font-size:14px;font-weight:700}
+.chip[aria-pressed="true"]{background:var(--lantern);color:#0F2420}
+.hero .small{color:var(--on-deep-muted)}
+.vars{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.vars li{font-size:15px}
+.ex li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.ex .vi{font-size:18px;font-weight:600;line-height:1.35}
+.ex mark,.fb mark{background:var(--lantern-tint);color:inherit;border-radius:5px;padding:0 3px;box-shadow:0 2px 0 var(--lantern)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pn a{min-height:56px;padding:8px 14px;border-radius:16px;border:2px solid var(--line);font-weight:700;display:flex;flex-direction:column;justify-content:center;line-height:1.25}
+.pn a:last-child{text-align:right;grid-column:2}
+/* quiz setup */
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+legend{font-weight:800;font-size:16px;padding:0;margin-bottom:8px}
+.pick{display:grid;grid-template-columns:repeat(var(--n,1),minmax(0,1fr));gap:8px}
+.pick button{min-height:56px;padding:10px 14px;border-radius:18px;background:var(--surface);border:2.5px solid var(--line);font-weight:700;line-height:1.25}
+.pick button[aria-pressed="true"]{background:var(--jade-tint);border-color:var(--jade)}
+.pick button span{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+.pick.mid button{text-align:center}
+/* quiz */
+.bar{display:flex;align-items:center;gap:12px;padding:14px 16px 0}
+.x{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.prog{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;border-radius:99px;background:var(--jade);transition:width .2s}
+.count{font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.ask{background:var(--deep);color:var(--on-deep);border-radius:26px;padding:24px 18px;min-height:176px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.ask b{font-size:clamp(30px,10vw,42px);line-height:1.1;font-weight:800;overflow-wrap:break-word}
+.ask .photo{width:88px;height:88px;border-radius:18px}
+.ask .photo+b{flex:0 1 auto;min-width:0;max-width:calc(100% - 104px);text-align:left}
+.ask.low{min-height:96px;padding:14px 16px;flex-direction:row;flex-wrap:wrap;gap:8px 16px}
+.ask.low b{font-size:clamp(26px,8.5vw,36px)}
+.opts{display:grid;gap:10px}
+.tiles{display:grid;gap:10px;justify-content:center;grid-template-columns:repeat(2,min(50% - 5px,var(--side)))}
+.tile{border-radius:20px;border:2.5px solid var(--line);background:var(--surface);overflow:hidden;display:flex;flex-direction:column;align-items:stretch}
+.tile svg{display:block;width:100%}
+.tile span{padding:7px 4px 9px;font-size:13px;line-height:1.25;font-weight:600;text-align:center}
+.tile.good{border-color:var(--jade);background:var(--jade-tint)}.tile.bad{border-color:var(--bad);background:var(--bad-tint)}
+.tile:not(.good):not(.bad)[disabled] svg{opacity:.45}
+.opt{min-height:60px;padding:12px 18px;border-radius:18px;background:var(--surface);border:2.5px solid var(--line);font-size:18px;font-weight:600}
+.opt.good{background:var(--jade-tint);border-color:var(--jade)}
+.opt.bad{background:var(--bad-tint);border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.typed{width:100%;height:60px;border-radius:18px;border:2.5px solid var(--line);background:var(--surface);padding:0 18px;font-size:20px;font-weight:600}
+.keys{display:flex;flex-wrap:wrap;gap:6px}
+.keys button{min-width:40px;height:44px;padding:0 8px;border-radius:12px;background:var(--surface);border:2px solid var(--line);font-size:18px;font-weight:600;text-align:center}
+.foot{position:sticky;bottom:0;padding:14px 20px max(20px,env(safe-area-inset-bottom,0px));background:var(--bg);display:flex;flex-direction:column;gap:12px}
+.foot.good{background:var(--jade-tint);border-radius:26px 26px 0 0}
+.foot.bad{background:var(--bad-tint);border-radius:26px 26px 0 0}
+.foot.bad .main{background:var(--bad);color:var(--bg)}
+.fb{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px 12px;align-items:start}
+.fb h2{font-size:19px;color:var(--jade-ink)}.bad .fb h2{color:var(--bad-ink)}
+.fb .photo{width:54px;height:54px}.fb.seen{grid-template-columns:54px minmax(0,1fr) 44px}
+.fb .fun{grid-column:1/-1;font-size:15px;padding-top:8px;margin-top:4px;border-top:1px solid var(--line)}
+.score{font-size:64px;line-height:1;font-weight:800;color:var(--lantern);font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.prog i{transition:none}}
+</style>
+</head>
+<body>
+<div id="app"><main><h1>Vocabulary</h1><p class="sub">Loading the words…</p></main></div>
+<script src="pictures.js"></script>
+<script src="word-pictures.js"></script>
+<script>
+{
+const app = document.getElementById('app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svg = (d, w = 22) => `<svg aria-hidden="true" width="${w}" height="${w}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const I = {
+  play: '<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>',
+  plus: svg('<path d="M12 5v14M5 12h14"/>'), check: svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>'), x: svg('<path d="M6 6l12 12M18 6L6 18"/>'), back: svg('<path d="M15 5l-7 7 7 7"/>'),
+  book: svg('<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 9h6"/>'), list: svg('<path d="M4 7l2 2 3-4M4 16l2 2 3-4M13 7h7M13 17h7"/>'), quiz: svg('<path d="M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4M12 18v.01"/>')
+};
+/* average pitch of the five Southern tones, measured from the textbook tapes (same numbers as the lessons) */
+const TONES = {
+  1: ['level', [-.1,0,.2,.1,.1,.2,.2,.1,.1,.1,-.1,-.3]], 2: ['high-rising', [1.1,1.4,1.9,2.4,2.9,3.4,4.1,4.7,5.2,5.6,5.8,5.1]],
+  3: ['mid-rising', [-3.3,-3.5,-3.6,-3.5,-3.2,-2.4,-1.3,.2,2,3.6,4.7,4.3]], 4: ['low-falling', [-3.2,-3.2,-3.3,-3.5,-3.5,-3.5,-3.6,-3.7,-3.7,-3.8,-4,-4]],
+  5: ['low-rising', [-4.3,-4.4,-4.6,-4.7,-4.7,-4.4,-4,-3.4,-2.8,-2.4,-2.1,-2.5]] };
+const LEVELS = [null, ['Two choices', 'Pick the right one of 2'], ['Four choices', 'Pick the right one of 4'], ['Type it', 'No suggestions, you write the answer']];
+const MODES = { both: ['Listen and read', 'Hear and see the word, give the meaning'], listen: ['Listen only', 'Hear the word, give the meaning'], read: ['Read only', 'See the word, give the meaning'], recall: ['English to Vietnamese', 'See the meaning, find the word'] };
+
+let STOPS = [], W = [], BY = new Map(), RATE = 16000;
+let find = '', slow = false, Q = null, cfg = { level: 1, mode: 'both', size: 10 };
+
+/* ---- what is saved: mine[id] = [in quiz 0/1, time], stat[id] = [asked, right, best level, last right 0/1, time].
+        Every entry carries its own time, so two devices merge entry by entry. ---- */
+const KEY = 'di.vocab.v1';
+let mine = {}, stat = {}, cloud = null, cloudReady = false, timer = 0, busy = Promise.resolve(), saved = 'Saved in this browser only.';
+const isMine = id => !!(mine[id] && mine[id][0]);
+const myWords = () => W.filter(w => isMine(w.id));
+function merge(d) {
+  let ch = false;
+  for (const [src, dst, k] of [[d && d.mine, mine, 1], [d && d.stat, stat, 4]])
+    for (const id in src || {}) { const v = src[id]; if (Array.isArray(v) && v.length === k + 1 && v.every(Number.isFinite) && (!dst[id] || v[k] > dst[id][k])) { dst[id] = [...v]; ch = true; } }
+  return ch;
+}
+function local() { try { localStorage.setItem(KEY, JSON.stringify({ mine, stat, cfg })); } catch (e) {} }
+function save() { local(); if (cloudReady) { clearTimeout(timer); timer = setTimeout(push, 1200); } }
+function push() { busy = busy.then(() => cloud.set({ mine, stat })).then(() => status('Saved to your account.'), () => status('Not saved to your account yet, only in this browser.')); }
+function status(t) { saved = t; const e = document.getElementById('saved'); if (e) e.textContent = t; }
+async function connect() {
+  try {
+    const use = window.claude && window.claude.use; if (!use) return;
+    const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]); if (!db || !user) return;
+    const id = await user.id(); if (!id) return;
+    cloud = db.doc('data/users/' + id + '/vocab');
+    cloud.onSnapshot(s => {
+      const before = JSON.stringify([mine, stat]), d = s.exists ? s.data() : null, ch = merge(d);
+      if (s.metadata && s.metadata.fromCache) { if (ch) { local(); refresh(); } return; }
+      const first = !cloudReady; cloudReady = true;
+      if (first) { status('Saved to your account.'); if (before !== '[{},{}]' && JSON.stringify([d && d.mine, d && d.stat]) !== JSON.stringify([mine, stat])) save(); }
+      if (ch) { local(); refresh(); }
+    }, () => status('Saved in this browser only.'));
+  } catch (e) {}
+}
+const refresh = () => { if (!Q && document.activeElement !== document.getElementById('find')) render(true); };
+function setMine(ids, on) { const t = Date.now(); for (const id of ids) mine[id] = [on ? 1 : 0, t]; save(); }
+function score(id, ok, level) { const s = stat[id] || [0, 0, 0, 0, 0]; stat[id] = [s[0] + 1, s[1] + (ok ? 1 : 0), ok ? Math.max(s[2], level) : s[2], ok ? 1 : 0, Date.now()]; save(); }
+
+/* ---- sound: one 8-bit mu-law WAV per stop for the words, one per four words for examples; clips are cut out by sample ---- */
+const player = new Audio(), files = {}, urls = new Map();
+const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+function unlock() { try { player.src = SILENT; const p = player.play(); if (p) p.catch(() => {}); } catch (e) {} }
+const MU = Int16Array.from({ length: 256 }, (_, i) => { const x = ~i & 255, m = (((x & 15) << 3) + 132 << (x >> 4 & 7)) - 132; return x & 128 ? -m : m; });
+function load(name) {
+  const f = files[name] || (files[name] = {});
+  return f.p || (f.p = fetch(name + '.wav').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => { const u = new Uint8Array(b, 58); f.pcm = new Uint8Array(Int16Array.from(u, x => MU[x]).buffer); return true; }).catch(() => { f.p = null; return false; }));
+}
+function clip(name, at) {
+  const key = name + ':' + at[0]; if (urls.has(key)) return urls.get(key);
+  const pcm = files[name].pcm.subarray(at[0] * 2, (at[0] + at[1]) * 2), h = new DataView(new ArrayBuffer(44)), tag = (o, t) => [...t].forEach((c, i) => h.setUint8(o + i, c.charCodeAt(0)));
+  tag(0, 'RIFF'); h.setUint32(4, 36 + pcm.length, true); tag(8, 'WAVEfmt '); h.setUint32(16, 16, true); h.setUint16(20, 1, true); h.setUint16(22, 1, true);
+  h.setUint32(24, RATE, true); h.setUint32(28, RATE * 2, true); h.setUint16(32, 2, true); h.setUint16(34, 16, true); tag(36, 'data'); h.setUint32(40, pcm.length, true);
+  const u = URL.createObjectURL(new Blob([h, pcm], { type: 'audio/wav' })); urls.set(key, u); return u;
+}
+let turn = 0;
+async function say(name, at) {
+  const t = ++turn; if (!files[name] || !files[name].pcm) { unlock(); if (!await load(name)) return toast('The sound could not be loaded. Check your connection.'); if (t !== turn) return; }
+  try { player.pause(); player.src = clip(name, at); player.defaultPlaybackRate = player.playbackRate = slow ? .7 : 1; const p = player.play(); if (p) p.catch(() => {}); } catch (e) {}
+}
+const sayWord = (w, computer) => say(w.stop.audio + '-words', !computer && w.rec || w.a);
+const sayEx = (w, i) => say(w.x, w.ex[i].a);
+function toast(t) { const e = document.getElementById('note'); if (e) e.textContent = t; }
+
+/* ---- Vietnamese spelling: compare letters and tone separately, so hoà = hòa ---- */
+const TM = { '\u0301': 2, '\u0309': 3, '\u0303': 6, '\u0300': 4, '\u0323': 5 };
+const sylls = s => s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}\s]/gu, ' ').trim().split(/\s+/).filter(Boolean);
+function parts(x) { let t = 1, b = ''; for (const c of x.normalize('NFD')) TM[c] ? t = TM[c] : b += c; return [b.normalize('NFC'), t]; }
+const vkey = s => sylls(s).map(x => parts(x).join('')).join(' ');
+const bare = s => sylls(s).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+const toneOf = x => { const t = parts(x)[1]; return t === 6 ? 3 : t; };
+
+/* ---- English answers ---- */
+const clean = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/^(to|a|an|the) (?=.)/, '');
+function meanings(w) { const o = new Set(); for (const e of [w.en, ...w.also]) { o.add(clean(e)); for (const p of e.split(/ or |, /)) o.add(clean(p)); o.add(clean(e.replace(/[()]/g, ''))); } o.delete(''); return o; }
+function near(a, b) { // one typo allowed
+  if (Math.abs(a.length - b.length) > 1) return false; let i = 0; while (i < a.length && a[i] === b[i]) i++;
+  const r = (x, y) => a.slice(i + x) === b.slice(i + y); return r(1, 1) || r(1, 0) || r(0, 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && r(2, 2));
+}
+const sameVi = w => W.filter(x => vkey(x.vi) === vkey(w.vi));                       // ba = dad and three
+const okEn = w => new Set(sameVi(w).flatMap(x => [...x.m]));
+const okVi = w => [w.vi, ...w.var.map(v => v[0]), ...W.filter(x => x !== w && x.en === w.en).map(x => x.vi)];
+function judge(w, text, recall) {
+  if (recall) {
+    const all = okVi(w); if (all.some(v => vkey(v) === vkey(text))) return ['good', ''];
+    if (bare(text) === sylls(text).join(' ') && all.some(v => bare(v) === bare(text))) return ['good', 'Right letters. Mind the marks: ' + w.vi];
+    if (all.some(v => bare(v) === bare(text))) return ['bad', 'Right letters, but the marks are different'];
+    return ['bad', ''];
+  }
+  const a = clean(text), ok = okEn(w); if (!a) return ['bad', '']; if (ok.has(a)) return ['good', ''];
+  if (a.length > 4 && !W.some(x => x.m.has(a)) && [...ok].some(m => m.length > 4 && near(a, m))) return ['good', 'Close enough, watch the spelling'];
+  return ['bad', ''];
+}
+
+/* ---- quiz ---- */
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const PICS = window.WORDPIX || { of: () => null, clash: () => false };                  // word-pictures.js; without it the page shows words only
+const photo = w => { const x = PICS.of(w.id); return x ? `<div class="photo" style="background:${x.ground}">${x.svg}</div>` : ''; };
+function rivals(w, n, pics) { // pics: only words whose pictures cannot be mistaken for each other
+  const own = okEn(w), vi = new Set(okVi(w).map(vkey)), out = [], used = new Set(own), usedVi = new Set(vi);
+  const rank = x => (x.kind === w.kind ? 0 : 2) + (x.stop === w.stop ? 0 : 1);
+  for (const x of shuffle([...W]).sort((a, b) => rank(a) - rank(b))) {
+    if (out.length === n) break;
+    const m = okEn(x); if (x === w || usedVi.has(vkey(x.vi)) || [...m].some(e => used.has(e))) continue;
+    if (pics && (!PICS.of(x.id) || [w.id, ...out].some(id => PICS.clash(id, x.id)))) continue;
+    out.push(x.id); m.forEach(e => used.add(e)); usedVi.add(vkey(x.vi));
+  }
+  return out;
+}
+function begin(ids) {
+  let pool = (ids ? ids.map(i => BY.get(i)) : myWords()).filter(Boolean); if (!pool.length) return;
+  const need = w => { const s = stat[w.id]; return !s ? 1 : s[3] ? 2 + s[1] / 10 : 0; };       // missed last time first, then new, then known
+  pool = shuffle(pool).sort((a, b) => need(a) - need(b)); if (!ids && cfg.size) pool = pool.slice(0, cfg.size);
+  Q = { level: cfg.level, mode: cfg.mode, queue: shuffle(pool.map(w => w.id)), n: pool.length, pos: 0, right: 0, missed: [], wait: false, fail: false, end: false };
+  unlock(); warm(); go();
+}
+function warm() {
+  const names = [...new Set(Q.queue.map(id => BY.get(id).stop.audio + '-words'))], q = Q;
+  if (names.every(n => files[n] && files[n].pcm)) return;
+  if (Q.mode !== 'listen') { names.forEach(load); return; }
+  Q.wait = true; Promise.all(names.map(load)).then(r => { if (Q !== q) return; Q.wait = false; Q.fail = !r.every(Boolean); render(); if (!Q.fail) voice(); });
+}
+function go() {
+  const w = BY.get(Q.queue[Q.pos]);
+  Q.res = ''; Q.msg = ''; Q.pick = ''; Q.text = ''; Q.fun = Math.floor(Math.random() * w.ex.length);
+  const n = Q.level === 1 ? 1 : 3, others = Q.level < 3 && Q.mode !== 'recall' && PICS.of(w.id) ? rivals(w, n, true) : [];
+  Q.pics = others.length === n;
+  Q.opts = Q.level < 3 ? shuffle([w.id, ...(Q.pics ? others : rivals(w, n))]) : [];
+  render(); window.scrollTo(0, 0); if (!Q.wait) voice(); focusIn();
+}
+function voice() { if (Q && !Q.end && !Q.res && (Q.mode === 'both' || Q.mode === 'listen')) sayWord(BY.get(Q.queue[Q.pos])); }
+function focusIn() { const e = document.getElementById('typed'); if (e && !Q.res) e.focus({ preventScroll: true }); }
+function settle(res, msg) {
+  const id = Q.queue[Q.pos], first = Q.pos < Q.n; Q.res = res; Q.msg = msg;
+  if (first) { score(id, res === 'good', Q.level); if (res === 'good') Q.right++; else { Q.missed.push(id); Q.queue.push(id); } }
+  render(); sayWord(BY.get(id)); const n = document.getElementById('next'); if (n) n.focus({ preventScroll: true }); reveal();
+}
+function reveal() { // the feedback panel must not cover the right answer
+  const a = app.querySelector('[data-pick].good'), f = app.querySelector('.foot'); if (!a || !f) return;
+  const by = a.getBoundingClientRect().bottom + 12 - (window.innerHeight - f.offsetHeight);
+  if (by > 0) window.scrollBy(0, by);
+}
+function next() { if (Q.pos + 1 >= Q.queue.length) { Q.end = true; render(); window.scrollTo(0, 0); } else { Q.pos++; go(); } }
+
+/* ---- pieces ---- */
+const mark = (t, w) => { // highlight the word inside an example
+  const re = new RegExp('(?<!\\p{L})' + w.vi.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?!\\p{L})', 'giu'); let o = '', p = 0;
+  for (const m of t.matchAll(re)) { o += esc(t.slice(p, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; p = m.index + m[0].length; } return o + esc(t.slice(p));
+};
+const dots = id => { const b = (stat[id] || [])[2] || 0; return `<span class="dots" role="img" aria-label="${b ? 'Passed level ' + b : 'Not passed yet'}">${[1, 2, 3].map(i => `<i class="${i <= b ? 'on' : ''}"></i>`).join('')}</span>`; };
+const addBtn = w => `<button class="add" data-add="${w.id}" aria-pressed="${isMine(w.id)}" aria-label="${isMine(w.id) ? 'Remove' : 'Add'} ${esc(w.vi)} ${isMine(w.id) ? 'from' : 'to'} my quiz">${isMine(w.id) ? I.check : I.plus}</button>`;
+const playRow = w => { const x = PICS.of(w.id); return x ? `<button class="shot" data-say="${w.id}" aria-label="Play ${esc(w.vi)}"><span style="display:block;height:100%;border-radius:14px;background:${x.ground}">${x.svg}</span><i>${I.play}</i></button>` : `<button class="play sm" data-say="${w.id}" aria-label="Play ${esc(w.vi)}">${I.play}</button>`; };
+const row = w => `<li class="row">${playRow(w)}<a href="#w-${w.id}"><b lang="vi">${esc(w.vi)}</b><span class="small">${esc(w.en)}</span></a>${dots(w.id)}${addBtn(w)}</li>`;
+const count = (n, one) => n + ' ' + one + (n === 1 ? '' : 's');
+const tabs = on => `<nav aria-label="Sections">${[['words', 'Words', I.book], ['mine', 'My words', I.list], ['quiz', 'Quiz', I.quiz]].map(([h, t, i]) => `<a href="#${h}" ${on === h ? 'aria-current="page"' : ''}>${i}${t}</a>`).join('')}</nav>`;
+const curve = v => { const y = n => (49 - (n + 5.5) / 12 * 46).toFixed(1); return `<svg aria-hidden="true" width="84" height="52" viewBox="0 0 84 52"><path class="mid" d="M4 ${y(0)}H80"/><path class="cv" d="${v.map((n, i) => (i ? 'L' : 'M') + (6 + i * 72 / 11).toFixed(1) + ' ' + y(n)).join('')}"/></svg>`; };
+
+/* ---- views ---- */
+function results() {
+  const a = bare(find), b = clean(find);
+  const hit = W.filter(w => bare(w.vi).includes(a) || (b && clean([w.en, ...w.also].join(' ')).includes(b)));
+  return hit.length ? `<ul class="rows">${hit.slice(0, 40).map(row).join('')}</ul>` : `<p class="sub">No word matches “${esc(find)}”. Try the English meaning, or Vietnamese without marks.</p>`;
+}
+const rail = () => `<ul class="rail">${STOPS.map(s => { const n = s.words.filter(w => isMine(w.id)).length; return `<li class="${n ? 'some' : ''}"><a href="#stop-${s.n}"><span><b>${esc(s.title)}</b><span class="small">${s.level} · ${esc(s.station)}</span></span><span class="pill">${n ? n + ' of ' + s.words.length : count(s.words.length, 'word')}</span></a></li>`; }).join('')}</ul>`;
+function home() {
+  const n = myWords().length, known = myWords().filter(w => (stat[w.id] || [])[2] === 3).length;
+  return `<main><h1>Vocabulary</h1>
+    <section class="ticket">${n ? `<p class="big"><b>${n}</b> ${n === 1 ? 'word' : 'words'} in your quiz</p><p>${known ? count(known, 'word') + ' passed at level 3 so far.' : 'Pass a word at all three levels to fill its three dots.'}</p><a class="main sun" href="#quiz">Start a quiz</a>`
+      : `<h2>Pick the words you want to learn</h2><p>Your quiz only asks words you add. Tap + on any word, or start with eight basics: hello, thank you, sorry, yes, I, friend, and two words for “you”.</p><button class="main sun" data-starter>Add my first 8 words</button>`}</section>
+    <input class="search" id="find" type="search" placeholder="Search ${W.length} words" aria-label="Search words in Vietnamese or English" autocomplete="off" value="${esc(find)}">
+    <div id="list">${find.trim() ? results() : rail()}</div>
+    <a class="ghost line" style="display:grid;place-items:center" href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">Go to the lessons</a>
+    <p class="small">You will meet three regulars in the examples: Mít the cat, anh Tèo, who is always late, and bà Sáu, who runs the market.</p>
+    <p class="small">Themes follow Basic Vietnamese (Tung Hoang, Michigan State University, CC BY-NC) and the FSI Vietnamese Basic Course (public domain). Meanings, notes and examples were written by Claude for this app and have not been checked by a Vietnamese speaker. <span id="saved">${saved}</span></p></main>${tabs('words')}`;
+}
+function stopView(s) {
+  const on = s.words.filter(w => isMine(w.id)).length;
+  return `<main><a class="back" href="#words">${I.back}All stops</a><div><h1>${esc(s.title)}</h1><p class="sub">${s.level} · Stop ${s.n}, ${esc(s.station)} · ${on} of ${s.words.length} in your quiz</p></div>
+    <div class="acts">${on < s.words.length ? `<button class="ghost line" data-all="${s.n}">Add all ${s.words.length}</button>` : ''}${on ? `<button class="ghost line" data-none="${s.n}">Remove all</button>` : ''}</div>
+    <ul class="rows">${s.words.map(row).join('')}</ul><p class="small" id="note" role="status"></p></main>${tabs('words')}`;
+}
+function wordView(w) {
+  const s = w.stop, i = s.words.indexOf(w), p = s.words[i - 1], n = s.words[i + 1], on = isMine(w.id), st = stat[w.id];
+  return `<main><a class="back" href="#stop-${s.n}">${I.back}${esc(s.title)}</a>
+    <section class="hero">${photo(w)}<h1 lang="vi">${esc(w.vi)}</h1><p class="en">${esc(w.en)}</p>
+      <div class="syl">${sylls(w.vi).map(x => `<div>${curve(TONES[toneOf(x)][1])}<span><span lang="vi">${esc(x)}</span> · ${TONES[toneOf(x)][0]}</span></div>`).join('')}</div>
+      <div class="ctl"><button class="play" data-say="${w.id}" aria-label="Play ${esc(w.vi)}">${I.play}</button><button class="chip" data-slow aria-pressed="${slow}">Slow</button>${w.rec ? `<button class="chip" data-computer="${w.id}">Computer voice</button>` : ''}</div>
+      <p class="small">${w.rec ? 'Real recording of a Southern speaker.' : 'Computer voice with a Northern accent.'} Curves show Southern tones${!w.rec && sylls(w.vi).some(x => [3, 5].includes(toneOf(x))) ? ', so the ' + (sylls(w.vi).some(x => toneOf(x) === 5) ? 'low' : 'mid') + '-rising one sounds different here' : ''}.</p></section>
+    <button class="main" data-add="${w.id}" aria-pressed="${on}" ${on ? 'style="background:var(--jade-tint);color:var(--jade-ink)"' : ''}>${on ? 'In your quiz. Tap to remove' : 'Add to my quiz'}</button>
+    <section><h2>When to use it</h2><p style="margin-top:8px">${esc(w.note)}</p>${w.var.length ? `<ul class="vars">${w.var.map(v => `<li><b lang="vi">${esc(v[0])}</b> <span class="small">${esc(v[1])}</span></li>`).join('')}</ul>` : ''}</section>
+    <section><h2 style="margin-bottom:12px">Examples</h2><ul class="ex">${w.ex.map((e, k) => `<li><button class="play sm" data-ex="${w.id}:${k}" aria-label="Play example ${k + 1}">${I.play}</button><div><p class="vi" lang="vi">${mark(e.vi, w)}</p><p class="sub">${esc(e.en)}</p></div></li>`).join('')}</ul></section>
+    ${st ? `<p class="small">Asked ${count(st[0], 'time')}, right ${count(st[1], 'time')}.${st[2] ? ' Best level passed: ' + st[2] + '.' : ''}</p>` : ''}<p class="small" id="note" role="status"></p>
+    <div class="pn">${p ? `<a href="#w-${p.id}"><span class="small">Previous</span><span lang="vi">${esc(p.vi)}</span></a>` : ''}${n ? `<a href="#w-${n.id}"><span class="small">Next</span><span lang="vi">${esc(n.vi)}</span></a>` : ''}</div></main>${tabs('words')}`;
+}
+function mineView() {
+  const m = myWords(); if (!m.length) return `<main><h1>My words</h1><p class="sub">Nothing here yet. Add words from any stop and they will be asked in your quiz.</p><button class="main" data-starter>Add my first 8 words</button><a class="ghost line" style="display:grid;place-items:center" href="#words">Choose from the stops</a></main>${tabs('mine')}`;
+  return `<main><div><h1>My words</h1><p class="sub">${count(m.length, 'word')} in your quiz. Tap the tick to take one out.</p></div><a class="main" href="#quiz">Start a quiz</a>
+    ${STOPS.map(s => { const x = s.words.filter(w => isMine(w.id)); return x.length ? `<section><h3 style="margin-bottom:8px">${esc(s.title)}</h3><ul class="rows">${x.map(row).join('')}</ul></section>` : ''; }).join('')}
+    <p class="small">The three dots show the hardest quiz level you have passed for each word. <span id="note" role="status"></span></p></main>${tabs('mine')}`;
+}
+function setup() {
+  const n = myWords().length; if (!n) return `<main><h1>Quiz</h1><p class="sub">The quiz asks only words you have added. Add a few first.</p><button class="main" data-starter>Add my first 8 words</button><a class="ghost line" style="display:grid;place-items:center" href="#words">Choose from the stops</a></main>${tabs('quiz')}`;
+  const pick = (k, v, t) => `<button data-cfg="${k}:${v}" aria-pressed="${String(cfg[k]) === String(v)}">${t}</button>`;
+  const sizes = [10, 20].filter(x => x < n);
+  return `<main><div><h1>Quiz</h1><p class="sub">${count(n, 'word')} to draw from. Missed words come first.</p></div>
+    <fieldset><legend>Level</legend><div class="pick">${[1, 2, 3].map(l => pick('level', l, `${l}. ${LEVELS[l][0]}<span>${LEVELS[l][1]}</span>`)).join('')}</div></fieldset>
+    <fieldset><legend>Question</legend><div class="pick" style="--n:2">${Object.keys(MODES).map(m => pick('mode', m, `${MODES[m][0]}<span>${MODES[m][1]}</span>`)).join('')}</div></fieldset>
+    ${sizes.length ? `<fieldset><legend>How many words</legend><div class="pick mid" style="--n:${sizes.length + 1}">${sizes.map(x => pick('size', x, x)).join('')}${pick('size', 0, 'All ' + n)}</div></fieldset>` : ''}
+    <button class="main" data-begin>Start</button></main>${tabs('quiz')}`;
+}
+function quizView() {
+  if (Q.end) return doneView();
+  const bar = `<div class="bar"><button class="x" data-quit aria-label="Stop the quiz">${I.x}</button><div class="prog"><i style="width:${Math.round(100 * Q.pos / Q.queue.length)}%"></i></div><span class="count">${Q.pos + 1} / ${Q.queue.length}</span></div>`;
+  if (Q.wait) return bar + '<main><p class="sub">Loading the sounds…</p></main>';
+  if (Q.fail) return bar + '<main><h2>The sounds could not be loaded</h2><p class="sub">Check your connection, or read the words instead.</p><button class="main" data-retry>Try again</button><button class="ghost line" data-read>Switch to reading</button></main>';
+  const w = BY.get(Q.queue[Q.pos]), recall = Q.mode === 'recall', done = !!Q.res, show = x => esc(recall ? x.vi : x.en);
+  const ask = recall ? `${photo(w)}<b>${esc(w.en)}</b>` : `${Q.mode !== 'read' ? `<button class="play" data-voice aria-label="Play the word again">${I.play}</button>` : ''}${Q.mode !== 'listen' || done ? `<b lang="vi">${esc(w.vi)}</b>` : ''}`;
+  const tile = id => { const o = BY.get(id), x = PICS.of(id); return `<button class="tile ${!done ? '' : id === w.id ? 'good' : id === Q.pick ? 'bad' : ''}" data-pick="${id}" aria-label="${esc(o.en)}" ${done ? 'disabled' : ''}><div style="background:${x.ground}">${x.svg}</div>${done ? `<span>${esc(o.en)}</span>` : ''}</button>`; };
+  const answer = Q.pics ? `<div class="tiles" style="--side:${Q.opts.length > 2 ? 'clamp(104px,19vh,190px)' : 'clamp(130px,26vh,230px)'}">${Q.opts.map(tile).join('')}</div>` : Q.level < 3
+    ? `<div class="opts" ${recall ? 'lang="vi"' : ''}>${Q.opts.map(id => `<button class="opt ${!done ? '' : id === w.id ? 'good' : id === Q.pick ? 'bad' : ''}" data-pick="${id}" ${done ? 'disabled' : ''}>${show(BY.get(id))}</button>`).join('')}</div>`
+    : `<form id="form" style="display:grid;gap:12px"><input class="typed" id="typed" aria-label="${recall ? 'Type the Vietnamese word' : 'Type the English meaning'}" placeholder="${recall ? 'Type it in Vietnamese' : 'Type the meaning in English'}" ${recall ? 'lang="vi"' : ''} autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="go" value="${esc(Q.text)}" ${done ? 'readonly' : ''}>
+       ${recall && !done ? `<div class="keys" aria-label="Vietnamese letters">${'ă â đ ê ô ơ ư'.split(' ').map(c => `<button type="button" data-key="${c}">${c}</button>`).join('')}${[['\u0300', 'à'], ['\u0301', 'á'], ['\u0309', 'ả'], ['\u0303', 'ã'], ['\u0323', 'ạ']].map(([m, l]) => `<button type="button" data-tone="${m}" aria-label="Put the mark of ${l} on the last vowel">${l}</button>`).join('')}</div><p class="small">No Vietnamese keyboard? Letters without any marks count too.</p>` : ''}</form>`;
+  const e = w.ex[Q.fun], good = Q.res === 'good', seen = !Q.pics && !recall && photo(w);
+  const foot = done ? `<div class="foot ${Q.res}"><div class="fb ${seen ? 'seen' : ''}" role="status">${seen || ''}<div><h2>${good ? 'Đúng rồi! Correct' : 'Not quite'}</h2><p><b lang="vi">${esc(w.vi)}</b> ${esc(w.en)}</p>${Q.msg ? `<p class="small">${esc(Q.msg)}</p>` : ''}${!good && Q.pos < Q.n ? '<p class="small">This one comes back at the end.</p>' : ''}</div>
+      <button class="play sm" data-ex="${w.id}:${Q.fun}" aria-label="Play the example">${I.play}</button><div class="fun"><p lang="vi">${mark(e.vi, w)}</p><p class="small">${esc(e.en)}</p></div></div><button class="main" id="next" data-next>${Q.pos + 1 >= Q.queue.length ? 'Finish' : 'Continue'}</button></div>`
+    : `<div class="foot">${Q.level === 3 ? '<button class="main" data-check>Check</button>' : ''}<button class="ghost" data-skip>I don’t know</button></div>`;
+  return `${bar}<main><h2>${recall ? 'How do you say it?' : Q.pics ? 'Which picture matches?' : 'What does it mean?'}</h2><div class="ask ${Q.pics || recall && PICS.of(w.id) ? 'low' : ''}">${ask}</div>${answer}<p class="small" id="note" role="status"></p></main>${foot}`;
+}
+function doneView() {
+  const all = Q.right === Q.n, up = Q.level < 3 && Q.right / Q.n >= .8;
+  return `<main><section class="ticket" style="align-items:center;text-align:center"><p class="score">${Q.right}/${Q.n}</p><h2>${all ? 'Every word right first time' : Q.right / Q.n >= .6 ? 'Good round' : 'These need another ride'}</h2><p>Level ${Q.level}, ${MODES[Q.mode][0].toLowerCase()}</p></section>
+    ${Q.missed.length ? `<section><h3 style="margin-bottom:8px">Words to look at again</h3><ul class="rows">${Q.missed.map(id => row(BY.get(id))).join('')}</ul></section><button class="main" data-again>Practise ${Q.missed.length === 1 ? 'this word' : 'these ' + Q.missed.length}</button>` : ''}
+    ${up ? `<button class="${Q.missed.length ? 'ghost line' : 'main'}" data-up>Try level ${Q.level + 1}: ${LEVELS[Q.level + 1][0].toLowerCase()}</button>` : ''}
+    <button class="ghost line" data-begin>New round</button><button class="ghost" data-quit>Back to the quiz settings</button><p class="small" id="note" role="status"></p></main>`;
+}
+function render(keep) {
+  const y = window.scrollY, h = decodeURIComponent(location.hash.slice(1)), s = /^stop-(\d+)$/.exec(h), w = h.startsWith('w-') && BY.get(h.slice(2)), st = s && STOPS.find(x => x.n === +s[1]);
+  app.innerHTML = Q ? quizView() : w ? wordView(w) : st ? stopView(st) : h === 'mine' ? mineView() : h === 'quiz' ? setup() : home();
+  if (keep) window.scrollTo(0, y);
+}
+
+/* ---- events ---- */
+const putMark = (el, m) => { // add a tone mark to the last syllable's main vowel
+  const cut = el.value.search(/\S*$/), word = el.value.slice(cut), plain = [...word.normalize('NFD')].filter(c => !TM[c]).join('').normalize('NFC'), v = [...plain.matchAll(/[aăâeêioôơuưy]/gi)].map(x => x.index); if (!v.length) return;
+  const q = v.filter(i => /[ăâêôơư]/i.test(plain[i])), skip = /^(qu|gi)[aăâeêioôơuưy]/i.test(plain) ? 1 : 0, vs = v.slice(skip), end = vs[vs.length - 1] < plain.length - 1;
+  const at = q.length ? q[q.length - 1] : vs.length === 1 ? vs[0] : end ? vs[vs.length - 1] : vs[vs.length - 2];
+  el.value = el.value.slice(0, cut) + (plain.slice(0, at + 1) + m + plain.slice(at + 1)).normalize('NFC');
+};
+function check() { const e = document.getElementById('typed'), t = (e ? e.value : '').trim(); if (Q.res) return next(); if (!t) { if (e) e.focus(); return; } Q.text = t; settle(...judge(BY.get(Q.queue[Q.pos]), t, Q.mode === 'recall')); }
+app.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || b.disabled) return; const d = b.dataset;
+  if ('add' in d) { setMine([d.add], !isMine(d.add)); render(true); const n = app.querySelector(`[data-add="${d.add}"]`); if (n) n.focus({ preventScroll: true }); }
+  else if ('say' in d) sayWord(BY.get(d.say));
+  else if ('computer' in d) sayWord(BY.get(d.computer), true);
+  else if ('ex' in d) { const [id, k] = d.ex.split(':'); sayEx(BY.get(id), +k); }
+  else if ('slow' in d) { slow = !slow; b.setAttribute('aria-pressed', slow); const h = location.hash.slice(3); if (BY.has(h)) sayWord(BY.get(h)); }
+  else if ('all' in d || 'none' in d) { const s = STOPS.find(x => x.n === +(d.all || d.none)); setMine(s.words.map(w => w.id), 'all' in d); render(true); }
+  else if ('starter' in d) { setMine(STOPS[0].words.slice(0, 8).map(w => w.id), true); render(); }
+  else if ('cfg' in d) { const [k, v] = d.cfg.split(':'); cfg[k] = k === 'mode' ? v : +v; local(); render(true); }
+  else if ('begin' in d) begin();
+  else if ('again' in d) begin([...Q.missed]);
+  else if ('up' in d) { cfg.level = Q.level + 1; local(); begin(Q.queue.slice(0, Q.n)); }
+  else if ('retry' in d) { Q.fail = false; warm(); render(); }
+  else if ('read' in d) { Q.fail = false; Q.mode = 'read'; render(); focusIn(); }
+  else if ('quit' in d) { Q = null; turn++; player.pause(); if (location.hash !== '#quiz') location.hash = 'quiz'; render(); window.scrollTo(0, 0); }
+  else if ('voice' in d) { sayWord(BY.get(Q.queue[Q.pos])); focusIn(); }
+  else if ('pick' in d) { Q.pick = d.pick; settle(d.pick === Q.queue[Q.pos] ? 'good' : 'bad', ''); }
+  else if ('skip' in d) settle('bad', '');
+  else if ('check' in d) check();
+  else if ('next' in d) next();
+  else if ('key' in d || 'tone' in d) { const t = document.getElementById('typed'); if ('key' in d) t.value += d.key; else putMark(t, d.tone); Q.text = t.value; t.focus({ preventScroll: true }); }
+});
+app.addEventListener('submit', e => { e.preventDefault(); check(); });
+app.addEventListener('input', e => { if (e.target.id === 'find') { find = e.target.value; document.getElementById('list').innerHTML = find.trim() ? results() : rail(); } else if (e.target.id === 'typed') Q.text = e.target.value; });
+window.addEventListener('hashchange', () => { if (Q) { Q = null; turn++; player.pause(); } render(); window.scrollTo(0, 0); });
+
+/* a new version of the page reloads it: carry an unfinished quiz across */
+window.claude?.hot?.snapshot(() => ({ Q, find }));
+function boot(d) {
+  try { const l = JSON.parse(localStorage.getItem(KEY) || '{}'); merge(l); if (l.cfg && LEVELS[l.cfg.level] && MODES[l.cfg.mode]) cfg = { ...cfg, ...l.cfg }; } catch (e) {}
+  fetch('words.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => {
+    RATE = j.rate; STOPS = j.stops; for (const s of STOPS) for (const w of s.words) { w.stop = s; w.m = meanings(w); W.push(w); BY.set(w.id, w); }
+    if (d && typeof d.find === 'string') find = d.find;
+    if (d && d.Q && d.Q.queue && d.Q.queue.every(i => BY.has(i)) && (d.Q.opts || []).every(i => BY.has(i))) { Q = d.Q; warm(); }
+    render(); connect();
+  }).catch(() => { app.innerHTML = '<main><h1>Vocabulary</h1><p class="sub">The words could not be loaded. Reload the page to try again.</p></main>'; });
+}
+if (window.claude?.hot?.ready) window.claude.hot.ready(boot); else boot(window.claude?.hot?.data ?? {});
+window.__vocab = { judge, rivals, okEn, okVi, words: () => W, by: BY, quiz: () => Q, state: () => ({ mine, stat, cfg }), files, putMark, player };
+}
+</script>
+</body>
+</html>

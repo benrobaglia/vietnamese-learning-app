@@ -1,0 +1,167 @@
+[
+ {
+  "vi": "mười giờ",
+  "en": "ten o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "Bây giờ mười giờ chưa?",
+  "en": "Is it 10:00 yet?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "hai mươi",
+  "en": "twenty",
+  "kind": "word"
+ },
+ {
+  "vi": "mười giờ hai mươi",
+  "en": "10:20",
+  "kind": "word"
+ },
+ {
+  "vi": "Dạ mười giờ hai mươi rồi.",
+  "en": "It's 10:20 already.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "vậy à",
+  "en": "really?",
+  "kind": "word"
+ },
+ {
+  "vi": "chừng nào",
+  "en": "when? (in the future or in general)",
+  "kind": "word"
+ },
+ {
+  "vi": "anh Châu",
+  "en": "Chau (a familiar way to name a man)",
+  "kind": "word"
+ },
+ {
+  "vi": "Vậy à? Chừng nào anh Châu đến?",
+  "en": "Really? When is Chau coming?",
+  "kind": "line"
+ },
+ {
+  "vi": "biết",
+  "en": "know",
+  "kind": "word"
+ },
+ {
+  "vi": "Tôi không biết.",
+  "en": "I don't know.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "chắc",
+  "en": "probably",
+  "kind": "word"
+ },
+ {
+  "vi": "anh ấy",
+  "en": "he (familiar)",
+  "kind": "word"
+ },
+ {
+  "vi": "anh ấy sắp đến",
+  "en": "he is about to arrive",
+  "kind": "word"
+ },
+ {
+  "vi": "Chắc anh ấy sắp đến.",
+  "en": "He'll probably be here soon.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "à",
+  "en": "oh",
+  "kind": "word"
+ },
+ {
+  "vi": "kìa",
+  "en": "over there",
+  "kind": "word"
+ },
+ {
+  "vi": "À, anh Châu kìa!",
+  "en": "Oh, there's Chau!",
+  "kind": "phrase"
+ },
+ {
+  "vi": "các ông",
+  "en": "you (to several men)",
+  "kind": "word"
+ },
+ {
+  "vi": "Chào các ông.",
+  "en": "Hello, gentlemen.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "xăng",
+  "en": "gasoline",
+  "kind": "word"
+ },
+ {
+  "vi": "mua xăng",
+  "en": "buy gasoline",
+  "kind": "word"
+ },
+ {
+  "vi": "trễ",
+  "en": "is late",
+  "kind": "word"
+ },
+ {
+  "vi": "đến trễ",
+  "en": "arrive late",
+  "kind": "word"
+ },
+ {
+  "vi": "nên đến trễ",
+  "en": "so I arrive late",
+  "kind": "word"
+ },
+ {
+  "vi": "Xin lỗi các ông. Tôi phải đi mua xăng nên đến trễ.",
+  "en": "Excuse me, gentlemen. I had to go and buy gasoline, so I'm late.",
+  "kind": "line"
+ },
+ {
+  "vi": "Không sao.",
+  "en": "It doesn't matter.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "đợi",
+  "en": "wait",
+  "kind": "word"
+ },
+ {
+  "vi": "đây",
+  "en": "here",
+  "kind": "word"
+ },
+ {
+  "vi": "Anh đợi ở đây.",
+  "en": "Wait here.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Anh đợi đây.",
+  "en": "Wait here.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "ngay",
+  "en": "right away",
+  "kind": "word"
+ },
+ {
+  "vi": "Tôi trở lại ngay.",
+  "en": "I'll be right back.",
+  "kind": "phrase"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "thịt heo",
+  "machine": "thit heo",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "heo"
+  ]
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "dưa chua",
+  "machine": "cua",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "dưa",
+   "chua"
+  ]
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "xoài",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": [
+   "xoài"
+  ]
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "măng cụt",
+  "machine": "42. măng cut",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "măng",
+   "cụt"
+  ]
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chúng tôi cần một người như vạy.",
+  "machine": "Chúng tôi cân một người như vạy.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "vạy"
+  ]
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông cho anh ấy chừng năm chục đồng (nghe!)",
+  "machine": "6. Ông cho anh ấy chừng năm chục đồng (nghe1)",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Sáng mai ông đến sớm (nghe!)",
+  "machine": "7. Sáng mat ông đến sớm (nghe!)",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông chỉ đường cho cô ấy giùm tôi (nghe!)",
+  "machine": "8. Ông chỉ đường cho cô ấy giùm tôi (nghel)",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên chỉ đường cho cô ấy giùm tôi (nghe!)",
+  "machine": "Đừng quên chl đường cho cô ấy giùm tôi (nghel)",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 84,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Vậy thì đó là cuốn thứ nhì, phải không?",
+  "machine": "Vật thì đó là cuốn thứ nhỉ, phải không?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 97,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ở Việt-Nam la-ve cũng có bỏ nước đá nữa, phải không?",
+  "machine": "8 Việt-Nam la-ve cũng có bỏ nước đá nữa, phải không?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 98,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ năm ngoái. Có lẽ chừng một năm nữa ông cũng sẽ nói tiếng Việt giỏi. Nhưng ngày nào ông cũng phải nói tiếng Việt. Không nói thì quên.",
+  "machine": "ạ năm ngoai. Có lê chưng một năm nữa ong cũng sẽ roi tieng Việt gio1. Nhưng nga",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 100,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thứ bảy tuần tới ông ấy mới về.",
+  "machine": "Dạ phải. Thứ bảy ông ấy đ1.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 100,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy đi Đà-Nẵng để làm gì?",
+  "machine": "ông ấy sắp đi Đà-Nẵng, phải không?",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "để"
+  ]
+ },
+ {
+  "page": 100,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ để gặp một ông tỉnh-trưởng ở miền Trung.",
+  "machine": "ông tỉnh-trưởng nào?",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "để"
+  ]
+ },
+ {
+  "page": 100,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ở tiệm ăn Việt-Nam thì có lẽ cá ngon hơn hết.",
+  "machine": "8 tiệm ăn Việt-Nam thì có lẽ cá ngon hơn kết.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ }
+]

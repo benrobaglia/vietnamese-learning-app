@@ -1,0 +1,5514 @@
+{
+ "stop": 4,
+ "station": "Tháp Chàm",
+ "title": "Clock and calendar",
+ "built": "2026-12-29",
+ "credits": [
+  "Audio and phrases: FSI Vietnamese Basic Course, volume 1, lessons 1 to 5, 7 and 8, volume 2, lessons 11, 13 and 15, and pronunciation tapes (1967, US public domain). Southern Vietnamese."
+ ],
+ "manifests": [
+  "fsi-lesson04",
+  "fsi-lesson05",
+  "fsi-lesson08",
+  "fsi-lesson07",
+  "fsi-lesson02",
+  "fsi-lesson03",
+  "fsi-lesson01",
+  "fsi-lesson11",
+  "fsi-lesson13",
+  "fsi-lesson15"
+ ],
+ "audio": {
+  "file": "audio.wav",
+  "rate": 16000,
+  "clips": {
+   "p11-ba-ay-tro-lai-sang-hom-qua-roi-a": [
+    0,
+    30720
+   ],
+   "p11-buoi-chieu-a": [
+    31520,
+    12320
+   ],
+   "p11-buoi-sang-a": [
+    44640,
+    10559
+   ],
+   "p11-buoi-toi-a": [
+    55999,
+    11360
+   ],
+   "p11-buoi-toi-toi-phai-hoc-a": [
+    68159,
+    19840
+   ],
+   "p11-buoi-trua-a": [
+    88799,
+    11680
+   ],
+   "p11-buoi-trua-toi-khong-an-a": [
+    101279,
+    21440
+   ],
+   "p11-chu-nhut-a": [
+    123519,
+    9280
+   ],
+   "p11-chu-nhut-toi-biet-a": [
+    133599,
+    15200
+   ],
+   "p11-da-khong-hom-nay-la-chu-nhut-a": [
+    149599,
+    24480
+   ],
+   "p11-da-khong-hom-nay-la-thu-ba-a": [
+    174879,
+    25920
+   ],
+   "p11-da-khong-hom-nay-la-thu-bay-a": [
+    201599,
+    26560
+   ],
+   "p11-da-khong-hom-nay-la-thu-nam-a": [
+    228959,
+    25280
+   ],
+   "p11-da-khong-hom-nay-la-thu-tu-a": [
+    255039,
+    26880
+   ],
+   "p11-da-thu-hai-a": [
+    282719,
+    14080
+   ],
+   "p11-da-thu-nam-tuan-toi-a": [
+    297599,
+    18880
+   ],
+   "p11-hom-nay-la-thu-ba-phai-khong-a": [
+    317279,
+    23840
+   ],
+   "p11-hom-nay-la-thu-bay-phai-khong-a": [
+    341919,
+    22720
+   ],
+   "p11-hom-nay-la-thu-hai-a": [
+    365439,
+    17920
+   ],
+   "p11-hom-nay-la-thu-may-a": [
+    384159,
+    17920
+   ],
+   "p11-hom-nay-la-thu-sau-phai-khong-a": [
+    402879,
+    22719
+   ],
+   "p11-mai-ong-ay-lai-a": [
+    426398,
+    16640
+   ],
+   "p11-ong-ay-tra-hom-thu-tu-a": [
+    443838,
+    22560
+   ],
+   "p11-sang-thu-hai-ong-ay-den-tre-a": [
+    467198,
+    29280
+   ],
+   "p11-thu-ba-tuan-nay-ba-ay-biet-a": [
+    497278,
+    23360
+   ],
+   "p11-thu-bay-ong-ay-moi-den-a": [
+    521438,
+    20960
+   ],
+   "p11-thu-hai-ong-ay-lam-a": [
+    543198,
+    19840
+   ],
+   "p11-thu-nam-co-ay-di-thu-vien-a": [
+    563838,
+    30400
+   ],
+   "p11-thu-tu-ong-ay-tra-a": [
+    595038,
+    20960
+   ],
+   "p11-toi-gap-ong-hai-chu-nhut-tuan-truoc-a": [
+    616798,
+    27680
+   ],
+   "p11-toi-nay-toi-phai-hoc-a": [
+    645278,
+    18240
+   ],
+   "p11-toi-thu-bay-ong-ay-di-choi-a": [
+    664318,
+    28640
+   ],
+   "p11-trua-mai-co-ay-moi-di-a": [
+    693758,
+    22400
+   ],
+   "p11-trua-nay-toi-khong-an-a": [
+    716958,
+    19199
+   ],
+   "p11-tuan-toi-toi-phai-ghe-lai-do-a": [
+    736957,
+    30880
+   ],
+   "p13-ong-o-viet-nam-ve-hoi-thang-muoi-phai-khong-a": [
+    768637,
+    33280
+   ],
+   "p13-ong-ve-hoi-thang-ba-a": [
+    802717,
+    19040
+   ],
+   "p13-ong-ve-my-hoi-thang-nam-phai-khong-a": [
+    822557,
+    26400
+   ],
+   "p13-thang-a": [
+    849757,
+    7840
+   ],
+   "p13-thang-chap-toi-mua-a": [
+    858397,
+    17440
+   ],
+   "p13-thang-deng-ong-ay-ban-nha-a": [
+    876637,
+    22400
+   ],
+   "p13-thang-hai-a": [
+    899837,
+    10559
+   ],
+   "p13-thang-may-a": [
+    911196,
+    10560
+   ],
+   "p13-thang-may-ong-jones-qua-viet-nam-a": [
+    922556,
+    26400
+   ],
+   "p13-thang-tu-a": [
+    949756,
+    10080
+   ],
+   "p13-toi-den-viet-nam-hoi-thang-chap-a": [
+    960636,
+    24160
+   ],
+   "p13-toi-mua-hoi-thang-bay-a": [
+    985596,
+    18720
+   ],
+   "p13-toi-o-viet-nam-ve-hoi-thang-muoi-mot-a": [
+    1005116,
+    28320
+   ],
+   "p13-toi-qua-day-sau-thang-roi-a": [
+    1034236,
+    20000
+   ],
+   "p13-toi-tro-lai-viet-nam-hoi-thang-tam-a": [
+    1055036,
+    29280
+   ],
+   "p13-toi-ve-my-hoi-thang-sau-a": [
+    1085116,
+    22720
+   ],
+   "p15-ba-muoi-mot-tay-thang-nay-chung-ta-moi-co-a": [
+    1108636,
+    30560
+   ],
+   "p15-bua-nay-bay-tay-phai-khong-a": [
+    1139996,
+    24480
+   ],
+   "p15-bua-nay-muoi-lam-tay-a": [
+    1165276,
+    18400
+   ],
+   "p15-bua-nay-muoi-mot-tay-a": [
+    1184476,
+    17920
+   ],
+   "p15-bua-nay-tam-tay-a": [
+    1203196,
+    15200
+   ],
+   "p15-hai-muoi-tay-toi-duoc-cai-do-a": [
+    1219196,
+    22400
+   ],
+   "p15-mai-hai-muoi-lam-tay-a": [
+    1242396,
+    19360
+   ],
+   "p15-mai-hai-muoi-mot-tay-a": [
+    1262556,
+    19200
+   ],
+   "p15-mai-mot-tay-a": [
+    1282556,
+    14720
+   ],
+   "p15-muoi-lam-tay-thang-toi-chung-ta-moi-biet-chac-a": [
+    1298076,
+    31680
+   ],
+   "p15-muoi-tam-tay-ong-ay-tra-a": [
+    1330556,
+    23840
+   ],
+   "p15-ong-ay-lai-day-hom-bay-tay-a": [
+    1355196,
+    23680
+   ],
+   "p15-ong-ay-lai-day-hom-may-tay-a": [
+    1379676,
+    25280
+   ],
+   "p15-sau-tay-ong-ay-di-nha-trang-ve-a": [
+    1405756,
+    29440
+   ],
+   "p4-bay-do-ba-do-roi-a": [
+    1435996,
+    23040
+   ],
+   "p4-bay-do-ba-do-ruoi-roi-a": [
+    1459836,
+    25760
+   ],
+   "p4-bay-do-bay-do-roi-a": [
+    1486396,
+    22720
+   ],
+   "p4-bay-do-bay-do-ruoi-roi-a": [
+    1509916,
+    26080
+   ],
+   "p4-bay-do-bon-do-roi-a": [
+    1536796,
+    22400
+   ],
+   "p4-bay-do-bon-do-ruoi-roi-a": [
+    1559996,
+    26560
+   ],
+   "p4-bay-do-chin-do-roi-a": [
+    1587356,
+    22560
+   ],
+   "p4-bay-do-hai-do-roi-a": [
+    1610716,
+    22720
+   ],
+   "p4-bay-do-hai-do-ruoi-roi-a": [
+    1634236,
+    26080
+   ],
+   "p4-bay-do-may-do-roi-a": [
+    1661116,
+    18240
+   ],
+   "p4-bay-do-mot-do-roi-a": [
+    1680156,
+    22560
+   ],
+   "p4-bay-do-muoi-do-roi-a": [
+    1703516,
+    23200
+   ],
+   "p4-bay-do-muoi-do-ruoi-roi-a": [
+    1727516,
+    25120
+   ],
+   "p4-bay-do-muoi-hai-do-roi-a": [
+    1753436,
+    26400
+   ],
+   "p4-bay-do-muoi-mot-do-roi-a": [
+    1780636,
+    25120
+   ],
+   "p4-bay-do-muoi-mot-do-ruoi-roi-a": [
+    1806556,
+    28000
+   ],
+   "p4-bay-do-nam-do-roi-a": [
+    1835356,
+    25440
+   ],
+   "p4-bay-do-sau-do-roi-a": [
+    1861596,
+    22240
+   ],
+   "p4-bay-do-tam-do-roi-a": [
+    1884636,
+    21920
+   ],
+   "p4-bay-do-tam-do-ruoi-roi-a": [
+    1907356,
+    25440
+   ],
+   "p4-cha-muoi-hai-do-ruoi-roi-a": [
+    1933596,
+    25440
+   ],
+   "p4-chung-sau-do-toi-moi-tro-lai-a": [
+    1959836,
+    27360
+   ],
+   "p4-co-dong-ho-dang-kia-kia-a": [
+    1987996,
+    23200
+   ],
+   "p4-co-lien-den-chua-a": [
+    2011996,
+    17920
+   ],
+   "p4-co-lien-mua-dong-ho-chua-a": [
+    2030716,
+    26400
+   ],
+   "p4-da-ba-phuong-tro-lai-roi-a": [
+    2057916,
+    25120
+   ],
+   "p4-da-chua-a": [
+    2083836,
+    12160
+   ],
+   "p4-da-chua-chung-mot-do-toi-moi-di-a": [
+    2096796,
+    33120
+   ],
+   "p4-da-chung-ba-do-toi-moi-di-a": [
+    2130716,
+    25599
+   ],
+   "p4-da-chung-bon-do-ruoi-toi-moi-di-a": [
+    2157115,
+    29760
+   ],
+   "p4-da-chung-muoi-hai-do-toi-moi-di-a": [
+    2187675,
+    29920
+   ],
+   "p4-da-co-lien-chua-den-a": [
+    2218395,
+    22560
+   ],
+   "p4-da-co-lien-mua-dong-ho-roi-a": [
+    2241755,
+    30080
+   ],
+   "p4-da-ong-hai-chua-thay-a": [
+    2272635,
+    21920
+   ],
+   "p4-da-ong-phuong-chua-mua-dong-ho-a": [
+    2295355,
+    30080
+   ],
+   "p4-da-roi-a": [
+    2326235,
+    10720
+   ],
+   "p4-da-thay-a": [
+    2337755,
+    11040
+   ],
+   "p4-da-toi-hieu-roi-a": [
+    2349595,
+    20160
+   ],
+   "p4-da-toi-thay-roi-a": [
+    2370555,
+    18080
+   ],
+   "p4-di-cho-a": [
+    2389435,
+    12320
+   ],
+   "p4-di-pho-a": [
+    2402555,
+    12000
+   ],
+   "p4-mai-toi-di-nha-bang-a": [
+    2415355,
+    20800
+   ],
+   "p4-mai-toi-di-pho-a": [
+    2436955,
+    18720
+   ],
+   "p4-may-do-ong-di-pho-a": [
+    2456475,
+    22079
+   ],
+   "p4-may-do-ong-tro-lai-a": [
+    2479354,
+    20960
+   ],
+   "p4-ong-co-dong-ho-khong-a": [
+    2501114,
+    24160
+   ],
+   "p4-ong-di-cho-chua-a": [
+    2526074,
+    21119
+   ],
+   "p4-ong-di-nha-bang-chua-a": [
+    2547993,
+    20960
+   ],
+   "p4-ong-di-pho-chua-a": [
+    2569753,
+    17120
+   ],
+   "p4-ong-hai-den-hom-qua-a": [
+    2587673,
+    24800
+   ],
+   "p4-ong-hieu-chua-a": [
+    2613273,
+    16000
+   ],
+   "p4-ong-mua-dong-ho-chua-a": [
+    2630073,
+    19200
+   ],
+   "p4-ong-thay-khong-a": [
+    2650073,
+    14880
+   ],
+   "p4-sao-ong-di-lau-vay-a": [
+    2665753,
+    19360
+   ],
+   "p4-tai-toi-con-phai-di-mua-do-nua-a": [
+    2685913,
+    29120
+   ],
+   "p4-toi-di-nha-bang-hom-qua-a": [
+    2715833,
+    26240
+   ],
+   "p4-toi-di-pho-hom-qua-a": [
+    2742873,
+    28320
+   ],
+   "p4-toi-khong-biet-a": [
+    2771993,
+    13600
+   ],
+   "p4-toi-khong-co-dong-ho-a": [
+    2786393,
+    19680
+   ],
+   "p4-toi-khong-co-dong-ho-co-dong-ho-dang-kia-kia-a": [
+    2806873,
+    39680
+   ],
+   "p4-toi-phai-di-nha-bang-a": [
+    2847353,
+    19040
+   ],
+   "p4-tro-lai-a": [
+    2867193,
+    10400
+   ],
+   "p5-a-anh-chau-kia-a": [
+    2878393,
+    24480
+   ],
+   "p5-anh-ay-sap-tro-lai-a": [
+    2903673,
+    21920
+   ],
+   "p5-anh-doi-o-day-a": [
+    2926393,
+    13920
+   ],
+   "p5-bay-do-bay-do-ba-muoi-sau-phut-a": [
+    2941113,
+    28640
+   ],
+   "p5-bay-do-bay-do-ba-phut-a": [
+    2970553,
+    24160
+   ],
+   "p5-bay-do-bay-do-hai-muoi-mot-phut-a": [
+    2995513,
+    28320
+   ],
+   "p5-bay-do-bay-do-muoi-hai-phut-a": [
+    3024633,
+    27040
+   ],
+   "p5-bay-do-bon-do-thieu-hai-muoi-a": [
+    3052473,
+    26560
+   ],
+   "p5-bay-do-bon-do-thieu-muoi-lam-a": [
+    3079833,
+    26880
+   ],
+   "p5-bay-do-bon-do-thieu-nam-a": [
+    3107513,
+    22560
+   ],
+   "p5-bay-do-muoi-do-ba-muoi-a": [
+    3130873,
+    24800
+   ],
+   "p5-bay-do-muoi-do-ba-muoi-lam-a": [
+    3156473,
+    24640
+   ],
+   "p5-bay-do-muoi-do-bon-muoi-a": [
+    3181913,
+    24320
+   ],
+   "p5-bay-do-muoi-do-chua-a": [
+    3207033,
+    20000
+   ],
+   "p5-bay-do-muoi-do-chua-da-muoi-do-hai-muoi-roi-a": [
+    3227833,
+    40960
+   ],
+   "p5-bay-do-muoi-do-nam-a": [
+    3269593,
+    20960
+   ],
+   "p5-bay-do-muoi-do-nam-muoi-lam-a": [
+    3291353,
+    25280
+   ],
+   "p5-bay-do-muoi-hai-do-thieu-nam-a": [
+    3317433,
+    26560
+   ],
+   "p5-chac-anh-ay-sap-tro-lai-a": [
+    3344793,
+    22080
+   ],
+   "p5-chao-cac-ong-a": [
+    3367673,
+    12320
+   ],
+   "p5-chung-nao-co-ay-tro-lai-da-chac-chung-sau-do-co-ay-moi-tro-lai-a": [
+    3380793,
+    53440
+   ],
+   "p5-da-muoi-do-hai-muoi-roi-a": [
+    3435033,
+    24640
+   ],
+   "p5-khong-sao-a": [
+    3460473,
+    11840
+   ],
+   "p5-ong-biet-bay-do-may-do-roi-khong-a": [
+    3473113,
+    25440
+   ],
+   "p5-toi-khong-biet-chac-anh-ay-sap-den-a": [
+    3499353,
+    28320
+   ],
+   "p5-toi-phai-di-cho-nen-den-tre-a": [
+    3528473,
+    27520
+   ],
+   "p5-toi-phai-di-nha-bang-nen-den-tre-a": [
+    3556793,
+    31200
+   ],
+   "p5-toi-tro-lai-ngay-a": [
+    3588793,
+    16000
+   ],
+   "p5-vay-a-chung-nao-anh-chau-den-a": [
+    3605593,
+    31200
+   ],
+   "p5-xin-loi-cac-ong-toi-phai-di-mua-xang-nen-den-tre-a": [
+    3637593,
+    47040
+   ],
+   "p7-toi-muon-mua-hai-cai-a": [
+    3685433,
+    19200
+   ],
+   "p8-da-o-dang-kia-a": [
+    3705433,
+    17280
+   ],
+   "t-t2-12-r1-01-pho": [
+    3723513,
+    7680
+   ],
+   "t-t2-12-r2-01-pho": [
+    3731993,
+    7200
+   ],
+   "t-t2-12-r2-02-xe": [
+    3739993,
+    8160
+   ],
+   "t-t2-13-r1-04-lu": [
+    3748953,
+    8480
+   ],
+   "t-t2-14-r2-01-la": [
+    3758233,
+    9760
+   ],
+   "t-t2-15-r1-01-gia": [
+    3768793,
+    10240
+   ],
+   "t-t2-15-r1-06-me": [
+    3779833,
+    9440
+   ],
+   "t-t2-15-r2-06-me": [
+    3790073,
+    9280
+   ],
+   "t-t2-23-r1-02-phu": [
+    3800153,
+    7520
+   ],
+   "t-t2-23-r2-01-my": [
+    3808473,
+    8800
+   ],
+   "t-t2-23-r2-02-phu": [
+    3818073,
+    8160
+   ],
+   "t-t2-24-r1-01-mo": [
+    3827033,
+    9600
+   ],
+   "t-t2-24-r2-01-mo": [
+    3837433,
+    9600
+   ],
+   "t-t2-34-r1-02-le": [
+    3847833,
+    9280
+   ],
+   "t-t2-34-r1-05-lu": [
+    3857913,
+    9280
+   ],
+   "t-t2-34-r2-01-mi": [
+    3867993,
+    9280
+   ],
+   "t-t2-34-r2-02-le": [
+    3878073,
+    8960
+   ],
+   "t-t3-25-r1-01-mi": [
+    3887833,
+    8960
+   ],
+   "t-t3-25-r2-02-phu": [
+    3897593,
+    8800
+   ],
+   "t-t3-35-r1-01-mo": [
+    3907193,
+    10560
+   ],
+   "t-t3-35-r2-01-mo": [
+    3918553,
+    9920
+   ],
+   "t-t3-45-r1-01-ho": [
+    3929273,
+    9920
+   ],
+   "t-t3-45-r1-02-xa": [
+    3939993,
+    9440
+   ],
+   "t-t3-45-r2-02-xa": [
+    3950233,
+    8480
+   ]
+  }
+ },
+ "tones": {
+  "1": {
+   "label": "level",
+   "vn": "ngang",
+   "mark": "no mark",
+   "curve": [
+    -0.1,
+    -0.0,
+    0.2,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    -0.1,
+    -0.3
+   ]
+  },
+  "2": {
+   "label": "high-rising",
+   "vn": "sắc",
+   "mark": "acute (á)",
+   "curve": [
+    1.1,
+    1.4,
+    1.9,
+    2.4,
+    2.9,
+    3.4,
+    4.1,
+    4.7,
+    5.2,
+    5.6,
+    5.8,
+    5.1
+   ]
+  },
+  "3": {
+   "label": "mid-rising",
+   "vn": "hỏi · ngã",
+   "mark": "hook or tilde (ả, ã)",
+   "curve": [
+    -3.3,
+    -3.5,
+    -3.6,
+    -3.5,
+    -3.2,
+    -2.4,
+    -1.3,
+    0.2,
+    2.0,
+    3.6,
+    4.7,
+    4.3
+   ]
+  },
+  "4": {
+   "label": "low-falling",
+   "vn": "huyền",
+   "mark": "grave (à)",
+   "curve": [
+    -3.2,
+    -3.2,
+    -3.3,
+    -3.5,
+    -3.5,
+    -3.5,
+    -3.6,
+    -3.7,
+    -3.7,
+    -3.8,
+    -4.0,
+    -4.0
+   ]
+  },
+  "5": {
+   "label": "low-rising",
+   "vn": "nặng",
+   "mark": "dot below (ạ)",
+   "curve": [
+    -4.3,
+    -4.4,
+    -4.6,
+    -4.7,
+    -4.7,
+    -4.4,
+    -4.0,
+    -3.4,
+    -2.8,
+    -2.4,
+    -2.1,
+    -2.5
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "what-time",
+   "title": "What time is it?",
+   "goal": "Ask the time and understand the hours from one to twelve.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-12-r1-01-pho",
+      "text": "phô",
+      "tone": 1,
+      "curve": [
+       3.3,
+       2.9,
+       2.0,
+       0.8,
+       1.2,
+       1.1,
+       1.0,
+       1.3,
+       1.5,
+       1.1,
+       1.1,
+       1.0
+      ]
+     },
+     "b": {
+      "src": "t-t2-12-r2-01-pho",
+      "text": "phố",
+      "tone": 2,
+      "curve": [
+       2.1,
+       2.8,
+       3.1,
+       3.9,
+       4.4,
+       5.0,
+       5.4,
+       6.0,
+       6.2,
+       6.5,
+       5.9,
+       5.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-12-r2-02-xe",
+      "text": "xé",
+      "tone": 2,
+      "curve": [
+       1.1,
+       1.9,
+       3.2,
+       3.7,
+       4.1,
+       4.5,
+       5.3,
+       5.5,
+       5.8,
+       6.7,
+       6.4,
+       5.3
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-14-r2-01-la",
+      "text": "là",
+      "tone": 4,
+      "curve": [
+       -1.6,
+       -2.8,
+       -3.1,
+       -3.0,
+       -3.1,
+       -2.8,
+       -2.9,
+       -3.0,
+       -3.1,
+       -3.1,
+       -3.2,
+       -3.5
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-may-do-roi-a",
+      "vi": "Bây giờ mấy giờ rồi?",
+      "en": "What time is it now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "tip": "Bây giờ: now. Mấy giờ: what time. Rồi: already."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-mot-do-roi-a",
+      "vi": "Bây giờ một giờ rồi.",
+      "en": "It's one o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "tip": "A number, then giờ: one o'clock. Word for word: now one o'clock already."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-hai-do-roi-a",
+      "vi": "Bây giờ hai giờ rồi.",
+      "en": "It's two o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-ba-do-roi-a",
+      "vi": "Bây giờ ba giờ rồi.",
+      "en": "It's three o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-bon-do-roi-a",
+      "vi": "Bây giờ bốn giờ rồi.",
+      "en": "It's four o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "question": "What time is it?",
+     "answer": "4:00",
+     "options": [
+      "4:00",
+      "2:00",
+      "10:00"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-nam-do-roi-a",
+      "vi": "Bây giờ năm giờ rồi.",
+      "en": "It's five o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-sau-do-roi-a",
+      "vi": "Bây giờ sáu giờ rồi.",
+      "en": "It's six o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-bay-do-ba-do-roi-a",
+      "vi": "Bây giờ ba giờ rồi.",
+      "en": "It's three o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     },
+     "answer": "It's three o'clock.",
+     "options": [
+      "It's three o'clock.",
+      "It's six o'clock.",
+      "It's five o'clock."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-bay-do-roi-a",
+      "vi": "Bây giờ bảy giờ rồi.",
+      "en": "It's seven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-chin-do-roi-a",
+      "vi": "Bây giờ chín giờ rồi.",
+      "en": "It's nine o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-tam-do-roi-a",
+      "vi": "Bây giờ tám giờ rồi.",
+      "en": "It's eight o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     },
+     "question": "What time is it?",
+     "answer": "8:00",
+     "options": [
+      "8:00",
+      "7:00",
+      "4:00"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-muoi-do-roi-a",
+      "vi": "Bây giờ mười giờ rồi.",
+      "en": "It's ten o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.45
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-muoi-mot-do-roi-a",
+      "vi": "Bây giờ mười một giờ rồi.",
+      "en": "It's eleven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.57
+     },
+     "tip": "Ten one: eleven."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-muoi-hai-do-roi-a",
+      "vi": "Bây giờ mười hai giờ rồi.",
+      "en": "It's twelve o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-bay-do-muoi-do-roi-a",
+      "vi": "Bây giờ mười giờ rồi.",
+      "en": "It's ten o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.45
+     },
+     "answer": "Bây giờ mười giờ rồi.",
+     "options": [
+      "Bây giờ mười giờ rồi.",
+      "Bây giờ mười hai giờ rồi.",
+      "Bây giờ một giờ rồi."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-bay-do-roi-a",
+      "vi": "Bây giờ bảy giờ rồi.",
+      "en": "It's seven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "question": "What time is it?",
+     "answer": "7:00",
+     "options": [
+      "7:00",
+      "6:00",
+      "9:00"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p4-bay-do-may-do-roi-a",
+      "vi": "Bây giờ mấy giờ rồi?",
+      "en": "What time is it now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer_clip": {
+      "src": "p4-bay-do-chin-do-roi-a",
+      "vi": "Bây giờ chín giờ rồi.",
+      "en": "It's nine o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "answer": "Bây giờ chín giờ rồi.",
+     "options": [
+      {
+       "vi": "Bây giờ chín giờ rồi.",
+       "en": "It's nine o'clock."
+      },
+      {
+       "vi": "Tôi muốn mua hai cái.",
+       "en": "I want to buy two."
+      },
+      {
+       "vi": "Dạ ở đằng kia.",
+       "en": "Over there."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-bay-do-may-do-roi-a",
+      "vi": "Bây giờ mấy giờ rồi?",
+      "en": "What time is it now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": [
+      "bây",
+      "giờ",
+      "mấy",
+      "giờ",
+      "rồi"
+     ],
+     "tiles": [
+      "bây",
+      "giờ",
+      "mấy",
+      "giờ",
+      "rồi",
+      "đâu",
+      "gì"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-muoi-mot-do-roi-a",
+      "vi": "Bây giờ mười một giờ rồi.",
+      "en": "It's eleven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.57
+     },
+     "question": "What time is it?",
+     "answer": "11:00",
+     "options": [
+      "11:00",
+      "12:00",
+      "1:00"
+     ]
+    }
+   ],
+   "n": 1
+  },
+  {
+   "id": "half-past",
+   "title": "Half past",
+   "goal": "Understand half hours, and send someone to the clock when you have no watch.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-34-r1-02-le",
+      "text": "lễ",
+      "tone": 3,
+      "curve": [
+       -4.4,
+       -3.8,
+       -2.4,
+       -2.9,
+       -2.4,
+       -1.6,
+       -0.6,
+       0.1,
+       1.6,
+       2.9,
+       3.6,
+       2.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-34-r2-02-le",
+      "text": "lề",
+      "tone": 4,
+      "curve": [
+       -4.2,
+       -3.1,
+       -3.5,
+       -3.3,
+       -3.5,
+       -3.6,
+       -3.6,
+       -3.5,
+       -3.5,
+       -3.5,
+       -3.8,
+       -3.9
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r2-01-mi",
+      "text": "mì",
+      "tone": 4,
+      "curve": [
+       -2.9,
+       -2.7,
+       -2.5,
+       -3.3,
+       -3.7,
+       -3.9,
+       -3.8,
+       -3.7,
+       -4.1,
+       -4.3,
+       -4.1,
+       -4.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-23-r2-01-my",
+      "text": "mỹ",
+      "tone": 3,
+      "curve": [
+       -4.6,
+       -3.3,
+       -3.0,
+       -2.7,
+       -2.4,
+       -1.3,
+       -0.0,
+       1.9,
+       4.0,
+       5.4,
+       6.1,
+       4.6
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-tam-do-ruoi-roi-a",
+      "vi": "Bây giờ tám giờ rưỡi rồi.",
+      "en": "It's 8:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     },
+     "tip": "Rưỡi is and a half, as with prices: half past eight."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-cha-muoi-hai-do-ruoi-roi-a",
+      "vi": "Chà, mười hai giờ rưỡi rồi.",
+      "en": "Oh! It's 12:30 already!",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     },
+     "tip": "Chà shows surprise."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-ba-do-ruoi-roi-a",
+      "vi": "Bây giờ ba giờ rưỡi rồi.",
+      "en": "It's 3:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.61
+     },
+     "question": "What time is it?",
+     "answer": "3:30",
+     "options": [
+      "3:30",
+      "3:00",
+      "8:30"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-muoi-do-ruoi-roi-a",
+      "vi": "Bây giờ mười giờ rưỡi rồi.",
+      "en": "It's 10:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.57
+     },
+     "question": "What time is it?",
+     "answer": "10:30",
+     "options": [
+      "10:30",
+      "10:00",
+      "12:30"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-bay-do-bon-do-ruoi-roi-a",
+      "vi": "Bây giờ bốn giờ rưỡi rồi.",
+      "en": "It's 4:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "answer": "Bây giờ bốn giờ rưỡi rồi.",
+     "options": [
+      "Bây giờ bốn giờ rưỡi rồi.",
+      "Bây giờ bốn giờ rồi.",
+      "Bây giờ hai giờ rưỡi rồi."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-toi-khong-co-dong-ho-a",
+      "vi": "Tôi không có đồng hồ.",
+      "en": "I don't have a watch.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "tip": "Đồng hồ is a watch or a clock."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-co-dong-ho-dang-kia-kia-a",
+      "vi": "Có đồng hồ đằng kia kìa.",
+      "en": "There's a clock right over there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.45
+     },
+     "tip": "Có at the start: there is. Đằng kia kìa: right over there, in sight."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-ong-thay-khong-a",
+      "vi": "Ông thấy không?",
+      "en": "Do you see (it)?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.93
+     },
+     "tip": "Thấy: see."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-da-thay-a",
+      "vi": "Dạ thấy.",
+      "en": "Yes. (Literally: see.)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.69
+     },
+     "tip": "Vietnamese says yes by repeating the verb."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p4-ong-thay-khong-a",
+      "vi": "Ông thấy không?",
+      "en": "Do you see (it)?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.93
+     },
+     "answer_clip": {
+      "src": "p4-da-thay-a",
+      "vi": "Dạ thấy.",
+      "en": "Yes. (Literally: see.)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.69
+     },
+     "answer": "Dạ thấy.",
+     "options": [
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      },
+      {
+       "vi": "Bây giờ hai giờ rồi.",
+       "en": "It's two o'clock."
+      },
+      {
+       "vi": "Tôi muốn mua hai cái.",
+       "en": "I want to buy two."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-toi-khong-co-dong-ho-co-dong-ho-dang-kia-kia-a",
+      "vi": "Tôi không có đồng hồ. Có đồng hồ đằng kia kìa.",
+      "en": "I don't have a watch. There's a clock right over there.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.48
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-bay-do-ruoi-roi-a",
+      "vi": "Bây giờ bảy giờ rưỡi rồi.",
+      "en": "It's 7:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.63
+     },
+     "question": "What time is it?",
+     "answer": "7:30",
+     "options": [
+      "7:30",
+      "7:00",
+      "4:30"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-ong-co-dong-ho-khong-a",
+      "vi": "Ông có đồng hồ không?",
+      "en": "Do you have a watch?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p4-ong-co-dong-ho-khong-a",
+      "vi": "Ông có đồng hồ không?",
+      "en": "Do you have a watch?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "answer_clip": {
+      "src": "p4-toi-khong-co-dong-ho-co-dong-ho-dang-kia-kia-a",
+      "vi": "Tôi không có đồng hồ. Có đồng hồ đằng kia kìa.",
+      "en": "I don't have a watch. There's a clock right over there.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.48
+     },
+     "answer": "Tôi không có đồng hồ. Có đồng hồ đằng kia kìa.",
+     "options": [
+      {
+       "vi": "Tôi không có đồng hồ. Có đồng hồ đằng kia kìa.",
+       "en": "I don't have a watch. There's a clock right over there."
+      },
+      {
+       "vi": "Bây giờ tám giờ rưỡi rồi.",
+       "en": "It's 8:30."
+      },
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-toi-khong-co-dong-ho-a",
+      "vi": "Tôi không có đồng hồ.",
+      "en": "I don't have a watch.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "answer": [
+      "tôi",
+      "không",
+      "có",
+      "đồng",
+      "hồ"
+     ],
+     "tiles": [
+      "tôi",
+      "không",
+      "có",
+      "đồng",
+      "hồ",
+      "thấy",
+      "giờ"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-muoi-mot-do-ruoi-roi-a",
+      "vi": "Bây giờ mười một giờ rưỡi rồi.",
+      "en": "It's 11:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.75
+     },
+     "question": "What time is it?",
+     "answer": "11:30",
+     "options": [
+      "11:30",
+      "11:00",
+      "12:30"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-cha-muoi-hai-do-ruoi-roi-a",
+      "vi": "Chà, mười hai giờ rưỡi rồi.",
+      "en": "Oh! It's 12:30 already!",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     },
+     "answer": "Oh! It's 12:30 already!",
+     "options": [
+      "Oh! It's 12:30 already!",
+      "It's twelve o'clock.",
+      "It's 2:30."
+     ]
+    }
+   ],
+   "n": 2
+  },
+  {
+   "id": "yet-already",
+   "title": "Have you … yet?",
+   "goal": "Ask whether something has happened yet, and answer already or not yet.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-24-r1-01-mo",
+      "text": "mớ",
+      "tone": 2,
+      "curve": [
+       -0.7,
+       0.1,
+       0.6,
+       0.6,
+       1.4,
+       2.3,
+       3.5,
+       4.1,
+       4.7,
+       4.8,
+       5.1,
+       4.5
+      ]
+     },
+     "b": {
+      "src": "t-t2-24-r2-01-mo",
+      "text": "mờ",
+      "tone": 4,
+      "curve": [
+       -3.0,
+       -4.0,
+       -3.3,
+       -3.5,
+       -3.6,
+       -3.8,
+       -3.8,
+       -3.9,
+       -4.2,
+       -4.3,
+       -4.2,
+       -4.1
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r1-01-mi",
+      "text": "mí",
+      "tone": 2,
+      "curve": [
+       1.6,
+       1.1,
+       2.3,
+       3.0,
+       3.7,
+       4.5,
+       5.2,
+       5.1,
+       5.8,
+       6.2,
+       6.2,
+       5.9
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r2-02-phu",
+      "text": "phụ",
+      "tone": 5,
+      "curve": [
+       -3.1,
+       -3.6,
+       -4.1,
+       -4.0,
+       -3.7,
+       -3.3,
+       -3.0,
+       -2.5,
+       -2.2,
+       -1.9,
+       -1.2,
+       -2.0
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-ong-di-nha-bang-chua-a",
+      "vi": "Ông đi nhà băng chưa?",
+      "en": "Have you gone to the bank yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "tip": "Chưa at the end of a question: yet?"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-da-chua-a",
+      "vi": "Dạ chưa.",
+      "en": "Not yet.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.76
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-da-roi-a",
+      "vi": "Dạ rồi.",
+      "en": "Yes, already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.67
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-di-pho-a",
+      "vi": "đi phố",
+      "en": "go to town, for shopping",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.75
+     },
+     "tip": "Phố: the shopping streets, downtown."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-di-cho-a",
+      "vi": "đi chợ",
+      "en": "go marketing",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.77
+     },
+     "tip": "Chợ: market."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-ong-di-pho-chua-a",
+      "vi": "Ông đi phố chưa?",
+      "en": "Have you gone downtown yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.07
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-ong-di-cho-chua-a",
+      "vi": "Ông đi chợ chưa?",
+      "en": "Have you gone to market yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.32
+     },
+     "answer": "Have you gone to market yet?",
+     "options": [
+      "Have you gone to market yet?",
+      "Have you gone downtown yet?",
+      "Have you gone to the bank yet?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-ong-hieu-chua-a",
+      "vi": "Ông hiểu chưa?",
+      "en": "Do you understand yet?",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.0
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-da-toi-hieu-roi-a",
+      "vi": "Dạ tôi hiểu rồi.",
+      "en": "I understand already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     },
+     "tip": "Rồi after the verb: already."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-co-lien-den-chua-a",
+      "vi": "Cô Liên đến chưa?",
+      "en": "Has Miss Lien come yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.12
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-da-co-lien-chua-den-a",
+      "vi": "Dạ cô Liên chưa đến.",
+      "en": "Miss Lien hasn't come yet.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "tip": "Chưa before the verb: not yet."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p4-co-lien-mua-dong-ho-chua-a",
+      "vi": "Cô Liên mua đồng hồ chưa?",
+      "en": "Has Miss Lien bought a watch yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "answer_clip": {
+      "src": "p4-da-co-lien-mua-dong-ho-roi-a",
+      "vi": "Dạ cô Liên mua đồng hồ rồi.",
+      "en": "Miss Lien has bought a watch already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.88
+     },
+     "answer": "Dạ cô Liên mua đồng hồ rồi.",
+     "options": [
+      {
+       "vi": "Dạ cô Liên mua đồng hồ rồi.",
+       "en": "Miss Lien has bought a watch already."
+      },
+      {
+       "vi": "Bây giờ hai giờ rồi.",
+       "en": "It's two o'clock."
+      },
+      {
+       "vi": "Tôi không có đồng hồ.",
+       "en": "I don't have a watch."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-da-ong-phuong-chua-mua-dong-ho-a",
+      "vi": "Dạ ông Phương chưa mua đồng hồ.",
+      "en": "Mr. Phuong hasn't bought a watch yet.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.88
+     },
+     "question": "Has Mr. Phuong bought a watch?",
+     "answer": "Not yet",
+     "options": [
+      "Not yet",
+      "Yes, already",
+      "The answer is a time"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-tro-lai-a",
+      "vi": "trở lại",
+      "en": "come back",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.65
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-da-ba-phuong-tro-lai-roi-a",
+      "vi": "Dạ bà Phương trở lại rồi.",
+      "en": "Mrs. Phuong has come back already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.57
+     },
+     "question": "Has Mrs. Phuong come back?",
+     "answer": "Yes, already",
+     "options": [
+      "Yes, already",
+      "Not yet",
+      "The answer is a time"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-ong-mua-dong-ho-chua-a",
+      "vi": "Ông mua đồng hồ chưa?",
+      "en": "Have you bought a watch yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p4-ong-mua-dong-ho-chua-a",
+      "vi": "Ông mua đồng hồ chưa?",
+      "en": "Have you bought a watch yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "answer_clip": {
+      "src": "p4-da-chua-a",
+      "vi": "Dạ chưa.",
+      "en": "Not yet.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.76
+     },
+     "answer": "Dạ chưa.",
+     "options": [
+      {
+       "vi": "Dạ chưa.",
+       "en": "Not yet."
+      },
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      },
+      {
+       "vi": "Bây giờ sáu giờ rồi.",
+       "en": "It's six o'clock."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-ong-di-nha-bang-chua-a",
+      "vi": "Ông đi nhà băng chưa?",
+      "en": "Have you gone to the bank yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "answer": [
+      "ông",
+      "đi",
+      "nhà",
+      "băng",
+      "chưa"
+     ],
+     "tiles": [
+      "ông",
+      "đi",
+      "nhà",
+      "băng",
+      "chưa",
+      "rồi",
+      "giờ"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-da-toi-thay-roi-a",
+      "vi": "Dạ tôi thấy rồi.",
+      "en": "I see it already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.13
+     },
+     "answer": "Dạ tôi thấy rồi.",
+     "options": [
+      "Dạ tôi thấy rồi.",
+      "Dạ tôi hiểu rồi.",
+      "Dạ ông Hải chưa thấy."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Không, chưa, rồi",
+     "body": "A question ending in không asks whether something is so. A question ending in chưa asks whether it has happened yet: answer rồi for already, chưa for not yet. Inside a sentence, chưa goes before the verb and rồi after it.",
+     "basis": "FSI Vietnamese Basic Course, lesson 4, grammar notes"
+    }
+   ],
+   "n": 3
+  },
+  {
+   "id": "not-until",
+   "title": "Not until six",
+   "goal": "Say when you are going or coming back, and why it will take so long.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-15-r1-06-me",
+      "text": "me",
+      "tone": 1,
+      "curve": [
+       -1.7,
+       -1.0,
+       0.1,
+       -0.9,
+       -0.9,
+       -1.1,
+       -0.9,
+       -1.2,
+       -1.5,
+       -1.4,
+       -1.2,
+       -1.4
+      ]
+     },
+     "b": {
+      "src": "t-t2-15-r2-06-me",
+      "text": "mẹ",
+      "tone": 5,
+      "curve": [
+       -3.6,
+       -3.7,
+       -3.3,
+       -4.1,
+       -3.9,
+       -3.9,
+       -3.6,
+       -3.3,
+       -2.6,
+       -2.5,
+       -2.3,
+       -2.8
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r1-01-gia",
+      "text": "gia",
+      "tone": 1,
+      "curve": [
+       -2.1,
+       -1.4,
+       -0.6,
+       0.3,
+       -0.5,
+       -0.5,
+       -0.7,
+       -0.6,
+       -0.5,
+       -0.9,
+       -1.0,
+       -1.4
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r1-01-ho",
+      "text": "hồ",
+      "tone": 4,
+      "curve": [
+       -3.1,
+       -3.1,
+       -3.5,
+       -3.5,
+       -3.2,
+       -3.5,
+       -3.5,
+       -3.5,
+       -3.7,
+       -3.5,
+       -3.2,
+       -3.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-may-do-ong-tro-lai-a",
+      "vi": "Mấy giờ ông trở lại?",
+      "en": "What time will you come back?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "tip": "Trở lại: come back."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-chung-sau-do-toi-moi-tro-lai-a",
+      "vi": "Chừng sáu giờ tôi mới trở lại.",
+      "en": "I won't be back until about 6:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.71
+     },
+     "tip": "Chừng: about. Mới before the verb: not until."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-may-do-ong-di-pho-a",
+      "vi": "Mấy giờ ông đi phố?",
+      "en": "What time are you going to town?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.38
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-da-chung-muoi-hai-do-toi-moi-di-a",
+      "vi": "Dạ chừng mười hai giờ tôi mới đi.",
+      "en": "I'm not going until about 12:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.87
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-da-chung-ba-do-toi-moi-di-a",
+      "vi": "Dạ chừng ba giờ tôi mới đi.",
+      "en": "I'm not going until about 3:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.6
+     },
+     "question": "When is the speaker going?",
+     "answer": "About 3:00",
+     "options": [
+      "About 3:00",
+      "About 2:00",
+      "About 3:30"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-da-chung-bon-do-ruoi-toi-moi-di-a",
+      "vi": "Dạ chừng bốn giờ rưỡi tôi mới đi.",
+      "en": "I'm not going until about 4:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "question": "When is the speaker going?",
+     "answer": "About 4:30",
+     "options": [
+      "About 4:30",
+      "About 4:00",
+      "About 10:30"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-da-chua-chung-mot-do-toi-moi-di-a",
+      "vi": "Dạ chưa. Chừng một giờ tôi mới đi.",
+      "en": "Not yet. I'm not going until about 1:00.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.07
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p4-ong-di-nha-bang-chua-a",
+      "vi": "Ông đi nhà băng chưa?",
+      "en": "Have you gone to the bank yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "answer_clip": {
+      "src": "p4-da-chua-chung-mot-do-toi-moi-di-a",
+      "vi": "Dạ chưa. Chừng một giờ tôi mới đi.",
+      "en": "Not yet. I'm not going until about 1:00.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.07
+     },
+     "answer": "Dạ chưa. Chừng một giờ tôi mới đi.",
+     "options": [
+      {
+       "vi": "Dạ chưa. Chừng một giờ tôi mới đi.",
+       "en": "Not yet. I'm not going until about 1:00."
+      },
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      },
+      {
+       "vi": "Tôi không có đồng hồ.",
+       "en": "I don't have a watch."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-sao-ong-di-lau-vay-a",
+      "vi": "Sao ông đi lâu vậy?",
+      "en": "How come you'll be gone so long?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.21
+     },
+     "tip": "Lâu: long, of time. Sao … vậy: how come so …, as with prices."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-tai-toi-con-phai-di-mua-do-nua-a",
+      "vi": "Tại tôi còn phải đi mua đồ nữa.",
+      "en": "Because I have to go shopping too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.82
+     },
+     "tip": "Tại: because. Phải: must. Còn … nữa: also. Đi mua đồ: go shopping."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p4-sao-ong-di-lau-vay-a",
+      "vi": "Sao ông đi lâu vậy?",
+      "en": "How come you'll be gone so long?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.21
+     },
+     "answer_clip": {
+      "src": "p4-tai-toi-con-phai-di-mua-do-nua-a",
+      "vi": "Tại tôi còn phải đi mua đồ nữa.",
+      "en": "Because I have to go shopping too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.82
+     },
+     "answer": "Tại tôi còn phải đi mua đồ nữa.",
+     "options": [
+      {
+       "vi": "Tại tôi còn phải đi mua đồ nữa.",
+       "en": "Because I have to go shopping too."
+      },
+      {
+       "vi": "Chà, mười hai giờ rưỡi rồi.",
+       "en": "Oh! It's 12:30 already!"
+      },
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-toi-phai-di-nha-bang-a",
+      "vi": "Tôi phải đi nhà băng.",
+      "en": "I must go to the bank.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.19
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-mai-toi-di-pho-a",
+      "vi": "Mai tôi đi phố.",
+      "en": "I'm going to town tomorrow.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.17
+     },
+     "tip": "Mai: tomorrow."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-toi-di-pho-hom-qua-a",
+      "vi": "Tôi đi phố hôm qua.",
+      "en": "I went to town yesterday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.77
+     },
+     "tip": "Hôm qua: yesterday. The verb itself does not change."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-mai-toi-di-nha-bang-a",
+      "vi": "Mai tôi đi nhà băng.",
+      "en": "I'm going to the bank tomorrow.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "answer": "I'm going to the bank tomorrow.",
+     "options": [
+      "I'm going to the bank tomorrow.",
+      "I went to the bank yesterday.",
+      "I must go to the bank."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-ong-hai-den-hom-qua-a",
+      "vi": "Ông Hải đến hôm qua.",
+      "en": "Mr. Hai arrived yesterday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.55
+     },
+     "question": "When did Mr. Hai arrive?",
+     "answer": "Yesterday",
+     "options": [
+      "Yesterday",
+      "Tomorrow",
+      "Not yet"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-chung-sau-do-toi-moi-tro-lai-a",
+      "vi": "Chừng sáu giờ tôi mới trở lại.",
+      "en": "I won't be back until about 6:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.71
+     },
+     "answer": [
+      "chừng",
+      "sáu",
+      "giờ",
+      "tôi",
+      "mới",
+      "trở",
+      "lại"
+     ],
+     "tiles": [
+      "chừng",
+      "sáu",
+      "giờ",
+      "tôi",
+      "mới",
+      "trở",
+      "lại",
+      "rồi",
+      "chưa"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Mới: not until",
+     "body": "A time, then mới, then the verb means not until that time. Một giờ tôi mới đi can be I won't go, I don't go or I didn't go until one: the sentence does not say which.",
+     "basis": "FSI Vietnamese Basic Course, lesson 4, grammar notes"
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "minutes",
+   "title": "Minutes",
+   "goal": "Understand times to the minute, and minutes to the hour.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-23-r1-02-phu",
+      "text": "phú",
+      "tone": 2,
+      "curve": [
+       1.9,
+       1.8,
+       1.9,
+       2.1,
+       2.7,
+       3.4,
+       4.5,
+       5.1,
+       4.8,
+       3.8,
+       3.9,
+       4.8
+      ]
+     },
+     "b": {
+      "src": "t-t2-23-r2-02-phu",
+      "text": "phủ",
+      "tone": 3,
+      "curve": [
+       -3.4,
+       -4.0,
+       -4.0,
+       -3.4,
+       -2.1,
+       -0.9,
+       0.6,
+       2.2,
+       3.9,
+       5.3,
+       6.1,
+       5.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-01-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -5.9,
+       -4.7,
+       -4.4,
+       -4.1,
+       -3.6,
+       -2.7,
+       -1.2,
+       1.6,
+       4.3,
+       5.8,
+       7.2,
+       7.0
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r2-01-mo",
+      "text": "mợ",
+      "tone": 5,
+      "curve": [
+       -4.7,
+       -4.7,
+       -4.6,
+       -5.0,
+       -4.9,
+       -4.6,
+       -4.3,
+       -3.8,
+       -3.4,
+       -3.1,
+       -2.7,
+       -2.2
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-chua-a",
+      "vi": "Bây giờ mười giờ chưa?",
+      "en": "Is it 10:00 yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.25
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-da-muoi-do-hai-muoi-roi-a",
+      "vi": "Dạ mười giờ hai mươi rồi.",
+      "en": "It's 10:20 already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "tip": "Minutes follow the hour: ten o'clock twenty."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-nam-a",
+      "vi": "Bây giờ mười giờ năm.",
+      "en": "It's 10:05.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-ba-muoi-a",
+      "vi": "Bây giờ mười giờ ba mươi.",
+      "en": "It's 10:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.55
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-bon-muoi-a",
+      "vi": "Bây giờ mười giờ bốn mươi.",
+      "en": "It's 10:40.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.52
+     },
+     "question": "What time is it?",
+     "answer": "10:40",
+     "options": [
+      "10:40",
+      "10:14",
+      "4:10"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-ba-muoi-lam-a",
+      "vi": "Bây giờ mười giờ ba mươi lăm.",
+      "en": "It's 10:35.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "tip": "After mươi, five is lăm, not năm."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-nam-muoi-lam-a",
+      "vi": "Bây giờ mười giờ năm mươi lăm.",
+      "en": "It's 10:55.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "question": "What time is it?",
+     "answer": "10:55",
+     "options": [
+      "10:55",
+      "10:50",
+      "5:55"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-bay-do-ba-phut-a",
+      "vi": "Bây giờ bảy giờ ba phút.",
+      "en": "It's 7:03.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "tip": "Phút: minute."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-bay-do-muoi-hai-phut-a",
+      "vi": "Bây giờ bảy giờ mười hai phút.",
+      "en": "It's 7:12.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.69
+     },
+     "question": "What time is it?",
+     "answer": "7:12",
+     "options": [
+      "7:12",
+      "7:02",
+      "7:20"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-bay-do-hai-muoi-mot-phut-a",
+      "vi": "Bây giờ bảy giờ hai mươi mốt phút.",
+      "en": "It's 7:21.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.77
+     },
+     "tip": "After mươi, one is mốt, not một."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-bay-do-ba-muoi-sau-phut-a",
+      "vi": "Bây giờ bảy giờ ba mươi sáu phút.",
+      "en": "It's 7:36.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "question": "What time is it?",
+     "answer": "7:36",
+     "options": [
+      "7:36",
+      "7:26",
+      "6:37"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-bon-do-thieu-nam-a",
+      "vi": "Bây giờ bốn giờ thiếu năm.",
+      "en": "It's 5 to 4:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "tip": "Thiếu: minus. Four o'clock minus five: five to four."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-bay-do-bon-do-thieu-muoi-lam-a",
+      "vi": "Bây giờ bốn giờ thiếu mười lăm.",
+      "en": "It's a quarter to 4:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.68
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-bon-do-thieu-hai-muoi-a",
+      "vi": "Bây giờ bốn giờ thiếu hai mươi.",
+      "en": "It's 20 to 4:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "question": "What time is it?",
+     "answer": "3:40",
+     "options": [
+      "3:40",
+      "4:20",
+      "4:40"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-muoi-hai-do-thieu-nam-a",
+      "vi": "Bây giờ mười hai giờ thiếu năm.",
+      "en": "It's 5 to 12:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "question": "What time is it?",
+     "answer": "11:55",
+     "options": [
+      "11:55",
+      "12:05",
+      "12:55"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-chua-a",
+      "vi": "Bây giờ mười giờ chưa?",
+      "en": "Is it 10:00 yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.25
+     },
+     "answer_clip": {
+      "src": "p5-da-muoi-do-hai-muoi-roi-a",
+      "vi": "Dạ mười giờ hai mươi rồi.",
+      "en": "It's 10:20 already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer": "Dạ mười giờ hai mươi rồi.",
+     "options": [
+      {
+       "vi": "Dạ mười giờ hai mươi rồi.",
+       "en": "It's 10:20 already."
+      },
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      },
+      {
+       "vi": "Tôi phải đi nhà băng.",
+       "en": "I must go to the bank."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-ong-biet-bay-do-may-do-roi-khong-a",
+      "vi": "Ông biết bây giờ mấy giờ rồi không?",
+      "en": "Do you know what time it is?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     },
+     "tip": "Biết: know."
+    },
+    {
+     "type": "note",
+     "title": "Mười and mươi, một and mốt, năm and lăm",
+     "body": "Ten is mười, but tens are counted with mươi: hai mươi is 20. After mười or mươi, five is lăm: mười lăm is 15. After mươi, one is mốt: hai mươi mốt is 21.",
+     "basis": "FSI Vietnamese Basic Course, lesson 5, grammar notes"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "running-late",
+   "title": "Running late",
+   "goal": "Follow friends who are waiting for someone, and the excuse when he arrives.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-45-r1-02-xa",
+      "text": "xà",
+      "tone": 4,
+      "curve": [
+       -3.7,
+       -3.7,
+       -3.4,
+       -3.1,
+       -3.1,
+       -3.2,
+       -3.1,
+       -3.5,
+       -3.3,
+       -3.3,
+       -3.5,
+       -3.4
+      ]
+     },
+     "b": {
+      "src": "t-t3-45-r2-02-xa",
+      "text": "xạ",
+      "tone": 5,
+      "curve": [
+       -4.4,
+       -4.8,
+       -5.4,
+       -5.2,
+       -4.8,
+       -4.7,
+       -4.1,
+       -3.7,
+       -3.1,
+       -2.9,
+       -2.8,
+       -3.7
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r1-05-lu",
+      "text": "lử",
+      "tone": 3,
+      "curve": [
+       -4.0,
+       -3.9,
+       -3.2,
+       -3.4,
+       -3.1,
+       -2.7,
+       -1.4,
+       -0.2,
+       1.4,
+       3.2,
+       4.0,
+       3.8
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r1-04-lu",
+      "text": "lư",
+      "tone": 1,
+      "curve": [
+       0.8,
+       1.2,
+       1.2,
+       0.4,
+       0.2,
+       0.6,
+       0.5,
+       0.1,
+       0.3,
+       0.3,
+       0.7,
+       0.2
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-vay-a-chung-nao-anh-chau-den-a",
+      "vi": "Vậy à? Chừng nào anh Châu đến?",
+      "en": "Really? When is Chau coming?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.95
+     },
+     "tip": "Vậy à: really? Chừng nào: when, about the future. Anh goes before the name of a male friend."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-toi-khong-biet-a",
+      "vi": "Tôi không biết.",
+      "en": "I don't know.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-toi-khong-biet-chac-anh-ay-sap-den-a",
+      "vi": "Tôi không biết. Chắc anh ấy sắp đến.",
+      "en": "I don't know. He'll probably be here soon.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.77
+     },
+     "tip": "Chắc: probably. Anh ấy: he. Sắp: about to."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-chac-anh-ay-sap-tro-lai-a",
+      "vi": "Chắc anh ấy sắp trở lại.",
+      "en": "He'll probably be back soon.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.38
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p5-anh-ay-sap-tro-lai-a",
+      "vi": "Anh ấy sắp trở lại.",
+      "en": "He'll be back soon.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     },
+     "answer": "He'll be back soon.",
+     "options": [
+      "He'll be back soon.",
+      "He'll probably be back soon.",
+      "I don't know."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-a-anh-chau-kia-a",
+      "vi": "À, anh Châu kìa!",
+      "en": "Oh, there's Chau!",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.53
+     },
+     "tip": "Kìa points at someone in sight."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-chao-cac-ong-a",
+      "vi": "Chào các ông.",
+      "en": "Hello, gentlemen.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.77
+     },
+     "tip": "Các makes ông plural."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-xin-loi-cac-ong-toi-phai-di-mua-xang-nen-den-tre-a",
+      "vi": "Xin lỗi các ông. Tôi phải đi mua xăng nên đến trễ.",
+      "en": "Excuse me, gentlemen. I had to go and buy gasoline, so I'm late.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.94
+     },
+     "tip": "Xăng: gasoline. Nên: so. Đến trễ: arrive late."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-khong-sao-a",
+      "vi": "Không sao.",
+      "en": "It doesn't matter.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.74
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p5-xin-loi-cac-ong-toi-phai-di-mua-xang-nen-den-tre-a",
+      "vi": "Xin lỗi các ông. Tôi phải đi mua xăng nên đến trễ.",
+      "en": "Excuse me, gentlemen. I had to go and buy gasoline, so I'm late.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.94
+     },
+     "answer_clip": {
+      "src": "p5-khong-sao-a",
+      "vi": "Không sao.",
+      "en": "It doesn't matter.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.74
+     },
+     "answer": "Không sao.",
+     "options": [
+      {
+       "vi": "Không sao.",
+       "en": "It doesn't matter."
+      },
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      },
+      {
+       "vi": "Bây giờ hai giờ rồi.",
+       "en": "It's two o'clock."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-toi-phai-di-cho-nen-den-tre-a",
+      "vi": "Tôi phải đi chợ nên đến trễ.",
+      "en": "I had to go to market, so I'm late.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.72
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-toi-phai-di-nha-bang-nen-den-tre-a",
+      "vi": "Tôi phải đi nhà băng nên đến trễ.",
+      "en": "I must go to the bank so I'll arrive late.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.95
+     },
+     "question": "What makes the speaker late?",
+     "answer": "The bank",
+     "options": [
+      "The bank",
+      "The market",
+      "Gasoline"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-anh-doi-o-day-a",
+      "vi": "Anh đợi ở đây.",
+      "en": "Wait here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "tip": "Đợi: wait. Ở đây: here."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-toi-tro-lai-ngay-a",
+      "vi": "Tôi trở lại ngay.",
+      "en": "I'll be right back.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.0
+     },
+     "tip": "Ngay: right away."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p5-vay-a-chung-nao-anh-chau-den-a",
+      "vi": "Vậy à? Chừng nào anh Châu đến?",
+      "en": "Really? When is Chau coming?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.95
+     },
+     "answer_clip": {
+      "src": "p5-toi-khong-biet-chac-anh-ay-sap-den-a",
+      "vi": "Tôi không biết. Chắc anh ấy sắp đến.",
+      "en": "I don't know. He'll probably be here soon.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.77
+     },
+     "answer": "Tôi không biết. Chắc anh ấy sắp đến.",
+     "options": [
+      {
+       "vi": "Tôi không biết. Chắc anh ấy sắp đến.",
+       "en": "I don't know. He'll probably be here soon."
+      },
+      {
+       "vi": "Không sao.",
+       "en": "It doesn't matter."
+      },
+      {
+       "vi": "Chào các ông.",
+       "en": "Hello, gentlemen."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p5-toi-tro-lai-ngay-a",
+      "vi": "Tôi trở lại ngay.",
+      "en": "I'll be right back.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.0
+     },
+     "answer": [
+      "tôi",
+      "trở",
+      "lại",
+      "ngay"
+     ],
+     "tiles": [
+      "tôi",
+      "trở",
+      "lại",
+      "ngay",
+      "đợi",
+      "trễ"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-chung-nao-co-ay-tro-lai-da-chac-chung-sau-do-co-ay-moi-tro-lai-a",
+      "vi": "Chừng nào cô ấy trở lại? Dạ chắc chừng sáu giờ cô ấy mới trở lại.",
+      "en": "When will she return? She probably won't be back until about 6:00.",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 3.34
+     },
+     "question": "When will she be back?",
+     "answer": "Probably about 6:00",
+     "options": [
+      "Probably about 6:00",
+      "She is back already",
+      "Tomorrow"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-chua-da-muoi-do-hai-muoi-roi-a",
+      "vi": "Bây giờ mười giờ chưa? Dạ mười giờ hai mươi rồi.",
+      "en": "Is it 10:00 yet? It's 10:20 already.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.56
+     },
+     "question": "What time is it?",
+     "answer": "10:20",
+     "options": [
+      "10:20",
+      "10:00",
+      "10:12"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Anh and chị",
+     "body": "Anh is a familiar word for a young man or a man who is a close friend, and chị is its match for a young woman or a close woman friend. Neither is used of elderly people. They fit into sentences the same way as ông, bà and cô.",
+     "basis": "FSI Vietnamese Basic Course, lesson 5, notes on the basic dialogue"
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "days-of-the-week",
+   "title": "Days of the week",
+   "goal": "Name the seven days, ask what day it is, and say which day something happens.",
+   "steps": [
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-may-a",
+      "vi": "Hôm nay là thứ mấy?",
+      "en": "What day is today?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "tip": "Hôm nay: today. Thứ mấy: which day, word for word number what."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-hai-a",
+      "vi": "Hôm nay là thứ hai.",
+      "en": "Today is Monday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "tip": "Thứ hai: Monday, word for word the second. The week is counted from Sunday."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-ba-phai-khong-a",
+      "vi": "Hôm nay là thứ ba, phải không?",
+      "en": "Today's Tuesday, right?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.49
+     },
+     "tip": "Thứ ba: Tuesday, the third."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-da-khong-hom-nay-la-thu-tu-a",
+      "vi": "Dạ không. Hôm nay là thứ tư.",
+      "en": "No. Today's Wednesday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.68
+     },
+     "tip": "Thứ tư: Wednesday. Four on its own is bốn; in a day's name it is tư."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-hai-a",
+      "vi": "Hôm nay là thứ hai.",
+      "en": "Today is Monday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "answer": "Today is Monday.",
+     "options": [
+      "Today is Monday.",
+      "Today's Tuesday, right?",
+      "No. Today's Wednesday."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-da-khong-hom-nay-la-thu-nam-a",
+      "vi": "Dạ không. Hôm nay là thứ năm.",
+      "en": "No. Today's Thursday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-sau-phai-khong-a",
+      "vi": "Hôm nay là thứ sáu, phải không?",
+      "en": "Today's Friday, right?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-da-khong-hom-nay-la-thu-bay-a",
+      "vi": "Dạ không. Hôm nay là thứ bảy.",
+      "en": "No. Today's Saturday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-da-khong-hom-nay-la-thu-nam-a",
+      "vi": "Dạ không. Hôm nay là thứ năm.",
+      "en": "No. Today's Thursday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "question": "What day is it?",
+     "answer": "Thursday",
+     "options": [
+      "Thursday",
+      "Tuesday",
+      "Friday"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-da-khong-hom-nay-la-chu-nhut-a",
+      "vi": "Dạ không. Hôm nay là chủ nhựt.",
+      "en": "No. Today's Sunday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.53
+     },
+     "tip": "Chủ nhựt: Sunday, the one day without a number."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-chu-nhut-a",
+      "vi": "chủ nhựt",
+      "en": "Sunday",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.58
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-bay-phai-khong-a",
+      "vi": "Hôm nay là thứ bảy, phải không?",
+      "en": "Today's Saturday, right?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "question": "Which day is the speaker asking about?",
+     "answer": "Saturday",
+     "options": [
+      "Saturday",
+      "Friday",
+      "Sunday"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-da-khong-hom-nay-la-thu-ba-a",
+      "vi": "Dạ không. Hôm nay là thứ ba.",
+      "en": "No. Today's Tuesday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.62
+     },
+     "question": "What day is it?",
+     "answer": "Tuesday",
+     "options": [
+      "Tuesday",
+      "Monday",
+      "Thursday"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-may-a",
+      "vi": "Hôm nay là thứ mấy?",
+      "en": "What day is today?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "answer_clip": {
+      "src": "p11-da-thu-hai-a",
+      "vi": "Dạ thứ hai.",
+      "en": "Monday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.88
+     },
+     "answer": "Dạ thứ hai.",
+     "options": [
+      {
+       "vi": "Dạ thứ hai.",
+       "en": "Monday."
+      },
+      {
+       "vi": "Bây giờ sáu giờ rồi.",
+       "en": "It's six o'clock."
+      },
+      {
+       "vi": "Bây giờ mấy giờ rồi?",
+       "en": "What time is it now?"
+      }
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p11-da-khong-hom-nay-la-chu-nhut-a",
+      "vi": "Dạ không. Hôm nay là chủ nhựt.",
+      "en": "No. Today's Sunday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.53
+     },
+     "answer": "Dạ không. Hôm nay là chủ nhựt.",
+     "options": [
+      "Dạ không. Hôm nay là chủ nhựt.",
+      "Dạ không. Hôm nay là thứ bảy.",
+      "Dạ không. Hôm nay là thứ năm."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-thu-bay-ong-ay-moi-den-a",
+      "vi": "Thứ bảy ông ấy mới đến.",
+      "en": "He's not arriving until Saturday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "tip": "A day at the start of the sentence says when."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-thu-nam-co-ay-di-thu-vien-a",
+      "vi": "Thứ năm cô ấy đi thư viện.",
+      "en": "She's going to the library on Thursday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.9
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-thu-nam-co-ay-di-thu-vien-a",
+      "vi": "Thứ năm cô ấy đi thư viện.",
+      "en": "She's going to the library on Thursday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.9
+     },
+     "question": "When is she going to the library?",
+     "answer": "Thursday",
+     "options": [
+      "Thursday",
+      "Tuesday",
+      "Friday"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-chu-nhut-toi-biet-a",
+      "vi": "Chủ nhựt tôi biết.",
+      "en": "I'll know on Sunday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.95
+     },
+     "tip": "Biết: know."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-thu-hai-ong-ay-lam-a",
+      "vi": "Thứ hai ông ấy làm.",
+      "en": "He'll do it (or work) on Monday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.24
+     },
+     "tip": "Làm: do, work."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-hai-a",
+      "vi": "Hôm nay là thứ hai.",
+      "en": "Today is Monday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "answer": [
+      "hôm",
+      "nay",
+      "là",
+      "thứ",
+      "hai"
+     ],
+     "tiles": [
+      "hôm",
+      "nay",
+      "là",
+      "thứ",
+      "hai",
+      "ba",
+      "mấy"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-thu-bay-ong-ay-moi-den-a",
+      "vi": "Thứ bảy ông ấy mới đến.",
+      "en": "He's not arriving until Saturday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "question": "When is he arriving?",
+     "answer": "Not until Saturday",
+     "options": [
+      "Not until Saturday",
+      "Not until Sunday",
+      "He arrived on Saturday"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-may-a",
+      "vi": "Hôm nay là thứ mấy?",
+      "en": "What day is today?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "answer": [
+      "hôm",
+      "nay",
+      "là",
+      "thứ",
+      "mấy"
+     ],
+     "tiles": [
+      "hôm",
+      "nay",
+      "là",
+      "thứ",
+      "mấy",
+      "hai",
+      "giờ"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Counting the days",
+     "body": "Monday is thứ hai, the second day, and so on up to thứ bảy, Saturday, the seventh. Sunday is chủ nhựt and has no number. Chủ nhựt is how this 1967 Southern book spells it; the speech recogniser heard the tape as chủ nhật every time, which I believe is the usual spelling today (that last part is my own knowledge).",
+     "basis": "FSI Vietnamese Basic Course, lesson 11: the English printed beside each sentence"
+    }
+   ],
+   "n": 7
+  },
+  {
+   "id": "morning-noon-night",
+   "title": "Morning, noon and night",
+   "goal": "Say which part of the day, and tell this week from next week and last week.",
+   "steps": [
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-buoi-sang-a",
+      "vi": "buổi sáng",
+      "en": "morning",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.66
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-buoi-trua-a",
+      "vi": "buổi trưa",
+      "en": "noontime (i.e. from about 10 o'clock until about 2 o'clock)",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.73
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-buoi-chieu-a",
+      "vi": "buổi chiều",
+      "en": "afternoon (i.e. from about 2 o'clock until sunset)",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.77
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-buoi-toi-a",
+      "vi": "buổi tối",
+      "en": "evening (i.e. from sunset until about midnight)",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.71
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p11-buoi-chieu-a",
+      "vi": "buổi chiều",
+      "en": "afternoon (i.e. from about 2 o'clock until sunset)",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.77
+     },
+     "answer": "afternoon (i.e. from about 2 o'clock until sunset)",
+     "options": [
+      "afternoon (i.e. from about 2 o'clock until sunset)",
+      "morning",
+      "evening (i.e. from sunset until about midnight)"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-buoi-toi-toi-phai-hoc-a",
+      "vi": "Buổi tối tôi phải học.",
+      "en": "I have to study at night.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.24
+     },
+     "tip": "Phải: have to. Học: study."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-toi-nay-toi-phai-hoc-a",
+      "vi": "Tối nay tôi phải học.",
+      "en": "I have to study tonight.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "tip": "Tối nay: tonight. Buổi tối is evenings in general; tối nay is this one."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-buoi-trua-toi-khong-an-a",
+      "vi": "Buổi trưa tôi không ăn.",
+      "en": "I don't eat at noon time.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.34
+     },
+     "tip": "Ăn: eat."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-trua-nay-toi-khong-an-a",
+      "vi": "Trưa nay tôi không ăn.",
+      "en": "I'm not eating this noon time.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-trua-nay-toi-khong-an-a",
+      "vi": "Trưa nay tôi không ăn.",
+      "en": "I'm not eating this noon time.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "question": "When is the speaker not eating?",
+     "answer": "This noon",
+     "options": [
+      "This noon",
+      "Tonight",
+      "Any noon"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-mai-ong-ay-lai-a",
+      "vi": "Mai ông ấy lại.",
+      "en": "He is coming tomorrow.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.04
+     },
+     "tip": "Mai: tomorrow. Lại: come."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-trua-mai-co-ay-moi-di-a",
+      "vi": "Trưa mai cô ấy mới đi.",
+      "en": "She's not going until tomorrow noon.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-ba-ay-tro-lai-sang-hom-qua-roi-a",
+      "vi": "Bà ấy trở lại sáng hôm qua rồi.",
+      "en": "She came back yesterday morning.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.92
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p11-trua-mai-co-ay-moi-di-a",
+      "vi": "Trưa mai cô ấy mới đi.",
+      "en": "She's not going until tomorrow noon.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "answer": "She's not going until tomorrow noon.",
+     "options": [
+      "She's not going until tomorrow noon.",
+      "He is coming tomorrow.",
+      "She came back yesterday morning."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-sang-thu-hai-ong-ay-den-tre-a",
+      "vi": "Sáng thứ hai ông ấy đến trễ.",
+      "en": "He'll be (lit. he's coming) late on Monday morning.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.83
+     },
+     "tip": "The part of the day comes first, then the day."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-toi-thu-bay-ong-ay-di-choi-a",
+      "vi": "Tối thứ bảy ông ấy đi chơi.",
+      "en": "He's going out (lit. going for fun) Saturday evening.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "tip": "Đi chơi: go out for fun."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-toi-thu-bay-ong-ay-di-choi-a",
+      "vi": "Tối thứ bảy ông ấy đi chơi.",
+      "en": "He's going out (lit. going for fun) Saturday evening.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "question": "When is he going out?",
+     "answer": "Saturday evening",
+     "options": [
+      "Saturday evening",
+      "Saturday morning",
+      "Sunday evening"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-tuan-toi-toi-phai-ghe-lai-do-a",
+      "vi": "Tuần tới tôi phải ghé lại đó.",
+      "en": "I have to stop by there next week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.93
+     },
+     "tip": "Tuần tới: next week. Ghé lại: stop by."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-thu-ba-tuan-nay-ba-ay-biet-a",
+      "vi": "Thứ ba tuần nầy bà ấy biết.",
+      "en": "She'll know Tuesday of this week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     },
+     "tip": "Tuần nầy: this week."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-toi-gap-ong-hai-chu-nhut-tuan-truoc-a",
+      "vi": "Tôi gặp ông Hải chủ nhựt tuần trước.",
+      "en": "I met Mr. Hai Sunday of last week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.73
+     },
+     "tip": "Tuần trước: last week. Gặp: meet."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-da-thu-nam-tuan-toi-a",
+      "vi": "Dạ thứ năm tuần tới.",
+      "en": "Thursday of next week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.18
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-da-thu-nam-tuan-toi-a",
+      "vi": "Dạ thứ năm tuần tới.",
+      "en": "Thursday of next week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.18
+     },
+     "question": "Which day?",
+     "answer": "Thursday of next week",
+     "options": [
+      "Thursday of next week",
+      "Thursday of this week",
+      "Tuesday of next week"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-thu-tu-ong-ay-tra-a",
+      "vi": "Thứ tư ông ấy trả.",
+      "en": "He'll return it (or pay) on Wednesday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.31
+     },
+     "tip": "Trả: pay, or give back."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-ong-ay-tra-hom-thu-tu-a",
+      "vi": "Ông ấy trả hôm thứ tư.",
+      "en": "He returned it (or paid) this past Wednesday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "tip": "Hôm before the day, at the end: the Wednesday just past."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p11-ong-ay-tra-hom-thu-tu-a",
+      "vi": "Ông ấy trả hôm thứ tư.",
+      "en": "He returned it (or paid) this past Wednesday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "question": "Has he paid?",
+     "answer": "Yes, this past Wednesday",
+     "options": [
+      "Yes, this past Wednesday",
+      "No, he will on Wednesday",
+      "No, not until Thursday"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p11-toi-nay-toi-phai-hoc-a",
+      "vi": "Tối nay tôi phải học.",
+      "en": "I have to study tonight.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": [
+      "tối",
+      "nay",
+      "tôi",
+      "phải",
+      "học"
+     ],
+     "tiles": [
+      "tối",
+      "nay",
+      "tôi",
+      "phải",
+      "học",
+      "mai",
+      "sáng"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p11-tuan-toi-toi-phai-ghe-lai-do-a",
+      "vi": "Tuần tới tôi phải ghé lại đó.",
+      "en": "I have to stop by there next week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.93
+     },
+     "answer": "Tuần tới tôi phải ghé lại đó.",
+     "options": [
+      "Tuần tới tôi phải ghé lại đó.",
+      "Thứ ba tuần nầy bà ấy biết.",
+      "Tôi gặp ông Hải chủ nhựt tuần trước."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Coming or past",
+     "body": "In these drills a day named at the start of the sentence is still to come: Thứ tư ông ấy trả, he'll pay on Wednesday. Hôm and the day at the end is the one just past: Ông ấy trả hôm thứ tư, he paid this past Wednesday.",
+     "basis": "FSI Vietnamese Basic Course, lesson 11: the English printed beside each sentence"
+    }
+   ],
+   "n": 8
+  },
+  {
+   "id": "months",
+   "title": "Months",
+   "goal": "Understand the months of the year, and tell June from six months.",
+   "steps": [
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-thang-a",
+      "vi": "tháng",
+      "en": "month",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.49
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-thang-may-a",
+      "vi": "tháng mấy",
+      "en": "what month?",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.66
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-thang-hai-a",
+      "vi": "tháng hai",
+      "en": "February",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.66
+     },
+     "tip": "Months are numbered: tháng hai, month two."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-thang-tu-a",
+      "vi": "Tháng tư",
+      "en": "April",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.63
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-thang-deng-ong-ay-ban-nha-a",
+      "vi": "Tháng giêng ông ấy bán nhà.",
+      "en": "He's selling the house in January.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "tip": "Tháng giêng: January, which has a name of its own. Bán nhà: sell the house."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-thang-chap-toi-mua-a",
+      "vi": "Tháng chạp tôi mua.",
+      "en": "I'm buying it in December.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.09
+     },
+     "tip": "Tháng chạp: December, the other month with its own name."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p13-thang-hai-a",
+      "vi": "tháng hai",
+      "en": "February",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.66
+     },
+     "answer": "February",
+     "options": [
+      "February",
+      "April",
+      "what month?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-ong-ve-hoi-thang-ba-a",
+      "vi": "Ông về hồi tháng ba.",
+      "en": "You went home this past March.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.19
+     },
+     "tip": "Hồi: back in, for a time already past. Về: go home."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-ong-ve-my-hoi-thang-nam-phai-khong-a",
+      "vi": "Ông về Mỹ hồi tháng năm, phải không?",
+      "en": "You went back to America this past May, right?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-toi-ve-my-hoi-thang-sau-a",
+      "vi": "Tôi về Mỹ hồi tháng sáu.",
+      "en": "I went back to America this past June.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p13-toi-ve-my-hoi-thang-sau-a",
+      "vi": "Tôi về Mỹ hồi tháng sáu.",
+      "en": "I went back to America this past June.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "question": "When did the speaker go back to America?",
+     "answer": "June",
+     "options": [
+      "June",
+      "May",
+      "July"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-toi-mua-hoi-thang-bay-a",
+      "vi": "Tôi mua hồi tháng bảy.",
+      "en": "I bought it this past July.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.17
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-toi-tro-lai-viet-nam-hoi-thang-tam-a",
+      "vi": "Tôi trở lại Việt Nam hồi tháng tám.",
+      "en": "I returned to Vietnam this past August.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.83
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p13-toi-tro-lai-viet-nam-hoi-thang-tam-a",
+      "vi": "Tôi trở lại Việt Nam hồi tháng tám.",
+      "en": "I returned to Vietnam this past August.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.83
+     },
+     "question": "When did the speaker return to Vietnam?",
+     "answer": "August",
+     "options": [
+      "August",
+      "April",
+      "October"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-ong-o-viet-nam-ve-hoi-thang-muoi-phai-khong-a",
+      "vi": "Ông ở Việt Nam về hồi tháng mười, phải không?",
+      "en": "You returned from Vietnam this past October, right?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.08
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-toi-o-viet-nam-ve-hoi-thang-muoi-mot-a",
+      "vi": "Tôi ở Việt Nam về hồi tháng mười một.",
+      "en": "I returned from Vietnam this past November.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.77
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-toi-den-viet-nam-hoi-thang-chap-a",
+      "vi": "Tôi đến Việt Nam hồi tháng chạp.",
+      "en": "I arrived in Vietnam this past December.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p13-toi-den-viet-nam-hoi-thang-chap-a",
+      "vi": "Tôi đến Việt Nam hồi tháng chạp.",
+      "en": "I arrived in Vietnam this past December.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "question": "When did the speaker arrive in Vietnam?",
+     "answer": "December",
+     "options": [
+      "December",
+      "January",
+      "November"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-thang-may-ong-jones-qua-viet-nam-a",
+      "vi": "Tháng mấy ông Jones qua Việt Nam?",
+      "en": "What month is Mr. Jones going over to Vietnam?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "tip": "Qua: go over to."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p13-thang-may-ong-jones-qua-viet-nam-a",
+      "vi": "Tháng mấy ông Jones qua Việt Nam?",
+      "en": "What month is Mr. Jones going over to Vietnam?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "answer_clip": {
+      "src": "p13-thang-tu-a",
+      "vi": "Tháng tư",
+      "en": "April",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.63
+     },
+     "answer": "Tháng tư",
+     "options": [
+      {
+       "vi": "Tháng tư",
+       "en": "April"
+      },
+      {
+       "vi": "Dạ thứ hai.",
+       "en": "Monday."
+      },
+      {
+       "vi": "Bây giờ sáu giờ rồi.",
+       "en": "It's six o'clock."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p13-toi-qua-day-sau-thang-roi-a",
+      "vi": "Tôi qua đây sáu tháng rồi.",
+      "en": "I've been over here six months already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.25
+     },
+     "tip": "The number first counts months: sáu tháng, six months. Tháng sáu is June."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p13-toi-qua-day-sau-thang-roi-a",
+      "vi": "Tôi qua đây sáu tháng rồi.",
+      "en": "I've been over here six months already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.25
+     },
+     "question": "What is the speaker saying?",
+     "answer": "Six months here already",
+     "options": [
+      "Six months here already",
+      "Arrived in June",
+      "Leaving in six months"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p13-toi-ve-my-hoi-thang-sau-a",
+      "vi": "Tôi về Mỹ hồi tháng sáu.",
+      "en": "I went back to America this past June.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "answer": [
+      "tôi",
+      "về",
+      "mỹ",
+      "hồi",
+      "tháng",
+      "sáu"
+     ],
+     "tiles": [
+      "tôi",
+      "về",
+      "mỹ",
+      "hồi",
+      "tháng",
+      "sáu",
+      "bảy",
+      "mấy"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p13-toi-o-viet-nam-ve-hoi-thang-muoi-mot-a",
+      "vi": "Tôi ở Việt Nam về hồi tháng mười một.",
+      "en": "I returned from Vietnam this past November.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.77
+     },
+     "answer": "Tôi ở Việt Nam về hồi tháng mười một.",
+     "options": [
+      "Tôi ở Việt Nam về hồi tháng mười một.",
+      "Tôi đến Việt Nam hồi tháng chạp.",
+      "Tôi trở lại Việt Nam hồi tháng tám."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "The months",
+     "body": "On these recordings the months are numbered, tháng hai, tháng ba and so on, except January, tháng giêng, and December, tháng chạp. September was not among the clips that could be cut; by the same pattern it is tháng chín. I believe tháng một and tháng mười hai are also common today for January and December (my own knowledge).",
+     "basis": "FSI Vietnamese Basic Course, lesson 13: the English printed beside each sentence"
+    }
+   ],
+   "n": 9
+  },
+  {
+   "id": "dates",
+   "title": "What's the date?",
+   "goal": "Understand a day of the month, ask the date, and tell this month from next month.",
+   "steps": [
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-bua-nay-muoi-lam-tay-a",
+      "vi": "Bữa nay mười lăm tây.",
+      "en": "Today is the 15th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.15
+     },
+     "tip": "Bữa nay: today, like hôm nay. A number followed by tây is that day of the month."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-bua-nay-muoi-mot-tay-a",
+      "vi": "Bữa nay mười một tây.",
+      "en": "Today is the 11th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.12
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-bua-nay-tam-tay-a",
+      "vi": "Bữa nay tám tây.",
+      "en": "Today is the 8th.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.95
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p15-bua-nay-muoi-mot-tay-a",
+      "vi": "Bữa nay mười một tây.",
+      "en": "Today is the 11th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.12
+     },
+     "question": "What is the date?",
+     "answer": "The 11th",
+     "options": [
+      "The 11th",
+      "The 10th",
+      "The 1st"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-mai-mot-tay-a",
+      "vi": "Mai một tây.",
+      "en": "Tomorrow is the first.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.92
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-mai-hai-muoi-lam-tay-a",
+      "vi": "Mai hai mươi lăm tây.",
+      "en": "Tomorrow is the 25th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.21
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-mai-hai-muoi-mot-tay-a",
+      "vi": "Mai hai mươi mốt tây.",
+      "en": "Tomorrow is the 21st.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.2
+     },
+     "tip": "Mốt: one, after twenty, thirty and so on."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p15-mai-hai-muoi-lam-tay-a",
+      "vi": "Mai hai mươi lăm tây.",
+      "en": "Tomorrow is the 25th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.21
+     },
+     "question": "What is tomorrow's date?",
+     "answer": "The 25th",
+     "options": [
+      "The 25th",
+      "The 15th",
+      "The 21st"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-bua-nay-bay-tay-phai-khong-a",
+      "vi": "Bữa nay bảy tây, phải không?",
+      "en": "Today is the 7th, right?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.53
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-ong-ay-lai-day-hom-may-tay-a",
+      "vi": "Ông ấy lại đây hôm mấy tây?",
+      "en": "On what date did he come here?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.58
+     },
+     "tip": "Mấy tây: what date. Hôm marks a day already past."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-ong-ay-lai-day-hom-bay-tay-a",
+      "vi": "Ông ấy lại đây hôm bảy tây.",
+      "en": "He came here on the 7th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.48
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p15-ong-ay-lai-day-hom-may-tay-a",
+      "vi": "Ông ấy lại đây hôm mấy tây?",
+      "en": "On what date did he come here?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.58
+     },
+     "answer_clip": {
+      "src": "p15-ong-ay-lai-day-hom-bay-tay-a",
+      "vi": "Ông ấy lại đây hôm bảy tây.",
+      "en": "He came here on the 7th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.48
+     },
+     "answer": "Ông ấy lại đây hôm bảy tây.",
+     "options": [
+      {
+       "vi": "Ông ấy lại đây hôm bảy tây.",
+       "en": "He came here on the 7th."
+      },
+      {
+       "vi": "Dạ thứ hai.",
+       "en": "Monday."
+      },
+      {
+       "vi": "Tháng tư",
+       "en": "April"
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-muoi-tam-tay-ong-ay-tra-a",
+      "vi": "Mười tám tây ông ấy trả.",
+      "en": "He'll give it back on the 18th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.49
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-hai-muoi-tay-toi-duoc-cai-do-a",
+      "vi": "Hai mươi tây tôi được cái đó.",
+      "en": "I'll receive that on the 20th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "tip": "Được: get, receive."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p15-muoi-tam-tay-ong-ay-tra-a",
+      "vi": "Mười tám tây ông ấy trả.",
+      "en": "He'll give it back on the 18th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.49
+     },
+     "question": "When will he give it back?",
+     "answer": "On the 18th",
+     "options": [
+      "On the 18th",
+      "On the 8th",
+      "On the 28th"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-sau-tay-ong-ay-di-nha-trang-ve-a",
+      "vi": "Sáu tây ông ấy đi Nha Trang về.",
+      "en": "He'll be back from Nha-Trang on the 6th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.84
+     },
+     "tip": "Đi Nha Trang về: come back from Nha Trang."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-muoi-lam-tay-thang-toi-chung-ta-moi-biet-chac-a",
+      "vi": "Mười lăm tây tháng tới chúng ta mới biết chắc.",
+      "en": "We won't know for sure until the 15th of next month.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.98
+     },
+     "tip": "Tháng tới: next month. Chúng ta: we. Biết chắc: know for sure."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-ba-muoi-mot-tay-thang-nay-chung-ta-moi-co-a",
+      "vi": "Ba mươi mốt tây tháng nầy chúng ta mới có.",
+      "en": "We won't have it until the 31st of this month.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.91
+     },
+     "tip": "Tháng nầy: this month."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p15-muoi-lam-tay-thang-toi-chung-ta-moi-biet-chac-a",
+      "vi": "Mười lăm tây tháng tới chúng ta mới biết chắc.",
+      "en": "We won't know for sure until the 15th of next month.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.98
+     },
+     "question": "When will we know for sure?",
+     "answer": "The 15th of next month",
+     "options": [
+      "The 15th of next month",
+      "The 15th of this month",
+      "The 5th of next month"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p15-mai-mot-tay-a",
+      "vi": "Mai một tây.",
+      "en": "Tomorrow is the first.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.92
+     },
+     "answer": "Tomorrow is the first.",
+     "options": [
+      "Tomorrow is the first.",
+      "Tomorrow is the 21st.",
+      "Today is the 11th."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p15-bua-nay-muoi-lam-tay-a",
+      "vi": "Bữa nay mười lăm tây.",
+      "en": "Today is the 15th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.15
+     },
+     "answer": [
+      "bữa",
+      "nay",
+      "mười",
+      "lăm",
+      "tây"
+     ],
+     "tiles": [
+      "bữa",
+      "nay",
+      "mười",
+      "lăm",
+      "tây",
+      "tám",
+      "mai"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p15-bua-nay-tam-tay-a",
+      "vi": "Bữa nay tám tây.",
+      "en": "Today is the 8th.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.95
+     },
+     "answer": "Bữa nay tám tây.",
+     "options": [
+      "Bữa nay tám tây.",
+      "Bữa nay mười lăm tây.",
+      "Mai một tây."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p15-ong-ay-lai-day-hom-bay-tay-a",
+      "vi": "Ông ấy lại đây hôm bảy tây.",
+      "en": "He came here on the 7th.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.48
+     },
+     "answer": [
+      "ông",
+      "ấy",
+      "lại",
+      "đây",
+      "hôm",
+      "bảy",
+      "tây"
+     ],
+     "tiles": [
+      "ông",
+      "ấy",
+      "lại",
+      "đây",
+      "hôm",
+      "bảy",
+      "tây",
+      "mấy",
+      "tháng"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Tây",
+     "body": "On these 1967 recordings a date is a number followed by tây: mười lăm tây, the fifteenth. I believe the usual form today is ngày and the number, ngày mười lăm (my own knowledge); there is no recording of it here.",
+     "basis": "FSI Vietnamese Basic Course, lesson 15: the English printed beside each sentence"
+    }
+   ],
+   "n": 10
+  },
+  {
+   "id": "checkpoint",
+   "title": "Checkpoint",
+   "review": true,
+   "goal": "Review the whole stop: 23 questions on what you have met, and no new words.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-01-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -5.9,
+       -4.7,
+       -4.4,
+       -4.1,
+       -3.6,
+       -2.7,
+       -1.2,
+       1.6,
+       4.3,
+       5.8,
+       7.2,
+       7.0
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r2-01-mo",
+      "text": "mợ",
+      "tone": 5,
+      "curve": [
+       -4.7,
+       -4.7,
+       -4.6,
+       -5.0,
+       -4.9,
+       -4.6,
+       -4.3,
+       -3.8,
+       -3.4,
+       -3.1,
+       -2.7,
+       -2.2
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r1-01-ho",
+      "text": "hồ",
+      "tone": 4,
+      "curve": [
+       -3.1,
+       -3.1,
+       -3.5,
+       -3.5,
+       -3.2,
+       -3.5,
+       -3.5,
+       -3.5,
+       -3.7,
+       -3.5,
+       -3.2,
+       -3.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-toi-khong-co-dong-ho-a",
+      "vi": "Tôi không có đồng hồ.",
+      "en": "I don't have a watch.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "answer": [
+      "tôi",
+      "không",
+      "có",
+      "đồng",
+      "hồ"
+     ],
+     "tiles": [
+      "tôi",
+      "không",
+      "có",
+      "đồng",
+      "hồ",
+      "đây",
+      "nầy"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p15-muoi-lam-tay-thang-toi-chung-ta-moi-biet-chac-a",
+      "vi": "Mười lăm tây tháng tới chúng ta mới biết chắc.",
+      "en": "We won't know for sure until the 15th of next month.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.98
+     },
+     "question": "When will we know for sure?",
+     "answer": "The 15th of next month",
+     "options": [
+      "The 15th of next month",
+      "The 15th of this month",
+      "The 5th of next month"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p13-toi-qua-day-sau-thang-roi-a",
+      "vi": "Tôi qua đây sáu tháng rồi.",
+      "en": "I've been over here six months already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.25
+     },
+     "question": "What is the speaker saying?",
+     "answer": "Six months here already",
+     "options": [
+      "Six months here already",
+      "Arrived in June",
+      "Leaving in six months"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-da-chung-muoi-hai-do-toi-moi-di-a",
+      "vi": "Dạ chừng mười hai giờ tôi mới đi.",
+      "en": "I'm not going until about 12:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.87
+     },
+     "answer": "I'm not going until about 12:00.",
+     "options": [
+      "I'm not going until about 12:00.",
+      "Not yet. I'm not going until about 1:00.",
+      "I won't be back until about 6:00."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-da-chua-chung-mot-do-toi-moi-di-a",
+      "vi": "Dạ chưa. Chừng một giờ tôi mới đi.",
+      "en": "Not yet. I'm not going until about 1:00.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.07
+     },
+     "answer": "Dạ chưa. Chừng một giờ tôi mới đi.",
+     "options": [
+      "Dạ chưa. Chừng một giờ tôi mới đi.",
+      "Dạ chừng mười hai giờ tôi mới đi.",
+      "Chừng sáu giờ tôi mới trở lại."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p15-bua-nay-tam-tay-a",
+      "vi": "Bữa nay tám tây.",
+      "en": "Today is the 8th.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.95
+     },
+     "answer": [
+      "bữa",
+      "nay",
+      "tám",
+      "tây"
+     ],
+     "tiles": [
+      "bữa",
+      "nay",
+      "tám",
+      "tây",
+      "tối",
+      "tuần"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-muoi-mot-do-ruoi-roi-a",
+      "vi": "Bây giờ mười một giờ rưỡi rồi.",
+      "en": "It's 11:30.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.75
+     },
+     "question": "What time is it?",
+     "answer": "11:30",
+     "options": [
+      "11:30",
+      "11:00",
+      "12:30"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p5-anh-doi-o-day-a",
+      "vi": "Anh đợi ở đây.",
+      "en": "Wait here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "answer": [
+      "anh",
+      "đợi",
+      "ở",
+      "đây"
+     ],
+     "tiles": [
+      "anh",
+      "đợi",
+      "ở",
+      "đây",
+      "còn",
+      "một"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p11-hom-nay-la-thu-may-a",
+      "vi": "Hôm nay là thứ mấy?",
+      "en": "What day is today?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "answer": "Hôm nay là thứ mấy?",
+     "options": [
+      "Hôm nay là thứ mấy?",
+      "Hôm nay là thứ hai.",
+      "Dạ không. Hôm nay là thứ tư."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-muoi-mot-do-roi-a",
+      "vi": "Bây giờ mười một giờ rồi.",
+      "en": "It's eleven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.57
+     },
+     "question": "What time is it?",
+     "answer": "11:00",
+     "options": [
+      "11:00",
+      "12:00",
+      "1:00"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-bay-do-bay-do-roi-a",
+      "vi": "Bây giờ bảy giờ rồi.",
+      "en": "It's seven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "answer": "It's seven o'clock.",
+     "options": [
+      "It's seven o'clock.",
+      "It's six o'clock.",
+      "It's five o'clock."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p13-toi-ve-my-hoi-thang-sau-a",
+      "vi": "Tôi về Mỹ hồi tháng sáu.",
+      "en": "I went back to America this past June.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "answer": "I went back to America this past June.",
+     "options": [
+      "I went back to America this past June.",
+      "You went back to America this past May, right?",
+      "I returned from Vietnam this past November."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-ong-di-nha-bang-chua-a",
+      "vi": "Ông đi nhà băng chưa?",
+      "en": "Have you gone to the bank yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "answer": [
+      "ông",
+      "đi",
+      "nhà",
+      "băng",
+      "chưa"
+     ],
+     "tiles": [
+      "ông",
+      "đi",
+      "nhà",
+      "băng",
+      "chưa",
+      "có",
+      "việt"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-chua-a",
+      "vi": "Bây giờ mười giờ chưa?",
+      "en": "Is it 10:00 yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.25
+     },
+     "answer_clip": {
+      "src": "p5-da-muoi-do-hai-muoi-roi-a",
+      "vi": "Dạ mười giờ hai mươi rồi.",
+      "en": "It's 10:20 already.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer": "Dạ mười giờ hai mươi rồi.",
+     "options": [
+      {
+       "vi": "Dạ mười giờ hai mươi rồi.",
+       "en": "It's 10:20 already."
+      },
+      {
+       "vi": "Dạ thấy.",
+       "en": "Yes. (Literally: see.)"
+      },
+      {
+       "vi": "Tôi phải đi nhà băng.",
+       "en": "I must go to the bank."
+      }
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-ong-mua-dong-ho-chua-a",
+      "vi": "Ông mua đồng hồ chưa?",
+      "en": "Have you bought a watch yet?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "answer": "Ông mua đồng hồ chưa?",
+     "options": [
+      "Ông mua đồng hồ chưa?",
+      "Ông có đồng hồ không?",
+      "Ông đi nhà băng chưa?"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p5-bay-do-muoi-do-chua-da-muoi-do-hai-muoi-roi-a",
+      "vi": "Bây giờ mười giờ chưa? Dạ mười giờ hai mươi rồi.",
+      "en": "Is it 10:00 yet? It's 10:20 already.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.56
+     },
+     "question": "What time is it?",
+     "answer": "10:20",
+     "options": [
+      "10:20",
+      "10:00",
+      "10:12"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p11-toi-thu-bay-ong-ay-di-choi-a",
+      "vi": "Tối thứ bảy ông ấy đi chơi.",
+      "en": "He's going out (lit. going for fun) Saturday evening.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "answer": "He's going out (lit. going for fun) Saturday evening.",
+     "options": [
+      "He's going out (lit. going for fun) Saturday evening.",
+      "He's not arriving until Saturday.",
+      "She's going to the library on Thursday."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p11-da-thu-nam-tuan-toi-a",
+      "vi": "Dạ thứ năm tuần tới.",
+      "en": "Thursday of next week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.18
+     },
+     "answer": "Dạ thứ năm tuần tới.",
+     "options": [
+      "Dạ thứ năm tuần tới.",
+      "Dạ không. Hôm nay là thứ năm.",
+      "Dạ không. Hôm nay là thứ tư."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p11-thu-nam-co-ay-di-thu-vien-a",
+      "vi": "Thứ năm cô ấy đi thư viện.",
+      "en": "She's going to the library on Thursday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.9
+     },
+     "answer": [
+      "thứ",
+      "năm",
+      "cô",
+      "ấy",
+      "đi",
+      "thư",
+      "viện"
+     ],
+     "tiles": [
+      "thứ",
+      "năm",
+      "cô",
+      "ấy",
+      "đi",
+      "thư",
+      "viện",
+      "đồng",
+      "nha"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p5-bay-do-bon-do-thieu-muoi-lam-a",
+      "vi": "Bây giờ bốn giờ thiếu mười lăm.",
+      "en": "It's a quarter to 4:00.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.68
+     },
+     "answer": "It's a quarter to 4:00.",
+     "options": [
+      "It's a quarter to 4:00.",
+      "It's 5 to 4:00.",
+      "It's 10:35."
+     ]
+    }
+   ],
+   "n": 11
+  }
+ ]
+}

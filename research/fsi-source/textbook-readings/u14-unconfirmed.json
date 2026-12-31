@@ -1,0 +1,150 @@
+[
+ {
+  "page": 175,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "đàng kia",
+  "machine": null,
+  "letters_match": true,
+  "words_not_confirmed": [
+   "đàng"
+  ]
+ },
+ {
+  "page": 176,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi được hai con rồi.",
+  "machine": "Tôi có hai con rồi.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 177,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "cô ấy",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 189,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ cả hai người đi thì vợ không phải trả tiền.",
+  "machine": "(2) Dạ cả hai người đi thì vợ không phảt trả tiền.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 189,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ở với bà con thì sao?",
+  "machine": "(1) 8 với bà con thì sao?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 189,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ở Việt-Nam thì sao?",
+  "machine": "(1) 8 Việt-Nam thì sao?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 194,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Ba người đó là anh chị em cô Phương.",
+  "machine": "Dạ không phả1. Ba người đó là anh chf em cô",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 195,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông ấy có bảy anh chị em.",
+  "machine": "2. Ông ấy có bảy anh chf em.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 210,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Tôi có cái thơ vợ ông ấy ở nhà.",
+  "machine": "2. Tôi có cát thơ vợ ông ấy ở nhà.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 212,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Mẹ anh Long còn ở đố không?",
+  "machine": "3. Mẹ anh Long còn ở đô không? /giờ/",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "đố"
+  ]
+ },
+ {
+  "page": 212,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông còn phải đến sở sớm không?",
+  "machine": "7. Ông còn phải đến sở sớn không? /tuần/",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 218,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Ông ấy còn ở chơi bên Đài-Bắc, chưa qua.",
+  "machine": "ông ấy còn ở chơi bôn Đài-Bắo, chưa qua.",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "đài"
+  ]
+ },
+ {
+  "page": 218,
+  "section": "Drill II",
+  "kind": "word",
+  "vi": "Tân-Đề-Li",
+  "machine": "5. Tân-Đồ-L1",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "đề",
+   "ii"
+  ]
+ },
+ {
+  "page": 224,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Hải, bà ngồi ở đằng kia lằ ai vậy?",
+  "machine": "Ông Hải, bà ngồi ở đằng kia lắ ai vậy?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "iằ"
+  ]
+ },
+ {
+  "page": 225,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ nó làm việc ở đó cũng khá lâu rồi. Dạ ông mới qua đây hay là ông qua đây lâu rồi?",
+  "machine": "Dạ nó làm việc ở đó cũng khá lâu rôi. Dạ ông mới qua đây hay là ông qua đây",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "khá"
+  ]
+ }
+]

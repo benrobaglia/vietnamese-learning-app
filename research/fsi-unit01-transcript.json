@@ -1,0 +1,2546 @@
+{
+"model": "mlx-community/whisper-large-v3-turbo",
+"segments": [
+{
+"start": 0.0,
+"end": 12.06,
+"text": "Foreign Service Institute, Vietnamese Basic Course. Lesson 1. Basic Dialogue. Listen. The signal for listening will always be a single short beep.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 15.44,
+"end": 26.32,
+"text": "Chào ông. Chào ông, ông mạnh giỏi không? Dạ mạnh, cám ơn ông. Còn ông? Dạ tôi cũng mạnh. Ông đi đâu đó? Tôi đi lại nhà ga. Vậy thì hay lắm, tôi cũng đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 28.6,
+"end": 34.06,
+"text": "Sentence 1. Chào ông, chào ông, chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 35.36,
+"end": 40.36,
+"text": "Repeat. The signal for repetition will always be a single long beep.",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 42.78,
+"end": 43.48,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.56
+},
+{
+"start": 50.92,
+"end": 51.78,
+"text": "Sentence 2.",
+"no_speech": 0.0,
+"avg_logprob": -0.56
+},
+{
+"start": 53.02,
+"end": 54.62,
+"text": "Chào ông, ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.56
+},
+{
+"start": 57.12,
+"end": 58.76,
+"text": "Chào ông, ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.56
+},
+{
+"start": 72.06,
+"end": 73.62,
+"text": "Chào ông, ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.28
+},
+{
+"start": 82.58,
+"end": 83.46,
+"text": "Sentence 3",
+"no_speech": 0.0,
+"avg_logprob": -0.28
+},
+{
+"start": 85.14,
+"end": 87.38,
+"text": "Dạ mạnh, cám ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.28
+},
+{
+"start": 88.4,
+"end": 90.56,
+"text": "Dạ mạnh, cám ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.28
+},
+{
+"start": 91.64,
+"end": 93.7,
+"text": "Dạ mạnh, cám ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.28
+},
+{
+"start": 97.72,
+"end": 101.22,
+"text": "Dạ mạnh, dạ mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.28
+},
+{
+"start": 102.3,
+"end": 125.78,
+"text": "Dạ mạnh, cảm ơn ông. Còn ông. Dạ mạnh, cảm ơn ông. Còn ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 128.44,
+"end": 130.64,
+"text": "Dạ mạnh, cảm ơn ông, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.35
+},
+{
+"start": 145.68,
+"end": 146.52,
+"text": "Sentence 4",
+"no_speech": 0.0,
+"avg_logprob": -0.35
+},
+{
+"start": 147.96,
+"end": 152.26,
+"text": "Dạ tôi cũng mạnh, dạ tôi cũng mạnh, dạ tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.35
+},
+{
+"start": 154.94,
+"end": 156.22,
+"text": "Dạ tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 184.24,
+"end": 185.82,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 214.26,
+"end": 215.82,
+"text": "Sentences 1 through 4",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 216.96,
+"end": 217.48,
+"text": "Participate",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 217.48,
+"end": 221.3,
+"text": "The signal for participation will always be two short beeps",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 223.68,
+"end": 226.34,
+"text": "Take the role of the second speaker in the dialogue",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 226.34,
+"end": 229.3,
+"text": "This role will always be referred to as B",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 229.3,
+"end": 231.7,
+"text": "Your responses will be confirmed",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 234.14,
+"end": 234.84,
+"text": "Chào ông",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 237.88,
+"end": 239.52,
+"text": "Chào ông, ông Mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 239.88,
+"end": 241.18,
+"text": "Dạ Mạnh, cảm ơn ông",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 241.18,
+"end": 241.94,
+"text": "Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 243.78,
+"end": 245.0,
+"text": "Dạ, tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 247.18,
+"end": 255.1,
+"text": "Two long beeps will signal the redoing of the entire segment being practiced.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 259.36,
+"end": 260.12,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 262.48,
+"end": 264.1,
+"text": "Chào ông, ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 264.5,
+"end": 266.6,
+"text": "Dạ, mạnh. Cảm ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 268.58,
+"end": 269.82,
+"text": "Dạ, tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 275.0,
+"end": 275.76,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 278.32,
+"end": 279.94,
+"text": "Chào ông. Ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 280.34,
+"end": 282.5,
+"text": "Dạ mạnh. Cảm ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 284.06,
+"end": 285.3,
+"text": "Dạ tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 287.54,
+"end": 289.04,
+"text": "Sentences 1 through 4.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 290.24,
+"end": 290.82,
+"text": "Participate.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 291.14,
+"end": 293.74,
+"text": "Take the role of the first speaker in the dialogue.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 294.28,
+"end": 296.92,
+"text": "This role will always be referred to as A.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 297.32,
+"end": 299.16,
+"text": "Your responses will be confirmed.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 299.16,
+"end": 304.94,
+"text": "Whenever roll A is confirmed, you must begin immediately after the signal for participation.",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 305.72,
+"end": 308.14,
+"text": "Remember this signal is two short beeps.",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 308.72,
+"end": 309.46,
+"text": "Begin now.",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 329.16,
+"end": 330.02,
+"text": "Ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 332.58,
+"end": 334.08,
+"text": "Dạ mạnh, cám ơn ông",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 334.08,
+"end": 335.04,
+"text": "Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 335.24,
+"end": 336.18,
+"text": "Dạ tôi cũng mạnh",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 341.64,
+"end": 342.36,
+"text": "Chào ông",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 342.36,
+"end": 343.98,
+"text": "Chào ông, ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 346.34,
+"end": 347.84,
+"text": "Dạ mạnh, cám ơn ông",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 347.84,
+"end": 348.6,
+"text": "Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 348.88,
+"end": 349.8,
+"text": "Dạ tôi cũng mạnh",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 351.58,
+"end": 352.48,
+"text": "Sentence 5",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 354.0,
+"end": 355.0,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 355.7,
+"end": 356.68,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 357.42,
+"end": 358.4,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 361.54,
+"end": 362.62,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.63
+},
+{
+"start": 369.54,
+"end": 370.54,
+"text": "Sentence 6",
+"no_speech": 0.0,
+"avg_logprob": -0.63
+},
+{
+"start": 371.52,
+"end": 372.98,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.63
+},
+{
+"start": 382.32,
+"end": 383.52,
+"text": "Nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.63
+},
+{
+"start": 384.84,
+"end": 386.28,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.44
+},
+{
+"start": 397.82,
+"end": 398.84,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.44
+},
+{
+"start": 399.56,
+"end": 400.62,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.44
+},
+{
+"start": 401.4,
+"end": 402.5,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.44
+},
+{
+"start": 405.6,
+"end": 406.68,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.44
+},
+{
+"start": 409.64,
+"end": 410.66,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.92
+},
+{
+"start": 420.3,
+"end": 422.0,
+"text": "Tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.92
+},
+{
+"start": 425.02,
+"end": 426.86,
+"text": "Tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.92
+},
+{
+"start": 444.16,
+"end": 445.04,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 445.18,
+"end": 446.36,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 446.36,
+"end": 447.64,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 447.64,
+"end": 449.18,
+"text": "Tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 450.5,
+"end": 451.34,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 451.48,
+"end": 452.74,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 452.74,
+"end": 453.96,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 453.96,
+"end": 455.54,
+"text": "Tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 459.38,
+"end": 460.3,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 462.0,
+"end": 463.28,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 465.06,
+"end": 466.06,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 467.58,
+"end": 469.26,
+"text": "Tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 471.2,
+"end": 472.12,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 473.68,
+"end": 475.18,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 476.74,
+"end": 477.74,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 479.04,
+"end": 480.62,
+"text": "Tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.5
+},
+{
+"start": 494.48,
+"end": 495.36,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 497.68,
+"end": 498.98,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 498.98,
+"end": 501.9,
+"text": "Vậy thì hay lắm, tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 506.78,
+"end": 507.72,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.34
+},
+{
+"start": 509.88,
+"end": 511.12,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 511.78,
+"end": 514.66,
+"text": "Vậy thì hay lắm, tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 518.72,
+"end": 519.56,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 521.64,
+"end": 523.12,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 523.12,
+"end": 525.78,
+"text": "Vậy thì hay lắm, tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.29
+},
+{
+"start": 536.16,
+"end": 537.06,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 537.3,
+"end": 538.5,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 540.3,
+"end": 541.3,
+"text": "Vậy thì hay lắm",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 543.24,
+"end": 544.8,
+"text": "Tôi cũng đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 551.64,
+"end": 552.58,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 552.84,
+"end": 554.1,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 557.0,
+"end": 561.06,
+"text": "Vậy thì hay lắm. Tôi cũng đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 568.64,
+"end": 571.08,
+"text": "Ông đi đâu đó? Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 572.74,
+"end": 577.84,
+"text": "Vậy thì hay lắm. Tôi cũng đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 581.8,
+"end": 584.16,
+"text": "Basic Dialogue",
+"no_speech": 0.0,
+"avg_logprob": -0.35
+},
+{
+"start": 609.96,
+"end": 612.34,
+"text": "Dạ mạnh, cảm ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 616.66,
+"end": 617.74,
+"text": "Dạ tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 621.18,
+"end": 622.1,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 625.44,
+"end": 626.72,
+"text": "Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 631.0,
+"end": 633.44,
+"text": "Vậy thì hay lắm, tôi cũng đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 638.08,
+"end": 641.14,
+"text": "Rồi B, not confirmed.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 667.84,
+"end": 673.1,
+"text": "Ông đi đâu đó? Vậy thì hay lắm. Tôi cũng đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 674.84,
+"end": 678.78,
+"text": "Basic Dialogue. Roll A. Not Confirmed.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 681.66,
+"end": 683.2,
+"text": "Chào ông. Ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 685.78,
+"end": 689.9,
+"text": "Dạ tôi cũng mạnh. Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 698.3,
+"end": 699.84,
+"text": "Chào ông, ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 702.28,
+"end": 703.32,
+"text": "Dạ tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 705.0,
+"end": 706.28,
+"text": "Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 717.7,
+"end": 718.34,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 718.52,
+"end": 719.82,
+"text": "Chào ông, ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 720.38,
+"end": 721.82,
+"text": "Dạ mạnh, cám ơn ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 722.2,
+"end": 722.72,
+"text": "Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 722.94,
+"end": 723.8,
+"text": "Dạ tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 724.12,
+"end": 724.98,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 725.24,
+"end": 726.34,
+"text": "Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 726.76,
+"end": 727.68,
+"text": "Vậy thì hay lắm.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 727.84,
+"end": 729.24,
+"text": "Tôi cũng đi lại nhà ra.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 733.64,
+"end": 734.3,
+"text": "Drills.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 734.62,
+"end": 736.62,
+"text": "A. Substitution drill.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 738.9,
+"end": 739.78,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 740.02,
+"end": 740.76,
+"text": "Chào bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 740.96,
+"end": 741.48,
+"text": "Chào cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 744.72,
+"end": 745.58,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 747.9,
+"end": 748.92,
+"text": "Chào bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 751.28,
+"end": 752.16,
+"text": "Chào cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 768.72,
+"end": 770.74,
+"text": "Chào ông, ba.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 772.44,
+"end": 774.54,
+"text": "Chào ba, cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 776.5,
+"end": 777.8,
+"text": "Chào cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 779.04,
+"end": 781.58,
+"text": "B, substitution drill.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 782.7,
+"end": 787.02,
+"text": "Ông mạnh giỏi không? Bà mạnh giỏi không? Cô mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.43
+},
+{
+"start": 795.4,
+"end": 796.54,
+"text": "Bà mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.45
+},
+{
+"start": 818.34,
+"end": 821.26,
+"text": "C. Substitution drill.",
+"no_speech": 0.0,
+"avg_logprob": -0.43
+},
+{
+"start": 847.02,
+"end": 847.88,
+"text": "Cám ơn bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 848.12,
+"end": 848.64,
+"text": "Cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 850.68,
+"end": 851.78,
+"text": "Cám ơn cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 853.6,
+"end": 855.36,
+"text": "D substitution drill.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 857.38,
+"end": 859.02,
+"text": "Tôi mạnh cảm ơn ông còn ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 859.32,
+"end": 861.58,
+"text": "Tôi mạnh cảm ơn bà còn bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 861.84,
+"end": 864.1,
+"text": "Tôi mạnh cảm ơn cô còn cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 867.86,
+"end": 869.66,
+"text": "Tôi mạnh cảm ơn ông còn ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 872.12,
+"end": 874.08,
+"text": "Tôi mạnh cảm ơn bà còn bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.62
+},
+{
+"start": 877.72,
+"end": 880.14,
+"text": "Tôi mạnh cảm ơn cô, còn cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 886.54,
+"end": 888.76,
+"text": "Tôi mạnh cảm ơn ông, còn ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 889.4,
+"end": 889.72,
+"text": "Bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 893.3,
+"end": 895.72,
+"text": "Tôi mạnh cảm ơn bà, còn bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 896.24,
+"end": 896.5,
+"text": "Cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 900.66,
+"end": 902.98,
+"text": "Tôi mạnh cảm ơn cô, còn cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.33
+},
+{
+"start": 904.4,
+"end": 907.12,
+"text": "E, substitution drill.",
+"no_speech": 0.0,
+"avg_logprob": -0.61
+},
+{
+"start": 934.42,
+"end": 935.56,
+"text": "Bà đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 935.72,
+"end": 936.2,
+"text": "Cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 939.0,
+"end": 940.14,
+"text": "Cô đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 942.2,
+"end": 944.0,
+"text": "F. Substitution drill.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 945.4,
+"end": 946.8,
+"text": "Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 947.16,
+"end": 948.6,
+"text": "Tôi đi lại nhà băng.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 948.94,
+"end": 950.46,
+"text": "Tôi đi lại nhà giấy thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 950.72,
+"end": 952.16,
+"text": "Tôi đi lại nhà thương.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 952.46,
+"end": 953.84,
+"text": "Tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 954.26,
+"end": 955.76,
+"text": "Tôi đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 956.12,
+"end": 957.62,
+"text": "Tôi đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 957.94,
+"end": 959.24,
+"text": "Tôi đi lại trường.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 963.34,
+"end": 988.42,
+"text": "Tôi đi lại nhà ga. Tôi đi lại nhà băng. Tôi đi lại nhà giấy thép. Tôi đi lại nhà thương. Tôi đi lại tiệm ăn. Tôi đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 991.38,
+"end": 993.02,
+"text": "Tôi đi lại bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 996.16,
+"end": 997.58,
+"text": "Tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1003.14,
+"end": 1004.66,
+"text": "Tôi đi lại nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1004.66,
+"end": 1005.66,
+"text": "Nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1008.58,
+"end": 1010.12,
+"text": "Tôi đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1010.12,
+"end": 1011.24,
+"text": "Nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1014.24,
+"end": 1016.3,
+"text": "Tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1016.3,
+"end": 1017.1,
+"text": "Nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1019.88,
+"end": 1021.54,
+"text": "Tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1021.54,
+"end": 1022.38,
+"text": "Tiếm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1025.26,
+"end": 1026.92,
+"text": "Tôi đi lại tiếm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1026.92,
+"end": 1027.76,
+"text": "Khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1030.68,
+"end": 1032.42,
+"text": "Tôi đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1032.42,
+"end": 1033.46,
+"text": "Bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1033.46,
+"end": 1038.26,
+"text": "Tôi đi lại bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1038.26,
+"end": 1038.92,
+"text": "Trường",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1041.8,
+"end": 1043.28,
+"text": "Tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1045.08,
+"end": 1054.42,
+"text": "G, response drill. In the participation stage of a response drill, make the appropriate response. Your response will be confirmed.",
+"no_speech": 0.0,
+"avg_logprob": -0.13
+},
+{
+"start": 1073.28,
+"end": 1075.1,
+"text": "Tôi đi lại tiệm ăn, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 1075.38,
+"end": 1078.96,
+"text": "Tôi đi lại trường, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 1081.08,
+"end": 1083.14,
+"text": "Tôi đi lại nhà thương, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 1089.32,
+"end": 1091.5,
+"text": "Tôi đi lại nhà dây thép, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 1095.84,
+"end": 1097.5,
+"text": "Tôi cũng đi lại nhà dây thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 1101.04,
+"end": 1103.0,
+"text": "Tôi đi lại nhà băng, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.25
+},
+{
+"start": 1107.1,
+"end": 1108.6,
+"text": "Tôi cũng đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.13
+},
+{
+"start": 1111.62,
+"end": 1113.96,
+"text": "Tôi đi lại khách sạn, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.13
+},
+{
+"start": 1118.14,
+"end": 1119.74,
+"text": "Tôi cũng đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.13
+},
+{
+"start": 1122.8,
+"end": 1125.06,
+"text": "Tôi đi lại bến xe đò, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.13
+},
+{
+"start": 1129.58,
+"end": 1131.28,
+"text": "Tôi cũng đi lại bến xe đò",
+"no_speech": 0.0,
+"avg_logprob": -0.13
+},
+{
+"start": 1134.9,
+"end": 1137.28,
+"text": "Tôi đi lại tìm ăn, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1141.4,
+"end": 1142.98,
+"text": "Tôi cũng đi lại tìm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1146.16,
+"end": 1148.66,
+"text": "Tôi đi lại trường, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1152.64,
+"end": 1154.04,
+"text": "Tôi cũng đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1157.4,
+"end": 1159.7,
+"text": "Tôi đi lại nhà thương, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1163.58,
+"end": 1165.12,
+"text": "Tôi cũng đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.15
+},
+{
+"start": 1171.66,
+"end": 1174.02,
+"text": "Tôi đi lại nhà dây thép, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.15
+},
+{
+"start": 1177.84,
+"end": 1179.54,
+"text": "Tôi cũng đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.15
+},
+{
+"start": 1179.54,
+"end": 1181.72,
+"text": "Tôi đi lại nhà băng, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.15
+},
+{
+"start": 1185.68,
+"end": 1187.18,
+"text": "Tôi cũng đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.15
+},
+{
+"start": 1187.18,
+"end": 1189.44,
+"text": "Tôi đi lại khách sạn, còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.15
+},
+{
+"start": 1193.18,
+"end": 1194.68,
+"text": "Tôi cũng đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1224.46,
+"end": 1226.04,
+"text": "Tôi cũng đi lại nhà thương.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1228.48,
+"end": 1229.8,
+"text": "H, response drill.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1231.32,
+"end": 1232.92,
+"text": "Tôi đi lại nhà dây thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1233.14,
+"end": 1235.0,
+"text": "Còn tôi, tôi đi lại nhà thương.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1235.26,
+"end": 1236.42,
+"text": "Tôi đi lại trường.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1236.86,
+"end": 1238.94,
+"text": "Còn tôi, tôi đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1239.18,
+"end": 1240.66,
+"text": "Tôi đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1241.08,
+"end": 1243.02,
+"text": "Còn tôi, tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1243.36,
+"end": 1244.78,
+"text": "Tôi đi lại nhà băng.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1245.24,
+"end": 1247.42,
+"text": "Còn tôi, tôi đi lại nhà dây thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1247.66,
+"end": 1249.12,
+"text": "Tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1249.66,
+"end": 1251.5,
+"text": "Còn tôi, tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1251.5,
+"end": 1253.18,
+"text": "Tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1253.68,
+"end": 1255.64,
+"text": "Còn tôi, tôi đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1255.64,
+"end": 1257.56,
+"text": "Tôi đi lại bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1258.08,
+"end": 1260.18,
+"text": "Còn tôi, tôi đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1264.02,
+"end": 1266.0,
+"text": "Tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1269.68,
+"end": 1271.72,
+"text": "Còn tôi, tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1275.42,
+"end": 1276.74,
+"text": "Tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1280.22,
+"end": 1282.38,
+"text": "Còn tôi, tôi đi lại bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1285.68,
+"end": 1287.58,
+"text": "Tôi đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1290.68,
+"end": 1292.64,
+"text": "Còn tôi, tôi đi lại tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1296.06,
+"end": 1297.56,
+"text": "Tôi đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1300.94,
+"end": 1303.12,
+"text": "Còn tôi, tôi đi lại nhà giấy thép",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1306.78,
+"end": 1308.24,
+"text": "Tôi đi lại tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1312.2,
+"end": 1314.04,
+"text": "Còn tôi, tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1317.34,
+"end": 1318.9,
+"text": "Tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1322.46,
+"end": 1324.6,
+"text": "Còn tôi, tôi đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1328.16,
+"end": 1329.88,
+"text": "Tôi đi lại bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1333.44,
+"end": 1335.38,
+"text": "Còn tôi, tôi đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.14
+},
+{
+"start": 1340.98,
+"end": 1342.98,
+"text": "Tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.14
+},
+{
+"start": 1342.98,
+"end": 1343.84,
+"text": "Nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.14
+},
+{
+"start": 1347.88,
+"end": 1349.8,
+"text": "Còn tôi, tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.14
+},
+{
+"start": 1350.3,
+"end": 1351.62,
+"text": "Tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.14
+},
+{
+"start": 1351.62,
+"end": 1352.58,
+"text": "Bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.14
+},
+{
+"start": 1356.48,
+"end": 1358.52,
+"text": "Còn tôi, tôi đi lại bến xe đỏ",
+"no_speech": 0.0,
+"avg_logprob": -0.14
+},
+{
+"start": 1358.52,
+"end": 1360.2,
+"text": "Tôi đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1360.2,
+"end": 1361.08,
+"text": "Tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1364.66,
+"end": 1366.54,
+"text": "Còn tôi, tôi đi lại tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1367.04,
+"end": 1368.5,
+"text": "Tôi đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1368.5,
+"end": 1369.4,
+"text": "Nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1373.52,
+"end": 1375.56,
+"text": "Còn tôi, tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1375.56,
+"end": 1377.46,
+"text": "Tôi đi lại tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1377.46,
+"end": 1378.08,
+"text": "Trường",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1381.9,
+"end": 1383.7,
+"text": "Còn tôi, tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1383.7,
+"end": 1385.64,
+"text": "Tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1385.64,
+"end": 1386.46,
+"text": "Nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.17
+},
+{
+"start": 1390.68,
+"end": 1392.48,
+"text": "Còn tôi, tôi đi lại nhà băng.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1392.9,
+"end": 1394.5,
+"text": "Tôi đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1394.96,
+"end": 1395.54,
+"text": "Khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1399.4,
+"end": 1401.26,
+"text": "Còn tôi, tôi đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1402.96,
+"end": 1403.44,
+"text": "I.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1403.92,
+"end": 1404.64,
+"text": "Responds to.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1406.02,
+"end": 1407.6,
+"text": "Tôi đi lại nhà giấy thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1407.8,
+"end": 1409.42,
+"text": "Tôi cũng đi lại nhà giấy thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1409.62,
+"end": 1410.98,
+"text": "Tôi đi lại nhà thương.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1411.36,
+"end": 1413.26,
+"text": "Còn tôi, tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1413.5,
+"end": 1414.88,
+"text": "Tôi đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1415.36,
+"end": 1417.56,
+"text": "Còn tôi, tôi đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.26
+},
+{
+"start": 1417.56,
+"end": 1418.84,
+"text": "Tôi đi lại trường.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1420.8,
+"end": 1422.28,
+"text": "Tôi đi lại nhà băng.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1422.66,
+"end": 1424.6,
+"text": "Còn tôi, tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1424.88,
+"end": 1426.12,
+"text": "Tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1428.2,
+"end": 1429.82,
+"text": "Tôi đi lại bến xe đỏ.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1433.78,
+"end": 1436.06,
+"text": "Còn tôi, tôi đi lại nhà giấy thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1438.66,
+"end": 1441.96,
+"text": "Tôi cũng đi lại nhà giấy thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1442.24,
+"end": 1444.32,
+"text": "Còn tôi, tôi đi lại nhà thương.",
+"no_speech": 0.0,
+"avg_logprob": -0.59
+},
+{
+"start": 1448.72,
+"end": 1450.4,
+"text": "Tôi đi lại nhà giấy thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1453.66,
+"end": 1455.42,
+"text": "Tôi cũng đi lại nhà giấy thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1458.82,
+"end": 1460.34,
+"text": "Tôi đi lại nhà thương.",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1463.6,
+"end": 1465.56,
+"text": "Còn tôi, tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1469.08,
+"end": 1470.66,
+"text": "Tôi đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1473.92,
+"end": 1476.04,
+"text": "Còn tôi, tôi đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.21
+},
+{
+"start": 1479.38,
+"end": 1480.68,
+"text": "Tôi đi lại trường.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 1484.08,
+"end": 1485.54,
+"text": "Tôi cũng đi lại trường.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 1488.86,
+"end": 1490.3,
+"text": "Tôi đi lại nhà băng.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 1493.4,
+"end": 1495.42,
+"text": "Còn tôi, tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 1498.72,
+"end": 1500.1,
+"text": "Tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 1504.22,
+"end": 1505.76,
+"text": "Tôi cũng đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.24
+},
+{
+"start": 1508.82,
+"end": 1510.52,
+"text": "Tôi đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 1513.9,
+"end": 1515.66,
+"text": "Tôi cũng đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 1518.9,
+"end": 1520.36,
+"text": "Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 1523.86,
+"end": 1525.98,
+"text": "Còn tôi, tôi đi lại nhà di thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 1529.34,
+"end": 1530.84,
+"text": "Tôi đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 1533.84,
+"end": 1535.48,
+"text": "Tôi cũng đi lại khách sạn.",
+"no_speech": 0.0,
+"avg_logprob": -0.23
+},
+{
+"start": 1538.58,
+"end": 1540.24,
+"text": "Tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.22
+},
+{
+"start": 1543.88,
+"end": 1545.9,
+"text": "Còn tôi, tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.22
+},
+{
+"start": 1551.34,
+"end": 1553.1,
+"text": "Tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.22
+},
+{
+"start": 1553.1,
+"end": 1554.28,
+"text": "Nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.22
+},
+{
+"start": 1558.14,
+"end": 1559.96,
+"text": "Tôi cũng đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.22
+},
+{
+"start": 1559.96,
+"end": 1561.78,
+"text": "Tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.22
+},
+{
+"start": 1561.78,
+"end": 1562.84,
+"text": "Tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.22
+},
+{
+"start": 1566.86,
+"end": 1568.92,
+"text": "Còn tôi, tôi đi lại tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1568.92,
+"end": 1570.76,
+"text": "Tôi đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1570.76,
+"end": 1571.96,
+"text": "Bến xe đò",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1576.34,
+"end": 1578.54,
+"text": "Còn tôi, tôi đi lại bến xe đò",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1578.54,
+"end": 1580.08,
+"text": "Tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1580.08,
+"end": 1581.02,
+"text": "Trường",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1584.44,
+"end": 1586.0,
+"text": "Tôi cũng đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1586.54,
+"end": 1588.08,
+"text": "Tôi đi lại nhà băng",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1588.08,
+"end": 1589.12,
+"text": "Nhà ga",
+"no_speech": 0.0,
+"avg_logprob": -0.16
+},
+{
+"start": 1593.22,
+"end": 1595.26,
+"text": "Còn tôi, tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 1595.56,
+"end": 1597.1,
+"text": "Tôi đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 1601.8,
+"end": 1603.48,
+"text": "Tôi cũng đi lại tiệm ăn.",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 1603.92,
+"end": 1605.54,
+"text": "Tôi đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 1611.1,
+"end": 1612.98,
+"text": "Tôi cũng đi lại bến xe đò.",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 1613.36,
+"end": 1614.86,
+"text": "Tôi đi lại nhà ga.",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 1615.34,
+"end": 1616.36,
+"text": "Nhà dây thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.31
+},
+{
+"start": 1620.9,
+"end": 1623.18,
+"text": "Còn tôi, tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.19
+},
+{
+"start": 1623.18,
+"end": 1625.02,
+"text": "Tôi đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.19
+},
+{
+"start": 1629.32,
+"end": 1631.3,
+"text": "Tôi cũng đi lại khách sạn",
+"no_speech": 0.0,
+"avg_logprob": -0.19
+},
+{
+"start": 1631.3,
+"end": 1633.42,
+"text": "Tôi đi lại nhà dây thép",
+"no_speech": 0.0,
+"avg_logprob": -0.19
+},
+{
+"start": 1633.42,
+"end": 1634.44,
+"text": "Nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.19
+},
+{
+"start": 1638.58,
+"end": 1640.66,
+"text": "Còn tôi, tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.19
+},
+{
+"start": 1643.76,
+"end": 1644.28,
+"text": "Supplement",
+"no_speech": 0.0,
+"avg_logprob": -0.19
+},
+{
+"start": 1648.18,
+"end": 1648.88,
+"text": "Chào bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1649.2,
+"end": 1649.76,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1650.16,
+"end": 1651.0,
+"text": "Bà mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1651.36,
+"end": 1653.08,
+"text": "Dạ mạnh, cám ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1653.46,
+"end": 1655.46,
+"text": "Dạ, tôi cũng mạnh. Cảm ơn bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1661.24,
+"end": 1661.86,
+"text": "Chào cô.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1662.28,
+"end": 1662.9,
+"text": "Chào ông.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1663.24,
+"end": 1664.0,
+"text": "Cô đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1664.5,
+"end": 1667.6,
+"text": "Dạ tôi đi lại nhà băng. Còn ông, ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1668.0,
+"end": 1669.58,
+"text": "Dạ, tôi đi lại nhà dây thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1672.28,
+"end": 1673.02,
+"text": "Chào bà.",
+"no_speech": 0.0,
+"avg_logprob": -0.3
+},
+{
+"start": 1673.02,
+"end": 1674.66,
+"text": "Chào cô, cô đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1674.88,
+"end": 1676.28,
+"text": "Dạ, tôi đi lại nhà thương",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1676.28,
+"end": 1677.9,
+"text": "Còn bà, bà đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1678.18,
+"end": 1679.34,
+"text": "Tôi đi lại trường",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1682.74,
+"end": 1683.36,
+"text": "Chào cô",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1683.36,
+"end": 1684.24,
+"text": "Chào ông",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1684.24,
+"end": 1685.4,
+"text": "Cô mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1685.66,
+"end": 1686.96,
+"text": "Dạ, mạnh, cám ơn ông",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1686.96,
+"end": 1687.52,
+"text": "Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1687.8,
+"end": 1689.9,
+"text": "Dạ, tôi cũng mạnh, cám ơn cô",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1690.42,
+"end": 1691.28,
+"text": "Cô đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1691.7,
+"end": 1693.3,
+"text": "Dạ, tôi đi lại bến xe đò",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1693.3,
+"end": 1694.82,
+"text": "Còn ông, ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1695.18,
+"end": 1696.74,
+"text": "Dạ, tôi đi lại tiệm ăn",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1699.44,
+"end": 1700.1,
+"text": "Chào ông",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1700.88,
+"end": 1701.76,
+"text": "Ông mạnh giỏi không?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1701.76,
+"end": 1703.62,
+"text": "Dạ mạnh, cám ơn ông. Còn ông?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1703.94,
+"end": 1704.96,
+"text": "Dạ tôi cũng mạnh.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1705.34,
+"end": 1706.14,
+"text": "Ông đi đâu đó?",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1706.5,
+"end": 1707.82,
+"text": "Dạ tôi đi lại nhà dây thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1708.24,
+"end": 1710.72,
+"text": "Vậy thì hay lắm. Tôi cũng đi lại nhà dây thép.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+},
+{
+"start": 1713.94,
+"end": 1718.44,
+"text": "This is the end of Foreign Service Institute, Vietnamese Basic Course Lesson 1.",
+"no_speech": 0.0,
+"avg_logprob": -0.2
+}
+]
+}

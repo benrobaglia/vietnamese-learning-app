@@ -1,0 +1,4601 @@
+[
+ {
+  "page": 125,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi Sài-gòn.",
+  "en": "I want to go to Saigon.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 125,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi không muốn đợi.",
+  "en": "I don't want to wait.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 125,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông muốn mua báo không?",
+  "en": "Do you want to buy a paper?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 125,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi định đi Sài-gòn.",
+  "en": "I plan to go to Saigon.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 125,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi không định đi.",
+  "en": "I don't plan to go.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 125,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông định mua báo không?",
+  "en": "Do you plan to buy a paper?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đến với ông Hải.",
+  "en": "I'm coming with Mr. Hai.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đến bằng xe tắc-xi.",
+  "en": "I'm coming with (or by or in) a taxi.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông nghe với ông ấy, phải không?",
+  "en": "You listened with him, didn't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông nói bằng tiếng Việt, phải không?",
+  "en": "You spoke in Vietnamese, didn't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "nói tiếng Việt",
+  "en": "speak Vietnamese",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "nói bằng tiếng Việt",
+  "en": "speak in (i.e. by means of) Vietnamese",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "đi xe tắc-xi",
+  "en": "take a taxi",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 126,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "đi bằng xe tắc-xi",
+  "en": "go by taxi",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông đi không?",
+  "en": "Are you going?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Dạ đi chớ!",
+  "en": "Of course I'm going.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Hải muốn đi ăn với ông.",
+  "en": "Mr. Hai wants to go and eat with you.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Đoàn chớ!",
+  "en": "Of course [you must mean] Mr. Doan.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Lại khách-sạn Majestic đi!",
+  "en": "How about going to the Majestic Hotel?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chúng ta đi bằng xe hơi đi!",
+  "en": "Shall we go by car?' or 'Let's go by car, huh?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đi được.",
+  "en": "I can go.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe hơi được.",
+  "en": "He can go by car.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 127,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đi Huế bằng máy bay được.",
+  "en": "[You] can go to Hue by plane.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi không đi Huế được.",
+  "en": "I can't go to Hue.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "gì",
+  "en": "what?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "đâu",
+  "en": "where?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "sao",
+  "en": "how come?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "được",
+  "en": "can",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ăn gì được?",
+  "en": "What can you eat?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Sao ông không đợi được?",
+  "en": "How come you can't wait?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông đợi được không?",
+  "en": "Can you wait?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông mua được chưa?",
+  "en": "Have you been able to buy [it]?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông đợi được, phải không?",
+  "en": "You can wait, can't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 128,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "cũng được",
+  "en": "also possible",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "năm ngoái",
+  "en": "last year",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "tháng trước",
+  "en": "last month",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "tuần trước",
+  "en": "last week",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hôm qua",
+  "en": "yesterday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hôm nay",
+  "en": "today",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "nữa",
+  "en": "in addition",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Một tuần nữa tôi đi.",
+  "en": "I'll go in one more week.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Hai năm nữa ông ấy mới đi.",
+  "en": "He won't go for two more years.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Bốn ngày nữa tôi đi Sài-gòn.",
+  "en": "I'm going to Saigon in four more days.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ba giờ ông ấy trở lại.",
+  "en": "He'll be back at 3 o'clock.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 129,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ba giờ nữa ông ấy trở lại.",
+  "en": "He'll be back in three more hours.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi.",
+  "en": "I want to go.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn đến.",
+  "en": "I want to come.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn nói.",
+  "en": "I want to speak.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn biết.",
+  "en": "I want to know.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn ghé lại.",
+  "en": "I want to stop by (a place).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn làm.",
+  "en": "I want to do [it].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn đọc.",
+  "en": "I want to read.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn coi.",
+  "en": "I want to look at [it].",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Việt.",
+  "en": "I'm studying Vietnamese.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn học tiếng Việt.",
+  "en": "I want to study Vietnamese.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi mua thuốc.",
+  "en": "I'm buying cigarettes.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 130,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn mua thuốc.",
+  "en": "I want to buy cigarettes.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi có tiền.",
+  "en": "I have some money.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn có tiền.",
+  "en": "I want (to have) some money.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi đi Nha-Trang.",
+  "en": "I'm going to Nha-Trang.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi Nha-Trang.",
+  "en": "I want to go to Nha-Trang.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi đi lại Sứ-Quán Mỹ.",
+  "en": "I'm going to the American Embassy.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi lại Sứ-Quán Mỹ.",
+  "en": "I want to go to the American Embassy.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi trở lại Việt-Nam.",
+  "en": "I'm returning to Vietnam.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn trở lại Việt-Nam.",
+  "en": "I want to return to Vietnam.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi đợi ông ấy.",
+  "en": "I'm waiting for him.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn đợi ông ấy.",
+  "en": "I want to wait for him.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi ghé lại Đà-Nẵng.",
+  "en": "I'm stopping by Da-Nang.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn ghé lại Đà-Nẵng.",
+  "en": "I want to stop by Da-Nang.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi đọc báo.",
+  "en": "I'm reading the newspaper.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn đọc báo.",
+  "en": "I want to read the newspaper.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi ăn.",
+  "en": "I'm going to go and eat.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 131,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi ăn. Ông muốn đi ăn với tôi không?",
+  "en": "I'm going to go and eat. Do you want to go and eat with me?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi nghe.",
+  "en": "I'm going to go and listen.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi nghe. Ông muốn đi nghe với tôi không?",
+  "en": "I'm going to go and listen. Do you want to go and listen with me?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi coi.",
+  "en": "I'm going to go and look at [it].",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi coi. Ông muốn đi coi với tôi không?",
+  "en": "I'm going to go and look at [it]. Do you want to go and look at [it] with me?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi kiếm.",
+  "en": "I'm going to go and look for [it].",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi kiếm. Ông muốn đi kiếm với tôi không?",
+  "en": "I'm going to go and look for [it]. Do you want to go and look for [it] with me?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi gởi.",
+  "en": "I'm going to go and send [it].",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi gởi. Ông muốn đi gởi với tôi không?",
+  "en": "I'm going to go and send [it]. Do you want to go and send [it] with me?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi mượn.",
+  "en": "I'm going to go and borrow [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi mượn. Ông muốn đi mượn với tôi không?",
+  "en": "I'm going to go and borrow [it]. Do you want to go and borrow [it] with me?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi trả.",
+  "en": "I'm going to go and return [it].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi đi trả. Ông muốn đi trả với tôi không?",
+  "en": "I'm going to go and return [it]. Do you want to go and return [it] with me?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 132,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi ăn với ông Hải, phải không?",
+  "en": "You're going to go and eat with Mr. Hai, aren't you?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi coi với cô Liên, phải không?",
+  "en": "You're going to go and look at [it] with Miss Lien, aren't you?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi mua với bà Phương, phải không?",
+  "en": "You're going to go and buy [it] with Mrs. Phuong, aren't you?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi nghe với ông Châu, phải không?",
+  "en": "You're going to go and listen with Mr. Chau, aren't you?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi mượn với anh Đoàn, phải không?",
+  "en": "You're going to go and borrow [it] with Doan, aren't you?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi trả vói chị Liên, phải không?",
+  "en": "You're going to go and return [it] with Lien, aren't you?",
+  "pair": 6,
+  "unclear": [
+   "vói"
+  ]
+ },
+ {
+  "page": 133,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi gởi với ông ấy, phải không?",
+  "en": "You're going to go and send [it] with him, aren't you?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông đi kiếm với các ông ấy, phải không?",
+  "en": "You're going to go and look for [it] with them, aren't you?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi phố.",
+  "en": "I plan to go shopping.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "nhà băng",
+  "en": "bank",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "ông Đoàn",
+  "en": "Mr. Doan",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi phố. Tôi còn định đi nhà băng nữa.",
+  "en": "I plan to go shopping. I plan to go to the bank, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 133,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi phố. Ông Đoàn cũng định đi phố.",
+  "en": "I plan to go shopping. Mr. Doan plans to go shopping, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại Sứ-Quán Mỹ.",
+  "en": "I plan to go to the American Embassy.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "nhà thương Grall",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại Sứ-Quán Mỹ. Tôi còn định đi lại nhà thương Grall nữa.",
+  "en": "I plan to go to the American Embassy. I plan to go to the Grall Hospital, too.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi Đà-lạt.",
+  "en": "I plan to go to Da-lat.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "cô Liên",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi Đà-lạt. Cô Liên cũng định đi Đà-Lạt.",
+  "en": "I plan to go to Da-lat. Miss Lien plans to go to Da-Lat too.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại nhà ga.",
+  "en": "I plan to go to the station.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "ông Hải",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại nhà ga. Ông Hải cũng định đi lại nhà ga.",
+  "en": "I plan to go to the station. Mr. Hai plans to go to the station, too.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định ghé lại Nha-Trang.",
+  "en": "I plan to stop in Nha-Trang.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "Biên-Hòa",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định ghé lại Nha-Trang. Tôi còn định ghé lại Biên-Hòa nữa.",
+  "en": "I plan to stop in Nha-Trang. I plan to stop in Bien Hoa, too.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại khách-sạn Caravelle.",
+  "en": "I plan to go to the Caravelle Hotel.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "nhà hàng Thanh-Thế",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại khách-sạn Caravelle. Tôi còn định đi lại nhà hàng Thanh-Thế nữa.",
+  "en": "I plan to go to the Caravelle Hotel. I plan to go to the Thanh-The Restaurant, too.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định ghé lại Pháp.",
+  "en": "I plan to stop in France.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "Anh",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 134,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định ghé lại Pháp. Tôi còn định ghé lại Anh nữa.",
+  "en": "I plan to stop in France. I plan to stop in England, too.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi nhà băng.",
+  "en": "I plan to go to the bank.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "cô Phương",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi nhà băng. Cô Phương cũng định đi nhà băng.",
+  "en": "I plan to go to the bank. Miss Phuong plans to go to the bank, too.",
+  "pair": 7,
+  "unclear": [
+   "băng"
+  ]
+ },
+ {
+  "page": 135,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại trường.",
+  "en": "I plan to go to the school.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill E",
+  "kind": "cue",
+  "vi": "nhà ga",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi định đi lại trường. Tôi còn định đi lại nhà ga nữa.",
+  "en": "I plan to go to the school. I plan to go to the station, too.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn nghe.",
+  "en": "I want to listen.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi nghe.",
+  "en": "I want to go and listen.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn coi.",
+  "en": "I want to look at [it].",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi coi.",
+  "en": "I want to go and look at [it].",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn gởi.",
+  "en": "I want to send [it].",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi gởi.",
+  "en": "I want to go and send [it].",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn trả.",
+  "en": "I want to return [it].",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 135,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi trả.",
+  "en": "I want to go and return [it].",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn mua.",
+  "en": "I want to buy [it].",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi mua.",
+  "en": "I want to go and buy [it].",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn mượn.",
+  "en": "I want to borrow [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi mượn.",
+  "en": "I want to go and borrow [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn kiếm.",
+  "en": "I want to look for [it].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi kiếm.",
+  "en": "I want to go and look for [it].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn ăn.",
+  "en": "I want to eat.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi muốn đi ăn.",
+  "en": "I want to go and eat.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định đi kiếm ở đâu?",
+  "en": "Where do you plan to go and look for [it]?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "cue",
+  "vi": "Chợ-Lớn",
+  "en": "Cho-Lon",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi kiếm ở Chợ-Lớn.",
+  "en": "I plan to go and look for [it] in Cho-Lon.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định đi mượn ở đâu?",
+  "en": "Where do you plan to go and borrow [it]?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "cue",
+  "vi": "Sứ-Quán Mỹ",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi mượn ở Sứ-Quán Mỹ.",
+  "en": "I plan to go and borrow [it] at the American Embassy.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định đi ăn ở đâu?",
+  "en": "Where do you plan to go and eat?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "cue",
+  "vi": "tiệm ăn Ngọc-Lan-Đình",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 136,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi ăn ở tiệm ăn Ngọc-Lan-Đình.",
+  "en": "I plan to go and eat at the Ngoc-Lan-Dinh Restaurant.",
+  "pair": 2,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định đi mua ở đâu?",
+  "en": "Where do you plan to go and buy [it]?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "cue",
+  "vi": "đường Lê-Lợi",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi mua ở đường Lê-Lợi.",
+  "en": "I plan to go and buy [it] on Le-Loi Street.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định đi gởi ở đâu?",
+  "en": "Where do you plan to go and send [it]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "cue",
+  "vi": "nhà giây thép",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi gởi ở nhà giây thép.",
+  "en": "I plan to go and send [it] at the post office.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định đi coi ở đâu?",
+  "en": "Where do you plan to go and look at [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "cue",
+  "vi": "đường Gia-Long",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi coi ở đường Gia-Long.",
+  "en": "I plan to go and look at [it] on Gia-Long Street.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định đi nghe ở đâu?",
+  "en": "Where do you plan to go and listen?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "cue",
+  "vi": "khách-sạn Caravelle",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi nghe ở khách-sạn Caravelle.",
+  "en": "I plan to go and listen at the Caravelle Hotel.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông định đi ăn ở đâu?",
+  "en": "Where do you plan to go and eat?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "nhà hàng Thanh-Thế",
+  "en": "Thanh-The Restaurant",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thôi, lại nhà hàng Thanh-Thế đi!",
+  "en": "Well, how about going to the Thanh-The Restaurant?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông định đi nghe ở đâu?",
+  "en": "Where do you plan to go and listen?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "Sứ-Quán Mỹ",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 137,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thôi, lại Sứ-Quán Mỹ đi!",
+  "en": "Well, how about going to the American Embassy?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông định đi coi ở đâu?",
+  "en": "Where do you plan to go and look at [it]?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "khách-sạn Majestic",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thôi, lại khách-sạn Majestic đi!",
+  "en": "Well, how about going to the Majestic Hotel?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông định đi kiếm ở đâu?",
+  "en": "Where do you plan to go and look for [it]?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "đường Tự-Do",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thôi, lại đường Tự-Do đi!",
+  "en": "Well, how about going to Tu-Do Street?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông định đi mượn ở đâu?",
+  "en": "Where do you plan to go and borrow [it]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "trường",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thôi, lại trường đi!",
+  "en": "Well, how about going to the school?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông định đi mua ở đâu?",
+  "en": "Where do you plan to go and buy [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "đường Lê-Lợi",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thôi, lại đường Lê-Lợi đi!",
+  "en": "Well, how about going to Le Loi Street?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông định đi gởi ở đâu?",
+  "en": "Where do you plan to go and send [it]?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "nhà giây thép",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thôi, lại nhà giây thép đi!",
+  "en": "Well, how about going to the post-office?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi kiếm với tôi không?",
+  "en": "Do you want to go and look for [it] with me?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (kiếm)?",
+  "en": "Sure (I want to). When are we going (to look for [it])?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi coi với tôi không?",
+  "en": "Do you want to go and look at [it] with me?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 138,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (coi)?",
+  "en": "Sure (I want to). When are we going (to look at [it])?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi nghe với tôi không?",
+  "en": "Do you want to go and listen with me?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (nghe)?",
+  "en": "Sure (I want to). When are we going (to listen)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi ăn với tôi không?",
+  "en": "Do you want to go and eat with me?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (ăn)?",
+  "en": "Sure (I want to). When are we going (to eat)?",
+  "pair": 3,
+  "unclear": [
+   "(ăn)"
+  ]
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi trả với tôi không?",
+  "en": "Do you want to go and return [it] with me?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (trả)?",
+  "en": "Sure (I want to). When are we going (to return [it])?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi mượn với tôi không?",
+  "en": "Do you want to go and borrow [it] with me?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (mượn).",
+  "en": "Sure (I want to). When are we going (to borrow [it])?",
+  "pair": 5,
+  "unclear": [
+   "(mượn)."
+  ]
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi mua với tôi không?",
+  "en": "Do you want to go and buy [it] with me?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (mua)?",
+  "en": "Sure (I want to). When are we going (to buy [it])?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi gởi với tôi không?",
+  "en": "Do you want to go and send [it] with me?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (gởi)?",
+  "en": "Sure (I want to). When are we going (to send [it])?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi học với tôi không?",
+  "en": "Do you want to go and study with me?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ muốn chớ! Chừng nào chúng ta đi (học)?",
+  "en": "Sure (I want to). When are we going (to study)?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng gì?",
+  "en": "How is he going?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 139,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe hơi.",
+  "en": "He's going by car.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe tắc-xi.",
+  "en": "He's going by taxi.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe buýt.",
+  "en": "He's going by (local) bus.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe lửa.",
+  "en": "He's going by train.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe xích-lô.",
+  "en": "He's going by pedicab.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe đò.",
+  "en": "He's going by (interprovince) bus.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng máy bay.",
+  "en": "He's going by airplane.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở sở.",
+  "en": "I have to be (present) at the office.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở đây.",
+  "en": "I have to be (present) here.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở đó.",
+  "en": "I have to be (present) there.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở nhà thờ.",
+  "en": "I have to be (present) at the church.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở chùa.",
+  "en": "I have to be (present) at the pagoda.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở Sở Thông-Tin Hoa-Kỳ.",
+  "en": "I have to be (present) at USIS.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "I have to be (present) at USOM.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi phải có mặt ở Thư-Viện Lincoln.",
+  "en": "I have to be (present) at the Lincoln Library.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông ấy đi Việt-Nam bằng gì?",
+  "en": "How is he going to Vietnam?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "máy bay",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy đi Việt-Nam bằng máy bay.",
+  "en": "He's going to Vietnam by plane.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô ấy đến đây bằng gì?",
+  "en": "How is she coming here?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "xe xích-lô",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ cô ấy đến đây bằng xe xích-lô.",
+  "en": "She's coming here by pedicab.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Bà ấy lại trường Gia-long bằng gì?",
+  "en": "How is she going to the Gia-Long School?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "xe tắc-xi",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ bà ấy lại trường Gia-long bằng xe tắc-xi.",
+  "en": "She's going to the Gia-Long School by taxi.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Anh ấy đi Biên-Hòa bằng gì?",
+  "en": "How is he going to Bien-Hoa?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "xe đò",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ anh ấy đi Biên-Hòa bằng xe đò.",
+  "en": "He's going to Bien-Hoa by (interprovince) bus.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Chị ấy đi lại Cơ-Quan Viện-Trợ Mỹ bằng gì?",
+  "en": "How is she going to USOM?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "xe búyt",
+  "en": null,
+  "pair": 4,
+  "unclear": [
+   "búyt"
+  ]
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ chị ấy đi lại Cơ-Quan Viện-Trợ Mỹ bằng xe búyt.",
+  "en": "She's going to USOM by (local) bus.",
+  "pair": 4,
+  "unclear": [
+   "búyt"
+  ]
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Các ông ấy trở lại Nha-Trang bằng gì?",
+  "en": "How are they returning to Nha-Trang?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "xe lửa",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ các ông ấy trở lại Nha-Trang bằng xe lửa.",
+  "en": "They're returning to Nha-Trang by train.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Các cô ấy đi lại Sở Thông-Tin Hoa-Kỳ bằng gì?",
+  "en": "How are they going to USIS?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "xe hơi",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ các cô ấy đi lại Sở Thông-Tin Hoa-Kỳ bằng xe hơi.",
+  "en": "They're going to USIS by car.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Các bà ấy đến Đà-Nẵng bằng gì?",
+  "en": "How are they coming to Da-Nang?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill L",
+  "kind": "cue",
+  "vi": "máy bay",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ các bà ấy đến Đà-Nẵng bằng máy bay.",
+  "en": "They're coming to Da-Nang by plane.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Xin ông nói bằng tiếng Việt.",
+  "en": "Please speak in Vietnamese.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Xin ông nói bằng tiếng Anh.",
+  "en": "Please speak in English.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Xin ông nói bằng tiếng Pháp.",
+  "en": "Please speak in French.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Xin ông nói bằng tiếng Tàu.",
+  "en": "Please speak in Chinese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông ấy nói bằng tiếng gì?",
+  "en": "What language is he speaking (in)?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Pháp",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy nói bằng tiếng Pháp.",
+  "en": "He's speaking in French.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông ấy nói bằng tiếng gì?",
+  "en": "What language is he speaking (in)?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Anh",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy nói bằng tiếng Anh.",
+  "en": "He's speaking in English.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Bà ấy nói bằng tiếng gì?",
+  "en": "What language is she speaking (in)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Tàu",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ bà ấy nói bằng tiếng Tàu.",
+  "en": "She's speaking in Chinese.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Các ông ấy nói bằng tiếng gì?",
+  "en": "What language are they speaking (in)?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Việt",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ các ông ấy nói bằng tiếng Việt.",
+  "en": "They're speaking in Vietnamese.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Các cô ấy nói bằng tiếng gì?",
+  "en": "What language are they speaking (in)?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Nam",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ các cô ấy nói bằng tiếng Nam.",
+  "en": "They're speaking in Southern [Vietnamese].",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Các bà ấy nói bằng tiếng gì?",
+  "en": "What language are they speaking (in)?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Trung",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ các bà ấy nói bằng tiếng Trung.",
+  "en": "They're speaking in Central [Vietnamese].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông ấy nói bằng tiếng gì?",
+  "en": "What language is he speaking (in)?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Việt",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy nói bằng tiếng Việt.",
+  "en": "He's speaking in Vietnamese.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Anh ấy nói bằng tiếng gì?",
+  "en": "What language is he speaking (in)?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Bắc",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ anh ấy nói bằng tiếng Bắc.",
+  "en": "He's speaking in Northern [Vietnamese].",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Chị ấy nói bằng tiếng gì?",
+  "en": "What language is she speaking (in)?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Huế",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ chị ấy nói bằng tiếng Huế.",
+  "en": "She's speaking in the Hue dialect.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi biết nói tiếng Việt.",
+  "en": "I know how to speak Vietnamese.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi nói tiếng Việt được.",
+  "en": "I can speak Vietnamese.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông Hải biết nói tiếng Anh.",
+  "en": "Mr. Hai knows how to speak English.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông Hải nói tiếng Anh được.",
+  "en": "Mr. Hai can speak English.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông ấy biết làm.",
+  "en": "He knows how to do [it].",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông ấy làm được.",
+  "en": "He can do [it].",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Cô ấy biết đọc tiếng Tàu.",
+  "en": "She knows how to read Chinese.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Cô ấy đọc tiếng Tàu được.",
+  "en": "She can read Chinese.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Các bà ấy biết nói tiếng Pháp.",
+  "en": "They know how to speak French.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Các bà ấy nói tiếng Pháp được.",
+  "en": "They can speak French.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Anh ấy biết làm.",
+  "en": "He knows how to do [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Anh ấy làm được.",
+  "en": "He can do [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông Jones biết nói tiếng Bắc.",
+  "en": "Mr. Jones knows how to speak Northern [Vietnamese].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông Jones nói tiếng Bắc được.",
+  "en": "Mr. Jones can speak Northern [Vietnamese].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chị ấy biết đọc.",
+  "en": "She knows how to read [it].",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chị ấy đọc được.",
+  "en": "She can read [it].",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Cô Smith biết nói tiếng Huế.",
+  "en": "Miss Smith knows how to speak the Hue dialect.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Cô Smith nói tiếng Huế được.",
+  "en": "Miss Smith can speak the Hue dialect.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi không đi được.",
+  "en": "I can't go.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sao ông không đi được?",
+  "en": "How come you can't go?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi chưa làm được.",
+  "en": "I haven't been able to do [it].",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sao ông chưa làm được?",
+  "en": "How come you haven't been able to do it?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi không đợi được.",
+  "en": "I can't wait.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sao ông không đợi được?",
+  "en": "How come you can't wait?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Mai tôi không đến được.",
+  "en": "I can't come tomorrow.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sao mai ông không đến được?",
+  "en": "How come you can't come tomorrow?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi chưa gởi được.",
+  "en": "I haven't been able to send [it].",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sao ông chưa gởi được?",
+  "en": "How come you haven't been able to send [it]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Bốn giờ tôi mới ghé lại được.",
+  "en": "I won't be able to stop by until 4 o'clock.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sao bốn giờ ông mới ghé lại được?",
+  "en": "How come you won't be able to stop by until 4 o'clock?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi không mượn được.",
+  "en": "I can't borrow [it].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sao ông không mượn được?",
+  "en": "How come you can't borrow [it]?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông làm không?",
+  "en": "Are you going to do [it]?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông làm được không?",
+  "en": "Can you do [it]?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông nghe không?",
+  "en": "Are you going to listen?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông nghe được không?",
+  "en": "Can you hear?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông mượn không?",
+  "en": "Are you going to borrow [it]?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông mượn được không?",
+  "en": "Can you borrow [it]?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đến không?",
+  "en": "Are you going to come?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đến được không?",
+  "en": "Can you come?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đi không?",
+  "en": "Are you going to go?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đi được không?",
+  "en": "Can you go?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông mua không?",
+  "en": "Are you going to buy [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông mua được không?",
+  "en": "Can you buy [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đọc không?",
+  "en": "Are you going to read?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đọc được không?",
+  "en": "Can you read?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đợi không?",
+  "en": "Are you going to wait?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông đợi được không?",
+  "en": "Can you wait?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ăn không?",
+  "en": "Are you going to eat?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ăn được không?",
+  "en": "Can you eat?",
+  "pair": 8,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Đà-Nẵng bằng xe lửa được không?",
+  "en": "Can [you] go to Da-nang by train?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Đà-Lạt bằng xe hơi được không?",
+  "en": "Can [you] go to Da-Lat by car?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Huế bằng máy bay được không?",
+  "en": "Can [you] go to Hue by plane?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Biên-Hòa bằng xe đò được không?",
+  "en": "Can [you] go to Bien-Hoa by (interprovince) bus?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Chợ-Lớn bằng xe xích-lô được không?",
+  "en": "Can [you] go to Cho-Lon by pedicab?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Nha-Trang bằng máy bay được không?",
+  "en": "Can [you] go to Nha-Trang by plane?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Nửu-Ước bằng xe lửa được không?",
+  "en": "Can [you] go to New York by train?",
+  "pair": 7,
+  "unclear": [
+   "Nửu-Ước"
+  ]
+ },
+ {
+  "page": 148,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đi Chợ-Lớn bằng xe búyt được không?",
+  "en": "Can [you] go to Cho-Lon by (local) bus?",
+  "pair": 8,
+  "unclear": [
+   "búyt"
+  ]
+ },
+ {
+  "page": 148,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Mấy giờ ông đến?",
+  "en": "What time are you coming?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Mấy giờ ông đến được?",
+  "en": "What time can you come?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Sao ông chưa làm?",
+  "en": "How come you haven't done [it] yet?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Sao ông chưa làm được?",
+  "en": "How come you haven't been able to do [it] yet?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ấy đi?",
+  "en": "When is he going?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ấy đi được?",
+  "en": "When can he go?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông mua chưa?",
+  "en": "Have you bought [it] yet?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông mua được chưa?",
+  "en": "Have you been able to buy [it] yet?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông gặp ông ấy không?",
+  "en": "Are you going to meet him?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông gặp ông ấy được không?",
+  "en": "Can you meet him?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy mượn hồi nào?",
+  "en": "When did he borrow [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy mượn được hồi nào?",
+  "en": "When was he able to borrow [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông làm gì?",
+  "en": "What are you doing?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông làm gì được?",
+  "en": "What can you do?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông đi, phải không?",
+  "en": "You're going, aren't you?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông đi được, phải không?",
+  "en": "You can go, can't you?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi định ăn ở đây.",
+  "en": "I plan to eat here.",
+  "pair": 1,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi muốn ăn ở đây.",
+  "en": "I want to eat here.",
+  "pair": 2,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi ăn ở đây rồi.",
+  "en": "I've eaten here (already).",
+  "pair": 3,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi chưa ăn ở đây.",
+  "en": "I haven't eaten here (yet).",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi phải ăn ở đây.",
+  "en": "I have to eat here.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Chắc tôi ăn ở đây.",
+  "en": "Probably I'll eat here.",
+  "pair": 6,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi mới ăn ở đây.",
+  "en": "I just ate here.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi ăn ở đây được.",
+  "en": "I can eat here.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi không ăn ở đây.",
+  "en": "I'm not eating here.",
+  "pair": 9,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi sáp ăn ở đây.",
+  "en": "I'm going to eat here soon.",
+  "pair": 10,
+  "unclear": [
+   "sáp"
+  ]
+ },
+ {
+  "page": 150,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Tôi cũng ăn ở đây.",
+  "en": "I'm eating here, too.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chừng năm giờ nữa tôi đi.",
+  "en": "I'm going in about five more hours.",
+  "pair": 1,
+  "unclear": [
+   "năm"
+  ]
+ },
+ {
+  "page": 150,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chừng năm phút nữa tôi đi.",
+  "en": "I'm going in about five more minutes.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chừng năm ngày nữa tôi đi.",
+  "en": "I'm going in about five more days.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chừng năm tuần nữa tôi đi.",
+  "en": "I'm going in about five more weeks.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chừng năm tháng nữa tôi đi.",
+  "en": "I'm going in about five more months.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chừng năm năm nữa tôi đi.",
+  "en": "I'm going in about five more years.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Hai giờ tôi mới đi ăn.",
+  "en": "I'm not going to go and eat until two o'clock.",
+  "pair": null,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Hai giờ nữa tôi mới đi ăn.",
+  "en": "I'm not going to go and eat for two more hours.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Hai giờ tôi mới đi coi.",
+  "en": "I'm not going to go and look at [it] until two o'clock.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Hai giờ nữa tôi mới đi coi.",
+  "en": "I'm not going to go and look at [it] for two more hours.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ba giờ tôi mới đi gởi.",
+  "en": "I'm not going to go and send [it] until three o'clock.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ba giờ nữa tôi mới đi gởi.",
+  "en": "I'm not going to go and send [it] for three more hours.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Một giờ tôi mới đi mượn.",
+  "en": "I'm not going to go and borrow [it] until one o'clock.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Một giờ nữa tôi mới đi mượn.",
+  "en": "I'm not going to go and borrow [it] for one more hour.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ba giờ tôi mới đi trả.",
+  "en": "I'm not going to go and return [it] until three o'clock.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ba giờ nữa tôi mới đi trả.",
+  "en": "I'm not going to go and return [it] for three more hours.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Hai giờ tôi mới đi nghe.",
+  "en": "I'm not going to go and listen until two o'clock.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Hai giờ nữa tôi mới đi nghe.",
+  "en": "I'm not going to go and listen for two more hours.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ba giờ tôi mới đi kiếm.",
+  "en": "I'm not going to go and look for [it] until three o'clock.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ba giờ nữa tôi mới đi kiếm.",
+  "en": "I'm not going to go and look for [it] for three more hours.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Một giờ tôi mới đi mua.",
+  "en": "I'm not going to go and buy [it] until one o'clock.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Một giờ nữa tôi mới đi mua.",
+  "en": "I'm not going to go and buy [it] for one more hour.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông biết?",
+  "en": "When will you know?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "hai ngày",
+  "en": "two days",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng hai ngày nữa tôi mới biết.",
+  "en": "I won't know for about two more days.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông đi?",
+  "en": "When will you go?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "mười lăm phút",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng mười lăm phút nữa tôi mới đi.",
+  "en": "I won't go for about fifteen more minutes.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông trả?",
+  "en": "When will you return [it]?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "hai tuần",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng hai tuần nữa tôi mới trả.",
+  "en": "I won't return [it] for about two more weeks.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông làm?",
+  "en": "When will you do [it]?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "một giờ",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng một giờ nữa tôi mới làm.",
+  "en": "I won't do [it] for about one more hour.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông mua?",
+  "en": "When will you buy [it]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "một năm",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng một năm nữa tôi mới mua.",
+  "en": "I won't buy [it] for about one more year.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông trở lại?",
+  "en": "When will you come back?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "bốn tháng",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng bốn tháng nữa tôi mới trở lại.",
+  "en": "I won't come back for about four more months.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ghé lại?",
+  "en": "When will you stop by?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "một tuần",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng một tuần nữa tôi mới ghé lại.",
+  "en": "I won't stop by for about one more week.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông gởi?",
+  "en": "When will you send [it]?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "ba ngày",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng ba ngày nữa tôi mới gởi.",
+  "en": "I won't send [it] for about three more days.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ăn?",
+  "en": "When will you eat?",
+  "pair": 8,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "cue",
+  "vi": "bốn mươi lặm phút",
+  "en": null,
+  "pair": 8,
+  "unclear": [
+   "lặm"
+  ]
+ },
+ {
+  "page": 153,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chừng bốn mươi lăm phút nữa tôi mới ăn.",
+  "en": "I won't eat for about forty-five more minutes.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Chắc ông ấy không muốn đi lâu.",
+  "en": "Probably he doesn't want to be gone long.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Chắc ông ấy không muốn đến sớm.",
+  "en": "Probably he doesn't want to come early.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Chắc ông ấy không muốn lại trễ.",
+  "en": "Probably he doesn't want to go late.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Chắc ông ấy không muốn đi xa.",
+  "en": "Probably he doesn't want to go far.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Chắc ông ấy không muốn ở gần.",
+  "en": "Probably he doesn't want to live near[by].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Chắc ông ấy không muốn đợi lâu.",
+  "en": "Probably he doesn't want to wait long.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Chắc ông ấy không muốn ở xa.",
+  "en": "Probably he doesn't want to live far [away].",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông làm được không?",
+  "en": "Can you do [it]?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đi kiếm ông Đoàn",
+  "en": "go and look for Mr. Doan",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không làm được tại tôi phải đi kiếm ông Đoàn.",
+  "en": "I can't do [it] because I have to go and find Mr. Doan.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông đến được không?",
+  "en": "Can you come?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "học tiếng Việt",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không đến được tại tôi phải học tiếng Việt.",
+  "en": "I can't come because I have to study Vietnamese.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông đợi được không?",
+  "en": "Can you wait?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đi lại Cơ-Quan Viện-Trợ Mỹ",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không đợi được tại tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "I can't wait because I have to go to USOM.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông đi bây giờ được không?",
+  "en": "Can you go now?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đợi ông Hải ở đây",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không đi bây giờ được tại tôi phải đợi ông Hải ở đây.",
+  "en": "I can't go now because I have to wait here for Mr. Hai.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông đi gởi được không?",
+  "en": "Can you go and send [it]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đi lại Sở Thông-Tin Hoa-kỳ",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không đi gởi được tại tôi phải đi lại Sở Thông-Tin Hoa-kỳ.",
+  "en": "I can't go and send [it] because I have to go to USIS.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông đi trả được không?",
+  "en": "Can you go and return [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đi kiếm ông Phương",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không đi trả được tại tôi phải đi kiếm ông Phương.",
+  "en": "I can't go and return [it] because I have to go and look for Mr. Phuong.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông đi mượn được không?",
+  "en": "Can you go and borrow [it]?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đi ăn",
+  "en": null,
+  "pair": 6,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không đi mượn được tại tôi phải đi ăn.",
+  "en": "I can't go and borrow [it] because I have to go and eat.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông đi coi được không?",
+  "en": "Can you go and watch [it]?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đi lại Thư-Viện Lincoln",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không đi coi được tại tôi phải đi lại Thư-Viện Lincoln.",
+  "en": "I can't go and watch [it] because I have to go to the Lincoln Library.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông làm được không?",
+  "en": "Can you do [it]?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "cue",
+  "vi": "đi mua sách",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi không làm được tại tôi phải đi mua sách.",
+  "en": "I can't do [it] because I have to go and buy books.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi không đi lâu được tại hai giờ tôi phải có mặt ở đó.",
+  "en": "I can't be gone long, because at two o'clock I have to be (present) over there.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Hai giờ tôi phải có mặt ở đó nên tôi không đi lâu được.",
+  "en": "I have to be (present) over there at two o'clock, so I can't be gone long.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi không đợi lâu được, tại mười lăm phút nữa tôi phải đi.",
+  "en": "I can't wait long, because I have to go in fifteen more minutes.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Mười lăm phút nữa tôi phải đi, nên tôi không đợi lâu được.",
+  "en": "I have to go in fifteen more minutes, so I can't wait long.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi không đến sớm được, tại tôi phải đi gởi đồ.",
+  "en": "I can't come early, because I have to go and send [some] things.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi phải đi gởi đồ, nên tôi không đến sớm được.",
+  "en": "I have to go and send [some] things, so I can't come early.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi chưa ăn được, tại tôi phải đi kiếm ông Long.",
+  "en": "I can't eat yet, because I have to go and look for Mr. Long.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi phải đi kiếm ông Long, nên tôi chưa ăn được.",
+  "en": "I have to go and look for Mr. Long, so I can't eat yet.",
+  "pair": 3,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Chắc tôi không ghé lại được tại tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "Probably I won't be able to stop by, because I have to go to USOM.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ, nên chắc tôi không ghé lại được.",
+  "en": "I have to go to USOM, so I probably won't be able to stop by.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi không đi nghe được, tại tôi không có xe hơi.",
+  "en": "I can't go and listen, because I don't have a car.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi không có xe hơi, nên tôi không đi nghe được.",
+  "en": "I don't have a car, so I can't go and listen.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi chưa mượn được, tại ông Liên chưa trả.",
+  "en": "I haven't been able to borrow [it] because Mr. Lien hasn't returned it.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông Liên chưa trả, nền tôi chưa mượn được.",
+  "en": "Mr. Lien hasn't returned [it], so I haven't been able to borrow [it].",
+  "pair": 6,
+  "unclear": [
+   "nền"
+  ]
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi chưa làm được, tại tôi phải đi ăn.",
+  "en": "I can't do [it] yet, because I have to go and eat.",
+  "pair": 7,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi phải đi ăn, nên tôi chưa làm được.",
+  "en": "I have to go and eat, so I can't do [it] yet.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi không mượn được, tại ông Hải không có mặt ở đó.",
+  "en": "I can't borrow [it] yet, because Mr. Hai isn't there.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông Hải không có mặt ở đó, nên tôi không mượn được.",
+  "en": "Mr. Hai isn't there, so I can't borrow [it].",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Anh Đoàn, anh đói bụng chưa?",
+  "en": "Doan, are you hungry [yet]?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa.",
+  "en": "Not yet.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì mấy giờ anh đi ăn?",
+  "en": "Well, what time are you going to go and eat?",
+  "pair": 1,
+  "unclear": [
+   "ăn"
+  ]
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chừng một giờ tôi mới đi. Anh muốn đi với tôi không?",
+  "en": "I'm not going to go until about one o'clock. Do you want to go with me?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cũng được. Anh định đi ăn ở đâu?",
+  "en": "O.K. Where do you plan to go (and eat)?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chưa biết. Anh muốn ăn ở đâu?",
+  "en": "[I] don't know yet. Where do you want to eat?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi cũng chưa biết. Anh muốn đi lại nhà hàng Thanh-Thế không?",
+  "en": "I don't know (yet) either. Do you want to go to the Thanh-The Restaurant?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thanh-Thế cũng được. Anh có xe hơi không? Tôi không có.",
+  "en": "The Thanh-The will be O.K. Do you have a car? I don't (have).",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi cũng không có xe hơi.",
+  "en": "I don't have a car, either.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì chúng ta đi bằng gì?",
+  "en": "Well, then, how shall we go?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thôi, chúng ta đi bằng xe tắc-xi đi!",
+  "en": "Well, let's go by taxi — huh?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy cũng được.",
+  "en": "That'll be O.K.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì bốn mươi lăm phút nữa tôi trở lại.",
+  "en": "Well then, I'll come back in forty-five more minutes.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Được. Tôi đợi anh ở đây.",
+  "en": "O.K. I'll wait for you here.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Đoàn đợi chúng ta ở khách-sạn Majestic, phải không?",
+  "en": "Mr. Doan is waiting for us at the Majestic Hotel, isn't that right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Mười hai giờ chúng ta phải có mặt ở đó.",
+  "en": "Yes, we have to be there at twelve o'clock.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bây giờ mấy giờ rồi?",
+  "en": "What time is it now?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Mười một giờ bốn mươi rồi.",
+  "en": "Eleven-forty.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Trễ rồi. Đi lại đó bằng xe buýt được không?",
+  "en": "It's late (already). Can [you] go there by bus?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không. À, anh Phương cũng đi lại đó. Thôi, chúng ta đi với anh Phương đi!",
+  "en": "No. Oh, Phuong is also going there. Well, let's go with Phuong — huh?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy cũng được. Vậy thì anh ấy ở đâu?",
+  "en": "That'll be O.K. Where is he (in that case)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ anh ấy đi rồi. Chừng mười lăm phút nữa anh ấy mới trở lại.",
+  "en": "He's out. (Lit. He went already.) He won't be back for another fifteen minutes.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì không được, tại trễ rồi. Thôi, chúng ta đi bằng xe xích-lô đi!",
+  "en": "Then that's no good, because it's late already. Well, let's go by pedicab — huh?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cũng được. À, có xích-lô đằng kia kìa. Xích-lô! Xích-lô!",
+  "en": "That'll be O.K. Oh, there's a pedicab right over there. Pedicab! Pedicab!",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cô Phương, cô biết bà Liên không?",
+  "en": "Miss Phuong, do you know Mrs. Lien?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ biết.",
+  "en": "Yes.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bà ấy sắp lại đây.",
+  "en": "She's coming here soon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ mấy giờ bà ấy lại?",
+  "en": "What time is she coming?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chín giờ rưỡi bà ấy lại. Hai mươi phút nữa. Cô đi lại Sở Thông-Tin Hoa-Kỳ với bà ấy được không?",
+  "en": "She's coming at nine-thirty. In twenty more minutes. Can you go to U.S.I.S. with her?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ được chớ.",
+  "en": "Of course (I can).",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cô đi bằng xe tắc-xi đi! Tại mười giờ bà ấy phải có mặt ở đó.",
+  "en": "Go by taxi — O.K.? Because she has to be there at 10 o'clock.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ vậy cũng được. Bà Liên biết Sở Thông-Tin Hoa-Kỳ. Sao tôi phải đi với bà ấy?",
+  "en": "That'll be O.K. Mrs. Lien knows U.S.I.S. Why do I have to go with her?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tại bà ấy không biết nói tiếng Anh.",
+  "en": "Because she doesn't know how to speak English.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, vậy à? Bà ấy phải trở lại đây không?",
+  "en": "Oh, really? Does she have to come back here?",
+  "pair": 3,
+  "unclear": [
+   "Ồ"
+  ]
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Không. Ồ, chừng mười một giờ cô trở lại được không?",
+  "en": "No. Oh, can you come back here about eleven o'clock?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chắc được.",
+  "en": "[I] probably can.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì hay lắm, tại mười một giờ mười lăm tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "That'll be fine, because at eleven-fifteen I have to go to U.S.O.M.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông biết ông Jones đến Việt-Nam hồi nào không?",
+  "en": "Do you know when Mr. Jones came to Vietnam?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ năm ngoái.",
+  "en": "Last year.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy biết nói tiếng Việt không?",
+  "en": "Does he know how to speak Vietnamese?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ biết chớ. Ông ấy nói giỏi lắm.",
+  "en": "Sure (he knows). He speaks very well.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy nói tiếng Sàigòn, phải không?",
+  "en": "He speaks Saigonese, doesn't he?",
+  "pair": 4,
+  "unclear": [
+   "Sàigòn"
+  ]
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không. Ông ấy nói tiếng Bắc.",
+  "en": "No, he speaks Northern Vietnamese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao vậy? Ông ấy học tiếng Bắc ở đâu?",
+  "en": "How come? Where did he study Northern Vietnamese?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy học tiếng Bắc ở Mỹ.",
+  "en": "He studied Northern Vietnamese in America.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Còn ông nói tiếng Nam giỏi lắm. Vậy thì ông nói tiếng Trung được không?",
+  "en": "And you speak Southern Vietnamese very well. (That being the case) can you speak Central Vietnamese?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không. Ông là người Trung, phải không?",
+  "en": "No. You're a Central Vietnamese, aren't you?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi là người Nam.",
+  "en": "No. I'm a Southerner.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông nói tiếng Huế được không?",
+  "en": "Can you speak the Hue dialect?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi hiểu tiếng Huế. Tôi không nói được.",
+  "en": "I understand the Hue dialect. I can't speak it.",
+  "pair": 4,
+  "unclear": []
+ }
+]

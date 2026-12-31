@@ -1,0 +1,327 @@
+[
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bữa nay",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hôm nay",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở đây sáu tháng rồi, nghĩa là từ hồi tháng ba.",
+  "machine": "ông ấy học ở đây sáu tháng rồi,",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông Smith là nhân-viên của Du-Xom.",
+  "machine": "Ông Smith là nhân-viên Du-Xom.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Bộ Y-Tế.",
+  "machine": "Ông ấy là người (của) Bộ X-Tế.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Lực-Lượng Đặc-Biệt",
+  "machine": "Lực-Lượng Đặc-Biột",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "iực",
+   "iượng",
+   "đặc",
+   "biệt"
+  ]
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Thanh-Niên",
+  "machine": "14. Bộ Thanh-Niôn",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "niên"
+  ]
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Xây-Dựng Nông-Thôn",
+  "machine": "Bộ Xây-Dựng Nông- IMinistry of Rural Constructions",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "xây",
+   "dựng",
+   "thôn"
+  ]
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Thông-Tin và Chiêu-Hồi",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": [
+   "chiêu"
+  ]
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ở chỗ tôi làm việc có ông Hoàng là người Sài-gòn.",
+  "machine": "4. 8 chỗ tôi làm việc có ông Hoàng là người",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông biết Bộ Y-Tế ở đường nào chớ?",
+  "machine": "Ông biết Bộ X-Tế ở đường nào chớ?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 268,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Tháng tư cô ấy qua Mỹ và sẽ ở bên đó (cho) tới tháng tám.",
+  "machine": "Tháng tư cô ấy qua Mỹ và sẽ ở bên đó (cho) tới tháng",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 270,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Các ông ngồi ở đây.",
+  "machine": "Các ông ngôi ở đây. /đâu/",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "ngồi"
+  ]
+ },
+ {
+  "page": 270,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Dạ chúng tôi ngồi từ đâu (cho) tới đâu?",
+  "machine": "Dạ chúng tôi ngôi từ đâu (cho) tới đâu?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "ngồi"
+  ]
+ },
+ {
+  "page": 271,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Đi xe tắc-xi thì từ dây qua bên đó mất chừng bao lâu?",
+  "machine": "Đi xo tắc-xi thì từ dây qua bôn đó mất chừng bao lâu?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "dây"
+  ]
+ },
+ {
+  "page": 271,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Đi xe tắc-xi thì từ đây ra sân máy bay mất chừng bao lâu?",
+  "machine": "Đi xo tắc-xi thì từ đây ra sân máy bay mất chừng bao lâu?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "sân"
+  ]
+ },
+ {
+  "page": 272,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Xin ông cho tôi chìa khóa phòng.",
+  "machine": "Xin ông cho tôi chỉa khóa phòng.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "chìa",
+   "khóa"
+  ]
+ },
+ {
+  "page": 276,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Dạ Phái-Bộ Viện-Trợ Quân-Sự còn cần nhiều thông-ngôn lắm.",
+  "machine": "Dạ Phá1-Bộ Viện-Trợ Quân-Sự còn cần nhiều thông-ngôn",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 276,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ở đây có nhiều sách tiếng Anh không?",
+  "machine": "1. 8 đây có nhiều sách tiếng Anh không?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 280,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi không cho ông biết sớm hơn được.",
+  "machine": "Tôi không cho ông biết sớn hơn được.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 280,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi rất tiếc tôi không cho ông biết sớm hơn được.",
+  "machine": "Tôi rất tiếc tôi không cho ông biết sớn hơn được.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 281,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông gặp hai nhân-viên của Bộ Y-Tế chưa?",
+  "machine": "3. Ông gặp hai nhân-viên của Bộ X-Tố chưa?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 281,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông bà Châu kiếm được chìa khóa chưa?",
+  "machine": "5. Ông bà Châu kiếm được chỉa khóa chưa?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "chìa",
+   "khóa"
+  ]
+ },
+ {
+  "page": 281,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Dạ họ kiếm được chìa khóa rồi.",
+  "machine": "Dạ họ kiếm được chỉa khóa rôi.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "chìa",
+   "khóa"
+  ]
+ },
+ {
+  "page": 282,
+  "section": "Drill KK",
+  "kind": "sentence",
+  "vi": "Họ kiếm được chiếc xe hơi chiều hôm qua.",
+  "machine": "Họ kiêm được chiếc xe hơi ohiều hôm qua.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 284,
+  "section": "Drill MM",
+  "kind": "sentence",
+  "vi": "Chúng tôi uống hết cà-phê rồi.",
+  "machine": "Chúng tôi uống hết oà-phô rôi.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 289,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi rất tiếc không còn phòng chiếc nào hết. Phòng đôi thì còn nhiều, nhưng phòng chiếc thì hết rồi.",
+  "machine": "Dạ tôi rất tiếc không còn phòng chiếc nào hết. Phòng đôi thì còn nhiều, nhưng phòng",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 289,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ hai người bạn của tôi cũng là người Mỹ. Một ông tên Brown, một ông tên Thompson.",
+  "machine": "Dạ hai người bạn của tôi cũng là người Mỹ. Một ông tôn Brown, một ông tên Thompson.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "thompson"
+  ]
+ },
+ {
+  "page": 289,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tên Thompson. Hai ông ấy là nhân-viên của Cơ-Quan Viện-Trợ Mỹ, ở Thái-Lan qua.",
+  "machine": "Dạ tôn Thompson. Hai ông ấy là nhân-viên của Cơ-Quan Viện-Trợ Mỹ, ở Thái-Lan qua.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "thompson",
+   "thái"
+  ]
+ },
+ {
+  "page": 291,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ gần đây có nhiều khách-sạn lắm. Ở đường Tự-Do có khách-sạn Majestic, ở đường Lê-Lợi có khách-sạn Caravelle. Ông kêu hai chỗ đó hỏi thử coi.",
+  "machine": "Dạ gần đây có nhiều khách-sạn lắm. Ở đường Tự-Do có khách-gạn Majestic, ở đường",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 292,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông kêu khách-sạn Embassy chưa?",
+  "machine": "Vậy thỉ ông kêu khách-sạn Embassy chưa?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "embassy"
+  ]
+ },
+ {
+  "page": 292,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thôi được. Không sao. Cám ơn ông. Tôi sẽ kêu một người bạn ở đây coi ông ấy có cho tôi ở một hôm được không.",
+  "machine": "Thôi được. Không sao. Cám ơn ông. Tôi sẽ kêu một người bạn ở đây co1 ông",
+  "letters_match": false,
+  "words_not_confirmed": []
+ }
+]

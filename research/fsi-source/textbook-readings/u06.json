@@ -1,0 +1,3209 @@
+{
+ "source": "FSI Vietnamese Basic Course, Volume 1, Lesson 6 (US public domain)",
+ "respell": {
+  "cảm": "cám",
+  "dây": "giây",
+  "này": "nầy",
+  "từ": "tự",
+  "giấy": "giây",
+  "chứ": "chớ",
+  "gửi": "gởi"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "tri": "chi",
+  "trung": "chung",
+  "nu": "nuu",
+  "manchester": "majestic",
+  "jonathan": "johnson",
+  "chu": "cho",
+  "quay": "coi",
+  "gui": "goi",
+  "que": "hue",
+  "quoc": "uoc",
+  "cha": "cho",
+  "graal": "grall",
+  "am": "ong"
+ },
+ "rewrite": {
+  "taxi": "tắc xi"
+ },
+ "entries": [
+  {
+   "vi": "Tôi muốn đi Sài-gòn.",
+   "en": "I want to go to Saigon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không muốn đợi.",
+   "en": "I don't want to wait.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua báo không?",
+   "en": "Do you want to buy a paper?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi Sài-gòn.",
+   "en": "I plan to go to Saigon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không định đi.",
+   "en": "I don't plan to go.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định mua báo không?",
+   "en": "Do you plan to buy a paper?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến với ông Hải.",
+   "en": "I'm coming with Mr. Hai.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến bằng xe tắc-xi.",
+   "en": "I'm coming with (or by or in) a taxi.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông nghe với ông ấy, phải không?",
+   "en": "You listened with him, didn't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông nói bằng tiếng Việt, phải không?",
+   "en": "You spoke in Vietnamese, didn't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "nói tiếng Việt",
+   "en": "speak Vietnamese",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "nói bằng tiếng Việt",
+   "en": "speak in (i.e. by means of) Vietnamese",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đi xe tắc-xi",
+   "en": "take a taxi",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đi bằng xe tắc-xi",
+   "en": "go by taxi",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi không?",
+   "en": "Are you going?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ đi chớ!",
+   "en": "Of course I'm going.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải muốn đi ăn với ông.",
+   "en": "Mr. Hai wants to go and eat with you.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Đoàn chớ!",
+   "en": "Of course you must mean Mr. Doan.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Lại khách-sạn Majestic đi!",
+   "en": "How about going to the Majestic Hotel?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chúng ta đi bằng xe hơi đi!",
+   "en": "Shall we go by car?' or 'Let's go by car, huh?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi được.",
+   "en": "I can go.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi bằng xe hơi được.",
+   "en": "He can go by car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Huế bằng máy bay được.",
+   "en": "You can go to Hue by plane.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi Huế được.",
+   "en": "I can't go to Hue.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "gì",
+   "en": "what?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đâu",
+   "en": "where?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "sao",
+   "en": "how come?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "được",
+   "en": "can",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ăn gì được?",
+   "en": "What can you eat?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao ông không đợi được?",
+   "en": "How come you can't wait?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đợi được không?",
+   "en": "Can you wait?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua được chưa?",
+   "en": "Have you been able to buy it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đợi được, phải không?",
+   "en": "You can wait, can't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "cũng được",
+   "en": "That'll be O.K.",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "also possible"
+  },
+  {
+   "vi": "năm ngoái",
+   "en": "last year",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "tháng trước",
+   "en": "last month",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "tuần trước",
+   "en": "last week",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "hôm qua",
+   "en": "yesterday",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "hôm nay",
+   "en": "today",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "nữa",
+   "en": "in addition",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Một tuần nữa tôi đi.",
+   "en": "I'll go in one more week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai năm nữa ông ấy mới đi.",
+   "en": "He won't go for two more years.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bốn ngày nữa tôi đi Sài-gòn.",
+   "en": "I'm going to Saigon in four more days.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ ông ấy trở lại.",
+   "en": "He'll be back at 3 o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ nữa ông ấy trở lại.",
+   "en": "He'll be back in three more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi.",
+   "en": "I want to go.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đến.",
+   "en": "I want to come.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn nói.",
+   "en": "I want to speak.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn biết.",
+   "en": "I want to know.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn ghé lại.",
+   "en": "I want to stop by (a place).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn làm.",
+   "en": "I want to do it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đọc.",
+   "en": "I want to read.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn coi.",
+   "en": "I want to look at it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Việt.",
+   "en": "I'm studying Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn học tiếng Việt.",
+   "en": "I want to study Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mua thuốc.",
+   "en": "I'm buying cigarettes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua thuốc.",
+   "en": "I want to buy cigarettes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi có tiền.",
+   "en": "I have some money.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn có tiền.",
+   "en": "I want (to have) some money.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi Nha-Trang.",
+   "en": "I'm going to Nha-Trang.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi Nha-Trang.",
+   "en": "I want to go to Nha-Trang.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại Sứ-Quán Mỹ.",
+   "en": "I'm going to the American Embassy.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi lại Sứ-Quán Mỹ.",
+   "en": "I want to go to the American Embassy.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi trở lại Việt-Nam.",
+   "en": "I'm returning to Vietnam.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn trở lại Việt-Nam.",
+   "en": "I want to return to Vietnam.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đợi ông ấy.",
+   "en": "I'm waiting for him.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đợi ông ấy.",
+   "en": "I want to wait for him.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi ghé lại Đà-Nẵng.",
+   "en": "I'm stopping by Da-Nang.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn ghé lại Đà-Nẵng.",
+   "en": "I want to stop by Da-Nang.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đọc báo.",
+   "en": "I'm reading the newspaper.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đọc báo.",
+   "en": "I want to read the newspaper.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi ăn.",
+   "en": "I'm going to go and eat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi ăn. Ông muốn đi ăn với tôi không?",
+   "en": "I'm going to go and eat. Do you want to go and eat with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi nghe.",
+   "en": "I'm going to go and listen.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi nghe. Ông muốn đi nghe với tôi không?",
+   "en": "I'm going to go and listen. Do you want to go and listen with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi coi.",
+   "en": "I'm going to go and look at it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi coi. Ông muốn đi coi với tôi không?",
+   "en": "I'm going to go and look at it. Do you want to go and look at it with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi kiếm.",
+   "en": "I'm going to go and look for it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi kiếm. Ông muốn đi kiếm với tôi không?",
+   "en": "I'm going to go and look for it. Do you want to go and look for it with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi gởi.",
+   "en": "I'm going to go and send it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi gởi. Ông muốn đi gởi với tôi không?",
+   "en": "I'm going to go and send it. Do you want to go and send it with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi mượn.",
+   "en": "I'm going to go and borrow it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi mượn. Ông muốn đi mượn với tôi không?",
+   "en": "I'm going to go and borrow it. Do you want to go and borrow it with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi trả.",
+   "en": "I'm going to go and return it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi trả. Ông muốn đi trả với tôi không?",
+   "en": "I'm going to go and return it. Do you want to go and return it with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi ăn với ông Hải, phải không?",
+   "en": "You're going to go and eat with Mr. Hai, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi coi với cô Liên, phải không?",
+   "en": "You're going to go and look at it with Miss Lien, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi mua với bà Phương, phải không?",
+   "en": "You're going to go and buy it with Mrs. Phuong, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi nghe với ông Châu, phải không?",
+   "en": "You're going to go and listen with Mr. Chau, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi mượn với anh Đoàn, phải không?",
+   "en": "You're going to go and borrow it with Doan, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi trả với chị Liên, phải không?",
+   "en": "You're going to go and return it with Lien, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi gởi với ông ấy, phải không?",
+   "en": "You're going to go and send it with him, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi kiếm với các ông ấy, phải không?",
+   "en": "You're going to go and look for it with them, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi phố.",
+   "en": "I plan to go shopping.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi phố. Tôi còn định đi nhà băng nữa.",
+   "en": "I plan to go shopping. I plan to go to the bank, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi phố. Ông Đoàn cũng định đi phố.",
+   "en": "I plan to go shopping. Mr. Doan plans to go shopping, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại Sứ-Quán Mỹ.",
+   "en": "I plan to go to the American Embassy.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại Sứ-Quán Mỹ. Tôi còn định đi lại nhà thương Grall nữa.",
+   "en": "I plan to go to the American Embassy. I plan to go to the Grall Hospital, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi Đà-Lạt.",
+   "en": "I plan to go to Da-lat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi Đà-Lạt. Cô Liên cũng định đi Đà-Lạt.",
+   "en": "I plan to go to Da-lat. Miss Lien plans to go to Da-Lat too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại nhà ga.",
+   "en": "I plan to go to the station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại nhà ga. Ông Hải cũng định đi lại nhà ga.",
+   "en": "I plan to go to the station. Mr. Hai plans to go to the station, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định ghé lại Nha-Trang.",
+   "en": "I plan to stop in Nha-Trang.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định ghé lại Nha-Trang. Tôi còn định ghé lại Biên-Hòa nữa.",
+   "en": "I plan to stop in Nha-Trang. I plan to stop in Bien Hoa, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại khách-sạn Caravelle.",
+   "en": "I plan to go to the Caravelle Hotel.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại khách-sạn Caravelle. Tôi còn định đi lại nhà hàng Thanh-Thế nữa.",
+   "en": "I plan to go to the Caravelle Hotel. I plan to go to the Thanh-The Restaurant, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định ghé lại Pháp.",
+   "en": "I plan to stop in France.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định ghé lại Pháp. Tôi còn định ghé lại Anh nữa.",
+   "en": "I plan to stop in France. I plan to stop in England, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi nhà băng.",
+   "en": "I plan to go to the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi nhà băng. Cô Phương cũng định đi nhà băng.",
+   "en": "I plan to go to the bank. Miss Phuong plans to go to the bank, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại trường.",
+   "en": "I plan to go to the school.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định đi lại trường. Tôi còn định đi lại nhà ga nữa.",
+   "en": "I plan to go to the school. I plan to go to the station, too.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn nghe.",
+   "en": "I want to listen.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi nghe.",
+   "en": "I want to go and listen.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi coi.",
+   "en": "I want to go and look at it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn gởi.",
+   "en": "I want to send it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi gởi.",
+   "en": "I want to go and send it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn trả.",
+   "en": "I want to return it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi trả.",
+   "en": "I want to go and return it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua.",
+   "en": "I want to buy it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi mua.",
+   "en": "I want to go and buy it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mượn.",
+   "en": "I want to borrow it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi mượn.",
+   "en": "I want to go and borrow it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn kiếm.",
+   "en": "I want to look for it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi kiếm.",
+   "en": "I want to go and look for it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn ăn.",
+   "en": "I want to eat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn đi ăn.",
+   "en": "I want to go and eat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi kiếm ở đâu?",
+   "en": "Where do you plan to go and look for it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi định đi kiếm ở Chợ-Lớn.",
+   "en": "I plan to go and look for it in Cho-Lon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi mượn ở đâu?",
+   "en": "Where do you plan to go and borrow it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi định đi mượn ở Sứ-Quán Mỹ.",
+   "en": "I plan to go and borrow it at the American Embassy.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi ăn ở đâu?",
+   "en": "Where do you plan to go and eat?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "Where do you plan to go and eat?"
+  },
+  {
+   "vi": "Dạ tôi định đi ăn ở tiệm ăn Ngọc-Lan-Đình.",
+   "en": "I plan to go and eat at the Ngoc-Lan-Dinh Restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi mua ở đâu?",
+   "en": "Where do you plan to go and buy it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi định đi mua ở đường Lê-Lợi.",
+   "en": "I plan to go and buy it on Le-Loi Street.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi gởi ở đâu?",
+   "en": "Where do you plan to go and send it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi định đi gởi ở nhà giây thép.",
+   "en": "I plan to go and send it at the post office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi coi ở đâu?",
+   "en": "Where do you plan to go and look at it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi định đi coi ở đường Gia-Long.",
+   "en": "I plan to go and look at it on Gia-Long Street.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi nghe ở đâu?",
+   "en": "Where do you plan to go and listen?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi định đi nghe ở khách-sạn Caravelle.",
+   "en": "I plan to go and listen at the Caravelle Hotel.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Thôi, lại nhà hàng Thanh-Thế đi!",
+   "en": "Well, how about going to the Thanh-The Restaurant?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "Well, how about going to the Thanh-The Restaurant?"
+  },
+  {
+   "vi": "Thôi, lại Sứ-Quán Mỹ đi!",
+   "en": "Well, how about going to the American Embassy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Thôi, lại khách-sạn Majestic đi!",
+   "en": "Well, how about going to the Majestic Hotel?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Thôi, lại đường Tự-Do đi!",
+   "en": "Well, how about going to Tu-Do Street?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Thôi, lại trường đi!",
+   "en": "Well, how about going to the school?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Thôi, lại đường Lê-Lợi đi!",
+   "en": "Well, how about going to Le Loi Street?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Thôi, lại nhà giây thép đi!",
+   "en": "Well, how about going to the post-office?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi kiếm với tôi không?",
+   "en": "Do you want to go and look for it with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi kiếm?",
+   "en": "Sure (I want to). When are we going (to look for it)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi coi với tôi không?",
+   "en": "Do you want to go and look at it with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi coi?",
+   "en": "Sure (I want to). When are we going (to look at it)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi nghe với tôi không?",
+   "en": "Do you want to go and listen with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi nghe?",
+   "en": "Sure (I want to). When are we going (to listen)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi ăn với tôi không?",
+   "en": "Do you want to go and eat with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi ăn?",
+   "en": "Sure (I want to). When are we going (to eat)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi trả với tôi không?",
+   "en": "Do you want to go and return it with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi trả?",
+   "en": "Sure (I want to). When are we going (to return it)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi mượn với tôi không?",
+   "en": "Do you want to go and borrow it with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi mượn?",
+   "en": "Sure (I want to). When are we going (to borrow it)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi mua với tôi không?",
+   "en": "Do you want to go and buy it with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi mua?",
+   "en": "Sure (I want to). When are we going (to buy it)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi gởi với tôi không?",
+   "en": "Do you want to go and send it with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi gởi?",
+   "en": "Sure (I want to). When are we going (to send it)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi học với tôi không?",
+   "en": "Do you want to go and study with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ muốn chớ! Chừng nào chúng ta đi học?",
+   "en": "Sure (I want to). When are we going (to study)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi bằng gì?",
+   "en": "How is he going?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi bằng xe hơi.",
+   "en": "He's going by car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi bằng xe tắc-xi.",
+   "en": "He's going by taxi.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi bằng xe buýt.",
+   "en": "He's going by bus (in town).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "He's going by (local) bus."
+  },
+  {
+   "vi": "Ông ấy đi bằng xe lửa.",
+   "en": "He's going by train.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi bằng xe xích-lô.",
+   "en": "He's going by pedicab.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi bằng xe đò.",
+   "en": "He's going by bus (between towns).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "He's going by (interprovince) bus."
+  },
+  {
+   "vi": "Ông ấy đi bằng máy bay.",
+   "en": "He's going by airplane.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải có mặt ở sở.",
+   "en": "I have to be at the office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "I have to be (present) at the office."
+  },
+  {
+   "vi": "Tôi phải có mặt ở đây.",
+   "en": "I have to be here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "I have to be (present) here."
+  },
+  {
+   "vi": "Tôi phải có mặt ở đó.",
+   "en": "I have to be there.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "I have to be (present) there."
+  },
+  {
+   "vi": "Tôi phải có mặt ở nhà thờ.",
+   "en": "I have to be (present) at the church.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải có mặt ở chùa.",
+   "en": "I have to be (present) at the pagoda.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải có mặt ở Sở Thông-Tin Hoa-Kỳ.",
+   "en": "I have to be (present) at USIS.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải có mặt ở Cơ-Quan Viện-Trợ Mỹ.",
+   "en": "I have to be (present) at USOM.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải có mặt ở Thư-Viện Lincoln.",
+   "en": "I have to be (present) at the Lincoln Library.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy đi Việt-Nam bằng gì?",
+   "en": "How is he going to Vietnam?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ông ấy đi Việt-Nam bằng máy bay.",
+   "en": "He's going to Vietnam by plane.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô ấy đến đây bằng gì?",
+   "en": "How is she coming here?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ cô ấy đến đây bằng xe xích-lô.",
+   "en": "She's coming here by pedicab.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà ấy lại trường Gia-Long bằng gì?",
+   "en": "How is she going to the Gia-Long School?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ bà ấy lại trường Gia-Long bằng xe tắc-xi.",
+   "en": "She's going to the Gia-Long School by taxi.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Anh ấy đi Biên-Hòa bằng gì?",
+   "en": "How is he going to Bien-Hoa?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ anh ấy đi Biên-Hòa bằng xe đò.",
+   "en": "He's going to Bien-Hoa by (interprovince) bus.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chị ấy đi lại Cơ-Quan Viện-Trợ Mỹ bằng gì?",
+   "en": "How is she going to USOM?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chị ấy đi lại Cơ-Quan Viện-Trợ Mỹ bằng xe buýt.",
+   "en": "She's going to USOM by (local) bus.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các ông ấy trở lại Nha-Trang bằng gì?",
+   "en": "How are they returning to Nha-Trang?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ các ông ấy trở lại Nha-Trang bằng xe lửa.",
+   "en": "They're returning to Nha-Trang by train.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các cô ấy đi lại Sở Thông-Tin Hoa-Kỳ bằng gì?",
+   "en": "How are they going to USIS?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ các cô ấy đi lại Sở Thông-Tin Hoa-Kỳ bằng xe hơi.",
+   "en": "They're going to USIS by car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các bà ấy đến Đà-Nẵng bằng gì?",
+   "en": "How are they coming to Da-Nang?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ các bà ấy đến Đà-Nẵng bằng máy bay.",
+   "en": "They're coming to Da-Nang by plane.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông nói bằng tiếng Việt.",
+   "en": "Please speak in Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông nói bằng tiếng Anh.",
+   "en": "Please speak in English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông nói bằng tiếng Pháp.",
+   "en": "Please speak in French.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông nói bằng tiếng Tàu.",
+   "en": "Please speak in Chinese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy nói bằng tiếng gì?",
+   "en": "What language is he speaking (in)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ông ấy nói bằng tiếng Pháp.",
+   "en": "He's speaking in French.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ông ấy nói bằng tiếng Anh.",
+   "en": "He's speaking in English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà ấy nói bằng tiếng gì?",
+   "en": "What language is she speaking (in)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ bà ấy nói bằng tiếng Tàu.",
+   "en": "She's speaking in Chinese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các ông ấy nói bằng tiếng gì?",
+   "en": "What language are they speaking (in)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ các ông ấy nói bằng tiếng Việt.",
+   "en": "They're speaking in Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các cô ấy nói bằng tiếng gì?",
+   "en": "What language are they speaking (in)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ các cô ấy nói bằng tiếng Nam.",
+   "en": "They're speaking in Southern Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các bà ấy nói bằng tiếng gì?",
+   "en": "What language are they speaking (in)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ các bà ấy nói bằng tiếng Trung.",
+   "en": "They're speaking in Central Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ông ấy nói bằng tiếng Việt.",
+   "en": "He's speaking in Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Anh ấy nói bằng tiếng gì?",
+   "en": "What language is he speaking (in)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ anh ấy nói bằng tiếng Bắc.",
+   "en": "He's speaking in Northern Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chị ấy nói bằng tiếng gì?",
+   "en": "What language is she speaking (in)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chị ấy nói bằng tiếng Huế.",
+   "en": "She's speaking in the Hue dialect.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi biết nói tiếng Việt.",
+   "en": "I know how to speak Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi nói tiếng Việt được.",
+   "en": "I can speak Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải biết nói tiếng Anh.",
+   "en": "Mr. Hai knows how to speak English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải nói tiếng Anh được.",
+   "en": "Mr. Hai can speak English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy biết làm.",
+   "en": "He knows how to do it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy làm được.",
+   "en": "He can do it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô ấy biết đọc tiếng Tàu.",
+   "en": "She knows how to read Chinese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô ấy đọc tiếng Tàu được.",
+   "en": "She can read Chinese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các bà ấy biết nói tiếng Pháp.",
+   "en": "They know how to speak French.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Các bà ấy nói tiếng Pháp được.",
+   "en": "They can speak French.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Anh ấy biết làm.",
+   "en": "He knows how to do it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Anh ấy làm được.",
+   "en": "He can do it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Jones biết nói tiếng Bắc.",
+   "en": "Mr. Jones knows how to speak Northern Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Jones nói tiếng Bắc được.",
+   "en": "Mr. Jones can speak Northern Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chị ấy biết đọc.",
+   "en": "She knows how to read it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chị ấy đọc được.",
+   "en": "She can read it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Smith biết nói tiếng Huế.",
+   "en": "Miss Smith knows how to speak the Hue dialect.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Smith nói tiếng Huế được.",
+   "en": "Miss Smith can speak the Hue dialect.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi được.",
+   "en": "I can't go.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao ông không đi được?",
+   "en": "How come you can't go?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa làm được.",
+   "en": "I haven't been able to do it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao ông chưa làm được?",
+   "en": "How come you haven't been able to do it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đợi được.",
+   "en": "I can't wait.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Mai tôi không đến được.",
+   "en": "I can't come tomorrow.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao mai ông không đến được?",
+   "en": "How come you can't come tomorrow?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa gởi được.",
+   "en": "I haven't been able to send it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao ông chưa gởi được?",
+   "en": "How come you haven't been able to send it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bốn giờ tôi mới ghé lại được.",
+   "en": "I won't be able to stop by until 4 o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao bốn giờ ông mới ghé lại được?",
+   "en": "How come you won't be able to stop by until 4 o'clock?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không mượn được.",
+   "en": "I can't borrow it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao ông không mượn được?",
+   "en": "How come you can't borrow it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông làm không?",
+   "en": "Are you going to do it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông làm được không?",
+   "en": "Can you do it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông nghe không?",
+   "en": "Are you going to listen?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông nghe được không?",
+   "en": "Can you hear?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mượn không?",
+   "en": "Are you going to borrow it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mượn được không?",
+   "en": "Can you borrow it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến không?",
+   "en": "Are you going to come?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến được không?",
+   "en": "Can you come?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi được không?",
+   "en": "Can you go?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua không?",
+   "en": "Are you going to buy it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua được không?",
+   "en": "Can you buy it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đọc không?",
+   "en": "Are you going to read?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đọc được không?",
+   "en": "Can you read?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đợi không?",
+   "en": "Are you going to wait?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ăn không?",
+   "en": "Are you going to eat?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ăn được không?",
+   "en": "Can you eat?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Đà-Nẵng bằng xe lửa được không?",
+   "en": "Can you go to Da-nang by train?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Đà-Lạt bằng xe hơi được không?",
+   "en": "Can you go to Da-Lat by car?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Huế bằng máy bay được không?",
+   "en": "Can you go to Hue by plane?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Biên-Hòa bằng xe đò được không?",
+   "en": "Can you go to Bien-Hoa by (interprovince) bus?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Chợ-Lớn bằng xe xích-lô được không?",
+   "en": "Can you go to Cho-Lon by pedicab?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Nha-Trang bằng máy bay được không?",
+   "en": "Can you go to Nha-Trang by plane?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Nữu-Ước bằng xe lửa được không?",
+   "en": "Can you go to New York by train?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đi Chợ-Lớn bằng xe buýt được không?",
+   "en": "Can you go to Cho-Lon by (local) bus?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Mấy giờ ông đến?",
+   "en": "What time are you coming?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Mấy giờ ông đến được?",
+   "en": "What time can you come?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao ông chưa làm?",
+   "en": "How come you haven't done it yet?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông ấy đi?",
+   "en": "When is he going?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông ấy đi được?",
+   "en": "When can he go?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua chưa?",
+   "en": "Have you bought it yet?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông gặp ông ấy không?",
+   "en": "Are you going to meet him?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông gặp ông ấy được không?",
+   "en": "Can you meet him?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy mượn hồi nào?",
+   "en": "When did he borrow it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy mượn được hồi nào?",
+   "en": "When was he able to borrow it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông làm gì?",
+   "en": "What are you doing?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông làm gì được?",
+   "en": "What can you do?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi, phải không?",
+   "en": "You're going, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi được, phải không?",
+   "en": "You can go, can't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi định ăn ở đây.",
+   "en": "I plan to eat here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn ăn ở đây.",
+   "en": "I want to eat here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi ăn ở đây rồi.",
+   "en": "I've eaten here (already).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa ăn ở đây.",
+   "en": "I haven't eaten here yet.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "I haven't eaten here (yet)."
+  },
+  {
+   "vi": "Tôi phải ăn ở đây.",
+   "en": "I have to eat here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc tôi ăn ở đây.",
+   "en": "Probably I'll eat here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới ăn ở đây.",
+   "en": "I just ate here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi ăn ở đây được.",
+   "en": "I can eat here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không ăn ở đây.",
+   "en": "I'm not eating here.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi sắp ăn ở đây.",
+   "en": "I'm going to eat here soon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng ăn ở đây.",
+   "en": "I'm eating here, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng năm giờ nữa tôi đi.",
+   "en": "I'm going in about five more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng năm phút nữa tôi đi.",
+   "en": "I'm going in about five more minutes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng năm ngày nữa tôi đi.",
+   "en": "I'm going in about five more days.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng năm tuần nữa tôi đi.",
+   "en": "I'm going in about five more weeks.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng năm tháng nữa tôi đi.",
+   "en": "I'm going in about five more months.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng năm năm nữa tôi đi.",
+   "en": "I'm going in about five more years.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai giờ tôi mới đi ăn.",
+   "en": "I'm not going to go and eat until two o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai giờ nữa tôi mới đi ăn.",
+   "en": "I'm not going to go and eat for two more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai giờ tôi mới đi coi.",
+   "en": "I'm not going to go and look at it until two o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai giờ nữa tôi mới đi coi.",
+   "en": "I'm not going to go and look at it for two more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ tôi mới đi gởi.",
+   "en": "I'm not going to go and send it until three o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ nữa tôi mới đi gởi.",
+   "en": "I'm not going to go and send it for three more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Một giờ tôi mới đi mượn.",
+   "en": "I'm not going to go and borrow it until one o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Một giờ nữa tôi mới đi mượn.",
+   "en": "I'm not going to go and borrow it for one more hour.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ tôi mới đi trả.",
+   "en": "I'm not going to go and return it until three o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ nữa tôi mới đi trả.",
+   "en": "I'm not going to go and return it for three more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai giờ tôi mới đi nghe.",
+   "en": "I'm not going to go and listen until two o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai giờ nữa tôi mới đi nghe.",
+   "en": "I'm not going to go and listen for two more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ tôi mới đi kiếm.",
+   "en": "I'm not going to go and look for it until three o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ba giờ nữa tôi mới đi kiếm.",
+   "en": "I'm not going to go and look for it for three more hours.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Một giờ tôi mới đi mua.",
+   "en": "I'm not going to go and buy it until one o'clock.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Một giờ nữa tôi mới đi mua.",
+   "en": "I'm not going to go and buy it for one more hour.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông biết?",
+   "en": "When will you know?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng hai ngày nữa tôi mới biết.",
+   "en": "I won't know for about two more days.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông đi?",
+   "en": "When will you go?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng mười lăm phút nữa tôi mới đi.",
+   "en": "I won't go for about fifteen more minutes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông trả?",
+   "en": "When will you return it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng hai tuần nữa tôi mới trả.",
+   "en": "I won't return it for about two more weeks.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông làm?",
+   "en": "When will you do it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng một giờ nữa tôi mới làm.",
+   "en": "I won't do it for about one more hour.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông mua?",
+   "en": "When will you buy it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng một năm nữa tôi mới mua.",
+   "en": "I won't buy it for about one more year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông trở lại?",
+   "en": "When will you come back?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng bốn tháng nữa tôi mới trở lại.",
+   "en": "I won't come back for about four more months.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông ghé lại?",
+   "en": "When will you stop by?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng một tuần nữa tôi mới ghé lại.",
+   "en": "I won't stop by for about one more week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông gởi?",
+   "en": "When will you send it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng ba ngày nữa tôi mới gởi.",
+   "en": "I won't send it for about three more days.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chừng nào ông ăn?",
+   "en": "When will you eat?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng bốn mươi lăm phút nữa tôi mới ăn.",
+   "en": "I won't eat for about forty-five more minutes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc ông ấy không muốn đi lâu.",
+   "en": "Probably he doesn't want to be gone long.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc ông ấy không muốn đến sớm.",
+   "en": "Probably he doesn't want to come early.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc ông ấy không muốn lại trễ.",
+   "en": "Probably he doesn't want to go late.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc ông ấy không muốn đi xa.",
+   "en": "Probably he doesn't want to go far.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc ông ấy không muốn ở gần.",
+   "en": "Probably he doesn't want to live nearby.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc ông ấy không muốn đợi lâu.",
+   "en": "Probably he doesn't want to wait long.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc ông ấy không muốn ở xa.",
+   "en": "Probably he doesn't want to live far away.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không làm được tại tôi phải đi kiếm ông Đoàn.",
+   "en": "I can't do it because I have to go and find Mr. Doan.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đến được tại tôi phải học tiếng Việt.",
+   "en": "I can't come because I have to study Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đợi được tại tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ.",
+   "en": "I can't wait because I have to go to USOM.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi bây giờ được không?",
+   "en": "Can you go now?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi bây giờ được tại tôi phải đợi ông Hải ở đây.",
+   "en": "I can't go now because I have to wait here for Mr. Hai.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi gởi được không?",
+   "en": "Can you go and send it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi gởi được tại tôi phải đi lại Sở Thông-Tin Hoa-Kỳ.",
+   "en": "I can't go and send it because I have to go to USIS.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi trả được không?",
+   "en": "Can you go and return it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi trả được tại tôi phải đi kiếm ông Phương.",
+   "en": "I can't go and return it because I have to go and look for Mr. Phuong.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi mượn được không?",
+   "en": "Can you go and borrow it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi mượn được tại tôi phải đi ăn.",
+   "en": "I can't go and borrow it because I have to go and eat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi coi được không?",
+   "en": "Can you go and watch it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi coi được tại tôi phải đi lại Thư-Viện Lincoln.",
+   "en": "I can't go and watch it because I have to go to the Lincoln Library.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không làm được tại tôi phải đi mua sách.",
+   "en": "I can't do it because I have to go and buy books.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi lâu được tại hai giờ tôi phải có mặt ở đó.",
+   "en": "I can't be gone long, because at two o'clock I have to be (present) over there.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Hai giờ tôi phải có mặt ở đó nên tôi không đi lâu được.",
+   "en": "I have to be (present) over there at two o'clock, so I can't be gone long.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đợi lâu được, tại mười lăm phút nữa tôi phải đi.",
+   "en": "I can't wait long, because I have to go in fifteen more minutes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Mười lăm phút nữa tôi phải đi, nên tôi không đợi lâu được.",
+   "en": "I have to go in fifteen more minutes, so I can't wait long.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đến sớm được, tại tôi phải đi gởi đồ.",
+   "en": "I can't come early, because I have to go and send some things.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải đi gởi đồ, nên tôi không đến sớm được.",
+   "en": "I have to go and send some things, so I can't come early.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa ăn được, tại tôi phải đi kiếm ông Long.",
+   "en": "I can't eat yet, because I have to go and look for Mr. Long.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải đi kiếm ông Long, nên tôi chưa ăn được.",
+   "en": "I have to go and look for Mr. Long, so I can't eat yet.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chắc tôi không ghé lại được tại tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ.",
+   "en": "Probably I won't be able to stop by, because I have to go to USOM.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ, nên chắc tôi không ghé lại được.",
+   "en": "I have to go to USOM, so I probably won't be able to stop by.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi nghe được, tại tôi không có xe hơi.",
+   "en": "I can't go and listen, because I don't have a car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không có xe hơi, nên tôi không đi nghe được.",
+   "en": "I don't have a car, so I can't go and listen.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa mượn được, tại ông Liên chưa trả.",
+   "en": "I haven't been able to borrow it because Mr. Lien hasn't returned it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Liên chưa trả, nên tôi chưa mượn được.",
+   "en": "Mr. Lien hasn't returned it, so I haven't been able to borrow it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa làm được, tại tôi phải đi ăn.",
+   "en": "I can't do it yet, because I have to go and eat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi phải đi ăn, nên tôi chưa làm được.",
+   "en": "I have to go and eat, so I can't do it yet.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không mượn được, tại ông Hải không có mặt ở đó.",
+   "en": "I can't borrow it yet, because Mr. Hai isn't there.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải không có mặt ở đó, nên tôi không mượn được.",
+   "en": "Mr. Hai isn't there, so I can't borrow it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Anh Đoàn, anh đói bụng chưa?",
+   "en": "Doan, are you hungry yet?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chưa.",
+   "en": "Not yet.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì mấy giờ anh đi ăn?",
+   "en": "Well, what time are you going to go and eat?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chừng một giờ tôi mới đi. Anh muốn đi với tôi không?",
+   "en": "I'm not going to go until about one o'clock. Do you want to go with me?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cũng được. Anh định đi ăn ở đâu?",
+   "en": "O.K. Where do you plan to go (and eat)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chưa biết. Anh muốn ăn ở đâu?",
+   "en": "I don't know yet. Where do you want to eat?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng chưa biết. Anh muốn đi lại nhà hàng Thanh-Thế không?",
+   "en": "I don't know (yet) either. Do you want to go to the Thanh-The Restaurant?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Thanh-Thế cũng được. Anh có xe hơi không? Tôi không có.",
+   "en": "The Thanh-The will be O.K. Do you have a car? I don't (have).",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng không có xe hơi.",
+   "en": "I don't have a car, either.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì chúng ta đi bằng gì?",
+   "en": "Then how shall we go?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "Well, then, how shall we go?"
+  },
+  {
+   "vi": "Thôi, chúng ta đi bằng xe tắc-xi đi!",
+   "en": "Well, let's go by taxi.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "Well, let's go by taxi — huh?"
+  },
+  {
+   "vi": "Vậy cũng được.",
+   "en": "Then that'll be O.K.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "That'll be O.K."
+  },
+  {
+   "vi": "Vậy thì bốn mươi lăm phút nữa tôi trở lại.",
+   "en": "Well then, I'll come back in forty-five more minutes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Được. Tôi đợi anh ở đây.",
+   "en": "O.K. I'll wait for you here.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Đoàn đợi chúng ta ở khách-sạn Majestic, phải không?",
+   "en": "Mr. Doan is waiting for us at the Majestic Hotel, isn't that right?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Mười hai giờ chúng ta phải có mặt ở đó.",
+   "en": "Yes, we have to be there at twelve o'clock.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bây giờ mấy giờ rồi?",
+   "en": "What time is it now?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Mười một giờ bốn mươi rồi.",
+   "en": "Eleven-forty.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trễ rồi. Đi lại đó bằng xe buýt được không?",
+   "en": "It's late (already). Can you go there by bus?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. À, anh Phương cũng đi lại đó. Thôi, chúng ta đi với anh Phương đi!",
+   "en": "No. Oh, Phuong is also going there. Well, let's go with Phuong — huh?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy cũng được. Vậy thì anh ấy ở đâu?",
+   "en": "That'll be O.K. Where is he (in that case)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ anh ấy đi rồi. Chừng mười lăm phút nữa anh ấy mới trở lại.",
+   "en": "He's out. (Lit. He went already.) He won't be back for another fifteen minutes.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì không được, tại trễ rồi. Thôi, chúng ta đi bằng xe xích-lô đi!",
+   "en": "Then that's no good, because it's late already. Well, let's go by pedicab — huh?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cũng được. À, có xích-lô đằng kia kìa. Xích-lô! Xích-lô!",
+   "en": "That'll be O.K. Oh, there's a pedicab right over there. Pedicab! Pedicab!",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Phương, cô biết bà Liên không?",
+   "en": "Miss Phuong, do you know Mrs. Lien?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ biết.",
+   "en": "Yes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà ấy sắp lại đây.",
+   "en": "She's coming here soon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ mấy giờ bà ấy lại?",
+   "en": "What time is she coming?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chín giờ rưỡi bà ấy lại. Hai mươi phút nữa. Cô đi lại Sở Thông-Tin Hoa-Kỳ với bà ấy được không?",
+   "en": "She's coming at nine-thirty. In twenty more minutes. Can you go to U.S.I.S. with her?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ được chớ.",
+   "en": "Of course (I can).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô đi bằng xe tắc-xi đi! Tại mười giờ bà ấy phải có mặt ở đó.",
+   "en": "Go by taxi, O.K.? Because she has to be there at 10 o'clock.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "Go by taxi — O.K.? Because she has to be there at 10 o'clock."
+  },
+  {
+   "vi": "Dạ vậy cũng được. Bà Liên biết Sở Thông-Tin Hoa-Kỳ. Sao tôi phải đi với bà ấy?",
+   "en": "That'll be O.K. Mrs. Lien knows U.S.I.S. Why do I have to go with her?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tại bà ấy không biết nói tiếng Anh.",
+   "en": "Because she doesn't know how to speak English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ồ, vậy à? Bà ấy phải trở lại đây không?",
+   "en": "Oh, really? Does she have to come back here?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không. Ồ, chừng mười một giờ cô trở lại được không?",
+   "en": "No. Oh, can you come back here about eleven o'clock?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chắc được.",
+   "en": "I probably can.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì hay lắm, tại mười một giờ mười lăm tôi phải đi lại Cơ-Quan Viện-Trợ Mỹ.",
+   "en": "That'll be fine, because at eleven-fifteen I have to go to U.S.O.M.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông biết ông Jones đến Việt-Nam hồi nào không?",
+   "en": "Do you know when Mr. Jones came to Vietnam?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ năm ngoái.",
+   "en": "Last year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy biết nói tiếng Việt không?",
+   "en": "Does he know how to speak Vietnamese?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ biết chớ. Ông ấy nói giỏi lắm.",
+   "en": "Sure (he knows). He speaks very well.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy nói tiếng Sàigòn, phải không?",
+   "en": "He speaks Saigonese, doesn't he?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Ông ấy nói tiếng Bắc.",
+   "en": "No, he speaks Northern Vietnamese.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao vậy? Ông ấy học tiếng Bắc ở đâu?",
+   "en": "How come? Where did he study Northern Vietnamese?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ông ấy học tiếng Bắc ở Mỹ.",
+   "en": "He studied Northern Vietnamese in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Còn ông nói tiếng Nam giỏi lắm. Vậy thì ông nói tiếng Trung được không?",
+   "en": "And you speak Southern Vietnamese very well. (That being the case) can you speak Central Vietnamese?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Ông là người Trung, phải không?",
+   "en": "No. You're a Central Vietnamese, aren't you?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi là người Nam.",
+   "en": "No. I'm a Southerner.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông nói tiếng Huế được không?",
+   "en": "Can you speak the Hue dialect?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi hiểu tiếng Huế. Tôi không nói được.",
+   "en": "I understand the Hue dialect. I can't speak it.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đói bụng",
+   "en": "is hungry",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tôi đói bụng rồi.",
+   "en": "I'm hungry.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading",
+   "printed_english": "I'm hungry (already)."
+  },
+  {
+   "vi": "muốn",
+   "en": "want",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "muốn đi",
+   "en": "want to go",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "muốn đi ăn",
+   "en": "want to go and eat",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "với tôi",
+   "en": "with me",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Muốn chớ!",
+   "en": "Sure, I want to.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading",
+   "printed_english": "Sure (I want to)."
+  },
+  {
+   "vi": "định",
+   "en": "plan",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "định đi",
+   "en": "plan to go",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "định đi ăn",
+   "en": "plan to go and eat",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "ăn ở đâu",
+   "en": "eat where?",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "thôi",
+   "en": "well...",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "nhà hàng",
+   "en": "shop or restaurant",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "nhà hàng Thanh-Thế",
+   "en": "Thanh-The Restaurant",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "chúng ta",
+   "en": "we (including person addressed)",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "chúng ta đi",
+   "en": "we (i.e. you and I) go",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "bằng gì",
+   "en": "by what means?",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "đi bộ",
+   "en": "walk",
+   "kind": "word",
+   "basis": "dialogue pages, one reading; words seen nowhere else: bộ"
+  },
+  {
+   "vi": "chúng ta đi bộ",
+   "en": "we (i.e. you and I) walk",
+   "kind": "word",
+   "basis": "dialogue pages, one reading; words seen nowhere else: bộ"
+  },
+  {
+   "vi": "đi bộ lại đó",
+   "en": "walk to that place",
+   "kind": "word",
+   "basis": "dialogue pages, one reading; words seen nowhere else: bộ"
+  },
+  {
+   "vi": "Thôi, chúng ta đi bộ lại đó đi!",
+   "en": "Well, let's walk there.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading; words seen nowhere else: bộ",
+   "printed_english": "Well, let's walk (there) — huh?"
+  },
+  {
+   "vi": "đi được",
+   "en": "can go",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "không đi được",
+   "en": "cannot go",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "không đi lâu được",
+   "en": "cannot be gone for a long time",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tôi không đi lâu được.",
+   "en": "I can't be gone long.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Sao vậy?",
+   "en": "How come?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "một giờ nữa",
+   "en": "one more hour",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "có mặt",
+   "en": "be present",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "sở",
+   "en": "office",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "có mặt ở sở",
+   "en": "be (present) at the office",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+   "en": "Because I have to be at the office in about one more hour.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading",
+   "printed_english": "Because I have to be at the office in about one (more) hour."
+  },
+  {
+   "vi": "xe",
+   "en": "vehicle or car",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "xe tắc-xi",
+   "en": "taxi",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Thôi vậy thì đi xe tắc-xi đi!",
+   "en": "Well in that case, how about taking a taxi?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading",
+   "printed_english": "Well in that case, how about taking a taxi?"
+  },
+  {
+   "vi": "Thôi, đi.",
+   "en": "Well, let's go.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading",
+   "printed_english": "Well, [let's] go."
+  },
+  {
+   "vi": "xe hơi",
+   "en": "car",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "xe buýt",
+   "en": "bus (in town)",
+   "kind": "word",
+   "basis": "dialogue pages, one reading",
+   "printed_english": "(local) bus"
+  },
+  {
+   "vi": "xe lửa",
+   "en": "train",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "xe xích-lô",
+   "en": "pedicab",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "xe đò",
+   "en": "bus (between towns)",
+   "kind": "word",
+   "basis": "dialogue pages, one reading",
+   "printed_english": "(interprovince) bus"
+  },
+  {
+   "vi": "máy bay",
+   "en": "airplane",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tôi còn định đi nhà băng nữa.",
+   "en": "I plan to go to the bank, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi phố. Tôi còn định đi nhà băng nữa."
+  },
+  {
+   "vi": "Ông Đoàn cũng định đi phố.",
+   "en": "Mr. Doan plans to go shopping, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi phố. Ông Đoàn cũng định đi phố."
+  },
+  {
+   "vi": "Tôi còn định đi lại nhà thương Grall nữa.",
+   "en": "I plan to go to the Grall Hospital, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi lại Sứ-Quán Mỹ. Tôi còn định đi lại nhà thương Grall nữa."
+  },
+  {
+   "vi": "Cô Liên cũng định đi Đà-Lạt.",
+   "en": "Miss Lien plans to go to Da-Lat too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi Đà-Lạt. Cô Liên cũng định đi Đà-Lạt."
+  },
+  {
+   "vi": "Ông Hải cũng định đi lại nhà ga.",
+   "en": "Mr. Hai plans to go to the station, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi lại nhà ga. Ông Hải cũng định đi lại nhà ga."
+  },
+  {
+   "vi": "Tôi còn định ghé lại Biên-Hòa nữa.",
+   "en": "I plan to stop in Bien Hoa, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định ghé lại Nha-Trang. Tôi còn định ghé lại Biên-Hòa nữa."
+  },
+  {
+   "vi": "Tôi còn định đi lại nhà hàng Thanh-Thế nữa.",
+   "en": "I plan to go to the Thanh-The Restaurant, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi lại khách-sạn Caravelle. Tôi còn định đi lại nhà hàng Thanh-Thế nữa."
+  },
+  {
+   "vi": "Tôi còn định ghé lại Anh nữa.",
+   "en": "I plan to stop in England, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định ghé lại Pháp. Tôi còn định ghé lại Anh nữa."
+  },
+  {
+   "vi": "Cô Phương cũng định đi nhà băng.",
+   "en": "Miss Phuong plans to go to the bank, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi nhà băng. Cô Phương cũng định đi nhà băng."
+  },
+  {
+   "vi": "Tôi còn định đi lại nhà ga nữa.",
+   "en": "I plan to go to the station, too.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi định đi lại trường. Tôi còn định đi lại nhà ga nữa."
+  },
+  {
+   "vi": "Dạ muốn chớ!",
+   "en": "Sure (I want to).",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi kiếm?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi kiếm?",
+   "en": "When are we going (to look for it)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi kiếm?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi coi?",
+   "en": "When are we going (to look at it)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi coi?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi nghe?",
+   "en": "When are we going (to listen)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi nghe?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi ăn?",
+   "en": "When are we going to eat?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi ăn?",
+   "printed_english": "When are we going (to eat)?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi trả?",
+   "en": "When are we going (to return it)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi trả?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi mượn?",
+   "en": "When are we going (to borrow it)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi mượn?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi mua?",
+   "en": "When are we going (to buy it)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi mua?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi gởi?",
+   "en": "When are we going (to send it)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi gởi?"
+  },
+  {
+   "vi": "Chừng nào chúng ta đi học?",
+   "en": "When are we going (to study)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ muốn chớ! Chừng nào chúng ta đi học?"
+  },
+  {
+   "vi": "Dạ chừng một giờ tôi mới đi.",
+   "en": "I'm not going to go until about one o'clock.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ chừng một giờ tôi mới đi. Anh muốn đi với tôi không?"
+  },
+  {
+   "vi": "Anh muốn đi với tôi không?",
+   "en": "Do you want to go with me?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ chừng một giờ tôi mới đi. Anh muốn đi với tôi không?"
+  },
+  {
+   "vi": "Anh định đi ăn ở đâu?",
+   "en": "Where do you plan to go and eat?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cũng được. Anh định đi ăn ở đâu?",
+   "printed_english": "Where do you plan to go (and eat)?"
+  },
+  {
+   "vi": "Chưa biết.",
+   "en": "I don't know yet.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chưa biết. Anh muốn ăn ở đâu?"
+  },
+  {
+   "vi": "Anh muốn ăn ở đâu?",
+   "en": "Where do you want to eat?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chưa biết. Anh muốn ăn ở đâu?"
+  },
+  {
+   "vi": "Tôi cũng chưa biết.",
+   "en": "I don't know (yet) either.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi cũng chưa biết. Anh muốn đi lại nhà hàng Thanh-Thế không?"
+  },
+  {
+   "vi": "Anh muốn đi lại nhà hàng Thanh-Thế không?",
+   "en": "Do you want to go to the Thanh-The Restaurant?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi cũng chưa biết. Anh muốn đi lại nhà hàng Thanh-Thế không?"
+  },
+  {
+   "vi": "Thanh-Thế cũng được.",
+   "en": "The Thanh-The will be O.K.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Thanh-Thế cũng được. Anh có xe hơi không? Tôi không có."
+  },
+  {
+   "vi": "Anh có xe hơi không?",
+   "en": "Do you have a car?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Thanh-Thế cũng được. Anh có xe hơi không? Tôi không có."
+  },
+  {
+   "vi": "Tôi không có.",
+   "en": "I don't.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Thanh-Thế cũng được. Anh có xe hơi không? Tôi không có.",
+   "printed_english": "I don't (have)."
+  },
+  {
+   "vi": "Tôi đợi anh ở đây.",
+   "en": "I'll wait for you here.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Được. Tôi đợi anh ở đây."
+  },
+  {
+   "vi": "Trễ rồi.",
+   "en": "It's late (already).",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Trễ rồi. Đi lại đó bằng xe buýt được không?"
+  },
+  {
+   "vi": "Đi lại đó bằng xe buýt được không?",
+   "en": "Can you go there by bus?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Trễ rồi. Đi lại đó bằng xe buýt được không?"
+  },
+  {
+   "vi": "Dạ không.",
+   "en": "No.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. À, anh Phương cũng đi lại đó. Thôi, chúng ta đi với anh Phương đi!"
+  },
+  {
+   "vi": "À, anh Phương cũng đi lại đó.",
+   "en": "Oh, Phuong is also going there.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. À, anh Phương cũng đi lại đó. Thôi, chúng ta đi với anh Phương đi!"
+  },
+  {
+   "vi": "Thôi, chúng ta đi với anh Phương đi!",
+   "en": "Well, let's go with Phuong.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. À, anh Phương cũng đi lại đó. Thôi, chúng ta đi với anh Phương đi!",
+   "printed_english": "Well, let's go with Phuong — huh?"
+  },
+  {
+   "vi": "Vậy thì anh ấy ở đâu?",
+   "en": "Where is he (in that case)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy cũng được. Vậy thì anh ấy ở đâu?"
+  },
+  {
+   "vi": "Vậy thì không được, tại trễ rồi.",
+   "en": "Then that's no good, because it's late already.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy thì không được, tại trễ rồi. Thôi, chúng ta đi bằng xe xích-lô đi!"
+  },
+  {
+   "vi": "Thôi, chúng ta đi bằng xe xích-lô đi!",
+   "en": "Well, let's go by pedicab.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy thì không được, tại trễ rồi. Thôi, chúng ta đi bằng xe xích-lô đi!",
+   "printed_english": "Well, let's go by pedicab — huh?"
+  },
+  {
+   "vi": "À, có xích-lô đằng kia kìa.",
+   "en": "Oh, there's a pedicab right over there.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cũng được. À, có xích-lô đằng kia kìa. Xích-lô! Xích-lô!"
+  },
+  {
+   "vi": "Xích-lô!",
+   "en": "Pedicab!",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cũng được. À, có xích-lô đằng kia kìa. Xích-lô! Xích-lô!"
+  },
+  {
+   "vi": "Cô đi bằng xe tắc-xi đi!",
+   "en": "Go by taxi — O.K.?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cô đi bằng xe tắc-xi đi! Tại mười giờ bà ấy phải có mặt ở đó."
+  },
+  {
+   "vi": "Tại mười giờ bà ấy phải có mặt ở đó.",
+   "en": "Because she has to be there at 10 o'clock.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cô đi bằng xe tắc-xi đi! Tại mười giờ bà ấy phải có mặt ở đó."
+  },
+  {
+   "vi": "Dạ vậy cũng được.",
+   "en": "That'll be O.K.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ vậy cũng được. Bà Liên biết Sở Thông-Tin Hoa-Kỳ. Sao tôi phải đi với bà ấy?"
+  },
+  {
+   "vi": "Bà Liên biết Sở Thông-Tin Hoa-Kỳ.",
+   "en": "Mrs. Lien knows U.S.I.S.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ vậy cũng được. Bà Liên biết Sở Thông-Tin Hoa-Kỳ. Sao tôi phải đi với bà ấy?"
+  },
+  {
+   "vi": "Sao tôi phải đi với bà ấy?",
+   "en": "Why do I have to go with her?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ vậy cũng được. Bà Liên biết Sở Thông-Tin Hoa-Kỳ. Sao tôi phải đi với bà ấy?"
+  },
+  {
+   "vi": "Ồ, vậy à?",
+   "en": "Oh, really?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Ồ, vậy à? Bà ấy phải trở lại đây không?"
+  },
+  {
+   "vi": "Bà ấy phải trở lại đây không?",
+   "en": "Does she have to come back here?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Ồ, vậy à? Bà ấy phải trở lại đây không?"
+  },
+  {
+   "vi": "Không.",
+   "en": "No.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Không. Ồ, chừng mười một giờ cô trở lại được không?"
+  },
+  {
+   "vi": "Ồ, chừng mười một giờ cô trở lại được không?",
+   "en": "Oh, can you come back here about eleven o'clock?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Không. Ồ, chừng mười một giờ cô trở lại được không?"
+  },
+  {
+   "vi": "Dạ biết chớ.",
+   "en": "Sure (he knows).",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ biết chớ. Ông ấy nói giỏi lắm."
+  },
+  {
+   "vi": "Ông ấy nói giỏi lắm.",
+   "en": "He speaks very well.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ biết chớ. Ông ấy nói giỏi lắm."
+  },
+  {
+   "vi": "Ông ấy học tiếng Bắc ở đâu?",
+   "en": "Where did he study Northern Vietnamese?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Sao vậy? Ông ấy học tiếng Bắc ở đâu?"
+  },
+  {
+   "vi": "Ông là người Trung, phải không?",
+   "en": "You're a Central Vietnamese, aren't you?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Ông là người Trung, phải không?"
+  },
+  {
+   "vi": "Tôi là người Nam.",
+   "en": "I'm a Southerner.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Tôi là người Nam."
+  },
+  {
+   "vi": "Dạ tôi hiểu tiếng Huế.",
+   "en": "I understand the Hue dialect.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi hiểu tiếng Huế. Tôi không nói được."
+  },
+  {
+   "vi": "Tôi không nói được.",
+   "en": "I can't speak it.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi hiểu tiếng Huế. Tôi không nói được."
+  }
+ ]
+}

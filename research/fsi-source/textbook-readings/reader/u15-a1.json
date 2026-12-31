@@ -1,0 +1,5073 @@
+[
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "a-lô",
+  "en": "hello (on the telephone)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "A-lô! Đây là khách-sạn Caravelle.",
+  "en": "Hello. (This is) the Caravelle Hotel.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "phòng",
+  "en": "room",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "phòng trống",
+  "en": "empty room",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "ông còn phòng trống hay không",
+  "en": "do you have empty rooms left, or don't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ xin ông cho biết ông còn phòng trống hay không.",
+  "en": "Would you please tell me (lit. let [me] know) whether or not you have any vacant rooms left?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "như thế nào",
+  "en": "be what style? or be like what?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "phòng như thế nào",
+  "en": "what kind of room?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ còn. Ông muốn phòng như thế nào?",
+  "en": "[We] have [some] left. What kind of room do you want?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "giữ",
+  "en": "keep",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "một phòng chiếc",
+  "en": "one single room, i.e. a room for one person",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "giữ một phòng chiếc",
+  "en": "reserve a single room",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 233,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ tôi muốn giữ một phòng chiếc cho một người bạn.",
+  "en": "I want to reserve a single room for a friend.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "từ ngày nào (cho) tới ngày nào",
+  "en": "from what date until what date?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Thưa ông muốn giữ từ ngày nào (cho) tới ngày nào?",
+  "en": "What dates do you want to reserve it for? (Lit. You want to reserve it from what date until what date?)",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "bửa nay",
+  "en": "today",
+  "pair": null,
+  "unclear": [
+   "bửa"
+  ]
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "từ bửa nay",
+  "en": "from today",
+  "pair": null,
+  "unclear": [
+   "bửa"
+  ]
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "mười bốn tây",
+  "en": "the fourteenth",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "(cho) tới mười bốn tây",
+  "en": "until the fourteenth",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ từ bữa nay (cho) tới mười bốn tây tháng nầy.",
+  "en": "From today until the fourteenth of this month.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "giá",
+  "en": "the cost",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "giá phòng",
+  "en": "the price of [the] room(s)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Còn giá phòng thì sao ông?",
+  "en": "And how about the price (of a room)?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ thưa hai ngàn rưỡi một ngày.",
+  "en": "2500$ for one day.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "mắc quá",
+  "en": "is too expensive or is very expensive",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Cha, mắc quá!",
+  "en": "Oh, that's too expensive!",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "phòng nào khác",
+  "en": "what other rooms?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông có phòng nào khác rẽ hơn không?",
+  "en": "Do you have any other rooms that are cheaper?",
+  "pair": 10,
+  "unclear": [
+   "rẽ"
+  ]
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "nhiều phòng khác",
+  "en": "many other rooms",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 234,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "cũng có nhiều phòng khác rẽ hơn",
+  "en": "also have many other rooms that are cheaper",
+  "pair": null,
+  "unclear": [
+   "rẽ"
+  ]
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "tiếc",
+  "en": "regret",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "rất tiếc",
+  "en": "[I'm] very sorry",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "mướn",
+  "en": "rent",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "họ mướn",
+  "en": "they rented or people rented",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "họ mướn hết",
+  "en": "they rented completely",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ cũng có nhiều phòng khác rẽ hơn, nhưng rất tiếc họ mướn hết rồi.",
+  "en": "We (also) have lots of other rooms that are cheaper, but I'm sorry [to say that] they've all been rented already (lit. people have rented them all already).",
+  "pair": 11,
+  "unclear": [
+   "rẽ"
+  ]
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Thôi được, ông giữ cho tôi một phòng.",
+  "en": "Well O.K., reserve a room for me.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "tên",
+  "en": "name",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ xin ông cho biết tên.",
+  "en": "Would you please give me (lit. let [me] know) the name?",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "Du-Xom",
+  "en": "USOM",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "của Du-Xom",
+  "en": "belong to USOM",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "nhân-viên của Du-Xom",
+  "en": "personnel belonging to USOM",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "ông cứ để \"nhân-viên của Du-Xom\"",
+  "en": "you go ahead and put \"USOM personnel\"",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 235,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông cứ để \"nhân-viên của Du-Xom\" là được.",
+  "en": "It'll be all right, [as long as] you go ahead and put \"USOM personnel\".",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Cho biết",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "cho ông biết",
+  "en": "'let you know', 'tell you'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "cho tôi biết",
+  "en": "'let me know'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Giá",
+  "en": "'cost'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Cuốn nầy giá bao nhiêu?",
+  "en": "'How much does this book cost?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "một ngày hai ngàn rưỡi",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Cha",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "chà",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Quá",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "mắc",
+  "en": "'is expensive'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "mắc lắm",
+  "en": "'is expensive' or 'is very expensive'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "mắc quá",
+  "en": "'is very expensive' or 'is too expensive'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Họ",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Hết",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Họ mướn hết phòng chiếc rồi.",
+  "en": "'They've rented all the single rooms already.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 236,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Họ mướn phòng chiếc hết rồi.",
+  "en": "'They've rented all the single rooms already.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Rất",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "rất mắc",
+  "en": "'is very expensive'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "rất xa",
+  "en": "'is very far'.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Tên",
+  "en": "'name'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông tên gì?",
+  "en": "'What is your name?' (Lit. 'What are you named?')",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "của",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "là",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "không phải của",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Phòng nầy của ông Hải.",
+  "en": "'This room belongs to Mr. Hai'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Phòng nầy không phải của ông Hải.",
+  "en": "'This room does not belong to Mr. Hai.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Phòng nầy của ông Hải.",
+  "en": "'This room belongs to Mr. Hai.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đây là phòng của ông Hải.",
+  "en": "'This is Mr. Hai's room.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Phòng đó của tôi.",
+  "en": "'That room belongs to me.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đó là phòng của tôi.",
+  "en": "'That is my room.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Phòng đằng kia của ai?",
+  "en": "'Who does that room over there belong to?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 237,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đằng kia là phòng của ai?",
+  "en": "'Whose room is that over there?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "phòng ông Hải",
+  "en": "'Mr. Hai's room', 'room belonging to Mr. Hai'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "phòng của ông Hải",
+  "en": "'Mr. Hai's room', 'room belonging to Mr. Hai'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "cái phòng mới của ông Hải",
+  "en": "'Mr. Hai's new room'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "phòng không phải của ông Hải.",
+  "en": "'a room which doesn't belong to Mr. Hai'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "là được",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Làm như vậy",
+  "en": "'Do it like that'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Làm như vậy là được",
+  "en": "'It's all right, provided you do it like that (or as long as you do it like that, or if only you do it like that)'.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chiều mai được.",
+  "en": "'Tomorrow afternoon is O.K.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chiều mai thì được.",
+  "en": "'If it's tomorrow afternoon, it will be O.K. (and other times may also be O.K.).'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 238,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chiều mai là được.",
+  "en": "'It will be O.K. as long as it's tomorrow afternoon (—otherwise it's not O.K.).'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "chưa",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "phải không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông còn phòng trống hay không?",
+  "en": "'Do you have any vacant rooms left, or don't you?'",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông còn phòng trống hay không.",
+  "en": "'Please let me know whether or not you have any vacant rooms left.'",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đâu?",
+  "en": "'Where is he going?'",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi không biết ông ấy đi đâu.",
+  "en": "'I don't know where he is going.'",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Lãnh-Sự đến chưa?",
+  "en": "'Has the Consul arrived yet?'",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy không nói ông Lãnh-Sự đến chưa.",
+  "en": "'He didn't say whether the Consul has arrived yet.'",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 239,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đâu? Ông biết không?",
+  "en": "'Where is he going?' 'Do you know?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông biết ông ấy đi đâu không?",
+  "en": "'Do you know where he is going?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ấy qua? Ông nghe nói chưa?",
+  "en": "'When is he coming over?' 'Have you heard (said) yet",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông nghe nói chừng nào ông ấy qua chưa?",
+  "en": "'Have you heard (said) yet when he is coming over?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Mấy giờ máy bay đó đến? Ông biết, phải không?",
+  "en": "'What time does that plane arrive?' 'You know, right",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông biết mấy giờ máy bay đó đến, phải không?",
+  "en": "'You know what time that plane arrives, right?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy tên gì? Sao ông không hỏi?",
+  "en": "'What is his name?' 'How come you didn't ask?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Sao ông không hỏi ông ấy tên gì?",
+  "en": "'How come you didn't ask what his name was?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi phải ở đây bao lâu? Ai sẽ cho tôi biết?",
+  "en": "'How long do I have to be here?' 'Who will let me kn",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ai sẽ cho tôi biết tôi phải ở đây bao lâu?",
+  "en": "'Who will let me know how long I have to be here?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ấy đi? Ông ấy chưa biết à?",
+  "en": "'When is he going?' 'He doesn't know yet, huh?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy chưa biết chừng nào ông ấy đi à?",
+  "en": "'He doesn't know yet when he is going, huh?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "chưa",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "phải không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hay không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hay chưa",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi không? Ông biết không?",
+  "en": "'Is he going? Do you know?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi không biết ông ấy đi đâu.",
+  "en": "'I don't know where he is going.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 240,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi không biết ông ấy đi không.",
+  "en": "'I don't know whether he is going.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đâu? Ông biết không?",
+  "en": "'Where is he going? Do you know?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông biết ông ấy đi đâu không?",
+  "en": "'Do you know where he is going?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi không? Ông biết không?",
+  "en": "'Is he going? Do you know?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "tây",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "một tây",
+  "en": "'the first (of the month)'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "mười lăm tây tháng nầy",
+  "en": "'the fifteen of this month'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "mười tây tháng tới",
+  "en": "'the tenth of next month'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai mươi lăm tây tháng chạp",
+  "en": "'the twenty-fifth of December'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "mấy tây",
+  "en": "'what date?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Ngày nào",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ngày mấy",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bửa nào",
+  "en": null,
+  "pair": null,
+  "unclear": [
+   "bửa"
+  ]
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hôm nào",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hôm",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bữa",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hôm bốn tây",
+  "en": "'the fourth (that has passed by most recently)'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bữa bốn tây",
+  "en": "'the fourth (that has passed by most recently)'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ngày",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai ngày",
+  "en": "'two days'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai bữa",
+  "en": "'two days'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 241,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai hôm",
+  "en": "'two days'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "mấy ngày",
+  "en": "'how many days?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "mấy bữa",
+  "en": "'how many days?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "mấy hôm",
+  "en": "'how many days?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Bữa",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hôm",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bữa nay",
+  "en": "'today'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hôm nay",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ ——(cho) tới——",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ bảy tây (cho) tới mười lăm tây",
+  "en": "'from the seventh to the fifteenth'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "từ mấy tây (cho) tới mấy tây?",
+  "en": "'from what date to what date?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ đây (cho) tới đó",
+  "en": "'from here to there'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ khách-sạn (cho) tới chỗ đó",
+  "en": "'from the hotel to that place'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "từ đường nào (cho) tới đường nào?",
+  "en": "'from which street to which street?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở đây sáu tháng rồi, nghĩa là từ hồi tháng ba.",
+  "en": "'He's been studying here for six months already, that is to say from last March [on].'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ ở đây (cho) tới tháng chạp.",
+  "en": "'He will be here until December.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "tới",
+  "en": "'reach' or 'arrive'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ đây đến đó",
+  "en": "'from here to there (lit. arriving there)'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ đây lại đó",
+  "en": "'from here to there (lit. going there, not far away)'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ đây qua đó",
+  "en": "'from here over to there'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ đây về đó",
+  "en": "'from here back to there'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ đây trở lại đó",
+  "en": "'from here back to there'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "từ đây ra đó",
+  "en": "'from here out to there'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 242,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "cho",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "nhiều",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Cái nầy (có) nhiều không?",
+  "en": "'Is there much of this?' or 'Are there many of these?' (Lit. 'Does this exist in quantity?' or 'Are these numerous?')",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Nhiều lắm.",
+  "en": "'There's a lot' or 'There are many'.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Không nhiều.",
+  "en": "'There isn't much' or 'There aren't many'.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "lắm",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "quá",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "vậy",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hơn",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "không?",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "chưa?",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy có nhiều tiền lắm.",
+  "en": "'He has a lot of money.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chúng tôi còn nhiều phòng trống lắm.",
+  "en": "'We still have lots of vacant rooms.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Bà ấy nói nhiều quá.",
+  "en": "'She talks too much.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông bỏ nhiều ớt quá.",
+  "en": "'You put in too much red pepper.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Sao cô mua nhiều vậy?",
+  "en": "'How come you bought so much [of it]?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Sao ông cần nhiều người vậy?",
+  "en": "'How come you need so many people?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 243,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Có lẽ ông Long biết nhiều hơn.",
+  "en": "'Maybe Mr. Long knows more.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Có nhiều cà-phê không?",
+  "en": "'Is there a lot of coffee?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đem (có) nhiều không?",
+  "en": "'Did he bring a lot [of it]?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông mua nhiều chưa?",
+  "en": "'Have you bought a lot [of them]?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Cám ơn ông nhiều lắm",
+  "en": "'Thank you very much'.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "nhiều",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ít",
+  "en": "'exist in small quantity'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi ăn ít lắm.",
+  "en": "'I eat very little.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi còn ít tiền lắm.",
+  "en": "'I have very little money left.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chúng tôi còn ít phòng chiếc lắm.",
+  "en": "'We have very few single rooms left.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đừng mua ít quá.",
+  "en": "'Don't buy too little [of it].'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông bỏ ít đường quá.",
+  "en": "'You didn't put in enough sugar.' (Lit. 'You put in too little sugar.')",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Sao ông ăn ít vậy?",
+  "en": "'How come you eat so little?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Thư-viện đó có ít sách tiếng Anh hơn thư-viện nầy.",
+  "en": "'That library has fewer English-language books than this library.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 244,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi cho mười lăm đồng. Có ít quá không?",
+  "en": "'I gave fifteen piasters. Was that too little?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông Smith là nhân-viên Du-Xom.",
+  "en": "Mr. Smith works for USOM (lit. is USOM personnel).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông Smith là nhân-viên của Du-Xom.",
+  "en": "Mr. Smith works for USOM (lit. is USOM personnel).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Phòng ông Hải ở đâu?",
+  "en": "Excuse me. Where is Mr. Hai's room?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Phòng của ông Hải ở đâu?",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông cứ dùng cái tôi đi!",
+  "en": "Go ahead and use mine!",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông cứ dùng cái của tôi đi!",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Chắc các ông ấy không phải là nhân-viên Tòa Đại-Sứ Mỹ.",
+  "en": "Probably they are not American Embassy personnel.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Chắc các ông ấy không phải là nhân-viên của Tòa Đại-Sứ Mỹ.",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Sao ông muốn mượn cuốn tôi? Cuốn ông ở đâu?",
+  "en": "How come you want to borrow my book? Where is yours?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Sao ông muốn mượn cuốn của tôi? Cuốn của ông ở đâu?",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xe chúng ta ở đằng kia kìa.",
+  "en": "Our car is right over there.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xe của chúng ta ở đằng kia kìa.",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Cô ấy là con gái ông Tỉnh-Trưởng.",
+  "en": "She is the daughter of the Province Chief.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Cô ấy là con gái của ông Tỉnh-Trưởng.",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Sao ông phải mượn tiền chúng tôi?",
+  "en": "How come you have to borrow our money?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Sao ông phải mượn tiền của chúng tôi?",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Đây là phòng ai?",
+  "en": "Whose room is this?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Đây là phòng của ai?",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xe ai không chạy được?",
+  "en": "Whose car can't run?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 245,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xe của ai không chạy được?",
+  "en": null,
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đây là phòng ông Hải.",
+  "en": "This is Mr. Hai's room.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng nầy của ông Hải.",
+  "en": "This room belongs to Mr. Hai.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đây là phòng ông, phải không?",
+  "en": "This is your room, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng nầy của ông, phải không?",
+  "en": "This room belongs to you, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đó là phòng ông Lãnh-Sự.",
+  "en": "That is the Consul's room.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng đó của ông Lãnh-Sự.",
+  "en": "That room belongs to the Consul.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đây không phải là phòng tôi.",
+  "en": "This isn't my room.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng nầy không phải của tôi.",
+  "en": "This room doesn't belong to me.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đó là phòng ai?",
+  "en": "Whose room is that?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng đó của ai?",
+  "en": "Who does that room belong to?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đằng kia là phòng ông Hoàng.",
+  "en": "Over there is Mr. Hoang's room.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng đằng kia của ông Hoàng.",
+  "en": "The room over there belongs to Mr. Hoang.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Bên tay trái là phòng ông.",
+  "en": "[On] the left hand side is your room.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng bên tay trái của ông.",
+  "en": "The room on the left hand side belongs to you.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Bên tay mặt là phòng ai?",
+  "en": "Whose room is [on] the right hand side?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng bên tay mặt của ai?",
+  "en": "Who does the room on the right hand side belong to?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đằng sau là phòng tôi.",
+  "en": "In back is my room.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng đằng sau của tôi.",
+  "en": "The room in back belongs to me.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Trước mặt là phòng chúng tôi.",
+  "en": "In front is our room.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 246,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng trước mặt của chúng tôi.",
+  "en": "The room in front belongs to us.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Bên tay trái là phòng chúng ta.",
+  "en": "[On] the left hand side is our room.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng bên tay trái của chúng ta.",
+  "en": "The room on the left hand side belongs to us.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đây là phông ông ấy.",
+  "en": "This is his room.",
+  "pair": 11,
+  "unclear": [
+   "phông"
+  ]
+ },
+ {
+  "page": 247,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng nầy của ông ấy.",
+  "en": "This room belongs to him.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Đó là phòng Du-Xom.",
+  "en": "That is a USOM room.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Phòng đó của Du-Xom.",
+  "en": "That room belongs to USOM.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Du-Xom.",
+  "en": "He is with (lit. a person who belongs to) USOM.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Tòa Lãnh-Sự Mỹ.",
+  "en": "He is with the American Consulate.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Tiếng Nói Hoa-Kỳ.",
+  "en": "He is with the Voice of America (VOA).",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Quân-Đội Hoa Kỳ.",
+  "en": "He is with the US Armed Forces.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Phái-Bộ Viện-Trợ Quân-Sự.",
+  "en": "He is with the Military Assistance Command (MAC-V).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Chánh-Phủ Việt-Nam.",
+  "en": "He is with the Vietnamese Government.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Bộ Y-Tế.",
+  "en": "He is with the Ministry of Health.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Bộ Giáo-Dục.",
+  "en": "He is with the Ministry of Education.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 247,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy là người (của) Việt-Cọng.",
+  "en": "He is with the Viet-Cong.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Không-Quân",
+  "en": "'Air Force'",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Lục-Quân",
+  "en": "'Army'",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Hải-Quân",
+  "en": "'Navy'",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Thủy-Quân Lục-Chiến",
+  "en": "'Marines'",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Lực-Lượng Đặc-Biệt",
+  "en": "'Special Forces'",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Quốc-Phòng",
+  "en": "'Ministry of Defense'",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Ngoại-Giao",
+  "en": "'Ministry of Foreign Affairs'",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Kinh-Tế",
+  "en": "'Ministry of Economy'",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Tài-Chánh",
+  "en": "'Ministry of Finance'",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Thương-Mãi",
+  "en": "'Ministry of Commerce'",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Lao-Động",
+  "en": "'Ministry of Labor'",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Kế-Hoạch",
+  "en": "'Ministry of Planning'",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Xã-Hội",
+  "en": "'Ministry of Social Welfare'",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Thanh-Niên",
+  "en": "'Ministry of Youth'",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Công-Chánh",
+  "en": "'Ministry of Public Works'",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Giao-Thông",
+  "en": "'Ministry of Communication and Transportation'",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Canh-Nông",
+  "en": "'Ministry of Agriculture'",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Nội-Vụ",
+  "en": "'Ministry of Interior'",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Tư-Pháp",
+  "en": "'Ministry of Justice'",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Công-Kỹ-Nghệ",
+  "en": "'Ministry of Industries and Handicrafts'",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Cựu Chiến-Binh",
+  "en": "'Ministry of War Veterans'",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Xây-Dựng Nông-Thôn",
+  "en": "'Ministry of Rural Construction'",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 248,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "Bộ Thông-Tin và Chiêu-Hồi",
+  "en": "'Ministry of Information and Psychological Warfare'",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Phòng chúng ta ở đâu?",
+  "en": "Where is our room?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "mới",
+  "en": "new",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Cái phòng mới của chúng ta ở đâu?",
+  "en": "Where is our new room?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông ấy mượn áo mưa tôi.",
+  "en": "He borrowed my raincoat.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "cũ",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông ấy mượn cái áo mưa cũ của tôi.",
+  "en": "He borrowed my old raincoat.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông gặp con trai ông ấy chưa?",
+  "en": "Have you met his son yet?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "thứ nhì",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông gặp người con trai thứ nhì của ông ấy chưa?",
+  "en": "Have you met his second son yet?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tự-điển ông ở đâu?",
+  "en": "Where is your dictionary?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "lớn",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Cuốn tự-điển lớn của ông ở đâu?",
+  "en": "Where is your big dictionary?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Nhà ông Long ở đường nào?",
+  "en": "What street is Mr. Long's house on?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "mới mua",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Cái nhà mới mua của ông Long ở đường nào?",
+  "en": "What street is Mr. Long's newly-purchased house on?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Con trai bà ấy mấy tuổi rồi?",
+  "en": "How old is her son?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "thứ tư",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Đứa con trai thứ tư của bà ấy mấy tuổi rồi?",
+  "en": "How old is her fourth son?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Xe ông Long ở đằng kia kìa.",
+  "en": "Mr. Long's car is right over there.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "mới",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Chiếc xe mới của ông Long ở đằng kia kìa.",
+  "en": "Mr. Long's new car is right over there.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Bạn ông Long đến không?",
+  "en": "Is Mr. Long's friend coming?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "Mỹ",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Người bạn Mỹ của ông Long đến không?",
+  "en": "Is Mr. Long's American friend coming?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Có ai muốn mượn viết tôi không?",
+  "en": "Is there anyone who wants to borrow my pen?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "cue",
+  "vi": "nầy",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Có ai muốn mượn cây viết nầy của tôi không?",
+  "en": "Is there anyone who wants to borrow this pen of mine?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 249,
+  "section": "Drill D",
+  "kind": "word",
+  "vi": "đứa",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Phòng nầy của ông Châu.",
+  "en": "This room belongs to Mr. Chau.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Phòng nầy không phải của ông Châu.",
+  "en": "This room does not belong to Mr. Chau.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Cây viết nầy của tôi.",
+  "en": "This pen belongs to me.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Cây viết nầy không phải của tôi.",
+  "en": "This pen does not belong to me.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Phòng đó là phòng chiếc.",
+  "en": "That room is a single room.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Phòng đó không phải là phòng chiếc.",
+  "en": "That room is not a single room.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi sẽ mượn một cuốn của cô Phương.",
+  "en": "I'm going to borrow one (volume) belonging to Miss Phuong.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Tôi sẽ mượn một cuốn không phải của cô Phương.",
+  "en": "I'm going to borrow one (volume) that doesn't belong to Miss Phuong.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ở chỗ tôi làm việc có ông Hoàng là người Sài-gòn.",
+  "en": "At the place I work there's a Mr. Hoang who is a Saigonese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ở chỗ tôi làm việc có ông Hoàng không phải là người Sài-gòn.",
+  "en": "At the place I work there's a Mr. Hoang who isn't Saigonese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Đừng lái chiếc của Du-Xom.",
+  "en": "Don't drive the vehicle that belongs to USOM.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Đừng lái chiếc không phải của Du-Xom.",
+  "en": "Don't drive the vehicle that doesn't belong to USOM.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Cái gì của sở ông ấy cũng muốn xin.",
+  "en": "He wants (to request) everything that belongs to the office.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Cái gì không phải của sở ông ấy cũng muốn xin.",
+  "en": "He wants (to request) everything that doesn't belong to the office.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Hai em đó là con ông Hải sao?",
+  "en": "Those two children are Mr. Hai's children?!",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Hai em đó không phải là con ông Hải sao?",
+  "en": "Those two children aren't Mr. Hai's children?!",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Của tôi thì ông cứ dùng.",
+  "en": "If it's mine then go ahead and use it.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 250,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Không phải của tôi thì ông cứ dùng.",
+  "en": "If it's not mine then go ahead and use it.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Người lại đây chiều hôm qua là anh ông Long.",
+  "en": "The person who came here yesterday afternoon is Mr. Long's (older) brother.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Người lại đây chiều hôm qua không phải là anh ông Long.",
+  "en": "The person who came here yesterday afternoon isn't Mr. Long's (older) brother.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Đồ của ông Liên thì tôi chưa gởi.",
+  "en": "If they're things belonging to Mr. Lien, I haven't sent them yet.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Đồ không phải của ông Liên thì tôi chưa gởi.",
+  "en": "If they're things that don't belong to Mr. Lien, I haven't sent them yet.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ để \"nhân-viên của Du-Xom\".",
+  "en": "Go ahead and put \"USOM personnel\".",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ để \"nhân-viên của Du-Xom\" là được.",
+  "en": "It will be all right as long as you go ahead and put \"USOM personnel\".",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Cô cứ để \"nhân-viên của Tiếng Nói Hoa-Kỳ\".",
+  "en": "Go ahead and put \"VOA personnel\".",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Cô cứ để \"nhân-viên của Tiếng Nói Hoa-Kỳ\" là được.",
+  "en": "It will be all right as long as you go ahead and put \"VOA personnel\".",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Có nhân-viên của Tòa Lãnh-Sự ở đó.",
+  "en": "There are Consulate personnel there.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Có nhân-viên của Tòa Lãnh-Sự ở đó là được.",
+  "en": "It will be all right as long as there are Consulate personnel there.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông đừng cho ai biết hết.",
+  "en": "Don't let anyone know.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông đừng cho ai biết hết là được.",
+  "en": "It will be all right as long as you don't let anyone know.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ cho Bộ Giáo-Dục biết.",
+  "en": "Go ahead and let the Education Ministry know.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ cho Bộ Giáo-Dục biết là đựơc.",
+  "en": "It will be all right as long as you go ahead and let the Education Ministry know.",
+  "pair": 4,
+  "unclear": [
+   "đựơc"
+  ]
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Đừng để Việt-Cọng làm.",
+  "en": "Don't let the Viet-Cong do [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 251,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Đừng để Việt-Cọng làm là được.",
+  "en": "It will be all right as long as you don't let the Viet-Cong do [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng chiếc.",
+  "en": "Reserve a single room for me.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng chiếc là được.",
+  "en": "It will be all right as long as you reserve a single room for me.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Chánh-Phủ Việt-Nam mua.",
+  "en": "The Vietnamese Government is buying [it].",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Chánh-Phủ Việt-Nam mua là được.",
+  "en": "It will be all right as long as the Vietnamese Government is buying [it].",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ nói \"Quân-Đội Hoa-Kỳ\".",
+  "en": "Go ahead and say \"US Armed Forces\".",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ nói \"Quân-Đội Hoa-Kỳ\" là được.",
+  "en": "It will be all right as long as you go ahead and say \"US Armed Forces\".",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ làm như vậy.",
+  "en": "Go ahead and do it like that.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cứ làm như vậy là được.",
+  "en": "It will be all right as long as you go ahead and do it like that.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là được.",
+  "en": "As long as you do it like that, it's all right.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là đúng.",
+  "en": "As long as you do it like that, it's accurate.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là sai.",
+  "en": "As long as you do it like that, it's wrong.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là phải.",
+  "en": "As long as you do it like that, it's right.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là mau.",
+  "en": "As long as you do it like that, it's fast.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là chậm.",
+  "en": "As long as you do it like that, it's slow.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là tiện.",
+  "en": "As long as you do it like that, it's convenient.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là bất tiện.",
+  "en": "As long as you do it like that, it's inconvenient.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 252,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Làm như vậy là đủ.",
+  "en": "As long as you do it like that, it's sufficient.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "Please tell me whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi không biết khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "I don't know whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông ấy không nói khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "He didn't say whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ cô kêu hỏi thử coi khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "Please call and try asking to see whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Bà ấy muốn biết khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "She wants to know whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô ấy quên hỏi coi khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "She forgot to ask and see whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông đọc tờ báo nầy coi khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "Read this newspaper and see whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi không nhớ khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "I don't remember whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông ấy không nói với chúng tôi khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "He didn't speak with us [about] whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Sao ông không hỏi coi khách-sạn Caravelle còn phòng trống hay không?",
+  "en": "How come you didn't ask and see whether or not the Caravelle Hotel has any empty rooms left?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông hỏi ông Long thì biết khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "If you ask Mr. Long, you'll know whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 253,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Chừng nào chúng ta mới biết khách-sạn Caravelle còn phòng trống hay không?",
+  "en": "When will we find out (lit. until when won't we know) whether or not the Caravelle Hotel has any empty rooms left?",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Trưa mai chúng ta mới biết khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "We won't know until tomorrow noon whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ai biết khách-sạn Caravelle còn phòng trống hay không?",
+  "en": "Who knows whether or not the Caravelle Hotel has any empty rooms left?",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Không có ai biết khách-sạn Caravelle còn phòng trống hay không.",
+  "en": "There isn't anyone who knows whether or not the Caravelle Hotel has any empty rooms left.",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông còn phòng trống hay không?",
+  "en": "Do you have any vacant rooms left, or don't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông còn phòng trống hay không.",
+  "en": "Please tell me whether or not you have any vacant rooms left.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi hay không?",
+  "en": "Do you want to go, or don't you?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông muốn đi hay không.",
+  "en": "Please tell me whether or not you want to go.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Bà định đem cháu nhỏ theo không?",
+  "en": "Do you plan to bring your (small) child along?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin bà cho biết bà định đem cháu nhỏ theo không.",
+  "en": "Please tell me whether you plan to bring your (small) child along.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông Lãnh-Sự đến chưa?",
+  "en": "Has the Consul arrived yet?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông Lãnh-Sự đến chưa.",
+  "en": "Please tell me whether the Consul has arrived yet.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông làm cái đó rồi hay chưa?",
+  "en": "Have you done that already, or not (yet)?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông làm cái đó rồi hay chưa.",
+  "en": "Please tell me whether or not (yet) you have done that already.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông tên gì?",
+  "en": "What is your name?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 254,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông tên gì.",
+  "en": "Please tell me what your name is.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông bao nhiêu tuổi?",
+  "en": "How old are you?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông bao nhiêu tuổi.",
+  "en": "Please tell me how old you are.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông qua Mỹ để làm gì?",
+  "en": "What are you going to America to do?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông qua Mỹ để làm gì.",
+  "en": "Please tell me what you're going to America to do.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn giữ mấy phòng?",
+  "en": "How many rooms do you want to reserve?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông muốn giữ mấy phòng.",
+  "en": "Please tell me how many rooms you want to reserve.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Phòng ông Châu ở đâu?",
+  "en": "Where is Mr. Chau's room?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết phòng ông Châu ở đâu.",
+  "en": "Please tell me where Mr. Chau's room is.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông làm ở đó được bao lâu?",
+  "en": "How long did you work there?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông làm ở đó được bao lâu.",
+  "en": "Please tell me how long you worked there.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông là ai?",
+  "en": "Who are you?",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông là ai.",
+  "en": "Please tell me who you are.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chừng nào ông đi?",
+  "en": "When are you going?",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết chừng nào ông đi.",
+  "en": "Please tell me when you are going.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Bây giờ ông ở khách-sạn nào?",
+  "en": "What hotel are you staying at now?",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết bây giờ ông ở khách-sạn nào.",
+  "en": "Please tell me what hotel you are staying at now.",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Có bao nhiêu người ở đây?",
+  "en": "How many people are there here?",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết có bao nhiêu người ở đây.",
+  "en": "Please tell me how many people there are here.",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông qua đây hồi nào?",
+  "en": "When did you come over here?",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 255,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Xin ông cho biết ông qua đây hồi nào.",
+  "en": "Please tell me when you came over here.",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy có cho tôi biết ông ấy đi.",
+  "en": "He let me know that he is going.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "đâu",
+  "en": "where",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy có cho tôi biết ông ấy đi đâu.",
+  "en": "He let me know where he is going.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy không biết tôi mua.",
+  "en": "He doesn't know that I bought it.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "hồi nào",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy không biết tôi mua hồi nào.",
+  "en": "He doesn't know when I bought it.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy biết ông Hải còn ở khách-sạn đó.",
+  "en": "He knows that Mr. Hai is still at that hotel.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "bao lâu",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy biết ông Hải còn ở khách-sạn đó bao lâu.",
+  "en": "He knows how long Mr. Hai will continue to be at that hotel.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy mới cho biết ông ấy đi.",
+  "en": "He just let it be known that he is going.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "chừng nào",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy mới cho biết chừng nào ấy đi.",
+  "en": "He just let it be known when he is going.",
+  "pair": 3,
+  "unclear": [
+   "ấy"
+  ]
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Sao ông không nói ông ở khách-sạn?",
+  "en": "How come you didn't say that you are in a hotel?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "nào",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Sao ông không nói ông ở khách-sạn nào?",
+  "en": "How come you didn't say which hotel you are in?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Bà ấy có nói với tôi bà ấy lại được.",
+  "en": "She told me that she can go (or come).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "mấy giờ",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Bà ấy có nói với tôi mấy giờ bà ấy lại được.",
+  "en": "She told me what time she can go (or come).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi không nhớ tôi có nói như vậy.",
+  "en": "I don't remember saying it like that.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "hay không",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi không nhớ tôi có nói như vậy hay không.",
+  "en": "I don't remember whether I said it like that or not.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi không nhớ tôi gặp ông ấy rồi.",
+  "en": "I don't remember having met him already.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "hay chưa",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 256,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi không nhớ tôi gặp ông ấy rồi hay chưa.",
+  "en": "I don't remember whether I've met him already or not (yet).",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Khách-sạn Caravelle ở đâu? Ông biết không?",
+  "en": "Where is the Caravelle Hotel? Do you know?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông biết khách-sạn Caravelle ở đâu không?",
+  "en": "Do you know where the Caravelle Hotel is?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Bộ Y-Tế ở đường nào? Ông biết chớ?",
+  "en": "What street is the Ministry of Health on? Surely you know?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông biết Bộ Y-Tế ở đường nào chớ?",
+  "en": "Surely you know what street the Ministry of Health is on?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cô ấy đi đâu? Cô ấy có nói với ông không?",
+  "en": "Where is she going? Did she tell (lit. speak with) you?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cô ấy có nói với ông cô ấy đi đâu không?",
+  "en": "Did she tell you where she is going?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông ấy là ai? Ông không hỏi sao?",
+  "en": "Who is he? You didn't ask?!",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông không hỏi ông ấy là ai sao?",
+  "en": "You didn't ask who he is?!",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông ấy nói gì? Ông không hiểu à?",
+  "en": "What did he say? You didn't understand, huh?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông không hiểu ông ấy nói gì à?",
+  "en": "You didn't understand what he said, huh?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Có mấy người muốn đi? Ông hỏi chưa?",
+  "en": "How many people are there who want to go? Have you asked yet?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông hỏi có mấy người muốn đi chưa?",
+  "en": "Have you asked yet how many people there are who want to go?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở đây được bao lâu? Ông nhớ không?",
+  "en": "How long did he study here? Do you remember?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông nhớ ông ấy học ở đây được bao lâu không?",
+  "en": "Do you remember how long he studied here?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Con trai bà ấy tên gì? Ông biết, phải không?",
+  "en": "What is her son's name? You know, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông biết con trai bà ấy tên gì, phải không?",
+  "en": "You know what her son's name is, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ấy qua? Ông nghe nói chưa?",
+  "en": "When is he coming over? Have you heard [anyone] say yet?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 257,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông nghe nói chừng nào ông ấy qua chưa?",
+  "en": "Have you heard [anyone] say yet when he is coming over?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cô ấy đẹp hay xấu? Ông không biết sao?",
+  "en": "Is she pretty or homely? You don't know?!",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông không biết cô ấy đẹp hay xấu sao?",
+  "en": "You don't know whether she is pretty or homely?!",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông ấy bao nhiêu tuổi? Ông muốn biết không?",
+  "en": "How old is he? Do you want to know?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông muốn biết ông ấy bao nhiêu tuổi không?",
+  "en": "Do you want to know how old he is?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Chừng nào ông ấy đi? Ông chưa nghe nói sao?",
+  "en": "When is he going? You haven't heard [anyone] say yet?!",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông chưa nghe nói chừng nào ông ấy đi sao?",
+  "en": "You haven't heard [anyone] say yet when he is going?!",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông Long ở đâu? Ông biết không?",
+  "en": "Where is Mr. Long? Do you know?",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông biết ông Long ở đâu không?",
+  "en": "Do you know where Mr. Long is?",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô Liên biết ông ấy đi đâu.",
+  "en": "Miss Lien knows where he is going.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô Liên biết ông ấy đi đâu không?",
+  "en": "Does Miss Lien know where he is going?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Hải nhớ cô ấy tên gì.",
+  "en": "Mr. Hai remembers what her name is.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Hải nhớ cô ấy tên gì không?",
+  "en": "Does Mr. Hai remember what her name is?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Anh Châu biết ông Long đi được không.",
+  "en": "Chau knows whether Mr. Long can go.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Long đi được không? Anh Châu biết không?",
+  "en": "Can Mr. Long go? Does Chau know?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Đoàn biết bà ấy sẽ đi bao lâu.",
+  "en": "Mr. Doan knows how long she will be gone.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 258,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Đoàn biết bà ấy sẽ đi bao lâu không?",
+  "en": "Does Mr. Doan know how long she will be gone?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông ấy nghe nói chừng nào ông Brown qua rồi.",
+  "en": "He has already heard (said) when Mr. Brown is coming over.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông ấy nghe nói chừng nào ông Brown qua chưa?",
+  "en": "Has he heard (said) yet when Mr. Brown is coming over?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông ấy biết bà Châu qua đây chưa.",
+  "en": "He knows whether Mrs. Chau has come over here yet.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Bà Châu qua đây chưa? Ông ấy biết không?",
+  "en": "Has Mrs. Chau come over here yet? Does he know?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Nó biết cha mẹ nó ở đâu.",
+  "en": "He/she knows where his/her parents are.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Nó biết cha mẹ nó ở đâu không?",
+  "en": "Does he/she know where his/her parents are?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Tòa Đại-Sứ Mỹ cho biết ông Đại-Sứ đến được hay không rồi.",
+  "en": "The American Embassy has already let [people] know whether the Ambassador can come or not.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Đại-Sứ đến được hay không? Tòa Đại-Sứ Mỹ cho biết chưa?",
+  "en": "Can the Ambassador come or not? Has the American Embassy let [people] know yet?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Du-Xom nói ai sẽ làm ở đây rồi.",
+  "en": "USOM has already said who will work here.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Du-Xom nói ai sẽ làm ở đây chưa?",
+  "en": "Has USOM said yet who will work here?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi muốn giữ một phòng.",
+  "en": "I want to reserve one room.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông muốn giữ phòng như thế nào?",
+  "en": "What kind of room do you want to reserve?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi cần một người.",
+  "en": "I need one person.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông cần người như thế nào?",
+  "en": "What kind of person do you need?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi mua một cái nhà.",
+  "en": "I'm buying a house.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 259,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông mua nhà như thế nào?",
+  "en": "What kind of house are you buying?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi muốn coi một cái áo mưa.",
+  "en": "I want to look at a raincoat.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông muốn coi áo mưa như thế nào?",
+  "en": "What kind of raincoat do you want to look at?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi kiếm một cây viết.",
+  "en": "I'm looking for a pen.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông kiếm viết như thế nào?",
+  "en": "What kind of pen are you looking for?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi ở với một gia-đình.",
+  "en": "I'm living with a family.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ở với gia-đình như thế nào?",
+  "en": "What kind of family are you living with?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi kêu một dĩa cá.",
+  "en": "I ordered a plate of fish.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông kêu cá như thế nào?",
+  "en": "What kind of fish did you order?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi kiếm một chiếc xe.",
+  "en": "I'm looking for a vehicle.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông kiếm xe như thế nào?",
+  "en": "What kind of vehicle are you looking for?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ấy muốn bán đồng-hồ.",
+  "en": "He wants to sell a watch.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ấy muốn bán đồng-hồ như thế nào?",
+  "en": "What kind of watch does he want to sell?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi ở khách-sạn.",
+  "en": "I'm staying at a hotel.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ở khách-sạn như thế nào?",
+  "en": "What kind of hotel are you staying at?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cô ấy làm ở một nhà thương.",
+  "en": "She works in a hospital.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 260,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cô ấy làm ở nhà thương như thế nào?",
+  "en": "What kind of hospital does she work in?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Chúng tôi còn một phòng thôi.",
+  "en": "We have only one room left.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ phòng như thế nào ông?",
+  "en": "What is the room like?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi mới ở Đà-Nẵng về.",
+  "en": "I just returned from Da-Nang.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ Đà-Nẵng như thế nào ông?",
+  "en": "What is Da-Nang like?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi có gặp ông ấy rồi.",
+  "en": "I have already met him.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy như thế nào ông?",
+  "en": "What is he like?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Sáng nào tôi cũng nghe Tiếng Nói Hoa-Kỳ.",
+  "en": "I listen to VOA every morning.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ Tiếng Nói Hoa-Kỳ như thế nào ông?",
+  "en": "What is VOA like?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Bây giờ tôi ở khách-sạn Caravelle.",
+  "en": "I'm staying at the Caravelle Hotel now.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ khách-sạn Caravelle như thế nào ông?",
+  "en": "What is the Caravelle Hotel like?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi quen gia-đình đó.",
+  "en": "I know that family.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ gia-đình đó như thế nào ông?",
+  "en": "What is that family like?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Bây giờ ông ấy làm ở tỉnh đó.",
+  "en": "He works in that province now.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ tỉnh đó như thế nào ông?",
+  "en": "What is that province like?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Đừng uống nước lạnh ở đây.",
+  "en": "Don't drink the water here.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ nước lạnh ở đây như thế nào ông?",
+  "en": "What is the water here like?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi có xe hơi Nhựt.",
+  "en": "I have a Japanese car.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 261,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ xe hơi Nhựt như thế nào ông?",
+  "en": "What is a Japanese car like?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng chiếc.",
+  "en": "Reserve a single room for me.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng trống.",
+  "en": "Reserve an empty room for me.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng nhỏ.",
+  "en": "Reserve a small room for me.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng lớn.",
+  "en": "Reserve a large room for me.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng tốt.",
+  "en": "Reserve a good room for me.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng rẻ.",
+  "en": "Reserve a cheap room for me.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng khác.",
+  "en": "Reserve a different room for me.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng đôi.",
+  "en": "Reserve a double room for me.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông giữ cho tôi một phòng khá.",
+  "en": "Reserve a rather good room for me.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông cho tôi một phòng ở đằng sau.",
+  "en": "Give me a room in the back.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông cho tôi một phòng ở đằng trước.",
+  "en": "Give me a room in the front.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông cho tôi một phòng ở góc.",
+  "en": "Give me a corner room.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông cho tôi một phòng ở từng thứ ba.",
+  "en": "Give me a room on the 3rd floor.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông cho tôi một phòng có phòng tắm.",
+  "en": "Give me a room with bath(room).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 262,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông cho tôi một phòng có điện-thoại.",
+  "en": "Give me a room with a telephone.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bữa nay bốn tây, phải không?",
+  "en": "Today is the fourth, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Bữa nay năm tây.",
+  "en": "No. Today is the fifth.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bữa nay mười bốn tây, phải không?",
+  "en": "Today is the 14th, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Bữa nay mười lăm tây.",
+  "en": "No. Today is the 15th.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Mai ba mươi mốt tây, phải không?",
+  "en": "Tomorrow is the 31st, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Mai một tây.",
+  "en": "No. Tomorrow is the first.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bữa nay bảy tây, phải không?",
+  "en": "Today is the 7th, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Bữa nay tám tây.",
+  "en": "No. Today is the 8th.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Mai hai mươi tây, phải không?",
+  "en": "Tomorrow is the 20th, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Mai hai mươi mốt tây.",
+  "en": "No. Tomorrow is the 21st.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bữa nay mười tây, phải không?",
+  "en": "Today is the 10th, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Bữa nay mười một tây.",
+  "en": "No. Today is the 11th.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Mai hai mươi bốn tây, phải không?",
+  "en": "Tomorrow is the 24th, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 263,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Mai hai mươi lăm tây.",
+  "en": "No. Tomorrow is the 25th.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Mười tây ông ấy đi.",
+  "en": "He's going on the 10th.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông đi bữa mười tây.",
+  "en": "He went on the 10th.",
+  "pair": null,
+  "unclear": [
+   "Ông"
+  ]
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Sáu tây ông ấy đi Nha-Trang về.",
+  "en": "He'll be back from Nha-Trang on the 6th.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy đi Nha-Trang về bữa sáu tây.",
+  "en": "He came back from Nha-Trang on the 6th.",
+  "pair": 1,
+  "unclear": [
+   "bữa"
+  ]
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Mười lăm tây Chánh Phủ Việt-Nam cho chúng tôi biết.",
+  "en": "The Vietnamese Government will let us know on the 15th.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Chánh Phủ Việt-Nam cho chúng tôi biết bữa mười lăm tây.",
+  "en": "The Vietnamese Government let us know on the 15th.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Hai mươi tây tôi được cái đó.",
+  "en": "I'll receive that on the 20th.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Tôi được cái đó bữa hai mươi tây.",
+  "en": "I received that on the 20th.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Một tây nhà tôi đến Sài-gòn.",
+  "en": "My wife is arriving in Saigon on the 1st.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Nhà tôi đến Sài-gòn bữa một tây.",
+  "en": "My wife arrived in Saigon on the 1st.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Hai mươi bảy tây ông ở nhà sao?",
+  "en": "You will be at home on the 27th?!",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ở nhà bữa hai mươi bảy tây sao?",
+  "en": "You were home on the 27th?!",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ba tây tôi gởi cái đó cho Du-Xom.",
+  "en": "I'm sending that to USOM on the 3rd.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Tôi gởi cái đó cho Du-Xom bữa ba tây.",
+  "en": "I sent that to USOM on the 3rd.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Mười tám tây ông ấy trả.",
+  "en": "He'll give it back on the 18th.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy trả bữa mười tám tây.",
+  "en": "He gave it back on the 18th.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Năm tây ông ấy trả tiền cho ông, phải không?",
+  "en": "He's paying you on the 5th, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 264,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy trả tiền cho ông bữa năm tây, phải không?",
+  "en": "He paid you on the 5th, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Mười tây ông ấy qua.",
+  "en": "He's coming over on the 10th.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Mấy tây ông ấy qua?",
+  "en": "On what date is he coming over?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Dạ mười tây (ông ấy qua).",
+  "en": "(He's coming over) on the 10th.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Bộ Giáo-Dục cho biết bữa hai mươi sáu tây.",
+  "en": "The Ministry of Education let [me] know on the 26th.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Bộ Giáo-Dục cho biết bữa mấy tây?",
+  "en": "On what date did the Ministry of Education let [you] know?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Dạ (Bộ Giáo-Dục cho biết) bữa hai mươi sáu tây.",
+  "en": "(The Ministry of Education let [me] know) on the 26th.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Bốn tây tháng tới mới có phòng trống.",
+  "en": "There won't be an empty room until the 4th of next month.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Mấy tây tháng tới mới có phòng trống?",
+  "en": "There won't be an empty room until what date next month?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Dạ bốn tây tháng tới (mới có phòng trống).",
+  "en": "(There won't be an empty room until) the 4th of next month.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy lại đây hôm bảy tây.",
+  "en": "He came here on the 7th.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy lại đây hôm mấy tây?",
+  "en": "On what date did he come here?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 265,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Dạ (ông ấy lại đây) hôm bảy tây.",
+  "en": "(He came here) on the 7th.",
+  "pair": 3,
+  "unclear": []
+ }
+]

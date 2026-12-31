@@ -1,0 +1,1953 @@
+{
+ "source": "FSI Vietnamese Basic Course, Volume 1, Lesson 2 (US public domain)",
+ "respell": {
+  "cảm": "cám",
+  "dây": "giây",
+  "này": "nầy"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "manchester": "majestic",
+  "raal": "grall",
+  "rall": "grall",
+  "roa": "grall",
+  "graal": "grall"
+ },
+ "entries": [
+  {
+   "vi": "đường",
+   "en": "street",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "khách-sạn",
+   "en": "hotel",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "nhà thương",
+   "en": "hospital",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "tay",
+   "en": "hand",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "bên",
+   "en": "side",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đường nầy",
+   "en": "this street",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "khách-sạn Majestic",
+   "en": "Majestic Hotel",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "nhà thương Grall",
+   "en": "Grall Hospital",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "tay mặt",
+   "en": "right hand",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "bên tay mặt",
+   "en": "right hand side",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "bên tay mặt nhà ga",
+   "en": "right hand side of the station",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là khách-sạn.",
+   "en": "That's the (or a) hotel.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà giây thép.",
+   "en": "That's the post office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là bến xe đò.",
+   "en": "That's the bus station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà băng.",
+   "en": "That's the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà ga.",
+   "en": "That's the railroad station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà thương.",
+   "en": "That's the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là trường học.",
+   "en": "That's the school.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là tiệm ăn.",
+   "en": "That's the restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là khách-sạn Majestic.",
+   "en": "That's the Majestic Hotel.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là ông Đoàn.",
+   "en": "That's Mr. Doan.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là bà Phương.",
+   "en": "That's Mrs. Phuong.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là cô Liên.",
+   "en": "That's Miss Lien.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là bà Hải.",
+   "en": "That's Mrs. Hai.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là đường Lê-Lợi.",
+   "en": "That's Le-Loi Street.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là trường Gia-Long.",
+   "en": "That's Gia-Long School.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là đường Tự-Do.",
+   "en": "That's Tu-Do Street.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà thương Grall.",
+   "en": "That's Grall Hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là tiệm ăn Ngọc-Lan-Đình.",
+   "en": "That's the Ngoc-Lan-Dinh Restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà là bà Phương, phải không?",
+   "en": "Are you Mrs. Phuong? (i.e. You're Mrs. Phuong-right?) (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là ông Hải, phải không?",
+   "en": "Are you Mr. Hai? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô là cô Liên, phải không?",
+   "en": "Are you Miss Lien? (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà là bà Đoàn, phải không?",
+   "en": "Are you Mrs. Doan? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là ông Phương, phải không?",
+   "en": "Are you Mr. Phuong? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là ông Liên, phải không?",
+   "en": "Are you Mr. Lien? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô là cô Hải, phải không?",
+   "en": "Are you Miss Hai? (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô là cô Đoàn, phải không?",
+   "en": "Are you Miss Doan? (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà băng, phải không?",
+   "en": "That's the bank, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là nhà băng.",
+   "en": "Yes. (Lit. Correct.) That's the bank.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là tiệm ăn Ngọc-Lan-Đình, phải không?",
+   "en": "That's the Ngoc-Lan-Dinh Restaurant, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là tiệm ăn Ngọc-Lan-Đình.",
+   "en": "Yes. That's the Ngoc-Lan-Dinh Restaurant.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là khách-sạn Caravelle, phải không?",
+   "en": "That's the Caravelle Hotel, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là khách-sạn Caravelle.",
+   "en": "Yes. That's the Caravelle Hotel.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là cô Hải, phải không?",
+   "en": "That's Miss Hai, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là cô Hải.",
+   "en": "Yes. That's Miss Hai.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là đường Lê-Lợi, phải không?",
+   "en": "That's Le-Loi Street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là đường Lê-Lợi.",
+   "en": "Yes. That's Le-Loi Street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà thương Grall, phải không?",
+   "en": "That's Grall Hospital, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là nhà thương Grall.",
+   "en": "Yes. That's Grall Hospital.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là trường Gia-Long, phải không?",
+   "en": "That's Gia-Long School, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là trường Gia-Long.",
+   "en": "Yes. That's Gia-Long School.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là bà Phương, phải không?",
+   "en": "That's Mrs. Phuong, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là bà Phương.",
+   "en": "Yes. That's Mrs. Phuong.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là đường Tự-Do, phải không?",
+   "en": "That's Tu-Do Street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Đó là đường Tự-Do.",
+   "en": "Yes. That's Tu-Do Street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó không phải là nhà giây thép.",
+   "en": "That's not the post office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó không phải là nhà băng.",
+   "en": "That's not the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó không phải là nhà ga.",
+   "en": "That's not the railroad station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó không phải là trường học.",
+   "en": "That's not the school.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó không phải là nhà thương.",
+   "en": "That's not the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó không phải là tiệm ăn.",
+   "en": "That's not the restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó không phải là bến xe đò.",
+   "en": "That's not the bus station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà giây thép, phải không?",
+   "en": "That's the post office, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không phải. Đó là nhà băng.",
+   "en": "No. (Lit. Not correct.) That's the bank.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà ga, phải không?",
+   "en": "That's the railroad station, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không phải. Đó là bến xe đò.",
+   "en": "No. That's the bus station.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là khách-sạn, phải không?",
+   "en": "That's the hotel, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là nhà thương, phải không?",
+   "en": "That's the hospital, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không phải. Đó là trường học.",
+   "en": "No. That's the school.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là bến xe đò, phải không?",
+   "en": "That's the bus station, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không phải. Đó là nhà ga.",
+   "en": "No. That's the railroad station.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không phải. Đó là khách-sạn.",
+   "en": "No. That's the hotel.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không phải. Đó là nhà thương.",
+   "en": "No. That's the hospital.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là trường học, phải không?",
+   "en": "That's the school, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không phải. Đó là nhà giây thép.",
+   "en": "No. That's the post office.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "dạ phải",
+   "en": "Yes.",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Nhà thương Grall ở đâu?",
+   "en": "I beg your pardon. Where's Grall Hospital? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi bà. Đường Lê-Lợi ở đâu?",
+   "en": "I beg your pardon. Where's Le-Loi Street? (to an older or married woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi cô. Khách-sạn Majestic ở đâu?",
+   "en": "I beg your pardon. Where's the Majestic Hotel? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Tiệm ăn Ngọc-Lan-Đình ở đâu?",
+   "en": "I beg your pardon. Where's the Ngoc-Lan-Dinh Restaurant? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi bà. Trường Gia-Long ở đâu?",
+   "en": "I beg your pardon. Where's Gia-Long School? (to an older or married woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi cô. Khách-sạn Caravelle ở đâu?",
+   "en": "I beg your pardon. Where's the Caravelle Hotel? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở bên tay mặt.",
+   "en": "The railroad station is on the right.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở bên tay trái.",
+   "en": "The railroad station is on the left.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở bên tay trái.",
+   "en": "The bank is on the left.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở bên tay mặt.",
+   "en": "The bank is on the right.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở bên tay mặt.",
+   "en": "The hotel is on the right.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở bên tay trái.",
+   "en": "The hotel is on the left.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò ở bên tay trái.",
+   "en": "The bus station is on the left.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò ở bên tay mặt.",
+   "en": "The bus station is on the right.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở bên tay mặt khách-sạn.",
+   "en": "The station is to the left of the hotel. (Lit. The station is at the hotel's right hand side.)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở bên tay trái khách-sạn.",
+   "en": "The station is to the right of the hotel. (Lit. The station is at the hotel's left hand side.)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn ở bên tay trái bến xe đò.",
+   "en": "The restaurant is to the right of the bus station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn ở bên tay mặt bến xe đò.",
+   "en": "The restaurant is to the left of the bus station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường học ở bên tay mặt nhà băng.",
+   "en": "The school is to the left of the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường học ở bên tay trái nhà băng.",
+   "en": "The school is to the right of the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép ở bên tay trái nhà thương.",
+   "en": "The post office is to the right of the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép ở bên tay mặt nhà thương.",
+   "en": "The post office is to the left of the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "X ở bên tay mặt Y.",
+   "en": "X is at Y's right hand side.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Y ở bên tay trái X.",
+   "en": "Y is at X's left hand side.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở bên tay mặt khách-sạn.",
+   "en": "The bank is to the left of the hotel. (Lit. The bank is at the hotel's right hand side.)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở bên tay trái nhà băng.",
+   "en": "The hotel is to the right of the bank. (Lit. The hotel is at the bank's left hand side.)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò ở bên tay trái tiệm ăn.",
+   "en": "The bus station is to the right of the restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở bên tay trái nhà giây thép.",
+   "en": "The railroad station is to the right of the post office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép ở bên tay mặt nhà ga.",
+   "en": "The post office is to the left of the railroad station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương ở bên tay mặt nhà băng.",
+   "en": "The hospital is to the left of the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở bên tay trái nhà thương.",
+   "en": "The bank is to the right of the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường học ở bên tay mặt nhà thương.",
+   "en": "The school is to the left of the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương ở bên tay trái trường học.",
+   "en": "The hospital is to the right of the school.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở bên tay trái nhà ga.",
+   "en": "The hotel is to the right of the railroad station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò ở bên tay mặt nhà giây thép.",
+   "en": "The bus station is to the left of the post office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép ở bên tay trái bến xe đò.",
+   "en": "The post office is to the right of the bus station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương ở bên tay trái nhà băng.",
+   "en": "The hospital is to the right of the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở bên tay mặt nhà thương.",
+   "en": "The bank is to the left of the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường học ở bên tay mặt nhà ga.",
+   "en": "The school is to the left of the railroad station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở bên tay trái trường học.",
+   "en": "The railroad station is to the right of the school.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở bên tay mặt nhà ga.",
+   "en": "The hotel is to the left of the station. (Lit. The hotel is at the station's right hand side.)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở trước mặt nhà ga.",
+   "en": "The hotel faces the station. or The hotel is in front of the station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở đằng sau nhà ga.",
+   "en": "The hotel is in back of the station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở bên tay mặt nhà giây thép, phải không?",
+   "en": "The bank is to the left of the post office, isn't it? (Lit. The bank is on the post office's right hand side, isn't it?)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Nhà băng ở bên tay mặt nhà giây thép.",
+   "en": "Yes. The bank is to the left of the post office.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Nhà băng ở bên tay trái nhà giây thép.",
+   "en": "No. The bank is to the right of the post office.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở bên tay mặt khách-sạn, phải không?",
+   "en": "The station is to the left of the hotel, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Nhà ga ở bên tay mặt khách-sạn.",
+   "en": "Yes. The station is to the left of the hotel.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở bên tay trái nhà giây thép, phải không?",
+   "en": "The bank is to the right of the post office, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Nhà băng ở bên tay mặt nhà giây thép.",
+   "en": "No. The bank is to the left of the post office.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò ở bên tay mặt tiệm ăn, phải không?",
+   "en": "The bus station is to the left of the restaurant, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Bến xe đò ở bên tay trái tiệm ăn.",
+   "en": "No. The bus station is to the right of the restaurant.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường học ở bên tay trái nhà thương, phải không?",
+   "en": "The school is to the right of the hospital, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Trường học ở bên tay trái nhà thương.",
+   "en": "Yes. The school is to the right of the hospital.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở bên tay trái nhà băng, phải không?",
+   "en": "The hotel is to the right of the bank, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Khách-sạn ở bên tay mặt nhà băng.",
+   "en": "No. The hotel is to the left of the bank.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép ở bên tay mặt bến xe đò, phải không?",
+   "en": "The post office is to the left of the bus station, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Nhà giây thép ở bên tay trái bến xe đò.",
+   "en": "No. The post office is to the right of the bus station.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn ở bên tay trái trường học, phải không?",
+   "en": "The restaurant is to the right of the school, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Tiệm ăn ở bên tay trái trường học.",
+   "en": "Yes. The restaurant is to the right of the school.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương ở bên tay mặt nhà giây thép, phải không?",
+   "en": "The hospital is to the left of the post office, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Nhà thương ở bên tay mặt nhà giây thép.",
+   "en": "Yes. The hospital is to the left of the post office.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở đằng sau nhà băng.",
+   "en": "The railroad station is behind the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở trước mặt nhà ga.",
+   "en": "The bank is in front of (or faces) the railroad station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường học ở trước mặt khách-sạn.",
+   "en": "The school is in front of (or faces) the hotel.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở đằng sau trường học.",
+   "en": "The hotel is behind the school.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở bên tay mặt nhà giây thép.",
+   "en": "The hotel is on the post office's right.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép ở bên tay trái khách-sạn.",
+   "en": "The post office is on the hotel's left.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở đằng sau nhà thương.",
+   "en": "The bank is behind the hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương ở trước mặt nhà băng.",
+   "en": "The hospital is in front of (or faces) the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò ở trước mặt tiệm ăn.",
+   "en": "The bus station is in front of (or faces) the restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn ở đằng sau bến xe đò.",
+   "en": "The restaurant is behind the bus station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga ở cuối đường nầy, phải không?",
+   "en": "The railroad station is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Nhà ga ở cuối đường nầy.",
+   "en": "Yes. The railroad station is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn ở cuối đường nầy, phải không?",
+   "en": "The hotel is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Khách-sạn ở cuối đường nầy.",
+   "en": "Yes. The hotel is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn ở cuối đường nầy, phải không?",
+   "en": "The restaurant is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Tiệm ăn ở cuối đường nầy.",
+   "en": "Yes. The restaurant is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép ở cuối đường nầy, phải không?",
+   "en": "The post office is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Nhà giây thép ở cuối đường nầy.",
+   "en": "Yes. The post office is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương ở cuối đường nầy, phải không?",
+   "en": "The hospital is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Nhà thương ở cuối đường nầy.",
+   "en": "Yes. The hospital is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà băng ở cuối đường nầy, phải không?",
+   "en": "The bank is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Nhà băng ở cuối đường nầy.",
+   "en": "Yes. The bank is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "Yes. The hospital is at the end of this street."
+  },
+  {
+   "vi": "Trường học ở cuối đường nầy, phải không?",
+   "en": "The school is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Trường học ở cuối đường nầy.",
+   "en": "Yes. The school is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò ở cuối đường nầy, phải không?",
+   "en": "The bus station is at the end of this street, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Bến xe đò ở cuối đường nầy.",
+   "en": "Yes. The bus station is at the end of this street.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có xa không?",
+   "en": "Is it far?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có gần không?",
+   "en": "Is it near?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có mắc không?",
+   "en": "Is it expensive?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có rẻ không?",
+   "en": "Is it cheap?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có mới không?",
+   "en": "Is it new?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có cũ không?",
+   "en": "Is it old?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có lớn không?",
+   "en": "Is it big?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có nhỏ không?",
+   "en": "Is it small?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ xa lắm.",
+   "en": "It's far.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ gần lắm.",
+   "en": "It's near.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ rẻ lắm.",
+   "en": "It's cheap.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ mới lắm.",
+   "en": "It's new.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ mắc lắm.",
+   "en": "It's expensive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ lớn lắm.",
+   "en": "It's big.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ cũ lắm.",
+   "en": "It's old.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ nhỏ lắm.",
+   "en": "It's small.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, gần lắm.",
+   "en": "No, it's near.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, xa lắm.",
+   "en": "No, it's far.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, mới lắm.",
+   "en": "No, it's new.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, cũ lắm.",
+   "en": "No, it's old.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, rẻ lắm.",
+   "en": "No, it's cheap.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, mắc lắm.",
+   "en": "No, it's expensive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, lớn lắm.",
+   "en": "No, it's big.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, nhỏ lắm.",
+   "en": "No, it's small.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường Gia Long có xa không?",
+   "en": "Is Gia-Long School far?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường Gia Long có mới không?",
+   "en": "Is Gia-Long School new?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn Majestic có mới không?",
+   "en": "Is the Majestic Hotel new?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn Majestic có gần không?",
+   "en": "Is the Majestic Hotel near?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn Ngọc-Lan-Đình có gần không?",
+   "en": "Is the Ngoc-Lan-Dinh Restaurant near?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn Ngọc-Lan-Đình có cũ không?",
+   "en": "Is the Ngoc-Lan-Dinh Restaurant old?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương Grall có cũ không?",
+   "en": "Is Grall Hospital old?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương Grall có xa không?",
+   "en": "Is Grall Hospital far?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn Ngọc-Lan-Đình có xa không?",
+   "en": "Is the Ngoc-Lan-Dinh restaurant far?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn Ngọc-Lan-Đình có mắc không?",
+   "en": "Is the Ngoc-Lan-Dinh restaurant expensive?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn Caravelle có mắc không?",
+   "en": "Is the Caravelle Hotel expensive?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn Caravelle có lớn không?",
+   "en": "Is the Caravelle Hotel big?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò có lớn không?",
+   "en": "Is the bus station big?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bến xe đò có nhỏ không?",
+   "en": "Is the bus station small?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn Ngọc-Lan-Đình có nhỏ không?",
+   "en": "Is the Ngoc-Lan-Dinh Restaurant small?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn Ngọc-Lan-Đình có rẻ không?",
+   "en": "Is the Ngoc-Lan-Dinh Restaurant cheap?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn Majestic có rẻ không?",
+   "en": "Is the Majestic Hotel cheap?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn Majestic có xa không?",
+   "en": "Is the Majestic Hotel far?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn có xa không?",
+   "en": "Is the hotel far?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép có gần không?",
+   "en": "Is the post office near?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà ga có gần không?",
+   "en": "Is the railroad station near?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương có mới không?",
+   "en": "Is the hospital new?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Trường học có mới không?",
+   "en": "Is the school new?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn có rẻ không?",
+   "en": "Is the restaurant cheap?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn có lớn không?",
+   "en": "Is the hotel big?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép có cũ không?",
+   "en": "Is the post office old?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi bà. Đó là nhà giây thép, phải không?",
+   "en": "I beg your pardon. That's the post office, isn't it? (to an older or married woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy, nhà giây thép ở đâu?",
+   "en": "Where is the post office then?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ở cuối đường nầy, bên tay trái.",
+   "en": "At the end of this street, on the left hand side.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn bà.",
+   "en": "Thank you. (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có gì.",
+   "en": "You're welcome.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chào cô. Cô mạnh giỏi không?",
+   "en": "Hello you. How are you? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ mạnh, cám ơn ông. Còn ông?",
+   "en": "Fine, thank you. And you? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi cũng mạnh, cám ơn cô. Cô đi đâu đó?",
+   "en": "I'm fine, too, thank you. Where are you going? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi đi lại trường Gia-Long. Còn ông, ông đi đâu đó?",
+   "en": "I'm going to Gia Long School. And where are you going? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi đi lại khách-sạn Majestic. Khách-sạn Majestic có xa không cô?",
+   "en": "I'm going to the Majestic Hotel. Is the Majestic Hotel far, you? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, gần lắm. Ở cuối đường nầy, bên tay mặt.",
+   "en": "No, it's near. At the end of this street, on the right hand side.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn cô. Còn khách-sạn Continental ở đâu?",
+   "en": "Thank you. And where is the Continental Hotel? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cũng ở cuối đường nầy, bên tay trái.",
+   "en": "It also is at the end of this street, on the left hand side.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy, khách-sạn Majestic ở trước mặt khách-sạn Continental, phải không?",
+   "en": "Then the Majestic Hotel faces the Continental Hotel?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn cô.",
+   "en": "Thank you. (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi cô. Cô là cô Liên, phải không?",
+   "en": "I beg your pardon. You are Miss Lien, aren't you? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, tôi là bà Đoàn.",
+   "en": "No, I'm Mrs. Doan.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi bà. Cô Liên ở đâu?",
+   "en": "Excuse me. Where is Miss Lien?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi bà. Đó là ông Hải, phải không?",
+   "en": "I beg your pardon. That's Mr. Hai, isn't it? (to an older or married woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, đó là ông Phương.",
+   "en": "No, that's Mr. Phuong.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy ông Hải ở đâu?",
+   "en": "Then where's Mr. Hai?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là ông Hải. Cô đi lại trường Gia-Long, phải không?",
+   "en": "(pointing) That's Mr. Hai. You're going to Gia-Long School, aren't you? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải cũng đi lại trường Gia-Long.",
+   "en": "Mr. Hai is also going to Gia Long School.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì hay lắm. Cám ơn bà.",
+   "en": "That's fine! Thank you. (to an older or married woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Không có gì.",
+   "en": "You're welcome.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chào ông.",
+   "en": "(to Mr. Hai): Hello you. (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chào cô.",
+   "en": "Hello you. (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông, ông là ông Hải, phải không?",
+   "en": "Excuse me, you're Mr. Hai, aren't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi lại trường Gia-Long, phải không?",
+   "en": "You're going to Gia-Long School, aren't you? (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Nhà ga ở đâu?",
+   "en": "I beg your pardon. Where is the railroad station? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": "I beg you pardon. Where is the railroad station? (to a man)"
+  },
+  {
+   "vi": "Nhà ga ở cuối đường nầy, bên tay trái.",
+   "en": "The railroad station is at the end of this street, on the left hand side.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn ông. Còn nhà giây thép ở đâu?",
+   "en": "Thank you. And where's the post office? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà giây thép cũng ở cuối đường nầy, bên tay mặt. Ở trước mặt nhà ga.",
+   "en": "The post office is also at the end of this street, on the right hand side. It faces the railroad station.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn ông. Ông là ông Hai, phải không?",
+   "en": "Thank you. You are Mr. Hai, aren't you? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, tôi không phải là ông Hai. Tôi là ông Hải.",
+   "en": "No, I'm not Mr. Hai. I'm Mr. Hải.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Hải.",
+   "en": "Excuse me. Hải.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Còn ông là ông Smith, phải không?",
+   "en": "Correct. And you are Mr. Smith? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông.",
+   "en": "Excuse me. (to a man)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Xin lỗi bà.",
+   "en": "Excuse me. (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Xin lỗi cô.",
+   "en": "Excuse me. (to a young woman)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "khách-sạn Caravelle",
+   "en": "the Caravelle Hotel",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Đó là khách-sạn Majestic, phải không?",
+   "en": "That's the Majestic Hotel, isn't it?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Không phải.",
+   "en": "No. (Literally: not correct.)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Dạ đó là khách-sạn Caravelle.",
+   "en": "That's the Caravelle Hotel. (polite)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Đó là khách-sạn Caravelle.",
+   "en": "That's the Caravelle Hotel.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "ở đâu?",
+   "en": "is located where?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Khách-sạn Majestic ở đâu?",
+   "en": "Where's the Majestic Hotel?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Vậy, khách-sạn Majestic ở đâu?",
+   "en": "Then where's the Majestic Hotel?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "cuối đường nầy",
+   "en": "the end of this street",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "ở cuối đường nầy",
+   "en": "is at the end of this street",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Ở cuối đường nầy, bên tay mặt.",
+   "en": "It's at the end of this street, on the right hand side.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "xa",
+   "en": "is far",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Có xa không ông?",
+   "en": "Is it far? (to a man)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "gần",
+   "en": "is near",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "gần lắm",
+   "en": "is very near",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Xa lắm.",
+   "en": "It's very far.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Dạ xa.",
+   "en": "It's far. (polite)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Dạ không.",
+   "en": "No. (polite)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Dạ không phải.",
+   "en": "No, not correct. (polite)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tôi ở khách-sạn Majestic.",
+   "en": "I am at the Majestic Hotel.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Khách-sạn nầy là khách-sạn Majestic.",
+   "en": "This hotel is the Majestic Hotel.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tôi là Smith.",
+   "en": "I am Smith.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Ông đi lại nhà ga, phải không?",
+   "en": "You're going to the station, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Cám ơn ông.",
+   "en": "Thank you (to a man).",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Đó là cô Hải.",
+   "en": "That's Miss Hai.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Đó là cô Hải."
+  },
+  {
+   "vi": "Nhà thương Grall ở đâu?",
+   "en": "Where's Grall Hospital? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi ông. Nhà thương Grall ở đâu?"
+  },
+  {
+   "vi": "Đường Lê-Lợi ở đâu?",
+   "en": "Where's Le-Loi Street? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi bà. Đường Lê-Lợi ở đâu?"
+  },
+  {
+   "vi": "Tiệm ăn Ngọc-Lan-Đình ở đâu?",
+   "en": "Where's the Ngoc-Lan-Dinh Restaurant? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi ông. Tiệm ăn Ngọc-Lan-Đình ở đâu?"
+  },
+  {
+   "vi": "Trường Gia-Long ở đâu?",
+   "en": "Where's Gia-Long School? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi bà. Trường Gia-Long ở đâu?"
+  },
+  {
+   "vi": "Khách-sạn Caravelle ở đâu?",
+   "en": "Where's the Caravelle Hotel? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi cô. Khách-sạn Caravelle ở đâu?"
+  },
+  {
+   "vi": "Nhà băng ở bên tay mặt nhà giây thép.",
+   "en": "The bank is to the left of the post office.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Nhà băng ở bên tay mặt nhà giây thép."
+  },
+  {
+   "vi": "Nhà băng ở bên tay trái nhà giây thép.",
+   "en": "The bank is to the right of the post office.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không phải. Nhà băng ở bên tay trái nhà giây thép."
+  },
+  {
+   "vi": "Trường học ở bên tay trái nhà thương.",
+   "en": "The school is to the right of the hospital.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Trường học ở bên tay trái nhà thương."
+  },
+  {
+   "vi": "Khách-sạn ở bên tay mặt nhà băng.",
+   "en": "The hotel is to the left of the bank.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không phải. Khách-sạn ở bên tay mặt nhà băng."
+  },
+  {
+   "vi": "Tiệm ăn ở bên tay trái trường học.",
+   "en": "The restaurant is to the right of the school.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Tiệm ăn ở bên tay trái trường học."
+  },
+  {
+   "vi": "Nhà thương ở bên tay mặt nhà giây thép.",
+   "en": "The hospital is to the left of the post office.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Nhà thương ở bên tay mặt nhà giây thép."
+  },
+  {
+   "vi": "Nhà ga ở cuối đường nầy.",
+   "en": "The railroad station is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Nhà ga ở cuối đường nầy."
+  },
+  {
+   "vi": "Khách-sạn ở cuối đường nầy.",
+   "en": "The hotel is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Khách-sạn ở cuối đường nầy."
+  },
+  {
+   "vi": "Tiệm ăn ở cuối đường nầy.",
+   "en": "The restaurant is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Tiệm ăn ở cuối đường nầy."
+  },
+  {
+   "vi": "Nhà giây thép ở cuối đường nầy.",
+   "en": "The post office is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Nhà giây thép ở cuối đường nầy."
+  },
+  {
+   "vi": "Nhà thương ở cuối đường nầy.",
+   "en": "The hospital is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Nhà thương ở cuối đường nầy."
+  },
+  {
+   "vi": "Nhà băng ở cuối đường nầy.",
+   "en": "The bank is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Nhà băng ở cuối đường nầy.",
+   "printed_english": "The hospital is at the end of this street."
+  },
+  {
+   "vi": "Trường học ở cuối đường nầy.",
+   "en": "The school is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Trường học ở cuối đường nầy."
+  },
+  {
+   "vi": "Bến xe đò ở cuối đường nầy.",
+   "en": "The bus station is at the end of this street.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Bến xe đò ở cuối đường nầy."
+  },
+  {
+   "vi": "Cô mạnh giỏi không?",
+   "en": "How are you? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chào cô. Cô mạnh giỏi không?"
+  },
+  {
+   "vi": "Dạ mạnh, cám ơn ông.",
+   "en": "Fine, thank you. (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ mạnh, cám ơn ông. Còn ông?"
+  },
+  {
+   "vi": "Còn ông?",
+   "en": "And you? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ mạnh, cám ơn ông. Còn ông?"
+  },
+  {
+   "vi": "Dạ tôi cũng mạnh, cám ơn cô.",
+   "en": "I'm fine, too, thank you. (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi cũng mạnh, cám ơn cô. Cô đi đâu đó?"
+  },
+  {
+   "vi": "Cô đi đâu đó?",
+   "en": "Where are you going? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi cũng mạnh, cám ơn cô. Cô đi đâu đó?"
+  },
+  {
+   "vi": "Dạ tôi đi lại trường Gia-Long.",
+   "en": "I'm going to Gia Long School. (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi đi lại trường Gia-Long. Còn ông, ông đi đâu đó?"
+  },
+  {
+   "vi": "Còn ông, ông đi đâu đó?",
+   "en": "And where are you going? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi đi lại trường Gia-Long. Còn ông, ông đi đâu đó?"
+  },
+  {
+   "vi": "Dạ tôi đi lại khách-sạn Majestic.",
+   "en": "I'm going to the Majestic Hotel. (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi đi lại khách-sạn Majestic. Khách-sạn Majestic có xa không cô?"
+  },
+  {
+   "vi": "Khách-sạn Majestic có xa không cô?",
+   "en": "Is the Majestic Hotel far, you? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ tôi đi lại khách-sạn Majestic. Khách-sạn Majestic có xa không cô?"
+  },
+  {
+   "vi": "Còn khách-sạn Continental ở đâu?",
+   "en": "And where is the Continental Hotel? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cám ơn cô. Còn khách-sạn Continental ở đâu?"
+  },
+  {
+   "vi": "Cô Liên ở đâu?",
+   "en": "Where is Miss Lien?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi bà. Cô Liên ở đâu?"
+  },
+  {
+   "vi": "Đó là ông Hải, phải không?",
+   "en": "That's Mr. Hai, isn't it? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi bà. Đó là ông Hải, phải không?"
+  },
+  {
+   "vi": "Đó là ông Hải.",
+   "en": "(pointing) That's Mr. Hai. (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Đó là ông Hải. Cô đi lại trường Gia-Long, phải không?"
+  },
+  {
+   "vi": "Cô đi lại trường Gia-Long, phải không?",
+   "en": "You're going to Gia-Long School, aren't you? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Đó là ông Hải. Cô đi lại trường Gia-Long, phải không?"
+  },
+  {
+   "vi": "Vậy thì hay lắm.",
+   "en": "That's fine! (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy thì hay lắm. Cám ơn bà."
+  },
+  {
+   "vi": "Nhà ga ở đâu?",
+   "en": "Where is the railroad station? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi ông. Nhà ga ở đâu?"
+  },
+  {
+   "vi": "Còn nhà giây thép ở đâu?",
+   "en": "And where's the post office? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cám ơn ông. Còn nhà giây thép ở đâu?"
+  },
+  {
+   "vi": "Nhà giây thép cũng ở cuối đường nầy, bên tay mặt.",
+   "en": "The post office is also at the end of this street, on the right hand side.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Nhà giây thép cũng ở cuối đường nầy, bên tay mặt. Ở trước mặt nhà ga."
+  },
+  {
+   "vi": "Ở trước mặt nhà ga.",
+   "en": "It faces the railroad station.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Nhà giây thép cũng ở cuối đường nầy, bên tay mặt. Ở trước mặt nhà ga."
+  },
+  {
+   "vi": "Ông là ông Hai, phải không?",
+   "en": "You are Mr. Hai, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cám ơn ông. Ông là ông Hai, phải không?"
+  },
+  {
+   "vi": "Dạ không, tôi không phải là ông Hai.",
+   "en": "No, I'm not Mr. Hai.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không, tôi không phải là ông Hai. Tôi là ông Hải."
+  },
+  {
+   "vi": "Tôi là ông Hải.",
+   "en": "I'm Mr. Hải.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không, tôi không phải là ông Hai. Tôi là ông Hải."
+  },
+  {
+   "vi": "Hải.",
+   "en": "Hải.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi ông. Hải."
+  },
+  {
+   "vi": "Còn ông là ông Smith, phải không?",
+   "en": "And you are Mr. Smith? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Còn ông là ông Smith, phải không?"
+  }
+ ]
+}

@@ -1,0 +1,4141 @@
+[
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "dùng",
+  "en": "use or eat or drink",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ hai ông dùng gì?",
+  "en": "What will you two gentlemen have?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "uống",
+  "en": "drink",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông Smith, ông uống gì?",
+  "en": "Mr. Smith, what are you going to drink?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "la-ve",
+  "en": "beer",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "một chai la-ve",
+  "en": "one bottle of beer",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "la-ve \"Ba mươi ba\"",
+  "en": "\"33\" Beer (brand name)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "kêu một chai la-ve thôi",
+  "en": "order just a bottle of beer",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "nhờ ông kêu",
+  "en": "please order",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Nhờ ông kêu giùm tôi một chai la-ve \"Ba mươi ba\" thôi.",
+  "en": "Please order just a bottle of \"33\" Beer for me.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "chúng tôi",
+  "en": "we or us (not including person addressed)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "đem cho chúng tôi",
+  "en": "bring for us",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "cà-phê",
+  "en": "coffee",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "một tách cà-phê",
+  "en": "one cup of coffee",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "một tách cà-phê và một chai \"Ba mươi ba\"",
+  "en": "one cup of coffee and one bottle of \"33\"",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Vậy thì anh đem cho chúng tôi một tách cà-phê và một chai \"Ba mươi ba\".",
+  "en": "(In that case) bring us one cup of coffee and one bottle of \"33\".",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "quên",
+  "en": "forget",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "đừng quên",
+  "en": "don't forget",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "đừng quên nghe",
+  "en": "don't forget, will you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "nước đá",
+  "en": "ice",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Đừng quên cho nước đá nghe!",
+  "en": "Don't forget (to give) ice, will you?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ được.",
+  "en": "O.K.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "lần thứ nhứt",
+  "en": "first time",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "đây là lần thứ nhứt",
+  "en": "this is the first time",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "bỏ nước đá",
+  "en": "put (lit. drop) ice into [something]",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "có bỏ nước đá",
+  "en": "have ice added (lit. dropped in)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "la-ve có bỏ nước đá",
+  "en": "beer that has ice in it",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ nhứt tôi uống la-ve có bỏ nước đá.",
+  "en": "This is the first time I've drunk beer with ice in it.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông thấy có ngon không?",
+  "en": "Oh? Do you find it tasty?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 59,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ cũng ngon.",
+  "en": "It's pretty good.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "hai cái chai",
+  "en": "'two bottles'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "hai chai la-ve",
+  "en": "'two bottles of beer'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "hai cái chai la-ve",
+  "en": "'two beer-bottles'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "chúng tôi",
+  "en": "'we -- excluding you'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "chúng ta",
+  "en": "'we -- including you'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông Hải ở đó.",
+  "en": "'Mr. Hai is there.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông Hải ở đây.",
+  "en": "'Mr. Hai is here.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Đó là khách-sạn Majestic.",
+  "en": "'That's the Majestic Hotel.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Đây là khách-sạn Majestic.",
+  "en": "'This is the Majestic Hotel.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "khách-sạn đó",
+  "en": "'that hotel'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 60,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "khách-sạn nầy",
+  "en": "'this hotel'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "cũng ngon",
+  "en": "'rather tasty' or 'pretty tasty' or 'quite tasty'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Cũng được.",
+  "en": "'That'll be O.K.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thôi",
+  "en": "'only', 'and that's all'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi kêu một chai la-ve.",
+  "en": "'I'm ordering a bottle of beer.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi kêu một chai la-ve thôi.",
+  "en": "'I'm ordering only a bottle of beer.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi uống nước trà.",
+  "en": "'I'm drinking tea.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi uống nước trà thôi.",
+  "en": "'I'm drinking tea and that's all.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "và",
+  "en": "'and'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Hải và cô Liên đi.",
+  "en": "'Mr. Hai and Miss Lien are going.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tiệm ăn đó rẻ và ngon.",
+  "en": "'That restaurant is cheap and good.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 61,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy biết nói và viết tiếng Tàu.",
+  "en": "'He knows how to speak and write Chinese.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "đừng",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đừng đi.",
+  "en": "'Don't go.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông cũng đừng đi.",
+  "en": "'Don't you go, either.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đừng ăn cái đó.",
+  "en": "'Don't eat that.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông đừng cho ông ấy biết.",
+  "en": "'Don't (you) let him know.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "nghe",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông kêu ông ấy giùm tôi nghe!",
+  "en": "'Call him for me, would you?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đừng ăn cái đó nghe!",
+  "en": "'Don't eat that, O.K.?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đi nghe!",
+  "en": "'I'll go — all right?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chúng tôi đợi ở đây nghe!",
+  "en": "'We (i.e. without you) will wait here, O.K.?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Chúng ta đợi ở đây đi!",
+  "en": "'Let's (i.e. us - including you) wait here.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ba",
+  "en": "'three'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ ba",
+  "en": "'third'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "sáu",
+  "en": "'six'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 62,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ sáu",
+  "en": "'sixth'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "một",
+  "en": "'one'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ nhứt",
+  "en": "'first'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai",
+  "en": "'two'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ hai",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ nhì",
+  "en": "'second'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bốn",
+  "en": "'four'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ tư",
+  "en": "'fourth'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "thứ mấy?",
+  "en": "\"the how-many-eth?\"",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ba lần",
+  "en": "'three times'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "lần thứ ba",
+  "en": "'the third time'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bốn người Mỹ",
+  "en": "'four Americans'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "người Mỹ thứ tư",
+  "en": "'the fourth American'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai chiếc xe hơi",
+  "en": "'two cars'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "chiếc xe hơi thứ hai",
+  "en": "'the second car'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "nhì",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "chủ-nhựt",
+  "en": "(Sunday)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy hiểu có rõ không?",
+  "en": "'Does he understand well?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy ở có xa không?",
+  "en": "'Does he live far?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 63,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy thấy có ngon không?",
+  "en": "'Does he find [it] tasty?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy hiểu không rõ.",
+  "en": "'He doesn't understand clearly.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy thấy không ngon.",
+  "en": "'He doesn't find [it] tasty.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy thấy la-ve nầy (có) ngon không?",
+  "en": "'Does he find this beer tasty?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy thấy la-ve nầy không ngon.",
+  "en": "'He doesn't find this beer tasty.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông dùng gì?",
+  "en": "What will you have (or use)?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai ông dùng gì?",
+  "en": "What will you two gentlemen have (or use)?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông đi đâu đó?",
+  "en": "Where are you going?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai ông đi đâu đó?",
+  "en": "Where are you two gentlemen going?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Cô đợi ở đây.",
+  "en": "You wait here.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 64,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai cô đợi ở đây.",
+  "en": "You two young ladies wait here.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông định ghé đâu không?",
+  "en": "Do you plan to stop anywhere?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai ông định ghé đâu không?",
+  "en": "Do you two gentlemen plan to stop anywhere?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông làm cái nầy giùm tôi, được không?",
+  "en": "Would you do this for me?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai ông làm cái nầy giùm tôi, được không?",
+  "en": "Would you two gentlemen do this for me?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Bà muốn gặp ông Jones, phải không?",
+  "en": "You want to see Mr. Jones, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai bà muốn gặp ông Jones, phải không?",
+  "en": "You two ladies want to see Mr. Jones, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Chị hiểu rõ chưa?",
+  "en": "Have you understood clearly?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai chị hiểu rõ chưa?",
+  "en": "Have you two understood clearly?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Anh đi kiếm cái đó giùm tôi đi.",
+  "en": "How about going and looking for that for me?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Hai anh đi kiếm cái đó giùm tôi đi.",
+  "en": "You two go and look for that for me, will you?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Có lẽ ông cũng phải đi nữa.",
+  "en": "Maybe you have to go, too.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Có lẽ hai ông cũng phải đi nữa.",
+  "en": "Maybe you two gentlemen have to go, too.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông dùng gì?",
+  "en": "What will you two gentlemen have (or use)?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông quên gì?",
+  "en": "What did you two gentlemen forget?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông đem gì?",
+  "en": "What did you two gentlemen bring?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông cho gì?",
+  "en": "What did you two gentlemen give?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông dạy gì?",
+  "en": "What do you two gentlemen teach?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông hỏi gì?",
+  "en": "What did you two gentlemen ask?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông xin gì?",
+  "en": "What did you two gentlemen ask for?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 65,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Hai ông cần gì?",
+  "en": "What do you two gentlemen need?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin la-ve.",
+  "en": "May I have beer? (Lit. Let me ask for the beer.)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin cà-phê.",
+  "en": "May I have coffee?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin nước trà.",
+  "en": "May I have tea?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin sữa.",
+  "en": "May I have milk?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin nước lạnh.",
+  "en": "May I have water?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin canh.",
+  "en": "May I have soup?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin cá.",
+  "en": "May I have fish?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin thịt.",
+  "en": "May I have meat?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin cơm.",
+  "en": "May I have (cooked) rice?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin nước mắm.",
+  "en": "May I have fish sauce?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin đường.",
+  "en": "May I have sugar?",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin muối.",
+  "en": "May I have salt?",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin tiêu.",
+  "en": "May I have (black) pepper?",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 66,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin ớt.",
+  "en": "May I have (red) pepper?",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "thịt bò",
+  "en": "'beef'",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "thịt heo",
+  "en": "'pork'",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "thịt gà",
+  "en": "'chicken'",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "thịt vịt",
+  "en": "'duck'",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "tôm",
+  "en": "'shrimp'",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "cua",
+  "en": "'crab'",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "trứng",
+  "en": "'egg'",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "trứng gà",
+  "en": "'chicken egg'",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "hột gà",
+  "en": "'chicken egg'",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "trứng vịt",
+  "en": "'duck egg'",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "hột vịt",
+  "en": "'duck egg'",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "phở",
+  "en": "(noodles and pork or beef in clear broth)",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "mì",
+  "en": "(thin noodles and meat in clear broth)",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "canh",
+  "en": "(thin vegetable soup)",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "cháo",
+  "en": "(thick rice soup)",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "chả giò",
+  "en": "'meat rolls'",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "mắm",
+  "en": "(anchovy-like salted fish)",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "rau",
+  "en": "'green vegetables'",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "khoai",
+  "en": "'potato'",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "bắp",
+  "en": "'corn'",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "đậu",
+  "en": "'beans' or 'peas'",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "cà tô-mát",
+  "en": "'tomato'",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "rau cai",
+  "en": "'mustard green'",
+  "pair": 21,
+  "unclear": [
+   "cai"
+  ]
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "dưa chua",
+  "en": "'pickled vegetables'",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "nấm",
+  "en": "'mushroom'",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "xà-lách",
+  "en": "'lettuce' or 'tossed salad'",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "hành",
+  "en": "'onion'",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "tỏi",
+  "en": "'garlic'",
+  "pair": 26,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "dầu",
+  "en": "'oil'",
+  "pair": 27,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "dấm",
+  "en": "'vinegar'",
+  "pair": 28,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "bánh mì",
+  "en": "'bread'",
+  "pair": 29,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "rượu",
+  "en": "'alcoholic beverages'",
+  "pair": 30,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "la-ve",
+  "en": "'beer'",
+  "pair": 31,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "bia",
+  "en": "'beer'",
+  "pair": 31,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "nước chanh",
+  "en": "'lemonade'",
+  "pair": 32,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "nước cam",
+  "en": "'orangeade' or 'orange juice'",
+  "pair": 33,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "nước dừa",
+  "en": "'coconut milk'",
+  "pair": 34,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "nước mía",
+  "en": "'sugar cane juice'",
+  "pair": 35,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "cà-rem",
+  "en": "'ice cream'",
+  "pair": 36,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "tráng miệng",
+  "en": "'dessert'",
+  "pair": 37,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "trái cây",
+  "en": "'fruit'",
+  "pair": 38,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "chuối",
+  "en": "'banana'",
+  "pair": 39,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "cam",
+  "en": "'orange'",
+  "pair": 40,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "xoài",
+  "en": "'mango'",
+  "pair": 41,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "măng cụt",
+  "en": "'mangosteen'",
+  "pair": 42,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "bom",
+  "en": "'apple'",
+  "pair": 43,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "nho",
+  "en": "'grapes'",
+  "pair": 44,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "thơm",
+  "en": "'pineapple'",
+  "pair": 45,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "mít",
+  "en": "'bread fruit'",
+  "pair": 46,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "chè",
+  "en": "'pudding'",
+  "pair": 47,
+  "unclear": []
+ },
+ {
+  "page": 67,
+  "section": "Supplementary Vocabulary",
+  "kind": "word",
+  "vi": "bánh ngọt",
+  "en": "'cake' or 'pastry'",
+  "pair": 48,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi uống la-ve.",
+  "en": "I'm drinking beer.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi uống la-ve. Ông dùng la-ve không?",
+  "en": "I'm drinking beer. Will you have some (beer)?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi uống nước trà.",
+  "en": "I'm drinking tea.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi uống nước trà. Ông dùng nước trà không?",
+  "en": "I'm drinking tea. Will you have some (tea)?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi kêu cà-phê.",
+  "en": "I'm ordering coffee.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi kêu cà-phê. Ông dùng cà-phê không?",
+  "en": "I'm ordering coffee. Will you have some (coffee)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi bỏ ớt.",
+  "en": "I'm putting red pepper in.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi bỏ ớt. Ông dùng ớt không?",
+  "en": "I'm putting red pepper in. Will you have some (red pepper)?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi ăn thịt.",
+  "en": "I'm eating meat.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi ăn thịt. Ông dùng thịt không?",
+  "en": "I'm eating meat. Will you have some (meat)?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi uống sữa.",
+  "en": "I'm drinking milk.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi uống sữa. Ông dùng sữa không?",
+  "en": "I'm drinking milk. Will you have some (milk)?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi kêu cơm.",
+  "en": "I'm ordering rice.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi kêu cơm. Ông dùng cơm không?",
+  "en": "I'm ordering rice. Will you have some (rice)?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi ăn canh.",
+  "en": "I'm having (lit. eating) soup.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi ăn canh. Ông dùng canh không?",
+  "en": "I'm having soup. Will you have some (soup)?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi bỏ đường.",
+  "en": "I'm putting sugar in.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 68,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Tôi bỏ đường. Ông dùng đường không?",
+  "en": "I'm putting sugar in. Will you have some (sugar)?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một chai la-ve.",
+  "en": "Bring me a bottle of beer.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một tách cà-phê.",
+  "en": "Bring me a cup of coffee.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một ly sữa.",
+  "en": "Bring me a glass of milk.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một chén cơm.",
+  "en": "Bring me a small bowl of rice.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một tô canh.",
+  "en": "Bring me a large bowl of soup.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một dĩa thịt.",
+  "en": "Bring me a dish of meat.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một muỗng đường.",
+  "en": "Bring me a spoonful of sugar.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một ly nước lạnh.",
+  "en": "Bring me a glass of water.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi hai tách cà-phê.",
+  "en": "Bring me two cups of coffee.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi hai cái tách.",
+  "en": "Bring me two cups.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một ly nước lạnh.",
+  "en": "Bring me a glass of water.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một cái ly.",
+  "en": "Bring me a glass.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi hai dĩa cá.",
+  "en": "Bring me two dishes of fish.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi hai cái dĩa.",
+  "en": "Bring me two dishes.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một muỗng đường.",
+  "en": "Bring me a spoonful of sugar.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một cái muỗng.",
+  "en": "Bring me a spoon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi bốn chén cơm.",
+  "en": "Bring me four (small) bowls of rice.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi bốn cái chén.",
+  "en": "Bring me four (small) bowls.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi hai chai la-ve.",
+  "en": "Bring me two bottles of beer.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 69,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi hai cái chai.",
+  "en": "Bring me two bottles.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một tô canh.",
+  "en": "Bring me a (large) bowl of soup.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một cái tô.",
+  "en": "Bring me a (large) bowl.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một tách nước trà.",
+  "en": "Bring me a cup of tea.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một cái tách.",
+  "en": "Bring me a cup.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một dĩa thịt.",
+  "en": "Bring me a dish of meat.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi một cái dĩa.",
+  "en": "Bring me a dish.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông kêu ba chai la-ve, phải không?",
+  "en": "You ordered three bottles of beer, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi kêu hai chai thôi.",
+  "en": "No. I ordered just two.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông xin hai cây viết chì, phải không?",
+  "en": "You asked for two pencils, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi xin một cây thôi.",
+  "en": "No. I asked for just one.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông cần ba người thông-ngôn, phải không?",
+  "en": "You need three interpreters, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi cần hai người thôi.",
+  "en": "No. I need just two.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông uống hai tách cà-phê, phải không?",
+  "en": "You drank two cups of coffee, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi uống một tách thôi.",
+  "en": "No. I drank just one.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông ăn bốn chén cơm, phải không?",
+  "en": "You ate four bowls of rice, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi ăn ba chén thôi.",
+  "en": "No. I ate just three.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông kêu ba ly sữa, phải không?",
+  "en": "You ordered three glasses of milk, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi kêu hai ly thôi.",
+  "en": "No. I ordered just two.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông có hai chiếc xe hơi, phải không?",
+  "en": "You have two cars, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi có một chiếc thôi.",
+  "en": "No. I have just one.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông muốn thêm hai muỗng đường nữa, phải không?",
+  "en": "You want to add two more spoonfuls of sugar, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 70,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi muốn thêm một muỗng nữa thôi.",
+  "en": "No. I want to add just one more spoonful.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông kêu ba dĩa thịt, phải không?",
+  "en": "You ordered three dishes of meat, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi kêu hai dĩa thôi.",
+  "en": "No. I ordered just two.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông định kêu thêm hai tô canh nữa, phải không?",
+  "en": "You plan to order two more (large) bowls of soup, right?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi định kêu thêm một tô nữa thôi.",
+  "en": "No. I plan to order only one more.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông kêu giùm tôi một chai la-ve thôi.",
+  "en": "Order just a bottle of beer for me.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ ông kêu giùm tôi một chai la-ve thôi.",
+  "en": "Please order just a bottle of beer for me.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô làm cái nầy giùm ông Hải, được không?",
+  "en": "Do this for Mr. Hai, O.K.?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ cô làm cái nầy giùm ông Hải, được không?",
+  "en": "Please do this for Mr. Hai, O.K.?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Chị mua thêm sáu cái ly nữa.",
+  "en": "Buy six more glasses.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ chị mua thêm sáu cái ly nữa.",
+  "en": "Please buy six more glasses.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông hỏi ông ấy giùm tôi, được không?",
+  "en": "Ask him for me, O.K.?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ ông hỏi ông ấy giùm tôi, được không?",
+  "en": "Please ask him for me, O.K.?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô gởi cuốn sách nầy cho ông Long.",
+  "en": "Send this book for Mr. Long.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ cô gởi cuốn sách nầy cho ông Long.",
+  "en": "Please send this book for Mr. Long.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông xin giùm tôi bốn cái như vậy.",
+  "en": "Ask for four (things) like that for me.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ ông xin giùm tôi bốn cái như vậy.",
+  "en": "Please ask for four (things) like that for me.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông lo về việc đó giùm tôi, được không?",
+  "en": "Take care of that matter for me, O.K.?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ ông lo về việc đó giùm tôi, được không?",
+  "en": "Please take care of that matter for me, O.K.?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô làm ơn chỉ đường cho bà ấy nghe.",
+  "en": "Do [me] the favor of showing her the way, will you?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 71,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ cô làm ơn chỉ đường cho bà ấy nghe.",
+  "en": "Please do [me] the favor of showing her the way, will you?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Hai ông đi kiếm ông Hải giùm tôi đi.",
+  "en": "How about you two gentlemen going and looking for Mr. Hai for me?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Nhờ hai ông đi kiếm ông Hải giùm tôi đi.",
+  "en": "Would you two gentlemen please go and look for Mr. Hai for me?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Anh đem cho tôi hai chai la-ve.",
+  "en": "Bring me two bottles of beer.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Anh đem cho chúng tôi hai chai la-ve.",
+  "en": "Bring us (= him and me) two bottles of beer.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Cô làm cái nầy giùm tôi, được không?",
+  "en": "(You) do this for me, O.K.?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Cô làm cái nầy giùm chúng tôi, được không?",
+  "en": "(You) do this for us, O.K.?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi chưa hiểu rõ.",
+  "en": "I haven't understood clearly yet.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chúng tôi chưa hiểu rõ.",
+  "en": "We haven't understood clearly yet.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông ấy dạy tôi tiếng Việt.",
+  "en": "He taught me Vietnamese.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông ấy dạy chúng tôi tiếng Việt.",
+  "en": "He taught us Vietnamese.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi sẽ đợi ở đây.",
+  "en": "I will wait here.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chúng tôi sẽ đợi ở đây.",
+  "en": "We will wait here.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chị đem cho tôi một tô cơm.",
+  "en": "Bring me a (large) bowl of rice.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chị đem cho chúng tôi một tô cơm.",
+  "en": "Bring us a (large) bowl of rice.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Có ông Liên ra sân máy bay đón tôi.",
+  "en": "There is a Mr. Lien who is coming out to the airport to meet me.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Có ông Liên ra sân máy bay đón chúng tôi.",
+  "en": "There is a Mr. Lien who is coming out to the airport to meet us.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi với tôi không?",
+  "en": "Do you want to go with me?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông muốn đi với chúng tôi không?",
+  "en": "Do you want to go with us?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi cần một người như vậy.",
+  "en": "I need a person like that.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 72,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chúng tôi cần một người như vạy.",
+  "en": "We need a person like that.",
+  "pair": 8,
+  "unclear": [
+   "vạy"
+  ]
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Anh đem cho chúng tôi một tách cà-phê.",
+  "en": "Bring us a cup of coffee.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "một chai la-ve",
+  "en": "a bottle of beer",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Anh đem cho chúng tôi một tách cà-phê và một chai la-ve.",
+  "en": "Bring us a cup of coffee and a bottle of beer.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi kêu thịt.",
+  "en": "I'm ordering meat.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "cá",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi kêu thịt và cá.",
+  "en": "I'm ordering meat and fish.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông Phương cũng đi nữa.",
+  "en": "Mr. Phuong is also going.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "cô Châu",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông Phương và cô Châu cũng đi nữa.",
+  "en": "Mr. Phuong and Miss Chau are also going.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy biết nói tiếng Anh.",
+  "en": "He knows how to speak English.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "tiếng Pháp",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông ấy biết nói tiếng Anh và tiếng Pháp.",
+  "en": "He knows how to speak English and French.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông dùng đường không?",
+  "en": "Will you have sugar?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "sữa",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông dùng đường và sữa không?",
+  "en": "Will you have sugar and milk?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi định ghé Nhựt mua một cái đồng-hồ.",
+  "en": "I plan to stop in Japan and buy a watch.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "một cái áo mưa",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Tôi định ghé Nhựt mua một cái đồng-hồ và một cái áo mưa.",
+  "en": "I plan to stop in Japan and buy a watch and a raincoat.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Chúng tôi cần nước đá.",
+  "en": "We need ice.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "hai cái ly",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Chúng tôi cần nước đá và hai cái ly.",
+  "en": "We need ice and two glasses.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ở Sài-gòn khách-sạn Majestic lớn hơn hết.",
+  "en": "In Saigon the Majestic Hotel is biggest.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "khách-sạn Caravelle",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ở Sài-gòn khách-sạn Majestic và khách-sạn Caravelle lớn hơn hết.",
+  "en": "In Saigon the Majestic Hotel and the Caravelle Hotel are the biggest.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Nhờ ông kêu giùm tôi một dĩa cá thôi.",
+  "en": "Please order just a dish of fish for me.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "cue",
+  "vi": "một tô canh",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 73,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Nhờ ông kêu giùm tôi một dĩa cá và một tô canh thôi.",
+  "en": "Please order just a dish of fish and a bowl of soup for me.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi kêu thịt. Tôi kêu cá.",
+  "en": "I'm ordering meat. I'm ordering fish.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi kêu thịt và cá.",
+  "en": "I'm ordering meat and fish.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tiệm ăn đó rẻ. Tiệm ăn đó ngon.",
+  "en": "That restaurant is cheap. That restaurant is good.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tiệm ăn đó rẻ và ngon.",
+  "en": "That restaurant is cheap and good.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông ấy biết nói tiếng Tàu. Ông ấy biết viết tiếng Tàu.",
+  "en": "He knows how to speak Chinese. He knows how to write Chinese.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông ấy biết nói và viết tiếng Tàu.",
+  "en": "He knows how to speak and write Chinese.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Khách-sạn đó rẻ. Khách-sạn đó gần.",
+  "en": "That hotel is cheap. That hotel is nearby.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Khách-sạn đó rẻ và gần.",
+  "en": "That hotel is cheap and nearby.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông Hải chưa biết. Cô Liên chưa biết.",
+  "en": "Mr. Hai doesn't know yet. Miss Lien doesn't know yet.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông Hải và cô Liên chưa biết.",
+  "en": "Mr. Hai and Miss Lien don't know yet.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi muốn bán chiếc xe hơi. Tôi muốn mua một cái nhà.",
+  "en": "I want to sell the car. I want to buy a house.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi muốn bán chiếc xe hơi và mua một cái nhà.",
+  "en": "I want to sell the car and buy a house.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông Brown viết tiếng Việt rõ. Ông Brown viết tiếng Việt hay.",
+  "en": "Mr. Brown writes Vietnamese clearly. Mr. Brown writes Vietnamese well.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông Brown viết tiếng Việt rõ và hay.",
+  "en": "Mr. Brown writes Vietnamese clearly and well.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin tiêu. Ông cho tôi xin muối.",
+  "en": "May I have (black) pepper? May I have salt?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin tiêu và muối.",
+  "en": "May I have (black) pepper and salt?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi chưa đi miền Trung lần nào hết. Tôi chưa đi miền Cao-Nguyên lần nào hết.",
+  "en": "I haven't ever been to Central Vietnam. I haven't ever been to the Highlands.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 74,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi chưa đi miền Trung và miền Cao-Nguyên lần nào hết.",
+  "en": "I haven't ever been to Central Vietnam or the Highlands.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông kêu nước trà và cà-phê, phải không?",
+  "en": "You ordered tea and coffee, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi kêu nước trà thôi.",
+  "en": "No. I ordered just tea.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông biết nói tiếng Pháp và tiếng Anh, phải không?",
+  "en": "You know how to speak French and English, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi biết nói tiếng Pháp thôi.",
+  "en": "No. I know how to speak just French.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông bỏ tiêu và ớt, phải không?",
+  "en": "You put in black pepper and red pepper, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi bỏ tiêu thôi.",
+  "en": "No. I put in just black pepper.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông cần đường và sữa, phải không?",
+  "en": "You need sugar and milk, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi cần đường thôi.",
+  "en": "No. I need just sugar.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông cần hai cái ly và nước đá, phải không?",
+  "en": "You need two glasses and ice, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi cần hai cái ly thôi.",
+  "en": "No. I need just two glasses.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông muốn xin cái nầy và hai cái đó, phải không?",
+  "en": "You want (to ask for) this one and those two, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi muốn xin cái nầy thôi.",
+  "en": "No. I want (to ask for) just this one.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông kiếm ông Châu và ông Hải, phải không?",
+  "en": "You're looking for Mr. Chau and Mr. Hai, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi kiếm ông Châu thôi.",
+  "en": "No. I'm looking for just Mr. Chau.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông phải làm việc sáng thứ bảy và sáng chủ-nhựt, phải không?",
+  "en": "You have to work Saturday morning and Sunday morning, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi phải làm việc sáng thứ bảy thôi.",
+  "en": "No. I have to work just Saturday morning.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông muốn cho ba cái ở đằng kia và hai cái ở đằng nầy, phải không?",
+  "en": "You want to give those three things over there and these two things [here], right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 75,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi muốn cho ba cái ở đằng kia thôi.",
+  "en": "No. I want to give just those three things over there.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ ông và anh Châu phải đi mua cái đó.",
+  "en": "You and Chau may have to go and buy that.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng tôi đi mua ở đâu?",
+  "en": "O.K. (In that case) where will we (i.e. he and I) go and buy [it]?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ ông và tôi phải đi mua cái đó.",
+  "en": "You and I may have to go and buy that.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng ta đi mua ở đâu?",
+  "en": "O.K. (In that case) where will we (i.e. you and I) go and buy [it]?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ ông và tôi phải đi gởi cái đó.",
+  "en": "You and I may have to go and send that.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng ta đi gởi ở đâu?",
+  "en": "O.K. Where will we go and send [it]?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ các ông phải đi kiếm cái đó.",
+  "en": "You (pl.) may have to go and look for that.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng tôi đi kiếm ở đâu?",
+  "en": "O.K. Where will we go and look for [it]?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ các ông và tôi phải đi xin cái đó.",
+  "en": "You (pl.) and I may have to go and ask for that.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng ta đi xin ở đâu?",
+  "en": "O.K. Where will we go and ask for [it]?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ các ông và cô Liên phải đi coi cái đó.",
+  "en": "You (pl.) and Miss Lien may have to go and see that.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng tôi đi coi ở đâu?",
+  "en": "O.K. Where will we go and see [it]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ ông và bà Phương phải đi trả cái đó.",
+  "en": "You and Mrs. Phuong may have to go and return that.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng tôi đi trả ở đâu?",
+  "en": "O.K. Where will we go and return [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ hai ông và tôi phải đi mượn cái đó.",
+  "en": "You two gentlemen and I may have to go and borrow that.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng ta đi mượn ở đâu?",
+  "en": "O.K. Where will we go and borrow [it]?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ ông, cô Liên và tôi phải đi nghe cái đó.",
+  "en": "You, Miss Lien and I may have to go and hear that.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng ta đi nghe ở đâu?",
+  "en": "O.K. Where will we go and hear [it]?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Có lẽ các ông phải đi làm cái đó.",
+  "en": "You (pl.) may have to go and do that.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 76,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cũng được. Vậy thì chúng tôi đi làm ở đâu?",
+  "en": "O.K. Where will we go and do [it]?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn bỏ nước đá.",
+  "en": "I don't want to put ice in [it].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng bỏ (nước đá).",
+  "en": "Then don't (put ice in it).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn hỏi ông Phương.",
+  "en": "I don't want to ask Mr. Phuong.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng hỏi (ông Phương).",
+  "en": "Then don't (ask Mr. Phuong).",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn làm cái đó.",
+  "en": "I don't want to do that.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng làm (cái đó).",
+  "en": "Then don't (do that).",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn uống nước trà.",
+  "en": "I don't want to drink tea.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng uống (nước trà).",
+  "en": "Then don't (drink tea).",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn hút thuốc đó.",
+  "en": "I don't want to smoke those cigarettes.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng hút (thuốc đó).",
+  "en": "Then don't (smoke those cigarettes).",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn ăn cá.",
+  "en": "I don't want to eat fish.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng ăn (cá).",
+  "en": "Then don't (eat fish).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn kêu canh.",
+  "en": "I don't want to order soup.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng kêu (canh).",
+  "en": "Then don't (order soup).",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn ở khách-sạn đó.",
+  "en": "I don't want to stay at that hotel.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng ở (khách-sạn đó).",
+  "en": "Then don't (stay at that hotel).",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi không muốn cho tiền.",
+  "en": "I don't want to give money.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 77,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Vậy thì đừng cho (tiền).",
+  "en": "Then don't (give money).",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông làm cái đó giùm tôi (nghe!)",
+  "en": "Do that for me, (will you?)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên làm cái đó giùm tôi (nghe!)",
+  "en": "Don't forget to do that for me, (will you?)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông đi đón ông Hải (nghe!)",
+  "en": "Go and meet Mr. Hai, (will you?)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên đi đón ông Hải (nghe!)",
+  "en": "Don't forget to go and meet Mr. Hai, (will you?)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông xin cho tôi hai cái (nghe!)",
+  "en": "Ask for two for me, (will you?)",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên xin cho tôi hai cái (nghe!)",
+  "en": "Don't forget to ask for two for me, (will you?)",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông đợi tôi ở trước mặt khách-sạn (nghe!)",
+  "en": "Wait for me in front of the hotel, (will you?)",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên đợi tôi ở trước mặt khách-sạn nghe!",
+  "en": "Don't forget to wait for me in front of the hotel, (will you?)",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông hỏi ông ấy giùm tôi (nghe!)",
+  "en": "Ask him for me, (will you?)",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên hỏi ông ấy giùm tôi (nghe!)",
+  "en": "Don't forget to ask him for me, (will you?)",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông trả cuốn nầy cho ông ấy (nghe!)",
+  "en": "Return this book to him, (will you?)",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên trả cuốn nầy cho ông ấy (nghe!)",
+  "en": "Don't forget to return this book to him, (will you?)",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông cho anh ấy chừng năm chục đồng (nghe!)",
+  "en": "Give him about 50$, (will you?)",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên cho anh ấy chừng năm chục đồng (nghe!)",
+  "en": "Don't forget to give him about 50$, (will you?)",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Sáng mai ông đến sớm (nghe!)",
+  "en": "Tomorrow morning come early, (will you?)",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Sáng mai đừng quên đến sớm (nghe!)",
+  "en": "Tomorrow morning don't forget to come early, (will you?)",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Ông chỉ đường cho cô ấy giùm tôi (nghe!)",
+  "en": "Show her the way for me, (will you?)",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 78,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Đừng quên chỉ đường cho cô ấy giùm tôi (nghe!)",
+  "en": "Don't forget to show her the way for me, (will you?)",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên cho nước đá (nghe!)",
+  "en": "Don't forget to give me ice, (will you?)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ cho nước đá (nghe!)",
+  "en": "Remember to give me ice, (will you?)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên mua cái đó giùm tôi (nghe!)",
+  "en": "Don't forget to buy that for me, (will you?)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ mua cái đó giùm tôi (nghe!)",
+  "en": "Remember to buy that for me, (will you?)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên hỏi ông Châu giùm tôi (nghe!)",
+  "en": "Don't forget to ask Mr. Chau for me, (will you?)",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ hỏi ông Châu giùm tôi (nghe!)",
+  "en": "Remember to ask Mr. Chau for me, (will you?)",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên xin chừng mười lăm cuốn (nghe!)",
+  "en": "Don't forget to ask for about 15 (volumes), (will you?)",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ xin chừng mười lăm cuốn (nghe!)",
+  "en": "Remember to ask for about 15 (volumes), (will you?)",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên bỏ nước mắm và ớt (nghe!)",
+  "en": "Don't forget to put in fish sauce and red pepper, (will you?)",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ bỏ nước mắm và ớt (nghe!)",
+  "en": "Remember to put in fish sauce and red pepper, (will you?)",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên ra sân máy bay đón ông Hải (nghe!)",
+  "en": "Don't forget to go out to the airport and meet Mr. Hai, (will you?)",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ ra sân máy bay đón ông Hải (nghe!)",
+  "en": "Remember to go out to the airport and meet Mr. Hai, (will you?)",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên đến sớm (nghe!)",
+  "en": "Don't forget to come early, (will you?)",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ đến sớm (nghe!)",
+  "en": "Remember to come early, (will you?)",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên đợi tôi ở đó (nghe!)",
+  "en": "Don't forget to wait for me there, (will you?)",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ đợi tôi ở đó (nghe!)",
+  "en": "Remember to wait for me there, (will you?)",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Đừng quên làm cái nầy giùm ông Long (nghe!)",
+  "en": "Don't forget to do this for Mr. Long, (will you?)",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 79,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Nhớ làm cái nầy giùm ông Long (nghe!)",
+  "en": "Remember to do this for Mr. Long, (will you?)",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không lại đó.",
+  "en": "I'm not going there.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không lại đó. Ông cũng đừng lại (nghe!)",
+  "en": "I'm not going there. Don't you go either, (O.K.?)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không mua cái đó.",
+  "en": "I'm not buying that.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không mua cái đó. Ông cũng đừng mua (nghe!)",
+  "en": "I'm not buying that. Don't you buy [it] either, (O.K.?)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không chỉ cho ông ấy.",
+  "en": "I'm not showing [it] to him.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không chỉ cho ông ấy. Ông cũng đừng chỉ (nghe!)",
+  "en": "I'm not showing [it] to him. Don't you show [it] either, (O.K.?)",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không uống nước lạnh ở đây.",
+  "en": "I don't drink (cold) water here.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không uống nước lạnh ở đây. Ông cũng đừng uống (nghe!)",
+  "en": "I don't drink (cold) water here. Don't you drink [it] either, (O.K.?)",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không trả tiền.",
+  "en": "I'm not paying.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không trả tiền. Ông cũng đừng trả (nghe!)",
+  "en": "I'm not paying. Don't you pay either, (O.K.?)",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Chúng tôi không nói cái đó.",
+  "en": "We don't say that.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Chúng tôi không nói cái đó. Ông cũng đừng nói (nghe!)",
+  "en": "We don't say that. Don't you say [it] either, (O.K.?)",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không đợi hai ông ấy.",
+  "en": "I'm not waiting for those two gentlemen.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 80,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi không đợi hai ông ấy. Ông cũng đừng đợi (nghe!)",
+  "en": "I'm not waiting for those two gentlemen. Don't you wait either, (O.K.?)",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông Hải và tôi không cho tiền.",
+  "en": "Mr. Hai and I are not giving [any] money.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông Hải và tôi không cho tiền. Ông cũng đừng cho (nghe!)",
+  "en": "Mr. Hai and I are not giving [any] money. Don't you give [any] either, (O.K.?)",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Chúng tôi sẽ không hỏi ông ấy.",
+  "en": "We will not ask him.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Chúng tôi sẽ không hỏi ông ấy. Ông cũng đừng hỏi (nghe!)",
+  "en": "We will not ask him. Don't you ask [him] either, (O.K.?)",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ nhứt tôi uống la-ve nầy.",
+  "en": "This is the first time that I've drunk this beer.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ nhì tôi uống la-ve nầy.",
+  "en": "This is the second time that I've drunk this beer.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ ba tôi uống la-ve nầy.",
+  "en": "This is the third time that I've drunk this beer.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ tư tôi uống la-ve nầy.",
+  "en": "This is the fourth time that I've drunk this beer.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 81,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ năm tôi uống la-ve nầy.",
+  "en": "This is the fifth time that I've drunk this beer.",
+  "pair": 5,
+  "unclear": [
+   "là"
+  ]
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Tôi uống la-ve \"Ba mươi ba\" một lần rồi.",
+  "en": "I've drunk \"33\" Beer once already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ nhứt tôi uống la-ve \"Ba mươi ba\".",
+  "en": "That was the first time I drank \"33\" Beer.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy qua Việt-Nam hai lần rồi.",
+  "en": "He has been over to Vietnam twice already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ nhì ông ấy qua Việt-Nam.",
+  "en": "That was the second time he went over to Vietnam.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Tôi ăn ở nhà hàng Thanh-Thế bốn lần rồi.",
+  "en": "I've eaten at the Thanh-The Restaurant four times already.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ tư tôi ăn ở nhà hàng Thanh-Thế.",
+  "en": "That was the fourth time I ate at the Thanh-The Restaurant.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Cô ấy hỏi tôi ba lần rồi.",
+  "en": "She asked me three times already.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ ba cô ấy hỏi tôi.",
+  "en": "That was the third time she asked me.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chúng tôi gặp bà ấy một lần rồi.",
+  "en": "We've met her once already.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ nhứt chúng tôi gặp bà ấy.",
+  "en": "That was the first time we met her.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy phải làm lại ba lần rồi.",
+  "en": "He has had to re-do [it] three times already.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ ba ông ấy phải làm lại.",
+  "en": "That was the third time he had to re-do [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Tôi đi Cần-Thơ bằng xe đò hai lần rồi.",
+  "en": "I have gone to Can-Tho by bus twice already.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ nhì tôi đi Cần-Thơ bằng xe đò.",
+  "en": "That was the second time I went to Can-Tho by bus.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Anh ấy đến trễ bốn lần rồi.",
+  "en": "He has come late four times already.",
+  "pair": 7,
+  "unclear": [
+   "trễ"
+  ]
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ tư anh ấy đến trễ.",
+  "en": "That was the fourth time he came late.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Tôi ăn thử nước mắm một lần rồi.",
+  "en": "I've tried eating fish sauce once already.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 82,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Đó là lần thứ nhứt tôi ăn thử nước mắm.",
+  "en": "That was the first time I tried eating fish sauce.",
+  "pair": 8,
+  "unclear": []
+ }
+]

@@ -1,0 +1,1545 @@
+{
+ "source": "FSI Vietnamese Basic Course, Volume 1, Lesson 3 (US public domain)",
+ "respell": {
+  "cảm": "cám",
+  "dây": "giây",
+  "này": "nầy"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "nu": "nuu",
+  "jonathan": "johnson"
+ },
+ "entries": [
+  {
+   "vi": "đến hồi nào",
+   "en": "arrived when?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đi hồi nào",
+   "en": "went when?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đến hôm qua",
+   "en": "arrived yesterday",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "mới",
+   "en": "just",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "mới đến hôm qua",
+   "en": "just arrived yesterday",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "mới đi hôm qua",
+   "en": "just went yesterday",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến.",
+   "en": "I just arrived",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải mới đi.",
+   "en": "Mr. Hai just went'. or 'Mr. Hai just left",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Ông tên gì?",
+   "en": "Excuse me. What's your name? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi bà. Bà tên gì?",
+   "en": "Excuse me. What's your name? (to an older or married woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi cô. Cô tên gì?",
+   "en": "Excuse me. What's your name? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông tên gì?",
+   "en": "What's your name? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông nói gì?",
+   "en": "What are you saying? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà nói gì?",
+   "en": "What are you saying? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà học gì?",
+   "en": "What are you studying? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô học gì?",
+   "en": "What are you studying? (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô nói gì?",
+   "en": "What are you saying? (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học gì?",
+   "en": "What are you studying? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Hải. Còn ông, ông tên gì?",
+   "en": "My name's Hai. What's your name? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Đoàn. Còn bà, bà tên gì?",
+   "en": "My name's Doan. What's your name? (to an older or married woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Phương. Còn cô, cô tên gì?",
+   "en": "My name's Phương. What's your name? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Liên. Còn ông, ông tên gì?",
+   "en": "My name's Lien. What's your name? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Đoàn. Còn cô, cô tên gì?",
+   "en": "My name's Doan. What's your name? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Phương. Còn ông, ông tên gì?",
+   "en": "My name's Phuong. What's your name? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Mỹ, phải không?",
+   "en": "You're an American, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Anh, phải không?",
+   "en": "You're English, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Việt, phải không?",
+   "en": "You're Vietnamese, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Pháp, phải không?",
+   "en": "You're French, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Tàu, phải không?",
+   "en": "You're Chinese, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Bắc, phải không?",
+   "en": "You're a Northern Vietnamese, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Trung, phải không?",
+   "en": "You're a Central Vietnamese, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Nam, phải không?",
+   "en": "You're a Southern Vietnamese, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Sài-gòn, phải không?",
+   "en": "You're from Saigon, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Huế, phải không?",
+   "en": "You're from Hue, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Hà-nội, phải không?",
+   "en": "You're from Hanoi, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Việt-Nam hồi nào?",
+   "en": "When did you arrive in Vietnam? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Mỹ hồi nào?",
+   "en": "When did you arrive in America? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Sài-gòn hồi nào?",
+   "en": "When did you arrive in Saigon? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Huế hồi nào?",
+   "en": "When did you arrive in Hue? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Đà-Nẵng hồi nào?",
+   "en": "When did you arrive in Da-Nang? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Đà-Lạt hồi nào?",
+   "en": "When did you arrive in Da-Lat? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Nha-Trang hồi nào?",
+   "en": "When did you arrive in Nha-Trang? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Biên-Hòa hồi nào?",
+   "en": "When did you arrive in Bien-Hoa? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Hoa-Thịnh-Đốn hồi nào?",
+   "en": "When did you arrive in Washington? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Nữu-Ước hồi nào?",
+   "en": "When did you arrive in New York? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến Cựu-Kim-Sơn hồi nào?",
+   "en": "When did you arrive in San Francisco? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi là người Trung.",
+   "en": "I'm a Central Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi là người Nam.",
+   "en": "I'm a Southern Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi là người Bắc.",
+   "en": "I'm a Northern Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi là người Việt.",
+   "en": "I'm Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Biên-Hòa, phải không?",
+   "en": "You're from Bien-Hoa, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Đà-Nẵng, phải không?",
+   "en": "You're from Da-Nang, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông là người Nha-Trang, phải không?",
+   "en": "You're from Nha-Trang, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến hôm qua.",
+   "en": "I just arrived yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến tuần trước.",
+   "en": "I just arrived last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến tháng trước.",
+   "en": "I just arrived last month.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến năm ngoái.",
+   "en": "I just arrived last year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến hôm nay.",
+   "en": "I just arrived today.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà băng hôm qua.",
+   "en": "I went to the bank yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đi lại nhà băng hôm qua.",
+   "en": "I just went to the bank yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến Việt-Nam hôm qua.",
+   "en": "I arrived in Vietnam yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến Việt-Nam hôm qua.",
+   "en": "I just arrived in Viet-Nam yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại trường hôm nay.",
+   "en": "I went to the school today.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đi lại trường hôm nay.",
+   "en": "I just went to the school today.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến Sài-gòn tháng trước.",
+   "en": "I arrived in Saigon last month.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến Sài-gòn tháng trước.",
+   "en": "I just arrived in Saigon last month.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại khách-sạn Majestic tuần trước.",
+   "en": "I went to the Majestic Hotel last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đi lại khách-sạn Majestic tuần trước.",
+   "en": "I just went to the Majestic Hotel last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến Mỹ năm ngoái.",
+   "en": "I arrived in America last year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến Mỹ năm ngoái.",
+   "en": "I just arrived in America last year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà giây thép hôm qua.",
+   "en": "I went to the post office yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đi lại nhà giây thép hôm qua.",
+   "en": "I just went to the post office yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến Đà-Nẵng tháng trước.",
+   "en": "I arrived in Da-Nang last month.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến Đà-Nẵng tháng trước.",
+   "en": "I just arrived in Da-Nang last month.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà băng tuần trước.",
+   "en": "I went to the bank last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đi lại nhà băng tuần trước.",
+   "en": "I just went to the bank last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến tuần trước, phải không?",
+   "en": "You arrived last week, didn't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Tôi mới đến hôm qua.",
+   "en": "No. I just arrived yesterday.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến năm ngoái, phải không?",
+   "en": "You arrived last year, didn't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Tôi mới đến tháng trước.",
+   "en": "No. I just arrived last month.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến hôm qua, phải không?",
+   "en": "You arrived yesterday, didn't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Tôi mới đến hôm nay.",
+   "en": "No. I just arrived today.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến tháng trước, phải không?",
+   "en": "You arrived last month, didn't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không phải. Tôi mới đến tuần trước.",
+   "en": "No. I just arrived last week.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải nói tiếng Anh giỏi lắm!",
+   "en": "Mr. Hai speaks English very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Liên nói tiếng Anh giỏi lắm!",
+   "en": "Miss Lien speaks English very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Liên nói tiếng Tàu giỏi lắm!",
+   "en": "Miss Lien speaks Chinese very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Phương nói tiếng Tàu giỏi lắm!",
+   "en": "Mrs. Phuong speaks Chinese very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Phương nói tiếng Pháp giỏi lắm!",
+   "en": "Mrs. Phuong speaks French very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Johnson nói tiếng Pháp giỏi lắm!",
+   "en": "Miss Johnson speaks French very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Johnson nói tiếng Việt giỏi lắm!",
+   "en": "Miss Johnson speaks Vietnamese very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Smith nói tiếng Việt giỏi lắm!",
+   "en": "Mr. Smith speaks Vietnamese very well!",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi nói tiếng Việt.",
+   "en": "I speak Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng nói tiếng Việt.",
+   "en": "I speak Vietnamese, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Pháp.",
+   "en": "I study French.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng học tiếng Pháp.",
+   "en": "I study French, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà giây thép.",
+   "en": "I am going to the post office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng đi lại nhà giây thép.",
+   "en": "I'm going to the post office, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi nói tiếng Anh.",
+   "en": "I speak English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng nói tiếng Anh.",
+   "en": "I speak English, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi là người Mỹ.",
+   "en": "I'm an American.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng là người Mỹ.",
+   "en": "I'm an American, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Phương.",
+   "en": "My name is Phương.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng tên là Phương.",
+   "en": "My name is Phuong, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi nói tiếng Tàu.",
+   "en": "I speak Chinese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng nói tiếng Tàu.",
+   "en": "I speak Chinese, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi lại tiệm ăn Ngọc-Lan-Đình.",
+   "en": "I'm going to the Ngoc-Lan-Dinh Restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng lại tiệm ăn Ngọc-Lan-Đình.",
+   "en": "I'm going to the Ngoc-Lan-Din Restaurant, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Việt ở Mỹ.",
+   "en": "I studied Vietnamese in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi cũng học tiếng Việt ở Mỹ.",
+   "en": "I studied Vietnamese in America, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học tiếng Việt ở đâu?",
+   "en": "Where did you study Vietnamese? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà học tiếng Anh ở đâu?",
+   "en": "Where did you study English? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Đoàn học tiếng Pháp ở đâu?",
+   "en": "Where did Mr. Doan study French?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Liên học tiếng Tàu ở đâu?",
+   "en": "Where did Mrs. Lien study Chinese?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Phương học tiếng Anh ở đâu?",
+   "en": "Where did Miss Phuong study English?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Johnson học tiếng Việt ở đâu?",
+   "en": "Where did Mr. Johnson study Vietnamese?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Hải học tiếng Pháp ở đâu?",
+   "en": "Where did Mrs. Hai study French?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Đoàn học tiếng Tàu ở đâu?",
+   "en": "Where did Miss Doan study Chinese?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Anh ở Việt-Nam.",
+   "en": "I studied English in Vietnam.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Pháp ở Mỹ.",
+   "en": "I studied French in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Tàu ở Anh.",
+   "en": "I studied Chinese in England.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Anh ở Pháp.",
+   "en": "I studied English in France.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Bắc ở Nữu-Ước.",
+   "en": "I studied Northern Vietnamese in New York.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Pháp ở Anh.",
+   "en": "I studied French in England.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Nam ở Sài-gòn.",
+   "en": "I studied Southern Vietnamese in Saigon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học tiếng Anh ở đâu?",
+   "en": "Where did you study English? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học tiếng Pháp ở đâu?",
+   "en": "Where did you study French? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học (tiếng Pháp) ở Việt-Nam.",
+   "en": "I studied (French) in Vietnam.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học tiếng Tàu ở đâu?",
+   "en": "Where did you study Chinese? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học (tiếng Tàu) ở Mỹ.",
+   "en": "I studied (Chinese) in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học (tiếng Việt) ở Anh.",
+   "en": "I studied (Vietnamese) in England.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học (tiếng Tàu) ở Pháp.",
+   "en": "I studied (Chinese) in France.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học (tiếng Anh) ở Mỹ.",
+   "en": "I studied (English) in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học ở Mỹ.",
+   "en": "I studied in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học ở Mỹ. Còn ông, ông học ở đâu?",
+   "en": "I studied in America. And where did you study? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Đoàn.",
+   "en": "My name is Doan.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Đoàn. Còn ông, ông tên gì?",
+   "en": "My name is Doan. And what's your name? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà băng.",
+   "en": "I'm going to the bank.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà băng. Còn ông, ông đi đâu?",
+   "en": "I'm going to the bank. And where are you going? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học ở Huế.",
+   "en": "I'm studying in Hue.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học ở Huế. Còn ông, ông học ở đâu?",
+   "en": "I'm studying in Hue. And where are you studying? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mới đến Việt-Nam hôm qua. Còn ông, ông đến Việt-Nam hồi nào?",
+   "en": "I just arrived in Viet-Nam yesterday. And when did you arrive in Viet-Nam? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Việt.",
+   "en": "I'm studying Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Việt. Còn ông, ông học gì?",
+   "en": "I'm studying Vietnamese. And what are you studying? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến Sài-gòn tháng trước. Còn ông, ông đến Sài-gòn hồi nào?",
+   "en": "I arrived in Saigon last month. And when did you arrive in Saigon? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà ga.",
+   "en": "I'm going to the railroad station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà ga. Còn ông, ông đi đâu?",
+   "en": "I'm going to the railroad station. And where are you going? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi Huế.",
+   "en": "I'm going to Hue.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi Huế. Còn ông, ông đi đâu?",
+   "en": "I'm going to Hue. And where are you going? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học ở Pháp.",
+   "en": "I studied in France.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học ở đâu?",
+   "en": "Where did you study? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên Hải.",
+   "en": "My name is Hai.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đến hồi nào?",
+   "en": "When did you arrive? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi lại tuần trước.",
+   "en": "I went last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông lại hồi nào?",
+   "en": "When did you go? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến năm ngoái.",
+   "en": "I arrived last year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi đâu đó?",
+   "en": "Where are you going? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đi lại nhà thương Grall.",
+   "en": "I'm going to Grall Hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi tên Hải.",
+   "en": "My name is Hai.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học tiếng Anh.",
+   "en": "I'm studying English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Ông học gì?",
+   "en": "Excuse me. What are you studying? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi học tiếng Anh.",
+   "en": "I'm studying English.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Ông đi đâu?",
+   "en": "Excuse me. Where are you going? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi đi lại nhà ga.",
+   "en": "I'm going to the station.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Ông học ở đâu?",
+   "en": "Excuse me. Where did you study? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi học ở Mỹ.",
+   "en": "I studied in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến hôm qua.",
+   "en": "I arrived yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi ông. Ông đến hồi nào?",
+   "en": "Excuse me. When did you arrive? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi đến hôm qua.",
+   "en": "I arrived yesterday.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên Phương.",
+   "en": "My name is Phuong.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi tên Phương.",
+   "en": "My name is Phuong.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi đi lại nhà giây thép.",
+   "en": "I'm going to the post office.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi đến tuần trước.",
+   "en": "I arrived last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi đến tuần trước.",
+   "en": "I arrived last week.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi học ở Việt-Nam.",
+   "en": "I studied in Viet-Nam.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi học ở Việt-Nam.",
+   "en": "I studied in Vietnam.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chào cô.",
+   "en": "Hello you. (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chào ông.",
+   "en": "Hello you. (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô mới đến, phải không?",
+   "en": "You just arrived, didn't you? (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Còn ông, ông đến hồi nào?",
+   "en": "Yes. And when did you arrive? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi cũng mới đến.",
+   "en": "I just arrived, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đó là cô Smith, phải không?",
+   "en": "That's Miss Smith, isn't it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Ồ, dạ không! Đó không phải là cô Smith. Đó là bà Johnson.",
+   "en": "Yes. Oh, no! That isn't Miss Smith. That's Mrs. Johnson.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Johnson đến hồi nào?",
+   "en": "When did Mrs. Johnson arrive?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ bà Johnson cũng mới đến.",
+   "en": "Mrs. Johnson just arrived, too.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Johnson đến Việt-Nam hồi nào?",
+   "en": "When did Mrs. Johnson arrive in Vietnam?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ năm ngoái.",
+   "en": "Last year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Johnson nói tiếng Việt giỏi lắm, phải không?",
+   "en": "Mrs. Johnson speaks Vietnamese very well, doesn't she?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải.",
+   "en": "Yes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà Johnson học ở đâu?",
+   "en": "Where did Mrs. Johnson study?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ở Sài-gòn.",
+   "en": "In Saigon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông cũng nói tiếng Việt giỏi lắm! Ông học ở đâu?",
+   "en": "You speak Vietnamese very well, too! Where did you study? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, tôi là người Mỹ. Còn ông, ông là người Việt, phải không?",
+   "en": "No, I'm American. And you, you are Vietnamese, aren't you? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. -- Ông nói tiếng Việt giỏi lắm.",
+   "en": "Yes. -- You speak Vietnamese very well. (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn ông.",
+   "en": "Thank you. (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học tiếng Việt ở đâu vậy?",
+   "en": "Where did you study Vietnamese (like that)? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chào cô. Cô là cô Phương, phải không?",
+   "en": "Hello you. You are Miss Phuong, aren't you? (to a young woman)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. -- Xin lỗi ông, ông tên gì?",
+   "en": "Yes. -- Excuse me, what's your name? (to a man)",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi tên là Johnson.",
+   "en": "My name is Johnson.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi mới đến năm ngoái.",
+   "en": "I just arrived last year.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông học tiếng Việt ở Sài-gòn, phải không?",
+   "en": "You studied Vietnamese in Saigon, didn't you? (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, tôi học ở Mỹ.",
+   "en": "No, I studied in America.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông nói giỏi lắm.",
+   "en": "You speak very well. (to a man)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn cô.",
+   "en": "Thank you. (to a young woman)",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "tên",
+   "en": "name; be named",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tôi tên là Hải.",
+   "en": "My name is Hai.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Còn ông, ông tên gì?",
+   "en": "And what's your name? (to a man)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tôi tên là John Smith.",
+   "en": "My name is John Smith.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading; words seen nowhere else: john"
+  },
+  {
+   "vi": "Tôi tên John Smith.",
+   "en": "My name is John Smith.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading; words seen nowhere else: john"
+  },
+  {
+   "vi": "người",
+   "en": "person",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "người Anh",
+   "en": "an Englishman",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "người Mỹ",
+   "en": "an American",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "đến",
+   "en": "come; arrive",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "đến Việt-Nam",
+   "en": "come to Vietnam",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "nói",
+   "en": "speak; say",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "nói tiếng Việt",
+   "en": "speak Vietnamese",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "nói tiếng Việt giỏi lắm",
+   "en": "speak Vietnamese very well",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Ông nói tiếng Việt giỏi lắm!",
+   "en": "You speak Vietnamese very well! (to a man)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "học",
+   "en": "study",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "học ở đâu",
+   "en": "study where?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Ông học ở đâu vậy?",
+   "en": "Where did you study? (to a man)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "học ở Mỹ",
+   "en": "study in the United States",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "người Pháp",
+   "en": "a Frenchman",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "người Tàu",
+   "en": "a Chinese",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "người Việt",
+   "en": "a Vietnamese",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "người Sài-gòn",
+   "en": "a person from Saigon",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "tiếng Anh",
+   "en": "the English language",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "tiếng Pháp",
+   "en": "the French language",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "tiếng Tàu",
+   "en": "the Chinese language",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "tiếng Việt",
+   "en": "the Vietnamese language",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Không phải.",
+   "en": "No. (Literally: not correct.)",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Không phải. Tôi là người Mỹ.",
+   "en": "No. I'm an American.",
+   "kind": "line",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Xin lỗi ông.",
+   "en": "Excuse me. (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi ông. Ông tên gì?"
+  },
+  {
+   "vi": "Xin lỗi bà.",
+   "en": "Excuse me. (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi bà. Bà tên gì?"
+  },
+  {
+   "vi": "Bà tên gì?",
+   "en": "What's your name? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi bà. Bà tên gì?"
+  },
+  {
+   "vi": "Xin lỗi cô.",
+   "en": "Excuse me. (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi cô. Cô tên gì?"
+  },
+  {
+   "vi": "Cô tên gì?",
+   "en": "What's your name? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi cô. Cô tên gì?"
+  },
+  {
+   "vi": "Còn bà, bà tên gì?",
+   "en": "What's your name? (to an older or married woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi tên là Đoàn. Còn bà, bà tên gì?"
+  },
+  {
+   "vi": "Còn cô, cô tên gì?",
+   "en": "What's your name? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi tên là Phương. Còn cô, cô tên gì?"
+  },
+  {
+   "vi": "Tôi tên là Liên.",
+   "en": "My name's Lien. (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi tên là Liên. Còn ông, ông tên gì?"
+  },
+  {
+   "vi": "Dạ không phải.",
+   "en": "No.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không phải. Tôi mới đến hôm qua."
+  },
+  {
+   "vi": "Còn ông, ông học ở đâu?",
+   "en": "And where did you study? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi học ở Mỹ. Còn ông, ông học ở đâu?"
+  },
+  {
+   "vi": "Còn ông, ông đi đâu?",
+   "en": "And where are you going? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi đi lại nhà băng. Còn ông, ông đi đâu?"
+  },
+  {
+   "vi": "Còn ông, ông đến Việt-Nam hồi nào?",
+   "en": "And when did you arrive in Viet-Nam? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi mới đến Việt-Nam hôm qua. Còn ông, ông đến Việt-Nam hồi nào?"
+  },
+  {
+   "vi": "Còn ông, ông học gì?",
+   "en": "And what are you studying? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi học tiếng Việt. Còn ông, ông học gì?"
+  },
+  {
+   "vi": "Còn ông, ông đến Sài-gòn hồi nào?",
+   "en": "And when did you arrive in Saigon? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi đến Sài-gòn tháng trước. Còn ông, ông đến Sài-gòn hồi nào?"
+  },
+  {
+   "vi": "Ông đi đâu?",
+   "en": "Where are you going? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi ông. Ông đi đâu?"
+  },
+  {
+   "vi": "Còn ông, ông đến hồi nào?",
+   "en": "And when did you arrive? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Còn ông, ông đến hồi nào?"
+  },
+  {
+   "vi": "Ồ, dạ không!",
+   "en": "Oh, no!",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Ồ, dạ không! Đó không phải là cô Smith. Đó là bà Johnson."
+  },
+  {
+   "vi": "Đó không phải là cô Smith.",
+   "en": "That isn't Miss Smith.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Ồ, dạ không! Đó không phải là cô Smith. Đó là bà Johnson."
+  },
+  {
+   "vi": "Đó là bà Johnson.",
+   "en": "That's Mrs. Johnson.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Ồ, dạ không! Đó không phải là cô Smith. Đó là bà Johnson."
+  },
+  {
+   "vi": "Ông cũng nói tiếng Việt giỏi lắm!",
+   "en": "You speak Vietnamese very well, too! (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Ông cũng nói tiếng Việt giỏi lắm! Ông học ở đâu?"
+  },
+  {
+   "vi": "Dạ không, tôi là người Mỹ.",
+   "en": "No, I'm American. (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không, tôi là người Mỹ. Còn ông, ông là người Việt, phải không?"
+  },
+  {
+   "vi": "Còn ông, ông là người Việt, phải không?",
+   "en": "And you, you are Vietnamese, aren't you? (to a man)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không, tôi là người Mỹ. Còn ông, ông là người Việt, phải không?"
+  },
+  {
+   "vi": "Cô là cô Phương, phải không?",
+   "en": "You are Miss Phuong, aren't you? (to a young woman)",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chào cô. Cô là cô Phương, phải không?"
+  }
+ ]
+}

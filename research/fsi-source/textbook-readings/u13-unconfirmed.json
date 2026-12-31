@@ -1,0 +1,198 @@
+[
+ {
+  "page": 112,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Không ai đi hết.",
+  "machine": "Không có ai đi hốt.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 112,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Để ông ấy làm cái đó.",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 112,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Long để ông Hải làm cái đó.",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 112,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Để tôi làm cái đó.",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 115,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Đó là ông Hải hay (là) (đó) không phải là ông Hải?",
+  "machine": "Đó là ông HảI hay (là) (đó) không phải",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 118,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Người chạy ở đàng kia là ai vậy?",
+  "machine": "Người chạt ở đàng kia là ai vậy?",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "chạy"
+  ]
+ },
+ {
+  "page": 134,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi và ông ấy qua cùng một máy bay.",
+  "machine": "Tôi và ông ấy gua cùng một máy bay.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi học tiếng Việt ở đây) năm tháng rồi.",
+  "machine": "lạ (toi học tieng Viẹt ở đay) năm thang roi",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi chiều tối.",
+  "machine": "Ông ấy đi hồi chiêu tối.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "tối"
+  ]
+ },
+ {
+  "page": 158,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông Smith biết nói tiếng Việt, nghĩa là ông ấy không cần thông-ngôn.",
+  "machine": "ông suith biốt nói tiếng Việt, nghĩa là ông ấy",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa. Sáng nay tôi phải đến sớm, nên tôi chưa ăn gì hết.",
+  "machine": "Sáng nay tôi phải đến sớn, nên tôi chưa ăn gì hốt.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ rồi. Tôi uống rồi. Cũng ngon, nhưng phải bỏ nước đá. Chị chưa uống thử lần nào hết sao?",
+  "machine": "Dạ rồi. TôI uống rồi. Cũng ngon, nhưng phả1 bỏ nước đá. Chị chưa uống thử lần",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "thử"
+  ]
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ xin lỗi, ông làm ở Toà Đại-Sứ Mỹ, phải không?",
+  "machine": "Dạ xin 1ôi, ông làm Ở Toà Đại-Sứ Mỹ, phải không?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "toà"
+  ]
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thưa không phải. Tôi làm cho Cơ-Quan Viện-Trợ Mỹ, nghĩa là ông Châu và tôi làm cùng một sở.",
+  "machine": "Dạ thưa không phả1. Tôi làm cho Cơ-Quan Viện-Trợ Mỹ, nghĩa là ông Châu và tôi làm",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ò, vậy à? Ông qua đây lâu chưa?",
+  "machine": "ồ, vậy à? Ông qua đây lâu chưa?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "ò"
+  ]
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thôi, để khi khác. Ông ấy làm ở đâu?",
+  "machine": "Dạ thôi, đề khi khác. Ông ây làm ở đâu?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "khi"
+  ]
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. ... Ông dùng gì nữa không, ông Hải? Tôi kêu thêm một chai la-ve nữa.",
+  "machine": "Dạ phái. ... Ông dùng gỉ nữa không, ông Hái? Tôi kêu thêm một chai la-ve nữa.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "thêm"
+  ]
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì nhờ ông kêu giùm tôi một tách cà-phê nữa.",
+  "machine": "Vậy thì nhờ ông kêu giùm tôi một tách cà-phô nữa.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "nhờ"
+  ]
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ đi làm ở Mỹ-Tho. Ồ, ông Brown đứng ở đằng kia kìa!",
+  "machine": "ống ấy sẽ đ1 làm ở Mỹ-Tho. Ở, ông Brown đứng ở đằng kia klal",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ làm chớ! Nhưng tôi phải ra đây đón một người ở Mỹ qua. Ông Brown, tôi xin giới-thiệu. Đây là ông Liên.",
+  "machine": "Dạ làm chới Nhưng tôi phả1 ra đây đón một người ở Mỹ qua. Ông Brown, tôi xin",
+  "letters_match": false,
+  "words_not_confirmed": []
+ }
+]

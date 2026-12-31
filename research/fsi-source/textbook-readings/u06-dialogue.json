@@ -1,0 +1,217 @@
+[
+ {
+  "vi": "đói bụng",
+  "en": "is hungry",
+  "kind": "word"
+ },
+ {
+  "vi": "Tôi đói bụng rồi.",
+  "en": "I'm hungry (already).",
+  "kind": "phrase"
+ },
+ {
+  "vi": "muốn",
+  "en": "want",
+  "kind": "word"
+ },
+ {
+  "vi": "muốn đi",
+  "en": "want to go",
+  "kind": "word"
+ },
+ {
+  "vi": "muốn đi ăn",
+  "en": "want to go and eat",
+  "kind": "word"
+ },
+ {
+  "vi": "với tôi",
+  "en": "with me",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông muốn đi ăn với tôi không?",
+  "en": "Do you want to go and eat with me?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Muốn chớ!",
+  "en": "Sure (I want to).",
+  "kind": "phrase"
+ },
+ {
+  "vi": "định",
+  "en": "plan",
+  "kind": "word"
+ },
+ {
+  "vi": "định đi",
+  "en": "plan to go",
+  "kind": "word"
+ },
+ {
+  "vi": "định đi ăn",
+  "en": "plan to go and eat",
+  "kind": "word"
+ },
+ {
+  "vi": "ăn ở đâu",
+  "en": "eat where?",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông định đi ăn ở đâu?",
+  "en": "Where do you plan to go (and eat)?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "thôi",
+  "en": "well...",
+  "kind": "word"
+ },
+ {
+  "vi": "nhà hàng",
+  "en": "shop or restaurant",
+  "kind": "word"
+ },
+ {
+  "vi": "nhà hàng Thanh-Thế",
+  "en": "Thanh-The Restaurant",
+  "kind": "word"
+ },
+ {
+  "vi": "Thôi, lại nhà hàng Thanh-Thế đi!",
+  "en": "Well, how about going to the Thanh-The (Restaurant)?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Cũng được.",
+  "en": "That'll be O.K.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "chúng ta",
+  "en": "we (including person addressed)",
+  "kind": "word"
+ },
+ {
+  "vi": "chúng ta đi",
+  "en": "we (i.e. you and I) go",
+  "kind": "word"
+ },
+ {
+  "vi": "bằng gì",
+  "en": "by what means?",
+  "kind": "word"
+ },
+ {
+  "vi": "Vậy thì chúng ta đi bằng gì?",
+  "en": "(If that's the case, then) how shall we go?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "đi bộ",
+  "en": "walk",
+  "kind": "word"
+ },
+ {
+  "vi": "chúng ta đi bộ",
+  "en": "we (i.e. you and I) walk",
+  "kind": "word"
+ },
+ {
+  "vi": "đi bộ lại đó",
+  "en": "walk to that place",
+  "kind": "word"
+ },
+ {
+  "vi": "Thôi, chúng ta đi bộ lại đó đi!",
+  "en": "Well, let's walk (there) — huh?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "được",
+  "en": "can",
+  "kind": "word"
+ },
+ {
+  "vi": "đi được",
+  "en": "can go",
+  "kind": "word"
+ },
+ {
+  "vi": "không đi được",
+  "en": "cannot go",
+  "kind": "word"
+ },
+ {
+  "vi": "không đi lâu được",
+  "en": "cannot be gone for a long time",
+  "kind": "word"
+ },
+ {
+  "vi": "Tôi không đi lâu được.",
+  "en": "I can't be gone long.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Sao vậy?",
+  "en": "How come?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "một giờ nữa",
+  "en": "one more hour",
+  "kind": "word"
+ },
+ {
+  "vi": "có mặt",
+  "en": "be present",
+  "kind": "word"
+ },
+ {
+  "vi": "sở",
+  "en": "office",
+  "kind": "word"
+ },
+ {
+  "vi": "có mặt ở sở",
+  "en": "be (present) at the office",
+  "kind": "word"
+ },
+ {
+  "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+  "en": "Because I have to be at the office in about one (more) hour.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "xe",
+  "en": "vehicle or car",
+  "kind": "word"
+ },
+ {
+  "vi": "xe tắc-xi",
+  "en": "taxi",
+  "kind": "word"
+ },
+ {
+  "vi": "đi xe tắc-xi",
+  "en": "take a taxi",
+  "kind": "word"
+ },
+ {
+  "vi": "Thôi vậy thì đi xe tắc-xi đi!",
+  "en": "Well in that case, how about taking a taxi?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Vậy cũng được.",
+  "en": "(If that's the case), that'll be O.K.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Thôi, đi.",
+  "en": "Well, [let's] go.",
+  "kind": "phrase"
+ }
+]

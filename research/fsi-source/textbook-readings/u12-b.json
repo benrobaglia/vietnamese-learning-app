@@ -1,0 +1,8178 @@
+[
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "dùng",
+"en": "use or eat or drink",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Dạ hai ông dùng gì?",
+"en": "What will you two gentlemen have?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "uống",
+"en": "drink",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Ông Smith, ông uống gì?",
+"en": "Mr. Smith, what are you going to drink?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "la-ve",
+"en": "beer",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "một chai la-ve",
+"en": "one bottle of beer",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "la-ve \"Ba mươi ba\"",
+"en": "\"33\" Beer (brand name)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "kêu một chai la-ve thôi",
+"en": "order just a bottle of beer",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "nhờ ông kêu",
+"en": "please order",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Nhờ ông kêu giùm tôi một chai la-ve \"Ba mươi ba\" thôi.",
+"en": "Please order just a bottle of \"33\" Beer for me.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "chúng tôi",
+"en": "we or us (not including person addressed)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "đem cho chúng tôi",
+"en": "bring for us",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "cà-phê",
+"en": "coffee",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "một tách cà-phê",
+"en": "one cup of coffee",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 58,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "một tách cà-phê và một chai \"Ba mươi ba\"",
+"en": "one cup of coffee and one bottle of \"33\"",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Vậy thì anh đem cho chúng tôi một tách cà-phê và một chai \"Ba mươi ba\".",
+"en": "(In that case) bring us one cup of coffee and one bottle of \"33\".",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "quên",
+"en": "forget",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "đừng quên",
+"en": "don't forget",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "đừng quên nghe",
+"en": "don't forget, will you?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "nước đá",
+"en": "ice",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Đừng quên cho nước đá nghe!",
+"en": "Don't forget (to give) ice, will you?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Dạ được.",
+"en": "O.K.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "lần thứ nhứt",
+"en": "first time",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "đây là lần thứ nhứt",
+"en": "this is the first time",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "bỏ nước đá",
+"en": "put (lit. drop) ice into [something]",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "có bỏ nước đá",
+"en": "have ice added (lit. dropped in)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "word",
+"vi": "la-ve có bỏ nước đá",
+"en": "beer that has ice in it",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Đây là lần thứ nhứt tôi uống la-ve có bỏ nước đá.",
+"en": "This is the first time I've drunk beer with ice in it.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Vậy à? Ông thấy có ngon không?",
+"en": "Oh? Do you find it tasty?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 59,
+"section": "Basic Dialogue",
+"kind": "sentence",
+"vi": "Dạ cũng ngon.",
+"en": "It's pretty good.",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "hai cái chai",
+"en": "'two bottles'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "hai chai la-ve",
+"en": "'two bottles of beer'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "hai cái chai la-ve",
+"en": "'two beer-bottles'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "chúng tôi",
+"en": "'we -- excluding you'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "chúng ta",
+"en": "'we -- including you'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "sentence",
+"vi": "Ông Hải ở đó.",
+"en": "'Mr. Hai is there.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "sentence",
+"vi": "Ông Hải ở đây.",
+"en": "'Mr. Hai is here.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "sentence",
+"vi": "Đó là khách-sạn Majestic.",
+"en": "'That's the Majestic Hotel.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "sentence",
+"vi": "Đây là khách-sạn Majestic.",
+"en": "'This is the Majestic Hotel.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "khách-sạn đó",
+"en": "'that hotel'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 60,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "khách-sạn nầy",
+"en": "'this hotel'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Notes on the Basic Dialogue",
+"kind": "word",
+"vi": "cũng ngon",
+"en": "'rather tasty' or 'pretty tasty' or 'quite tasty'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Notes on the Basic Dialogue",
+"kind": "sentence",
+"vi": "Cũng được.",
+"en": "'That'll be O.K.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "thôi",
+"en": "'only', 'and that's all'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Tôi kêu một chai la-ve.",
+"en": "'I'm ordering a bottle of beer.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Tôi kêu một chai la-ve thôi.",
+"en": "'I'm ordering only a bottle of beer.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Tôi uống nước trà.",
+"en": "'I'm drinking tea.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Tôi uống nước trà thôi.",
+"en": "'I'm drinking tea and that's all.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "và",
+"en": "'and'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông Hải và cô Liên đi.",
+"en": "'Mr. Hai and Miss Lien are going.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Tiệm ăn đó rẻ và ngon.",
+"en": "'That restaurant is cheap and good.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 61,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy biết nói và viết tiếng Tàu.",
+"en": "'He knows how to speak and write Chinese.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "đừng",
+"en": null,
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Đừng đi.",
+"en": "'Don't go.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông cũng đừng đi.",
+"en": "'Don't you go, either.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Đừng ăn cái đó.",
+"en": "'Don't eat that.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông đừng cho ông ấy biết.",
+"en": "'Don't (you) let him know.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "nghe",
+"en": null,
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông kêu ông ấy giùm tôi nghe!",
+"en": "'Call him for me, would you?'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Đừng ăn cái đó nghe!",
+"en": "'Don't eat that, O.K.?'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Tôi đi nghe!",
+"en": "'I'll go — all right?'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Chúng tôi đợi ở đây nghe!",
+"en": "'We (i.e. without you) will wait here, O.K.?'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Chúng ta đợi ở đây đi!",
+"en": "'Let's (i.e. us - including you) wait here.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "ba",
+"en": "'three'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "thứ ba",
+"en": "'third'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "sáu",
+"en": "'six'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 62,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "thứ sáu",
+"en": "'sixth'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "một",
+"en": "'one'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "thứ nhứt",
+"en": "'first'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "hai",
+"en": "'two'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "thứ hai",
+"en": null,
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "thứ nhì",
+"en": "'second'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "bốn",
+"en": "'four'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "thứ tư",
+"en": "'fourth'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "thứ mấy?",
+"en": "\"the how-many-eth?\"",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "ba lần",
+"en": "'three times'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "lần thứ ba",
+"en": "'the third time'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "bốn người Mỹ",
+"en": "'four Americans'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "người Mỹ thứ tư",
+"en": "'the fourth American'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "hai chiếc xe hơi",
+"en": "'two cars'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "chiếc xe hơi thứ hai",
+"en": "'the second car'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "nhì",
+"en": null,
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "word",
+"vi": "chủ-nhựt",
+"en": "(Sunday)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy hiểu có rõ không?",
+"en": "'Does he understand well?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy ở có xa không?",
+"en": "'Does he live far?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 63,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy thấy có ngon không?",
+"en": "'Does he find [it] tasty?'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy hiểu không rõ.",
+"en": "'He doesn't understand clearly.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy thấy không ngon.",
+"en": "'He doesn't find [it] tasty.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy thấy la-ve nầy (có) ngon không?",
+"en": "'Does he find this beer tasty?'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 64,
+"section": "Grammar Notes",
+"kind": "sentence",
+"vi": "Ông ấy thấy la-ve nầy không ngon.",
+"en": "'He doesn't find this beer tasty.'",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Ông dùng gì?",
+"en": "What will you have (or use)?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai ông dùng gì?",
+"en": "What will you two gentlemen have (or use)?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Ông đi đâu đó?",
+"en": "Where are you going?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai ông đi đâu đó?",
+"en": "Where are you two gentlemen going?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Cô đợi ở đây.",
+"en": "You wait here.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 64,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai cô đợi ở đây.",
+"en": "You two young ladies wait here.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Ông định ghé đâu không?",
+"en": "Do you plan to stop anywhere?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai ông định ghé đâu không?",
+"en": "Do you two gentlemen plan to stop anywhere?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Ông làm cái nầy giùm tôi, được không?",
+"en": "Would you do this for me?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai ông làm cái nầy giùm tôi, được không?",
+"en": "Would you two gentlemen do this for me?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Bà muốn gặp ông Jones, phải không?",
+"en": "You want to see Mr. Jones, right?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai bà muốn gặp ông Jones, phải không?",
+"en": "You two ladies want to see Mr. Jones, right?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Chị hiểu rõ chưa?",
+"en": "Have you understood clearly?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai chị hiểu rõ chưa?",
+"en": "Have you two understood clearly?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Anh đi kiếm cái đó giùm tôi đi.",
+"en": "How about going and looking for that for me?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Hai anh đi kiếm cái đó giùm tôi đi.",
+"en": "You two go and look for that for me, will you?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Có lẽ ông cũng phải đi nữa.",
+"en": "Maybe you have to go, too.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill A",
+"kind": "sentence",
+"vi": "Có lẽ hai ông cũng phải đi nữa.",
+"en": "Maybe you two gentlemen have to go, too.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông dùng gì?",
+"en": "What will you two gentlemen have (or use)?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông quên gì?",
+"en": "What did you two gentlemen forget?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông đem gì?",
+"en": "What did you two gentlemen bring?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông cho gì?",
+"en": "What did you two gentlemen give?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông dạy gì?",
+"en": "What do you two gentlemen teach?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông hỏi gì?",
+"en": "What did you two gentlemen ask?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông xin gì?",
+"en": "What did you two gentlemen ask for?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 65,
+"section": "Drill B",
+"kind": "sentence",
+"vi": "Hai ông cần gì?",
+"en": "What do you two gentlemen need?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin la-ve.",
+"en": "May I have beer? (Lit. Let me ask for the beer.)",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin cà-phê.",
+"en": "May I have coffee?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin nước trà.",
+"en": "May I have tea?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin sữa.",
+"en": "May I have milk?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin nước lạnh.",
+"en": "May I have water?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin canh.",
+"en": "May I have soup?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin cá.",
+"en": "May I have fish?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin thịt.",
+"en": "May I have meat?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin cơm.",
+"en": "May I have (cooked) rice?",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin nước mắm.",
+"en": "May I have fish sauce?",
+"pair": 10,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin đường.",
+"en": "May I have sugar?",
+"pair": 11,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin muối.",
+"en": "May I have salt?",
+"pair": 12,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin tiêu.",
+"en": "May I have (black) pepper?",
+"pair": 13,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 66,
+"section": "Drill C",
+"kind": "sentence",
+"vi": "Ông cho tôi xin ớt.",
+"en": "May I have (red) pepper?",
+"pair": 14,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "thịt bò",
+"en": "'beef'",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "thịt gà",
+"en": "'chicken'",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "thịt vịt",
+"en": "'duck'",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "tôm",
+"en": "'shrimp'",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "cua",
+"en": "'crab'",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "trứng",
+"en": "'egg'",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "trứng gà",
+"en": "'chicken egg'",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "hột gà",
+"en": "'chicken egg'",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "trứng vịt",
+"en": "'duck egg'",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "hột vịt",
+"en": "'duck egg'",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "phở",
+"en": "(noodles and pork or beef in clear broth)",
+"pair": 10,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "mì",
+"en": "(thin noodles and meat in clear broth)",
+"pair": 11,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "canh",
+"en": "(thin vegetable soup)",
+"pair": 12,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "cháo",
+"en": "(thick rice soup)",
+"pair": 13,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "chả giò",
+"en": "'meat rolls'",
+"pair": 14,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "mắm",
+"en": "(anchovy-like salted fish)",
+"pair": 15,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "rau",
+"en": "'green vegetables'",
+"pair": 16,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "khoai",
+"en": "'potato'",
+"pair": 17,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "bắp",
+"en": "'corn'",
+"pair": 18,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "đậu",
+"en": "'beans' or 'peas'",
+"pair": 19,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "cà tô-mát",
+"en": "'tomato'",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "rau cai",
+"en": "'mustard green'",
+"pair": 21,
+"unclear": [
+"cai"
+],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "nấm",
+"en": "'mushroom'",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "xà-lách",
+"en": "'lettuce' or 'tossed salad'",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "hành",
+"en": "'onion'",
+"pair": 25,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "tỏi",
+"en": "'garlic'",
+"pair": 26,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "dầu",
+"en": "'oil'",
+"pair": 27,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "dấm",
+"en": "'vinegar'",
+"pair": 28,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "bánh mì",
+"en": "'bread'",
+"pair": 29,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "rượu",
+"en": "'alcoholic beverages'",
+"pair": 30,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "la-ve",
+"en": "'beer'",
+"pair": 31,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "bia",
+"en": "'beer'",
+"pair": 31,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "nước chanh",
+"en": "'lemonade'",
+"pair": 32,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "nước cam",
+"en": "'orangeade' or 'orange juice'",
+"pair": 33,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "nước dừa",
+"en": "'coconut milk'",
+"pair": 34,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "nước mía",
+"en": "'sugar cane juice'",
+"pair": 35,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "cà-rem",
+"en": "'ice cream'",
+"pair": 36,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "tráng miệng",
+"en": "'dessert'",
+"pair": 37,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "trái cây",
+"en": "'fruit'",
+"pair": 38,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "chuối",
+"en": "'banana'",
+"pair": 39,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "cam",
+"en": "'orange'",
+"pair": 40,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "bom",
+"en": "'apple'",
+"pair": 43,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "nho",
+"en": "'grapes'",
+"pair": 44,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "thơm",
+"en": "'pineapple'",
+"pair": 45,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "mít",
+"en": "'bread fruit'",
+"pair": 46,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "chè",
+"en": "'pudding'",
+"pair": 47,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 67,
+"section": "Supplementary Vocabulary",
+"kind": "word",
+"vi": "bánh ngọt",
+"en": "'cake' or 'pastry'",
+"pair": 48,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi uống la-ve.",
+"en": "I'm drinking beer.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi uống la-ve. Ông dùng la-ve không?",
+"en": "I'm drinking beer. Will you have some (beer)?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi uống nước trà.",
+"en": "I'm drinking tea.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi uống nước trà. Ông dùng nước trà không?",
+"en": "I'm drinking tea. Will you have some (tea)?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi kêu cà-phê.",
+"en": "I'm ordering coffee.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi kêu cà-phê. Ông dùng cà-phê không?",
+"en": "I'm ordering coffee. Will you have some (coffee)?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi bỏ ớt.",
+"en": "I'm putting red pepper in.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi bỏ ớt. Ông dùng ớt không?",
+"en": "I'm putting red pepper in. Will you have some (red pepper)?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi ăn thịt.",
+"en": "I'm eating meat.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi ăn thịt. Ông dùng thịt không?",
+"en": "I'm eating meat. Will you have some (meat)?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi uống sữa.",
+"en": "I'm drinking milk.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi uống sữa. Ông dùng sữa không?",
+"en": "I'm drinking milk. Will you have some (milk)?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi kêu cơm.",
+"en": "I'm ordering rice.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi kêu cơm. Ông dùng cơm không?",
+"en": "I'm ordering rice. Will you have some (rice)?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi ăn canh.",
+"en": "I'm having (lit. eating) soup.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi ăn canh. Ông dùng canh không?",
+"en": "I'm having soup. Will you have some (soup)?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi bỏ đường.",
+"en": "I'm putting sugar in.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 68,
+"section": "Drill D",
+"kind": "sentence",
+"vi": "Tôi bỏ đường. Ông dùng đường không?",
+"en": "I'm putting sugar in. Will you have some (sugar)?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một chai la-ve.",
+"en": "Bring me a bottle of beer.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một tách cà-phê.",
+"en": "Bring me a cup of coffee.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một ly sữa.",
+"en": "Bring me a glass of milk.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một chén cơm.",
+"en": "Bring me a small bowl of rice.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một tô canh.",
+"en": "Bring me a large bowl of soup.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một dĩa thịt.",
+"en": "Bring me a dish of meat.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một muỗng đường.",
+"en": "Bring me a spoonful of sugar.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill E",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một ly nước lạnh.",
+"en": "Bring me a glass of water.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi hai tách cà-phê.",
+"en": "Bring me two cups of coffee.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi hai cái tách.",
+"en": "Bring me two cups.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một ly nước lạnh.",
+"en": "Bring me a glass of water.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một cái ly.",
+"en": "Bring me a glass.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi hai dĩa cá.",
+"en": "Bring me two dishes of fish.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi hai cái dĩa.",
+"en": "Bring me two dishes.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một muỗng đường.",
+"en": "Bring me a spoonful of sugar.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một cái muỗng.",
+"en": "Bring me a spoon.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi bốn chén cơm.",
+"en": "Bring me four (small) bowls of rice.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi bốn cái chén.",
+"en": "Bring me four (small) bowls.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi hai chai la-ve.",
+"en": "Bring me two bottles of beer.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 69,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi hai cái chai.",
+"en": "Bring me two bottles.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một tô canh.",
+"en": "Bring me a (large) bowl of soup.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một cái tô.",
+"en": "Bring me a (large) bowl.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một tách nước trà.",
+"en": "Bring me a cup of tea.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một cái tách.",
+"en": "Bring me a cup.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một dĩa thịt.",
+"en": "Bring me a dish of meat.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill F",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một cái dĩa.",
+"en": "Bring me a dish.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông kêu ba chai la-ve, phải không?",
+"en": "You ordered three bottles of beer, right?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi kêu hai chai thôi.",
+"en": "No. I ordered just two.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông xin hai cây viết chì, phải không?",
+"en": "You asked for two pencils, right?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi xin một cây thôi.",
+"en": "No. I asked for just one.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông cần ba người thông-ngôn, phải không?",
+"en": "You need three interpreters, right?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi cần hai người thôi.",
+"en": "No. I need just two.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông uống hai tách cà-phê, phải không?",
+"en": "You drank two cups of coffee, right?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi uống một tách thôi.",
+"en": "No. I drank just one.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông ăn bốn chén cơm, phải không?",
+"en": "You ate four bowls of rice, right?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi ăn ba chén thôi.",
+"en": "No. I ate just three.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông kêu ba ly sữa, phải không?",
+"en": "You ordered three glasses of milk, right?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi kêu hai ly thôi.",
+"en": "No. I ordered just two.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông có hai chiếc xe hơi, phải không?",
+"en": "You have two cars, right?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi có một chiếc thôi.",
+"en": "No. I have just one.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông muốn thêm hai muỗng đường nữa, phải không?",
+"en": "You want to add two more spoonfuls of sugar, right?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 70,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi muốn thêm một muỗng nữa thôi.",
+"en": "No. I want to add just one more spoonful.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông kêu ba dĩa thịt, phải không?",
+"en": "You ordered three dishes of meat, right?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi kêu hai dĩa thôi.",
+"en": "No. I ordered just two.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Ông định kêu thêm hai tô canh nữa, phải không?",
+"en": "You plan to order two more (large) bowls of soup, right?",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 71,
+"section": "Drill G",
+"kind": "sentence",
+"vi": "Dạ không. Tôi định kêu thêm một tô nữa thôi.",
+"en": "No. I plan to order only one more.",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Ông kêu giùm tôi một chai la-ve thôi.",
+"en": "Order just a bottle of beer for me.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ ông kêu giùm tôi một chai la-ve thôi.",
+"en": "Please order just a bottle of beer for me.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Cô làm cái nầy giùm ông Hải, được không?",
+"en": "Do this for Mr. Hai, O.K.?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ cô làm cái nầy giùm ông Hải, được không?",
+"en": "Please do this for Mr. Hai, O.K.?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Chị mua thêm sáu cái ly nữa.",
+"en": "Buy six more glasses.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ chị mua thêm sáu cái ly nữa.",
+"en": "Please buy six more glasses.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Ông hỏi ông ấy giùm tôi, được không?",
+"en": "Ask him for me, O.K.?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ ông hỏi ông ấy giùm tôi, được không?",
+"en": "Please ask him for me, O.K.?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Cô gởi cuốn sách nầy cho ông Long.",
+"en": "Send this book for Mr. Long.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ cô gởi cuốn sách nầy cho ông Long.",
+"en": "Please send this book for Mr. Long.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Ông xin giùm tôi bốn cái như vậy.",
+"en": "Ask for four (things) like that for me.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ ông xin giùm tôi bốn cái như vậy.",
+"en": "Please ask for four (things) like that for me.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Ông lo về việc đó giùm tôi, được không?",
+"en": "Take care of that matter for me, O.K.?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ ông lo về việc đó giùm tôi, được không?",
+"en": "Please take care of that matter for me, O.K.?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Cô làm ơn chỉ đường cho bà ấy nghe.",
+"en": "Do [me] the favor of showing her the way, will you?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 71,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ cô làm ơn chỉ đường cho bà ấy nghe.",
+"en": "Please do [me] the favor of showing her the way, will you?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Hai ông đi kiếm ông Hải giùm tôi đi.",
+"en": "How about you two gentlemen going and looking for Mr. Hai for me?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill H",
+"kind": "sentence",
+"vi": "Nhờ hai ông đi kiếm ông Hải giùm tôi đi.",
+"en": "Would you two gentlemen please go and look for Mr. Hai for me?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Anh đem cho tôi hai chai la-ve.",
+"en": "Bring me two bottles of beer.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Anh đem cho chúng tôi hai chai la-ve.",
+"en": "Bring us (= him and me) two bottles of beer.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Cô làm cái nầy giùm tôi, được không?",
+"en": "(You) do this for me, O.K.?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Cô làm cái nầy giùm chúng tôi, được không?",
+"en": "(You) do this for us, O.K.?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Tôi chưa hiểu rõ.",
+"en": "I haven't understood clearly yet.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Chúng tôi chưa hiểu rõ.",
+"en": "We haven't understood clearly yet.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Ông ấy dạy tôi tiếng Việt.",
+"en": "He taught me Vietnamese.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Ông ấy dạy chúng tôi tiếng Việt.",
+"en": "He taught us Vietnamese.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Tôi sẽ đợi ở đây.",
+"en": "I will wait here.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Chúng tôi sẽ đợi ở đây.",
+"en": "We will wait here.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Chị đem cho tôi một tô cơm.",
+"en": "Bring me a (large) bowl of rice.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Chị đem cho chúng tôi một tô cơm.",
+"en": "Bring us a (large) bowl of rice.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Có ông Liên ra sân máy bay đón tôi.",
+"en": "There is a Mr. Lien who is coming out to the airport to meet me.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Có ông Liên ra sân máy bay đón chúng tôi.",
+"en": "There is a Mr. Lien who is coming out to the airport to meet us.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Ông muốn đi với tôi không?",
+"en": "Do you want to go with me?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Ông muốn đi với chúng tôi không?",
+"en": "Do you want to go with us?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 72,
+"section": "Drill I",
+"kind": "sentence",
+"vi": "Tôi cần một người như vậy.",
+"en": "I need a person like that.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Anh đem cho chúng tôi một tách cà-phê.",
+"en": "Bring us a cup of coffee.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "một chai la-ve",
+"en": "a bottle of beer",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Anh đem cho chúng tôi một tách cà-phê và một chai la-ve.",
+"en": "Bring us a cup of coffee and a bottle of beer.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Tôi kêu thịt.",
+"en": "I'm ordering meat.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "cá",
+"en": null,
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Tôi kêu thịt và cá.",
+"en": "I'm ordering meat and fish.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ông Phương cũng đi nữa.",
+"en": "Mr. Phuong is also going.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "cô Châu",
+"en": null,
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ông Phương và cô Châu cũng đi nữa.",
+"en": "Mr. Phuong and Miss Chau are also going.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ông ấy biết nói tiếng Anh.",
+"en": "He knows how to speak English.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "tiếng Pháp",
+"en": null,
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ông ấy biết nói tiếng Anh và tiếng Pháp.",
+"en": "He knows how to speak English and French.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ông dùng đường không?",
+"en": "Will you have sugar?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "sữa",
+"en": null,
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ông dùng đường và sữa không?",
+"en": "Will you have sugar and milk?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Tôi định ghé Nhựt mua một cái đồng-hồ.",
+"en": "I plan to stop in Japan and buy a watch.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "một cái áo mưa",
+"en": null,
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Tôi định ghé Nhựt mua một cái đồng-hồ và một cái áo mưa.",
+"en": "I plan to stop in Japan and buy a watch and a raincoat.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Chúng tôi cần nước đá.",
+"en": "We need ice.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "hai cái ly",
+"en": null,
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Chúng tôi cần nước đá và hai cái ly.",
+"en": "We need ice and two glasses.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ở Sài-gòn khách-sạn Majestic lớn hơn hết.",
+"en": "In Saigon the Majestic Hotel is biggest.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "khách-sạn Caravelle",
+"en": null,
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Ở Sài-gòn khách-sạn Majestic và khách-sạn Caravelle lớn hơn hết.",
+"en": "In Saigon the Majestic Hotel and the Caravelle Hotel are the biggest.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Nhờ ông kêu giùm tôi một dĩa cá thôi.",
+"en": "Please order just a dish of fish for me.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "cue",
+"vi": "một tô canh",
+"en": null,
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 73,
+"section": "Drill J",
+"kind": "sentence",
+"vi": "Nhờ ông kêu giùm tôi một dĩa cá và một tô canh thôi.",
+"en": "Please order just a dish of fish and a bowl of soup for me.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tôi kêu thịt. Tôi kêu cá.",
+"en": "I'm ordering meat. I'm ordering fish.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tôi kêu thịt và cá.",
+"en": "I'm ordering meat and fish.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tiệm ăn đó rẻ. Tiệm ăn đó ngon.",
+"en": "That restaurant is cheap. That restaurant is good.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tiệm ăn đó rẻ và ngon.",
+"en": "That restaurant is cheap and good.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông ấy biết nói tiếng Tàu. Ông ấy biết viết tiếng Tàu.",
+"en": "He knows how to speak Chinese. He knows how to write Chinese.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông ấy biết nói và viết tiếng Tàu.",
+"en": "He knows how to speak and write Chinese.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Khách-sạn đó rẻ. Khách-sạn đó gần.",
+"en": "That hotel is cheap. That hotel is nearby.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Khách-sạn đó rẻ và gần.",
+"en": "That hotel is cheap and nearby.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông Hải chưa biết. Cô Liên chưa biết.",
+"en": "Mr. Hai doesn't know yet. Miss Lien doesn't know yet.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông Hải và cô Liên chưa biết.",
+"en": "Mr. Hai and Miss Lien don't know yet.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tôi muốn bán chiếc xe hơi. Tôi muốn mua một cái nhà.",
+"en": "I want to sell the car. I want to buy a house.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tôi muốn bán chiếc xe hơi và mua một cái nhà.",
+"en": "I want to sell the car and buy a house.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông Brown viết tiếng Việt rõ. Ông Brown viết tiếng Việt hay.",
+"en": "Mr. Brown writes Vietnamese clearly. Mr. Brown writes Vietnamese well.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông Brown viết tiếng Việt rõ và hay.",
+"en": "Mr. Brown writes Vietnamese clearly and well.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông cho tôi xin tiêu. Ông cho tôi xin muối.",
+"en": "May I have (black) pepper? May I have salt?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Ông cho tôi xin tiêu và muối.",
+"en": "May I have (black) pepper and salt?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tôi chưa đi miền Trung lần nào hết. Tôi chưa đi miền Cao-Nguyên lần nào hết.",
+"en": "I haven't ever been to Central Vietnam. I haven't ever been to the Highlands.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 74,
+"section": "Drill K",
+"kind": "sentence",
+"vi": "Tôi chưa đi miền Trung và miền Cao-Nguyên lần nào hết.",
+"en": "I haven't ever been to Central Vietnam or the Highlands.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông kêu nước trà và cà-phê, phải không?",
+"en": "You ordered tea and coffee, right?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi kêu nước trà thôi.",
+"en": "No. I ordered just tea.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông biết nói tiếng Pháp và tiếng Anh, phải không?",
+"en": "You know how to speak French and English, right?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi biết nói tiếng Pháp thôi.",
+"en": "No. I know how to speak just French.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông bỏ tiêu và ớt, phải không?",
+"en": "You put in black pepper and red pepper, right?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi bỏ tiêu thôi.",
+"en": "No. I put in just black pepper.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông cần đường và sữa, phải không?",
+"en": "You need sugar and milk, right?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi cần đường thôi.",
+"en": "No. I need just sugar.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông cần hai cái ly và nước đá, phải không?",
+"en": "You need two glasses and ice, right?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi cần hai cái ly thôi.",
+"en": "No. I need just two glasses.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông muốn xin cái nầy và hai cái đó, phải không?",
+"en": "You want (to ask for) this one and those two, right?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi muốn xin cái nầy thôi.",
+"en": "No. I want (to ask for) just this one.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông kiếm ông Châu và ông Hải, phải không?",
+"en": "You're looking for Mr. Chau and Mr. Hai, right?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi kiếm ông Châu thôi.",
+"en": "No. I'm looking for just Mr. Chau.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông phải làm việc sáng thứ bảy và sáng chủ-nhựt, phải không?",
+"en": "You have to work Saturday morning and Sunday morning, right?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi phải làm việc sáng thứ bảy thôi.",
+"en": "No. I have to work just Saturday morning.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Ông muốn cho ba cái ở đằng kia và hai cái ở đằng nầy, phải không?",
+"en": "You want to give those three things over there and these two things [here], right?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 75,
+"section": "Drill L",
+"kind": "sentence",
+"vi": "Dạ không. Tôi muốn cho ba cái ở đằng kia thôi.",
+"en": "No. I want to give just those three things over there.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ ông và anh Châu phải đi mua cái đó.",
+"en": "You and Chau may have to go and buy that.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng tôi đi mua ở đâu?",
+"en": "O.K. (In that case) where will we (i.e. he and I) go and buy [it]?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ ông và tôi phải đi mua cái đó.",
+"en": "You and I may have to go and buy that.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng ta đi mua ở đâu?",
+"en": "O.K. (In that case) where will we (i.e. you and I) go and buy [it]?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ ông và tôi phải đi gởi cái đó.",
+"en": "You and I may have to go and send that.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng ta đi gởi ở đâu?",
+"en": "O.K. Where will we go and send [it]?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ các ông phải đi kiếm cái đó.",
+"en": "You (pl.) may have to go and look for that.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng tôi đi kiếm ở đâu?",
+"en": "O.K. Where will we go and look for [it]?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ các ông và tôi phải đi xin cái đó.",
+"en": "You (pl.) and I may have to go and ask for that.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng ta đi xin ở đâu?",
+"en": "O.K. Where will we go and ask for [it]?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ các ông và cô Liên phải đi coi cái đó.",
+"en": "You (pl.) and Miss Lien may have to go and see that.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng tôi đi coi ở đâu?",
+"en": "O.K. Where will we go and see [it]?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ ông và bà Phương phải đi trả cái đó.",
+"en": "You and Mrs. Phuong may have to go and return that.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng tôi đi trả ở đâu?",
+"en": "O.K. Where will we go and return [it]?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ hai ông và tôi phải đi mượn cái đó.",
+"en": "You two gentlemen and I may have to go and borrow that.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng ta đi mượn ở đâu?",
+"en": "O.K. Where will we go and borrow [it]?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ ông, cô Liên và tôi phải đi nghe cái đó.",
+"en": "You, Miss Lien and I may have to go and hear that.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng ta đi nghe ở đâu?",
+"en": "O.K. Where will we go and hear [it]?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Có lẽ các ông phải đi làm cái đó.",
+"en": "You (pl.) may have to go and do that.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 76,
+"section": "Drill M",
+"kind": "sentence",
+"vi": "Cũng được. Vậy thì chúng tôi đi làm ở đâu?",
+"en": "O.K. Where will we go and do [it]?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn bỏ nước đá.",
+"en": "I don't want to put ice in [it].",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng bỏ (nước đá).",
+"en": "Then don't (put ice in it).",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn hỏi ông Phương.",
+"en": "I don't want to ask Mr. Phuong.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng hỏi (ông Phương).",
+"en": "Then don't (ask Mr. Phuong).",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn làm cái đó.",
+"en": "I don't want to do that.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng làm (cái đó).",
+"en": "Then don't (do that).",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn uống nước trà.",
+"en": "I don't want to drink tea.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng uống (nước trà).",
+"en": "Then don't (drink tea).",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn hút thuốc đó.",
+"en": "I don't want to smoke those cigarettes.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng hút (thuốc đó).",
+"en": "Then don't (smoke those cigarettes).",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn ăn cá.",
+"en": "I don't want to eat fish.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng ăn (cá).",
+"en": "Then don't (eat fish).",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn kêu canh.",
+"en": "I don't want to order soup.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng kêu (canh).",
+"en": "Then don't (order soup).",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn ở khách-sạn đó.",
+"en": "I don't want to stay at that hotel.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng ở (khách-sạn đó).",
+"en": "Then don't (stay at that hotel).",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Tôi không muốn cho tiền.",
+"en": "I don't want to give money.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 77,
+"section": "Drill N",
+"kind": "sentence",
+"vi": "Vậy thì đừng cho (tiền).",
+"en": "Then don't (give money).",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Ông làm cái đó giùm tôi (nghe!)",
+"en": "Do that for me, (will you?)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Đừng quên làm cái đó giùm tôi (nghe!)",
+"en": "Don't forget to do that for me, (will you?)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Ông đi đón ông Hải (nghe!)",
+"en": "Go and meet Mr. Hai, (will you?)",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Đừng quên đi đón ông Hải (nghe!)",
+"en": "Don't forget to go and meet Mr. Hai, (will you?)",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Ông xin cho tôi hai cái (nghe!)",
+"en": "Ask for two for me, (will you?)",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Đừng quên xin cho tôi hai cái (nghe!)",
+"en": "Don't forget to ask for two for me, (will you?)",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Ông đợi tôi ở trước mặt khách-sạn (nghe!)",
+"en": "Wait for me in front of the hotel, (will you?)",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Đừng quên đợi tôi ở trước mặt khách-sạn nghe!",
+"en": "Don't forget to wait for me in front of the hotel, (will you?)",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Ông hỏi ông ấy giùm tôi (nghe!)",
+"en": "Ask him for me, (will you?)",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Đừng quên hỏi ông ấy giùm tôi (nghe!)",
+"en": "Don't forget to ask him for me, (will you?)",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Ông trả cuốn nầy cho ông ấy (nghe!)",
+"en": "Return this book to him, (will you?)",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Đừng quên trả cuốn nầy cho ông ấy (nghe!)",
+"en": "Don't forget to return this book to him, (will you?)",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Đừng quên cho anh ấy chừng năm chục đồng (nghe!)",
+"en": "Don't forget to give him about 50$, (will you?)",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 78,
+"section": "Drill O",
+"kind": "sentence",
+"vi": "Sáng mai đừng quên đến sớm (nghe!)",
+"en": "Tomorrow morning don't forget to come early, (will you?)",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên cho nước đá (nghe!)",
+"en": "Don't forget to give me ice, (will you?)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ cho nước đá (nghe!)",
+"en": "Remember to give me ice, (will you?)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên mua cái đó giùm tôi (nghe!)",
+"en": "Don't forget to buy that for me, (will you?)",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ mua cái đó giùm tôi (nghe!)",
+"en": "Remember to buy that for me, (will you?)",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên hỏi ông Châu giùm tôi (nghe!)",
+"en": "Don't forget to ask Mr. Chau for me, (will you?)",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ hỏi ông Châu giùm tôi (nghe!)",
+"en": "Remember to ask Mr. Chau for me, (will you?)",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên xin chừng mười lăm cuốn (nghe!)",
+"en": "Don't forget to ask for about 15 (volumes), (will you?)",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ xin chừng mười lăm cuốn (nghe!)",
+"en": "Remember to ask for about 15 (volumes), (will you?)",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên bỏ nước mắm và ớt (nghe!)",
+"en": "Don't forget to put in fish sauce and red pepper, (will you?)",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ bỏ nước mắm và ớt (nghe!)",
+"en": "Remember to put in fish sauce and red pepper, (will you?)",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên ra sân máy bay đón ông Hải (nghe!)",
+"en": "Don't forget to go out to the airport and meet Mr. Hai, (will you?)",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ ra sân máy bay đón ông Hải (nghe!)",
+"en": "Remember to go out to the airport and meet Mr. Hai, (will you?)",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên đến sớm (nghe!)",
+"en": "Don't forget to come early, (will you?)",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ đến sớm (nghe!)",
+"en": "Remember to come early, (will you?)",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên đợi tôi ở đó (nghe!)",
+"en": "Don't forget to wait for me there, (will you?)",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ đợi tôi ở đó (nghe!)",
+"en": "Remember to wait for me there, (will you?)",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Đừng quên làm cái nầy giùm ông Long (nghe!)",
+"en": "Don't forget to do this for Mr. Long, (will you?)",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 79,
+"section": "Drill P",
+"kind": "sentence",
+"vi": "Nhớ làm cái nầy giùm ông Long (nghe!)",
+"en": "Remember to do this for Mr. Long, (will you?)",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không lại đó.",
+"en": "I'm not going there.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không lại đó. Ông cũng đừng lại (nghe!)",
+"en": "I'm not going there. Don't you go either, (O.K.?)",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không mua cái đó.",
+"en": "I'm not buying that.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không mua cái đó. Ông cũng đừng mua (nghe!)",
+"en": "I'm not buying that. Don't you buy [it] either, (O.K.?)",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không chỉ cho ông ấy.",
+"en": "I'm not showing [it] to him.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không chỉ cho ông ấy. Ông cũng đừng chỉ (nghe!)",
+"en": "I'm not showing [it] to him. Don't you show [it] either, (O.K.?)",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không uống nước lạnh ở đây.",
+"en": "I don't drink (cold) water here.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không uống nước lạnh ở đây. Ông cũng đừng uống (nghe!)",
+"en": "I don't drink (cold) water here. Don't you drink [it] either, (O.K.?)",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không trả tiền.",
+"en": "I'm not paying.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không trả tiền. Ông cũng đừng trả (nghe!)",
+"en": "I'm not paying. Don't you pay either, (O.K.?)",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Chúng tôi không nói cái đó.",
+"en": "We don't say that.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Chúng tôi không nói cái đó. Ông cũng đừng nói (nghe!)",
+"en": "We don't say that. Don't you say [it] either, (O.K.?)",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không đợi hai ông ấy.",
+"en": "I'm not waiting for those two gentlemen.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 80,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Tôi không đợi hai ông ấy. Ông cũng đừng đợi (nghe!)",
+"en": "I'm not waiting for those two gentlemen. Don't you wait either, (O.K.?)",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Ông Hải và tôi không cho tiền.",
+"en": "Mr. Hai and I are not giving [any] money.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Ông Hải và tôi không cho tiền. Ông cũng đừng cho (nghe!)",
+"en": "Mr. Hai and I are not giving [any] money. Don't you give [any] either, (O.K.?)",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Chúng tôi sẽ không hỏi ông ấy.",
+"en": "We will not ask him.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill Q",
+"kind": "sentence",
+"vi": "Chúng tôi sẽ không hỏi ông ấy. Ông cũng đừng hỏi (nghe!)",
+"en": "We will not ask him. Don't you ask [him] either, (O.K.?)",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill R",
+"kind": "sentence",
+"vi": "Đây là lần thứ nhứt tôi uống la-ve nầy.",
+"en": "This is the first time that I've drunk this beer.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill R",
+"kind": "sentence",
+"vi": "Đây là lần thứ nhì tôi uống la-ve nầy.",
+"en": "This is the second time that I've drunk this beer.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 81,
+"section": "Drill R",
+"kind": "sentence",
+"vi": "Đây là lần thứ ba tôi uống la-ve nầy.",
+"en": "This is the third time that I've drunk this beer.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill R",
+"kind": "sentence",
+"vi": "Đây là lần thứ tư tôi uống la-ve nầy.",
+"en": "This is the fourth time that I've drunk this beer.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 81,
+"section": "Drill R",
+"kind": "sentence",
+"vi": "Đây là lần thứ năm tôi uống la-ve nầy.",
+"en": "This is the fifth time that I've drunk this beer.",
+"pair": 5,
+"unclear": [
+"là"
+],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Tôi uống la-ve \"Ba mươi ba\" một lần rồi.",
+"en": "I've drunk \"33\" Beer once already.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ nhứt tôi uống la-ve \"Ba mươi ba\".",
+"en": "That was the first time I drank \"33\" Beer.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Ông ấy qua Việt-Nam hai lần rồi.",
+"en": "He has been over to Vietnam twice already.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ nhì ông ấy qua Việt-Nam.",
+"en": "That was the second time he went over to Vietnam.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Tôi ăn ở nhà hàng Thanh-Thế bốn lần rồi.",
+"en": "I've eaten at the Thanh-The Restaurant four times already.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ tư tôi ăn ở nhà hàng Thanh-Thế.",
+"en": "That was the fourth time I ate at the Thanh-The Restaurant.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Cô ấy hỏi tôi ba lần rồi.",
+"en": "She asked me three times already.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ ba cô ấy hỏi tôi.",
+"en": "That was the third time she asked me.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Chúng tôi gặp bà ấy một lần rồi.",
+"en": "We've met her once already.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ nhứt chúng tôi gặp bà ấy.",
+"en": "That was the first time we met her.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Ông ấy phải làm lại ba lần rồi.",
+"en": "He has had to re-do [it] three times already.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ ba ông ấy phải làm lại.",
+"en": "That was the third time he had to re-do [it].",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Tôi đi Cần-Thơ bằng xe đò hai lần rồi.",
+"en": "I have gone to Can-Tho by bus twice already.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ nhì tôi đi Cần-Thơ bằng xe đò.",
+"en": "That was the second time I went to Can-Tho by bus.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Anh ấy đến trễ bốn lần rồi.",
+"en": "He has come late four times already.",
+"pair": 7,
+"unclear": [
+"trễ"
+],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ tư anh ấy đến trễ.",
+"en": "That was the fourth time he came late.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Tôi ăn thử nước mắm một lần rồi.",
+"en": "I've tried eating fish sauce once already.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 82,
+"section": "Drill S",
+"kind": "sentence",
+"vi": "Đó là lần thứ nhứt tôi ăn thử nước mắm.",
+"en": "That was the first time I tried eating fish sauce.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Tôi kêu ba chai la-ve.",
+"en": "I ordered three bottles of beer.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì chai thứ ba ở đâu?",
+"en": "Then where is the third bottle?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Ông Hải mua hai cái áo mưa.",
+"en": "Mr. Hai bought two raincoats.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì cái thứ nhì ở đâu?",
+"en": "Then where is the second one?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Có tám cuốn tự-điển.",
+"en": "There are eight dictionaries.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì cuốn thứ tám ở đâu?",
+"en": "Then where is the eighth one?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Có sáu người Mỹ.",
+"en": "There are six Americans.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì người thứ sáu ở đâu?",
+"en": "Then where is the sixth one?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Tôi xin bảy tờ báo.",
+"en": "I asked for seven newspapers.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì tờ thứ bảy ở đâu?",
+"en": "Then where is the seventh one?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Cô Liên kêu ba dĩa thịt.",
+"en": "Miss Lien ordered three dishes of meat.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì dĩa thứ ba ở đâu?",
+"en": "Then where is the third one?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Tòa Đại-Sứ có bốn chiếc xe hơi.",
+"en": "The Embassy has four cars.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì chiếc thứ tư ở đâu?",
+"en": "Then where is the fourth one?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Ông ấy cho ba cây viết.",
+"en": "He gave three pens.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì cây thứ ba ở đâu?",
+"en": "Then where is the third one?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Tôi đi với bốn người bạn.",
+"en": "I am going with four friends.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 83,
+"section": "Drill T",
+"kind": "sentence",
+"vi": "Vậy thì người thứ tư ở đâu?",
+"en": "Then where is the fourth one?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Tôi ăn hai chén rồi.",
+"en": "I've eaten two bowlfuls already.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là chén thứ ba, phải không?",
+"en": "Then that is the third bowl(ful), right?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Ông Hải uống ba chai rồi.",
+"en": "Mr. Hai has drunk three bottle(ful)s already.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là chai thứ tư, phải không?",
+"en": "Then that's the fourth bottle(ful), right?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Tôi ăn bảy cái rồi.",
+"en": "I've eaten seven (things) already.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là cái thứ tám, phải không?",
+"en": "Then that's the eighth (thing), right?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Ông ấy đến đây hai lần rồi.",
+"en": "He had been here twice already.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là lần thứ ba, phải không?",
+"en": "Then that was the third time, right?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Cô ấy trả một cuốn rồi.",
+"en": "She has returned one (volume) already.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Tôi gởi mười lăm cái rồi.",
+"en": "I've sent fifteen (things) already.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là cái thứ mười sáu, phải không?",
+"en": "Then that's the sixteenth (thing), right?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Ông ấy xin một lần rồi.",
+"en": "He has asked for [it] once already.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là lần thứ nhì, phải không?",
+"en": "Then that's the second time, right?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Tôi hỏi ba người rồi.",
+"en": "I've asked three people already.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là người thứ tư, phải không?",
+"en": "Then that's the fourth person, right?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Cô ấy bỏ năm muỗng rồi.",
+"en": "She has put in five spoonfuls already.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 84,
+"section": "Drill U",
+"kind": "sentence",
+"vi": "Vậy thì đó là muỗng thứ sáu, phải không?",
+"en": "Then that's the sixth spoonful, right?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là lần thứ nhứt ông ấy uống la-ve có bỏ nước đá.",
+"en": "This is the first time he has drunk beer with ice in it.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là lần thứ mấy?",
+"en": "This is the \"how-many-eth\" time?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ lần thứ nhứt.",
+"en": "The first time.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là lần thứ tư ông ấy qua Mỹ.",
+"en": "This is the fourth time he has come over to America.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là lần thứ mấy?",
+"en": "This is the \"how-many-eth\" time?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ lần thứ tư.",
+"en": "The fourth time.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là năm thứ nhì ông ấy làm ở Việt-Nam.",
+"en": "This is the second year he's worked in Vietnam.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là năm thứ mấy?",
+"en": "This is the \"how-many-eth\" year?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ năm thứ nhì.",
+"en": "The second year.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Tuần nầy, đây là buổi sáng thứ ba ông ấy đến trễ.",
+"en": "This is the third morning he has come late this week.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Tuần nầy, đây là buổi sáng thứ mấy?",
+"en": "This is the \"how-many-eth\" morning this week?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 85,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ buổi sáng thứ ba.",
+"en": "The third morning.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là chỗ thứ ba ông ấy kiếm.",
+"en": "This is the third place he has looked.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là chỗ thứ mấy?",
+"en": "This is the \"how-many-eth\" place?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ chỗ thứ ba.",
+"en": "The third place.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là lần thứ nhứt bà ấy không đi nhà thờ được.",
+"en": "This is the first time she hasn't been able to go to church.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là lần thứ mấy?",
+"en": "This is the \"how-many-eth\" time?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ lần thứ nhứt.",
+"en": "The first time.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là ngày thứ tám không có máy bay đi Huế.",
+"en": "This is the eighth day there haven't been any airplanes going to Hue.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là ngày thứ mấy?",
+"en": "This is the \"how-many-eth\" day?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ ngày thứ tám.",
+"en": "The eighth day.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là tuần thứ nhì ông ấy không đi làm được.",
+"en": "This is the second week he hasn't been able to go to work.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là tuần thứ mấy?",
+"en": "This is the \"how-many-eth\" week?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ tuần thứ nhì.",
+"en": "The second week.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là tiệm thứ ba ông ấy ghé lại hỏi.",
+"en": "This is the third shop he has stopped at and asked.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Đây là tiệm thứ mấy?",
+"en": "This is the \"how-many-eth\" shop?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 86,
+"section": "Drill V",
+"kind": "sentence",
+"vi": "Dạ tiệm thứ ba.",
+"en": "The third shop.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ nước đá.",
+"en": "I want to put in some ice.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "la-ve",
+"en": "beer",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "La-ve nầy có bỏ nước đá rồi.",
+"en": "This beer has ice in [it] already.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ sữa.",
+"en": "I want to put in some milk.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "cà-phê",
+"en": null,
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ cà-phê nầy có bỏ sữa rồi.",
+"en": "This coffee has milk in [it] already.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ đường.",
+"en": "I want to put in some sugar.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "nước trà",
+"en": null,
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ nước trà nầy có bỏ đường rồi.",
+"en": "This tea has sugar in [it] already.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ nước mắm.",
+"en": "I want to put in some fish sauce.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "cá",
+"en": null,
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ cá nầy có bỏ nước mắm rồi.",
+"en": "This fish has fish sauce in [it] already.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ tiêu.",
+"en": "I want to put in some black pepper.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "canh",
+"en": null,
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ canh nầy có bỏ tiêu rồi.",
+"en": "This soup has black pepper in [it] already.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ ớt.",
+"en": "I want to put in some red pepper.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "thịt",
+"en": null,
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ thịt nầy có bỏ ớt rồi.",
+"en": "This meat has red pepper in [it] already.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ muối.",
+"en": "I want to put in some salt.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "tô",
+"en": null,
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ tô nầy có bỏ muối rồi.",
+"en": "This (large) bowl(ful) has salt in [it] already.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ nước đá.",
+"en": "I want to put in some ice.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "ly",
+"en": null,
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ ly nầy có bỏ nước đá rồi.",
+"en": "This glass(ful) has some ice in [it] already.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Tôi muốn bỏ tiêu.",
+"en": "I want to put in some black pepper.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "cue",
+"vi": "dĩa",
+"en": null,
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 87,
+"section": "Drill W",
+"kind": "sentence",
+"vi": "Dạ dĩa nầy có bỏ tiêu rồi.",
+"en": "This dish(ful) has black pepper in [it] already.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Cà-phê nầy có bỏ đường.",
+"en": "This coffee has sugar in [it].",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là cà-phê có bỏ đường.",
+"en": "This is the coffee with sugar in [it].",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Nước mắm nầy không có bỏ ớt.",
+"en": "This fish sauce doesn't have (red) pepper in [it].",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là nước mắm không có bỏ ớt.",
+"en": "This is the fish sauce that doesn't have (red) pepper in [it].",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Ông nầy ở Mỹ mới qua.",
+"en": "This gentleman just came over from America.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là ông ở Mỹ mới qua.",
+"en": "This is the gentleman who just came over from America.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Tiệm nầy bán báo tiếng Anh.",
+"en": "This shop sells English-language newspapers.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là tiệm bán báo tiếng Anh.",
+"en": "This is the shop that sells English-language newspapers.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Anh nầy biết lái xe hơi.",
+"en": "This man knows how to drive a car.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là anh biết lái xe hơi.",
+"en": "This is the man who knows how to drive a car.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Cái nầy tốt hơn hết.",
+"en": "This one is the best.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là cái tốt hơn hết.",
+"en": "This is the one that's best.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đồ nầy mới đến hôm qua.",
+"en": "This stuff just arrived yesterday.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là đồ mới đến hôm qua.",
+"en": "This is the stuff that just arrived yesterday.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Cô nầy lại xin gặp ông hôm thứ hai.",
+"en": "This young lady came this past Monday asking to see you.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là cô lại xin gặp ông hôm thứ hai.",
+"en": "This is the young lady who came here this past Monday asking to see you.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Bà nầy dạy ở trường Gia-Long.",
+"en": "This woman teaches at Gia-Long School.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 88,
+"section": "Drill X",
+"kind": "sentence",
+"vi": "Đây là bà dạy ở trường Gia-Long.",
+"en": "This is the woman who teaches at Gia-Long School.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) ngon không?",
+"en": "Do you find it tasty?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) được không?",
+"en": "Do you find it O.K.?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) đúng không?",
+"en": "Do you find it correct?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) lạnh không?",
+"en": "Do you find it cold?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) nóng không?",
+"en": "Do you find it hot?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) mặn không?",
+"en": "Do you find it salty?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) ngọt không?",
+"en": "Do you find it sweet?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Y",
+"kind": "sentence",
+"vi": "Ông thấy (có) cay không?",
+"en": "Do you find it spicy?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "La-ve đó có bỏ nước đá.",
+"en": "That beer has ice in it.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "ngon",
+"en": "tasty",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "La-ve đó có bỏ nước đá. Ông thấy (có) ngon không?",
+"en": "That beer has ice in it. Do you find it tasty?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cái đó có bỏ đường.",
+"en": "That has sugar in it.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "ngọt",
+"en": null,
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cái đó có bỏ đường. Ông thấy (có) ngọt không?",
+"en": "That has sugar in it. Do you find it sweet?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Thịt đó có bỏ ớt.",
+"en": "That meat has red pepper in it.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "cay",
+"en": null,
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Thịt đó có bỏ ớt. Ông thấy (có) cay không?",
+"en": "That meat has red pepper in it. Do you find it spicy?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cá đó có bỏ nước mắm.",
+"en": "That fish has fish sauce in it.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "mặn",
+"en": null,
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cá đó có bỏ nước mắm. Ông thấy (có) mặn không?",
+"en": "That fish has fish sauce in it. Do you find it salty?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Canh đó có bỏ tiêu.",
+"en": "That soup has black pepper in it.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "cay",
+"en": null,
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 89,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Canh đó có bỏ tiêu. Ông thấy (có) cay không?",
+"en": "That soup has black pepper in it. Do you find it spicy?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cái đồng-hồ nầy giá bốn ngàn đồng.",
+"en": "This watch costs 4,000$.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "mắc",
+"en": null,
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cái đồng-hồ nầy giá bốn ngàn đồng. Ông thấy (có) mắc không?",
+"en": "This watch costs 4,000$. Do you find it expensive?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Tôi định cho ông Hải cái nầy.",
+"en": "I plan to give Mr. Hai this one.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "được",
+"en": null,
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Tôi định cho ông Hải cái nầy. Ông thấy (có) được không?",
+"en": "I plan to give Mr. Hai this one. Do you think it's O.K.?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cô Liên mới cho tôi cái nầy.",
+"en": "Miss Lien just gave me this.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "đẹp",
+"en": null,
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Cô Liên mới cho tôi cái nầy. Ông thấy (có) đẹp không?",
+"en": "Miss Lien just gave me this. Do you find it pretty?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Tôi chưa đọc cuốn đó.",
+"en": "I haven't read that book yet.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "cue",
+"vi": "hay",
+"en": null,
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill Z",
+"kind": "sentence",
+"vi": "Tôi chưa đọc cuốn đó. Ông thấy (có) hay không?",
+"en": "I haven't read that book yet. Do you find it interesting?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill AA",
+"kind": "sentence",
+"vi": "Ông thấy (có) ngon không?",
+"en": "Do you find it tasty?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill AA",
+"kind": "sentence",
+"vi": "Ông thấy (có) mắc không?",
+"en": "Do you find it expensive?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill AA",
+"kind": "sentence",
+"vi": "Ông nói (có) mắc không?",
+"en": "Would you say it's expensive?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill AA",
+"kind": "sentence",
+"vi": "Ông nói (có) rẻ không?",
+"en": "Would you say it's cheap?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill AA",
+"kind": "sentence",
+"vi": "Ông coi (có) rẻ không?",
+"en": "Do you see it as being cheap? or: Does it look cheap?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 90,
+"section": "Drill AA",
+"kind": "sentence",
+"vi": "Ông coi (có) đúng không?",
+"en": "Does it look correct to you?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi thấy ngon.",
+"en": "I find [it] tasty.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi thấy ngon. Ông thấy (có) ngon không?",
+"en": "I find [it] tasty. Do you (find [it] tasty)?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi thấy đúng.",
+"en": "I find [it] correct.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi thấy đúng. Ông thấy (có) đúng không?",
+"en": "I find [it] correct. Do you (find [it] correct)?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Cô Liên thấy mặn.",
+"en": "Miss Lien finds [it] salty.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Cô Liên thấy mặn. Ông thấy (có) mặn không?",
+"en": "Miss Lien finds [it] salty. Do you (find [it] salty)?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Bà Phương nói mắc.",
+"en": "Mrs. Phuong says [it's] expensive.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Bà Phương nói mắc. Ông nói (có) mắc không?",
+"en": "Mrs. Phuong says [it's] expensive. Would you (say [it's expensive)?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Ông Jones thấy cay.",
+"en": "Mr. Jones finds [it] spicy.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Ông Jones thấy cay. Ông thấy (có) cay không?",
+"en": "Mr. Jones finds [it] spicy. Do you (find [it] spicy)?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Bà Châu nói ngọt.",
+"en": "Mrs. Chau says [it's] sweet.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Bà Châu nói ngọt. Ông nói (có) ngọt không?",
+"en": "Mrs. Chau says [it's] sweet. Would you (say [it's] sweet)?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Ông Hải đến trễ.",
+"en": "Mr. Hai is arriving late.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Ông Hải đến trễ. Ông đến (có) trễ không?",
+"en": "Mr. Hai is arriving late. Are you (arriving late)?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi nghe rõ.",
+"en": "I hear clearly.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi nghe rõ. Ông nghe (có) rõ không?",
+"en": "I hear clearly. Do you (hear clearly)?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi lại sớm.",
+"en": "I came early.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 91,
+"section": "Drill BB",
+"kind": "sentence",
+"vi": "Tôi lại sớm. Ông lại (có) sớm không?",
+"en": "I came early. Did you (come early)?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông thấy (có) ngon không?",
+"en": "Do you find [it] tasty?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi thấy ngon, nhưng ông Long thấy không ngon.",
+"en": "I find [it] tasty, but Mr. Long finds [it] not tasty.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông thấy (có) đúng không?",
+"en": "Do you find [it] correct?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi thấy đúng, nhưng ông Long thấy không đúng.",
+"en": "I find [it] correct, but Mr. Long finds [it] incorrect.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông nói (có) rẻ không?",
+"en": "Would you say that [it's] cheap?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi nói rẻ, nhưng ông Long nói không rẻ.",
+"en": "I'd say that [it's] cheap, but Mr. Long says [it's] not cheap.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông làm (có) được không?",
+"en": "Can you do [it]?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi làm được, nhưng ông Long làm không được.",
+"en": "I can do [it], but Mr. Long can't do [it].",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông thấy (có) nóng không?",
+"en": "Do you find [it] hot?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi thấy nóng, nhưng ông Long thấy không nóng.",
+"en": "I find [it] hot, but Mr. Long finds [it] not hot.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông đến (có) trễ không?",
+"en": "Are you arriving late?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi đến trễ, nhưng ông Long đến không trễ.",
+"en": "I'm arriving late, but Mr. Long is arriving on time. (lit. not late).",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông thấy (có) cay không?",
+"en": "Do you find [it] spicy?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi thấy cay, nhưng ông Long thấy không cay.",
+"en": "I find [it] spicy, but Mr. Long finds [it] not spicy.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Ông đọc (có) kỹ không?",
+"en": "Did you read [it] carefully?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 92,
+"section": "Drill CC",
+"kind": "sentence",
+"vi": "Dạ tôi đọc kỹ, nhưng ông Long đọc không kỹ.",
+"en": "I read [it] carefully, but Mr. Long didn't read [it] carefully.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "La-ve nầy (có) ngon không.",
+"en": "Is this beer tasty?",
+"pair": null,
+"unclear": [
+"không."
+],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "thấy",
+"en": null,
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông thấy la-ve nầy (có) ngon không?",
+"en": "Do you find this beer tasty?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Thịt đó (có) cay không?",
+"en": "Is that meat spicy?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "thấy",
+"en": null,
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông thấy thịt đó (có) cay không?",
+"en": "Do you find that meat spicy?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Xe hơi nầy (có) tốt không?",
+"en": "Is this car good?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "nói",
+"en": null,
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông nói xe hơi nầy (có) tốt không?",
+"en": "Would you say this car is good?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Cá đó (có) mặn không?",
+"en": "Is that fish salty?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "thấy",
+"en": null,
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông thấy cá đó (có) mặn không?",
+"en": "Do you find that fish salty?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Cái nầy (có) đúng không?",
+"en": "Is this one correct?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "coi",
+"en": null,
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông coi cái nầy (có) đúng không?",
+"en": "Does this one look correct to you?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Cái đồng-hồ đó (có) đẹp không?",
+"en": "Is that watch pretty?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "coi",
+"en": null,
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông coi cái đồng-hồ đó (có) đẹp không?",
+"en": "Does that watch look pretty to you?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Bốn ngàn đồng (có) mắc không?",
+"en": "Is 4000$ expensive?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "thấy",
+"en": null,
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông thấy bốn ngàn đồng (có) mắc không?",
+"en": "Do you find 4000$ expensive?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Hai người (có) được không?",
+"en": "Will two people be O.K.?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "nói",
+"en": null,
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông nói hai người (có) được không?",
+"en": "Would you say that two people will be O.K.?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Cuốn nầy (có) rẻ không?",
+"en": "Is this (book) cheap?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "cue",
+"vi": "coi",
+"en": null,
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 93,
+"section": "Drill DD",
+"kind": "sentence",
+"vi": "Ông coi cuốn nầy (có) rẻ không?",
+"en": "Does this (book) look cheap to you?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông thấy cái nầy có tốt không?",
+"en": "Do you find this good?",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "cái đằng kia",
+"en": "the one over there",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng tốt. Nhưng có lẽ cái đằng kia thì tốt hơn.",
+"en": "Pretty good. But maybe the one over there is better.",
+"pair": null,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông thấy la-ve Nhựt có ngon không?",
+"en": "Do you find Japanese beer tasty?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "la-ve Việt-Nam",
+"en": null,
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng ngon. Nhưng có lẽ la-ve Việt-Nam thì ngon hơn.",
+"en": "Pretty tasty. But maybe Vietnamese beer is tastier.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông coi cái nầy có đẹp không?",
+"en": "Does this look pretty to you?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "cái đó",
+"en": null,
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng đẹp. Nhưng có lẽ cái đó thì đẹp hơn.",
+"en": "Quite pretty. But maybe that one is prettier.",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông nói cô Liên có giỏi không?",
+"en": "Would you say that Miss Lien is good?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "cô Phương",
+"en": null,
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng giỏi. Nhưng có lẽ cô Phương thì giỏi hơn.",
+"en": "Pretty good. But maybe Miss Phuong is better.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông thấy nước mắm nầy có ngon không?",
+"en": "Do you find this fish sauce tasty?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "nước mắm Nha-Trang",
+"en": null,
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng ngon. Nhưng có lẽ nước mắm Nha-Trang thì ngon hơn.",
+"en": "Pretty tasty. But maybe Nha-Trang fish sause is tastier.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông thấy cái đó có cay không?",
+"en": "Do you find that spicy?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "thịt nầy",
+"en": null,
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng cay. Nhưng có lẽ thịt nầy thì cay hơn.",
+"en": "Pretty spicy. But maybe this meat is spicier.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông thấy thịt nầy có mặn không?",
+"en": "Do you find this meat salty?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "cá đó",
+"en": null,
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng mặn. Nhưng có lẽ cá đó thì mặn hơn.",
+"en": "Pretty salty. But maybe that fish is saltier.",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông nói cuốn nầy có hay không?",
+"en": "Would you say this (volume) is good?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "cuốn thứ nhì",
+"en": null,
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng hay. Nhưng có lẽ cuốn thứ nhì thì hay hơn.",
+"en": "Pretty good. But maybe the second volume is better.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Ông thấy cái đó có tốt không?",
+"en": "Do you find that (of) good (quality)?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "cue",
+"vi": "cái nầy",
+"en": null,
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 94,
+"section": "Drill EE",
+"kind": "sentence",
+"vi": "Dạ cũng tốt. Nhưng có lẽ cái nầy thì tốt hơn.",
+"en": "Pretty good. But maybe this one is better.",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông uống gì không?",
+"en": "Are you drinking anything?",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ nhờ ông kêu giùm tôi một tách nước trà thôi.",
+"en": "Please order just a cup of tea for me.",
+"pair": 1,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Đừng quên mua giùm tôi một cây viết nghe.",
+"en": "Don't forget to buy a pen for me, all right?",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ được. Tôi sẽ mua.",
+"en": "O.K. I'll buy [one].",
+"pair": 2,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Chừng nào hai ông biết?",
+"en": "When will you (two) know?",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ thứ sáu tuần tới chúng tôi mới biết.",
+"en": "We won't know until Friday of next week.",
+"pair": 3,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Anh đem cho tôi một tách cà-phê.",
+"en": "Bring me a cup of coffee.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ ông dùng đường và sữa không?",
+"en": "Will you have sugar and milk?",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Anh cho tôi đường thôi. Tôi không bỏ sữa.",
+"en": "Give me just sugar. I don't use (lit. put in) milk.",
+"pair": 4,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Anh đem cho chúng tôi bốn cái ly và nước đá.",
+"en": "Bring us four glasses and ice.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ được. Các ông cần gì nữa không?",
+"en": "O.K. Do you gentlemen need anything else?",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ không.",
+"en": "No.",
+"pair": 5,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông đi không?",
+"en": "Are you going?",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ đi. Thôi, chúng ta đi đi!",
+"en": "Yes. Well, let's go!",
+"pair": 6,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Sáng mai chín giờ chúng tôi đợi ông ở trước mặt khách-sạn, được không?",
+"en": "We'll wait for you in front of the hotel at 9 o'clock tomorrow morning, O.K.?",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ vậy cũng được. Chín giờ tôi sẽ gặp các ông ở đó.",
+"en": "That'll be all right. I'll meet you gentlemen there at 9.",
+"pair": 7,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông hỏi ông Long chưa?",
+"en": "Have you asked Mr. Long yet?",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ chưa, nhưng tôi sẽ hỏi.",
+"en": "Not yet, but I will (ask).",
+"pair": 8,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông xin cái đó chưa?",
+"en": "Have you asked for that yet?",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 95,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ chưa, nhưng tôi sẽ xin.",
+"en": "Not yet, but I will (ask for [it]).",
+"pair": 9,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Đây là lần thứ nhứt ông uống la-ve \"Ba mươi ba\", phải không?",
+"en": "This is the first time you've drunk \"33\" Beer, right?",
+"pair": 10,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ không. Tôi uống la-ve nầy hai ba lần rồi. Cũng ngon.",
+"en": "No, I've drunk this beer two or three times already. It's quite good.",
+"pair": 10,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Tôi mua tất cả bốn cái ly.",
+"en": "I bought four glasses altogether.",
+"pair": 11,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Có ba cái ở đây thôi. Vậy cái thứ tư ở đâu?",
+"en": "There are only three here. Where (then) is the fourth?",
+"pair": 11,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ ở đằng kia kìa.",
+"en": "[It]'s right over there.",
+"pair": 11,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Người thứ nhì và người thứ ba tên gì?",
+"en": "What are the names of the second person and the third person?",
+"pair": 12,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ người thứ nhì là ông Hải, người thứ ba là ông Châu.",
+"en": "The second person is Mr. Hai; the third person is Mr. Chau.",
+"pair": 12,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông uống chai thứ mấy đó?",
+"en": "How many bottles have you had? (Lit. You are drinking the \"how-many-eth\" bottle there?)",
+"pair": 13,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ đây là chai thứ nhì.",
+"en": "This is the second (bottle).",
+"pair": 13,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Hôm nay thứ mấy?",
+"en": "What day is today?",
+"pair": 14,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ thứ ba.",
+"en": "Tuesday.",
+"pair": 14,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Tách nầy có bỏ đường, phải không?",
+"en": "This cup has sugar in it, right?",
+"pair": 15,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ không. Tách đó không có bỏ đường. Ông cứ uống đi.",
+"en": "No. That cup doesn't have sugar. Go ahead and drink it.",
+"pair": 15,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Cái nầy giá hai trăm. Ông thấy có mắc không?",
+"en": "This costs 200$. Do you find it expensive?",
+"pair": 16,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ hai trăm thì không mắc.",
+"en": "[If it's] 200$ (then) it isn't expensive.",
+"pair": 16,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Cá nầy có bỏ tiêu. Ông thấy có cay không?",
+"en": "This fish has black pepper in it. Do you find it spicy?",
+"pair": 17,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ cũng cay, nhưng có lẽ thịt nầy thì cay hơn. Thịt nầy có bỏ gì vậy?",
+"en": "Rather spicy, but this meat may be spicier. What does this meat have in it (then)?",
+"pair": 17,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ thịt đó có bỏ ớt.",
+"en": "That meat has red pepper in it.",
+"pair": 17,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông dùng muối không?",
+"en": "Will you have salt?",
+"pair": 18,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ không, cám ơn ông. Tôi bỏ nước mắm rồi. Nước mắm ngon hơn.",
+"en": "No, thank you. I've already put in fish sauce. Fish sauce is tastier.",
+"pair": 18,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Mấy giờ ông đi?",
+"en": "What time are you going?",
+"pair": 19,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 96,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Mười giờ tôi đi. Tôi không muốn đến trễ. Ông cũng đừng đến trễ nghe!",
+"en": "I'm going at 10 o'clock. I don't want to arrive late. Don't you arrive late, either, will you!",
+"pair": 19,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông Smith, ông uống gì?",
+"en": "What will you have [to drink], Mr. Smith?",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Cái gì cũng được. Ở đây có la-ve không?",
+"en": "Anything will be fine. Do they have beer here?",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ có chớ, nhưng có la-ve Việt-Nam thôi.",
+"en": "Sure they have, but they have just Vietnamese beer.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "La-ve Việt-Nam cũng được. Nhờ ông kêu giùm tôi một chai đi.",
+"en": "Vietnamese beer will be O.K. Please order one bottle for me.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Được.",
+"en": "O.K.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Còn ông, ông uống gì?",
+"en": "And what are you going to drink?",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ tôi sẽ kêu một ly nước trà có bỏ nước đá.",
+"en": "I will order a glass of iced tea.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ phải.",
+"en": "Yes.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Sao vậy?",
+"en": "How come?",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ tại không bỏ nước đá thì không lạnh. La-ve không lạnh thì không ngon.",
+"en": "Because [if] they don't put ice in it, then it's not cold. [If] beer isn't cold, then it isn't good.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Bây giờ ở Sài-gòn một chai la-ve giá bao nhiêu ông?",
+"en": "How much does a bottle of beer cost in Saigon now?",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ chừng bốn chục.",
+"en": "About 40$.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Sao mắc vậy?",
+"en": "How come so expensive?",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ bây giờ ở đây cái gì cũng mắc. Nhà cũng mắc. Khách-sạn cũng mắc. Tắc-xi cũng mắc. Tiền thì không có, nhưng cái gì cũng mắc.",
+"en": "Everything is expensive here now. Houses are (also) expensive. Hotels are (also) expensive. Taxis are (also) expensive. Money we don't have, but everything is expensive.",
+"pair": 20,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Đây là lần thứ nhứt tôi ăn ở đây.",
+"en": "This is the first time I've eaten here.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Vậy à? Tôi ăn ở đây hai ba lần rồi. Tiệm ăn nầy thì nhỏ, nhưng rẻ và ngon.",
+"en": "Oh? I've eaten here two or three times already. This restaurant is small, but it's cheap and good.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Đây là gì ông?",
+"en": "What is this?",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ đó là cá.",
+"en": "That's fish.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Cá nầy có bỏ gì vậy?",
+"en": "What does this fish have in it (then)?",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ có bỏ ớt. Ông ăn thử đi. Ngon lắm.",
+"en": "That fish has red pepper in it. Try eating it! It's good.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ có bỏ ớt thì chắc tôi ăn không được. Tôi ăn cay không được.",
+"en": "If [it] has red pepper in it, then I probably can't eat it. I can't eat spicy [things].",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông ăn cay không được thì đừng ăn ớt. Ăn cá thôi.",
+"en": "If you can't eat spicy [things], then don't eat red pepper. Eat just fish.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ chắc cá cũng cay. Thôi, tôi ăn cái nầy. Đây là gì ông?",
+"en": "Probably the fish is also spicy. Well, I'll eat this. What is this?",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ đó là thịt. Đây là canh.",
+"en": "That's meat. This is soup.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 97,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ cám ơn. Ồ, có ông Long ở đằng kia kìa.",
+"en": "Thanks. Oh, there's Mr. Long right over there.",
+"pair": 21,
+"unclear": [
+"Ồ,"
+],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ở đâu?",
+"en": "Where?",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ở đằng kia kìa. Ông thấy không?",
+"en": "Right over there. Do you see [him]?",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ồ, dạ thấy. Trưa nào ông ấy cũng ăn ở đây.",
+"en": "Oh, yes. He eats here every noon.",
+"pair": 21,
+"unclear": [
+"Ồ,"
+],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Tiệm nầy ngon lắm. Có lẽ trưa nào tôi cũng sẽ lại đây ăn.",
+"en": "This restaurant is good. Maybe I will come here to eat every day.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Tôi sẽ đi với ông.",
+"en": "I'll come (lit. go) with you.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Vậy thì hay lắm, tại ông không đi với tôi thì chắc tôi không biết kêu cái gì.",
+"en": "That will be fine, because if you don't come with me, then I probably won't know what things to order.",
+"pair": 21,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ hai ông dùng gì?",
+"en": "What will you two gentlemen have?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Anh đem cho chúng tôi hai chai la-ve.",
+"en": "Bring us two bottles of beer.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ hai ông uống la-ve gì? Chúng tôi có la-ve \"Larue\" và la-ve \"Ba mươi ba\".",
+"en": "What kind of beer will you (two) gentleman have? We have \"Larue\" Beer and \"33\" Beer.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Hai chai \"Ba mươi ba\" cũng được. Đừng quên cho nước đá nghe.",
+"en": "Two bottles of \"33\" will be fine. Don't forget to give [us] ice.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ la-ve lạnh rồi. Chắc không cần bỏ nước đá.",
+"en": "The beer is cold already. Probably you won't need to put in ice.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ồ, vậy thì đừng bỏ nước đá.",
+"en": "Oh, in that case don't put ice in.",
+"pair": 22,
+"unclear": [
+"Ồ,"
+],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ được. Hai ông ăn gì không?",
+"en": "O.K. Are you (two gentlemen) going to eat anything?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Không. Cám ơn. Chúng tôi không đói bụng. Ông Đoàn, đây là lần thứ nhứt tôi nói tiếng Việt ở một tiệm ăn. Ông nghe có hiểu không?",
+"en": "No, thanks. We aren't hungry. Mr. Doan, this is the first time I've spoken Vietnamese in a restaurant. Does it sound understandable?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Hiểu chớ. Anh đó cũng hiểu nữa. Bây giờ ông nói giỏi lắm.",
+"en": "Of course. That fellow understood, too. You speak very well now.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Cám ơn ông. Tôi nói được, nhưng chưa giỏi. Ông Brown giỏi hơn tôi.",
+"en": "Thank you. I can speak but not well yet. Mr. Brown is better than I am.",
+"pair": 22,
+"unclear": [
+"giỏi"
+],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông Brown nói giỏi, nhưng ông ấy qua đây lâu rồi.",
+"en": "Mr. Brown speaks well, but he has been over here for a long time already.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông Brown qua đây hồi nào ông?",
+"en": "When did Mr. Brown come over here?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông nói đúng. Có lẽ tôi phải xin đi làm ở tỉnh.",
+"en": "You're right. (Lit. You speak accurately.) I may have to ask to go and work in the provinces",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Sao vậy?",
+"en": "How come?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 98,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ tại ở Sài-gòn người nào cũng biết nói tiếng Anh.",
+"en": "Because in Saigon everybody knows how to speak English.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông đi Lục-Tỉnh lần nào chưa?",
+"en": "Have you ever been to the Delta?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ rồi. Ba bốn lần rồi.",
+"en": "Yes. Three or four times already.",
+"pair": 22,
+"unclear": [
+"Ba"
+],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông định xin đi làm ở đâu?",
+"en": "Where do you plan to ask to go and work?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ có lẽ tôi xin đi Cần-Thơ.",
+"en": "Maybe I will ask to go to Can-Tho.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Sao ông muốn làm ở Cần-Thơ?",
+"en": "How come you want to work in Can-Tho?",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ tại tôi có một người bạn bây giờ làm cho Sở Thông-Tin Hoa-Kỳ ở đó.",
+"en": "Because I have a friend who's working for USIS there now.",
+"pair": 22,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ồ, vậy à?",
+"en": "Oh?",
+"pair": 22,
+"unclear": [
+"Ồ,"
+],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông Jones, ông uống cà-phê như vậy lần nào chưa?",
+"en": "Have you ever drunk coffee like this, Mr. Jones?",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ rồi. Tôi uống cà-phê như vậy một lần rồi. Đây là lần thứ nhì.",
+"en": "Yes, I've drunk coffee like this once already. This is the second time.",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Vậy à? Lần thứ nhứt ông uống ở đâu?",
+"en": "Oh? Where did you drink [it] the first time?",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ ở Pháp. Ở Việt-Nam cà-phê như vậy kêu cà-phê gì ông?",
+"en": "In France. In Vietnam what (kind of coffee) is coffee like this called?",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ \"cà-phê sữa\".",
+"en": "\"Cà-phê sữa\" (milk coffee).",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ồ, tôi hiểu rồi. \"Cà-phê sữa\" là cà-phê có bỏ sữa, phải không?",
+"en": "Oh, I get it (lit. I've understood already). \"Cà-phê sữa\" is coffee with milk in it, right?",
+"pair": 23,
+"unclear": [
+"Ồ,"
+],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ phải.",
+"en": "Yes.",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ở Pháp cà-phê như vậy kêu \"café au lait\".",
+"en": "In France, coffee like that is called \"café au lait\".",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ tôi biết. Ông ở Pháp lâu không?",
+"en": "I know. Were you in France long?",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ không. Hai tuần thôi. Ông qua Pháp chơi lần nào chưa?",
+"en": "No. Just two weeks. Have you ever made a trip to France (lit. gone over to France for pleasure)?",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ chưa. Tôi muốn đi Pháp chơi nhưng chưa đi được. Nhưng tôi có một người bạn qua Pháp chơi mới về tuần trước.",
+"en": "No. I want to make a trip to France but [I] haven't been able to yet. But I have a friend who just returned last week from a pleasure trip to France.",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Vậy à? Ông có người bạn nào bây giờ ở Mỹ không?",
+"en": "Oh? Do you have any friends who are now in America?",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ có. Tôi biết một người bây giờ làm ở Tòa Đại-Sứ Việt-Nam ở Hoa-Thịnh-Đốn.",
+"en": "Yes, I know a person who is now working at the Vietnamese Embassy in Washington.",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông ấy lo về việc gì ông?",
+"en": "What kind of work is he concerned with?",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 99,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ ông ấy lo về việc lãnh-sự.",
+"en": "He is concerned with consular work.",
+"pair": 23,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông cho tôi xin tiêu và muối.",
+"en": "May I have (black) pepper and salt?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ đây. Ông dùng nước mắm và ớt không?",
+"en": "Here. Will you have fish sauce and red pepper?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ không. Cám ơn.",
+"en": "No, thanks.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Trưa nào ông cũng ăn ở đây, phải không?",
+"en": "You eat here every noon, right?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ không. Trưa nầy là lần thứ nhứt tôi ăn ở đây.",
+"en": "No. This noon is the first time I've eaten here.",
+"pair": 24,
+"unclear": [
+"ăn"
+],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Vậy thì buổi trưa ông ăn ở đâu?",
+"en": "Then where do you eat at noon?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ tôi ăn ở sở. Ở sở có một tiệm ăn nhỏ, nên trưa nào tôi cũng ăn ở đó.",
+"en": "I eat at the office. At the office they have a small restaurant, so I eat there every noon.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ồ, vậy à? Vậy thì hay lắm.",
+"en": "Oh? That's great.",
+"pair": 24,
+"unclear": [
+"Ồ,"
+],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Trưa nào tôi cũng ăn ở đó với ông Brown. Ông biết ông Brown không?",
+"en": "I eat there every noon with Mr. Brown. Do you know Mr. Brown?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ biết chớ. Ông ấy sắp đi Đà-Nẵng, phải không?",
+"en": "Sure [I] know [him]. He's about to go to Da-Nang, right?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters in the machine reading; each word's marks confirmed elsewhere"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ phải. Thứ bảy ông ấy đi.",
+"en": "Right. He's going on Saturday.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Chừng nào ông ấy về?",
+"en": "When will he be back?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông tỉnh-trưởng nào?",
+"en": "Which province chief?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ tôi không biết. Ông ấy không nói.",
+"en": "I don't know. He didn't say.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông dùng thử cá nầy.",
+"en": "Go ahead and try this fish.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ. Cám ơn.",
+"en": "Yes. Thanks.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Ông thấy có ngon không?",
+"en": "Do you find it tasty?",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Dạ ngon lắm. Tôi thấy cá ở đây ngon hơn cá ở Mỹ.",
+"en": "Very tasty. I find the fish here better than the fish in America.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+},
+{
+"page": 100,
+"section": "Supplement",
+"kind": "sentence",
+"vi": "Vậy à? Tôi ăn với bạn Mỹ ba bốn lần rồi. Người nào cũng nói cá Việt-Nam ngon.",
+"en": "Oh? I have eaten with American friends three or four times already. Every one says that Vietnamese fish is tasty.",
+"pair": 24,
+"unclear": [],
+"confirmed": "same letters and marks in the machine reading"
+}
+]

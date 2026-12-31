@@ -1,0 +1,337 @@
+# Vocabulary for A1, stops 1 to 5.
+# @ word | main meaning | other accepted answers (;) | kind | variants (form=label;) | context
+# then three examples: Vietnamese => English
+
+## 1 | Sài Gòn | A1 | Survival basics
+@ chào | hello | hi; goodbye; bye | greeting | xin chào=more formal | Works for hello and goodbye. It sounds friendlier with a person word after it: chào anh, chào chị, chào bà.
+Chào bà Sáu! Hôm nay bà đẹp quá! => Hello Mrs Sáu! You look so beautiful today!
+Tôi chào con mèo, nhưng nó không chào tôi. => I say hello to the cat, but it doesn't say hello to me.
+Anh Tèo chào mọi người rồi đi ngủ. => Tèo says bye to everyone, then goes to sleep.
+@ cảm ơn | thank you | thanks; thank | greeting | cám ơn=same word, other spelling | Add the person word to be polite: cảm ơn chị. Between close friends people often skip it and just smile.
+Cảm ơn anh, nhưng đây là dép của tôi. => Thank you, but these are my sandals.
+Con mèo không bao giờ nói cảm ơn. => The cat never says thank you.
+Cảm ơn bà Sáu, tôi no lắm rồi! => Thank you Mrs Sáu, I'm really full already!
+@ xin lỗi | sorry | excuse me; i'm sorry; apologize | greeting | - | Use it to apologise and also to get someone's attention, like "excuse me".
+Xin lỗi, con gà này là của chị hả? => Excuse me, is this chicken yours?
+Xin lỗi, tôi ngồi lên cái bánh của anh rồi. => Sorry, I sat on your cake.
+Anh Tèo xin lỗi vì đến trễ hai ngày. => Tèo says sorry for being two days late.
+@ dạ | yes (polite) | yes; polite yes; polite word | greeting | vâng=Northern | A small polite word that opens an answer to someone older. Alone it means "yes", but it can also open a "no": Dạ không. It shows respect, and in the South it is heard all day long.
+Dạ, con ăn rồi. Dạ, con ăn nữa. => Yes, I've eaten. Yes, I'll eat some more.
+Bà Sáu hỏi, cả nhà nói: "Dạ!" => Mrs Sáu asks, and the whole family says "Yes, ma'am!"
+Dạ, con mèo ăn cá, không phải con. => Yes, well, the cat ate the fish, not me.
+@ tôi | I | me; i, me | people | mình=casual, with friends | The safe, neutral word for "I". With people you know, Vietnamese speakers usually switch to family words like em, anh or con.
+Tôi không ngủ. Tôi đang suy nghĩ. => I'm not sleeping. I'm thinking.
+Con mèo nghĩ nhà tôi là nhà của nó. => The cat thinks my house is its house.
+Tôi nói tiếng Việt với con chó. Nó hiểu! => I speak Vietnamese to the dog. It understands!
+@ bạn | friend | you; you (same age) | people | - | Means "friend", and also "you" when talking to someone your own age that you don't know well.
+Bạn tôi có mười con mèo và một cái ghế. => My friend has ten cats and one chair.
+Bạn ơi, bạn đang đạp lên chân tôi. => Hey friend, you're stepping on my foot.
+Anh Tèo là bạn tốt, nhưng nấu ăn dở lắm. => Tèo is a good friend, but a terrible cook.
+@ ông | grandfather | you (older man); mr; sir; grandpa; old man | people | - | Literally "grandfather". Also the polite "you" or "he" for an older man, and "Mr" before a name.
+Ông tôi chạy nhanh hơn xe buýt. => My grandfather runs faster than the bus.
+Chào ông! Tóc của ông đâu rồi? => Hello sir! Where did your hair go?
+Ông ngủ, con mèo ngủ trên bụng ông. => Grandpa sleeps, and the cat sleeps on Grandpa's belly.
+@ bà | grandmother | you (older woman); mrs; madam; grandma; old lady | people | - | Literally "grandmother". Also the polite "you" or "she" for an older woman, and "Mrs" before a name.
+Bà nói: "Ăn đi con!" Tôi ăn năm lần rồi. => Grandma says "Eat, child!" I've already eaten five times.
+Không ai trả giá giỏi hơn bà Sáu. => Nobody bargains better than Mrs Sáu.
+Bà tôi nhỏ, nhưng cả nhà sợ bà. => My grandmother is small, but the whole family is afraid of her.
+@ cô | aunt | miss; you (young woman); you (woman); female teacher; teacher; auntie | people | - | Father's sister, a female teacher, or a polite "you" for a woman. The textbook uses it for a young woman.
+Cô ơi, con mèo ăn bài tập của em rồi. => Miss, the cat ate my homework.
+Cô tôi hát karaoke tới ba giờ sáng. => My aunt sings karaoke until three in the morning.
+Cô bán phở biết hết chuyện của tôi. => The phở lady knows all my business.
+@ khỏe | well | healthy; strong; fine; fit; in good health | describing | mạnh=older, in the 1967 textbook | "Healthy" or "strong". Bạn khỏe không? is the classic "How are you?", mostly used when you haven't met for a while.
+Bạn khỏe không? Khỏe, nhưng đói. => How are you? Fine, but hungry.
+Bà Sáu chín mươi tuổi và khỏe hơn tôi. => Mrs Sáu is ninety and stronger than I am.
+Con mèo khỏe lắm: nó ngủ hai mươi tiếng một ngày. => The cat is very healthy: it sleeps twenty hours a day.
+@ đi | to go | go; walk; travel | action | - | "To go". At the end of a sentence it turns into a nudge: Ăn đi! means "Go on, eat!"
+Đi! Đi! Đi! Ủa, đi đâu? => Go! Go! Go! Wait, go where?
+Anh Tèo nói "Tôi đi rồi!" nhưng vẫn ở trên giường. => Tèo says "I've left!" but he is still in bed.
+Tôi đi chợ mua rau mà lại mang về một con vịt. => I go to the market for vegetables and come home with a duck.
+@ đâu | where | where to | question | ở đâu=where at | Goes at the end of the question, not the start: Bạn đi đâu? is word for word "You go where?"
+Điện thoại của tôi đâu? À, trong tay tôi. => Where's my phone? Oh, in my hand.
+Con mèo ở đâu? Nó ở trong tủ lạnh! => Where is the cat? It's in the fridge!
+Bạn đi đâu mà mặc đồ đẹp vậy? Đi đổ rác. => Where are you going dressed so nicely? To take out the rubbish.
+@ cũng | also | too; as well | small word | - | "Also" or "too". It sits before the verb: Tôi cũng đi, "I'm going too".
+Tôi đói. Con mèo cũng đói. Nó luôn luôn đói. => I'm hungry. The cat is hungry too. It's always hungry.
+Anh Tèo khóc, tôi cũng khóc. Hành tây mà! => Tèo cries, I cry too. It's the onions!
+Bà Sáu cũng có Facebook. Cẩn thận! => Mrs Sáu has Facebook too. Be careful!
+@ khách sạn | hotel | a hotel | place | - | Khách is "guest". For something small and family-run, look for the sign nhà nghỉ.
+Khách sạn này đẹp, nhưng con gà gáy lúc bốn giờ sáng. => This hotel is lovely, but the rooster crows at four in the morning.
+Con mèo nghĩ nhà bà Sáu là khách sạn năm sao. => The cat thinks Mrs Sáu's house is a five-star hotel.
+Anh Tèo ở khách sạn và lấy hết xà bông. => Tèo stays at the hotel and takes all the soap.
+@ bệnh viện | hospital | a hospital | place | nhà thương=older, in the 1967 textbook | Bệnh means "illness" and viện "institute". Worth knowing before you need it.
+Anh Tèo đi bệnh viện vì ăn hai mươi trái ớt. => Tèo goes to the hospital because he ate twenty chillies.
+Bệnh viện ở đâu? Con mèo cắn tôi! => Where is the hospital? The cat bit me!
+Bà Sáu vào bệnh viện và bắt bác sĩ ăn cháo. => Mrs Sáu goes into hospital and makes the doctor eat rice porridge.
+@ trường | school | a school | place | trường học=full form | "School". Đi học, "go study", is the usual way to say you're going to school.
+Con chó theo tôi tới trường và học giỏi hơn tôi. => The dog follows me to school and does better than me.
+Trường tôi có một ngàn học sinh và một cái quạt. => My school has a thousand pupils and one fan.
+Hôm nay chủ nhật mà anh Tèo vẫn tới trường. => It's Sunday today, and Tèo still came to school.
+
+## 2 | Biên Hòa | A1 | You, me and family
+@ tên | name | first name | people | - | Bạn tên gì? is "What's your name?", word for word "You name what?" People go by the last part of their full name.
+Con mèo của tôi tên là Mít. => My cat's name is Mít (Jackfruit).
+Tôi quên tên anh ấy rồi. Tôi gọi anh ấy là "ê". => I've forgotten his name. I call him "hey".
+Bạn tên gì? Tên tôi dài lắm, bạn ngồi đi. => What's your name? My name is very long, have a seat.
+@ là | to be | is; am; are; be | small word | - | Links two nouns: Tôi là kỹ sư. Leave it out before a describing word: Tôi đói, never "Tôi là đói".
+Tôi là vua của cái ghế này. => I am the king of this chair.
+Mít là mèo, nhưng nó nghĩ nó là sếp. => Mít is a cat, but it thinks it's the boss.
+Đây là cà phê hay là nước rửa chén? => Is this coffee or dish soap?
+@ người | person | people; human | people | - | "Person", and the way to state nationality: người Việt, người Pháp. Also the counter word for people.
+Xe máy này chở năm người và một con heo. => This motorbike carries five people and a pig.
+Bạn là người nước nào? Tôi là người ngoài hành tinh. => Which country are you from? I'm an alien.
+Nhà có một người nấu và mười người ăn. => The house has one person cooking and ten people eating.
+@ nước | country | water; liquid | thing | - | Two meanings in one: "country" and "water". Context sorts it out: nước nào? is "which country?", uống nước is "drink water".
+Bạn là người nước nào? => Which country are you from?
+Tôi muốn đi mười nước, nhưng tôi chỉ có mười đô. => I want to visit ten countries, but I only have ten dollars.
+Nước nào có nhiều mèo nhất? Tôi muốn sống ở đó. => Which country has the most cats? I want to live there.
+@ tiếng Việt | Vietnamese (language) | vietnamese; vietnamese language | thing | - | Tiếng means "language" or "sound". Swap the second word for others: tiếng Anh is English, tiếng Pháp is French.
+Tôi nói tiếng Việt, và người ta cho tôi thêm chả giò. => I speak Vietnamese, and people give me extra spring rolls.
+Con vẹt này nói tiếng Việt giỏi hơn tôi. => This parrot speaks Vietnamese better than I do.
+Tiếng Việt có sáu thanh. Tôi đau đầu sáu lần. => Vietnamese has six tones. I got six headaches.
+@ quê | hometown | home village; countryside; home town | place | - | The place your family comes from, often a village in the countryside. At Tết everyone goes home: về quê.
+Quê tôi có nhiều trâu hơn người. => My hometown has more buffaloes than people.
+Anh Tèo về quê mang theo một cái áo, lúc trở lên mang theo mười ký xoài. => Tèo goes home with one shirt and comes back with ten kilos of mangoes.
+Ở quê, con gà là đồng hồ. => In the countryside, the rooster is the clock.
+@ sống | to live | live; alive; raw | action | - | "To live". On a menu it means "raw", so rau sống is a plate of fresh herbs, not a living salad.
+Tôi sống với hai con mèo và một con ma. => I live with two cats and a ghost.
+Bạn sống ở đâu? Tôi sống ở quán cà phê. => Where do you live? I live at the coffee shop.
+Anh Tèo không sống được nếu không có mì gói. => Tèo can't live without instant noodles.
+@ gia đình | family | a family | people | nhà=casual | The whole family, and usually a big one. Grandparents, cousins and in-laws all count.
+Gia đình tôi có bốn người và một cái điều khiển ti vi. Chiến tranh! => My family has four people and one TV remote. War!
+Gia đình bà Sáu ăn Tết hết mười hai con gà. => Mrs Sáu's family gets through twelve chickens at Tết.
+Trong gia đình tôi, con chó có phòng riêng. => In my family, the dog has its own room.
+@ ba | dad | father; three | people | bố=Northern | "Dad" in the South. It is spelled and said exactly like the number three.
+Ba tôi có ba cái nón. => My dad has three hats.
+Ba nói "năm phút nữa" từ hôm qua. => Dad has been saying "five more minutes" since yesterday.
+Ba nấu ăn, cả nhà gọi pizza. => Dad cooks, the whole family orders pizza.
+@ má | mom | mother; mum; cheek | people | mẹ=Northern and general | "Mum" in the South. Watch the tone: ma without a mark is a ghost.
+Má tôi biết hết. Má luôn luôn biết hết. => My mum knows everything. She always knows everything.
+Má gọi tôi ba lần. Lần thứ ba, tôi chạy. => Mum calls me three times. The third time, I run.
+Má nói nhà không có ma, chỉ có má. => Mum says there's no ghost in the house, only Mum.
+@ anh | older brother | you (young man); he; brother; england; english; big brother | people | - | "Older brother", and the everyday "you" for a man a bit older than you. Also how a woman addresses her boyfriend.
+Anh ơi, cho em một ly cà phê và một phép màu. => Excuse me, one coffee and one miracle, please.
+Anh tôi cao hai mét mà sợ gián. => My older brother is two metres tall but afraid of cockroaches.
+Anh Tèo là anh của tôi, nhưng tôi trả tiền. => Tèo is my big brother, but I'm the one who pays.
+@ chị | older sister | you (woman a bit older); sister; she; big sister | people | - | "Older sister", and the everyday "you" for a woman a bit older than you, such as a shopkeeper.
+Chị ơi, tính tiền! Ủa, sao nhiều vậy? => Miss, the bill please! Wait, why so much?
+Chị tôi mượn áo của tôi từ năm 2015. => My older sister borrowed my shirt in 2015 and still has it.
+Chị Hai nói ít, nhưng nhìn là đủ. => My eldest sister says little, but one look is enough.
+@ em | younger sibling | you (younger person); younger brother; younger sister; i (to someone older) | people | - | A younger brother or sister. Also "you" for someone younger, and "I" when you speak to someone a bit older.
+Em tôi giấu kẹo dưới gối. Bây giờ kiến cũng biết. => My little brother hides sweets under the pillow. Now the ants know too.
+Em ơi, tô phở này có con ruồi biết bơi. => Excuse me, this bowl of phở has a swimming fly.
+Em gái tôi khóc, cả xe buýt khóc theo. => My little sister cries, and the whole bus cries along.
+@ con | child | son or daughter; kid; i (to a parent); you (to a child) | people | - | "Child". Also the counter word for animals: con mèo, con cá. You call yourself con with parents and grandparents.
+Con ơi, con bốn mươi tuổi rồi, ăn rau đi! => My child, you're forty now, eat your vegetables!
+Bà Sáu có bảy người con và không có thời gian ngủ. => Mrs Sáu has seven children and no time to sleep.
+Con tôi vẽ tôi. Trong hình, tôi là củ khoai tây. => My child drew me. In the picture I'm a potato.
+@ vợ | wife | a wife | people | bà xã=playful | "Wife". Vợ chồng together means "married couple".
+Vợ tôi luôn luôn đúng. Vợ tôi viết câu này. => My wife is always right. My wife wrote this sentence.
+Vợ anh Tèo giấu tiền trong hộp trà. => Tèo's wife hides money in the tea box.
+Tôi hỏi vợ: "Em muốn ăn gì?" Ba tiếng sau, vẫn chưa biết. => I ask my wife "What do you want to eat?" Three hours later, still no answer.
+@ chồng | husband | a husband; pile; stack | people | ông xã=playful | "Husband". It also means a stack, so a chồng of plates is not a husband made of plates.
+Chồng tôi ngáy to hơn xe tải. => My husband snores louder than a truck.
+Chồng chị ấy đi mua sữa mà lại mang về một cái ti vi. => Her husband goes out for milk and comes back with a TV.
+Bà Sáu nói với chồng: "Ông ngồi yên đó!" => Mrs Sáu tells her husband "You sit still right there!"
+
+## 3 | Bình Thuận | A1 | Numbers and money
+@ một | one | 1; a | number | - | "One". After twenty it changes tone and becomes mốt: hai mươi mốt is 21.
+Một con mèo dễ thương. Mười con mèo là vấn đề. => One cat is cute. Ten cats are a problem.
+Tôi chỉ ăn một cái bánh. Một cái bánh rất lớn. => I only ate one cake. One very big cake.
+Một, hai, ba, dô! => One, two, three, cheers!
+@ hai | two | 2 | number | - | "Two". In the South the eldest child is called Hai, not Một, so anh Hai is the first-born brother.
+Hai ly cà phê sáng, hai mắt mở to. => Two coffees in the morning, two eyes wide open.
+Tôi nhảy như người có hai chân trái. => I dance like someone with two left feet.
+Anh Tèo mang hai chiếc dép khác nhau. => Tèo is wearing two different sandals.
+@ ba | three | 3; dad; father | number | - | "Three". Same sound as "dad" in the South. The other words in the sentence tell you which it is.
+Ba con heo xây nhà, giá đất lên. => Three pigs build houses, and land prices go up.
+Tôi nói "ba phút nữa", nghĩa là ba mươi phút. => I say "three more minutes", which means thirty minutes.
+Ba con mèo, ba cái ghế, tôi ngồi dưới đất. => Three cats, three chairs, I sit on the floor.
+@ bốn | four | 4 | number | tư=in 24, 34 and so on | "Four". Wednesday is thứ tư, "fourth day", which uses the other form.
+Con mèo có bốn chân và không đi làm. => The cat has four legs and doesn't go to work.
+Bốn người, một cây dù, bốn cái áo ướt. => Four people, one umbrella, four wet shirts.
+Tôi gọi bốn món, cho một mình tôi. => I ordered four dishes, just for me.
+@ năm | five | 5; year | number | lăm=in 15, 25 and so on | "Five", and also "year". After ten it becomes lăm: mười lăm is 15.
+Năm phút nữa là năm phút dài nhất. => "Five more minutes" is the longest five minutes.
+Nó mới năm tuổi mà dùng máy tính giỏi hơn ba. => He's only five and uses a computer better than Dad.
+Năm con vịt qua đường, năm mươi xe máy chờ. => Five ducks cross the road, fifty motorbikes wait.
+@ sáu | six | 6 | number | - | "Six". Bà Sáu, "Mrs Six", is usually the fifth child in her family (or her husband's), because Southern families start counting at two.
+Bà Sáu có sáu con mèo, tất cả đều mập. => Mrs Sáu has six cats, and they're all fat.
+Sáu giờ sáng, loa phường nói: "Dậy đi!" => At six in the morning the neighbourhood loudspeaker says "Get up!"
+Tôi mua sáu trái xoài và ăn hết trên xe. => I bought six mangoes and ate them all on the ride.
+@ bảy | seven | 7 | number | bẩy=Northern variant | "Seven". Saturday is thứ bảy, "seventh day".
+Một tuần có bảy ngày, bà Sáu đi chợ tám lần. => A week has seven days, and Mrs Sáu goes to the market eight times.
+Con mèo có bảy cái gối, tôi có một. => The cat has seven pillows, I have one.
+Bảy người trong thang máy, một người ăn sầu riêng. => Seven people in the lift, one of them eating durian.
+@ tám | eight | 8; gossip; to gossip; chat | number | - | "Eight". As a slang verb it means "to gossip": ngồi tám is to sit and chat about everyone.
+Tám tiếng làm việc, tám ly trà sữa. => Eight hours of work, eight bubble teas.
+Con bạch tuộc có tám tay mà không giúp tôi rửa chén. => The octopus has eight arms and won't help me wash up.
+Tám cô ngồi tám chuyện tới tám giờ tối. => Eight ladies sit gossiping until eight in the evening.
+@ chín | nine | 9; ripe; cooked | number | - | "Nine". It also means "ripe" for fruit and "cooked" for food.
+Chín trái chuối chín. => Nine ripe bananas.
+Con mèo có chín mạng và đã dùng hết tám mạng ở nhà tôi. => The cat has nine lives and has used eight at my house.
+Anh Tèo đặt chín cái báo thức và vẫn ngủ. => Tèo sets nine alarms and still sleeps.
+@ mười | ten | 10 | number | mươi=in 20, 30 and so on | "Ten". From twenty up it loses its falling tone: hai mươi, ba mươi.
+Mười người nói "không đói" và ăn hết mười tô phở. => Ten people say "not hungry" and finish ten bowls of phở.
+Tôi đếm tới mười. Con mèo vẫn ngồi trên máy tính. => I count to ten. The cat is still sitting on the computer.
+Mười ngón tay, chín ngón dính nước mắm. => Ten fingers, nine of them covered in fish sauce.
+@ trăm | hundred | 100; a hundred; one hundred | number | - | "Hundred". Một trăm is 100. With money, people often say trăm to mean a hundred thousand đồng.
+Bà Sáu nói một trăm, tôi nói năm chục, bà cười một trăm lần. => Mrs Sáu says a hundred, I say fifty, she laughs a hundred times.
+Một trăm con vịt đi qua, tài xế tắt máy, đi uống cà phê. => A hundred ducks go by, and the driver turns off the engine and goes for coffee.
+Tôi nói "một trăm phần trăm" rồi ngủ trên bàn. => I say "a hundred percent!" and then fall asleep on the table.
+@ ngàn | thousand | 1000; a thousand; one thousand | number | nghìn=Northern | "Thousand". Prices often drop it: năm chục on a market stall means 50,000 đồng.
+Một ngàn đồng không mua được gì, chỉ mua được một nụ cười. => A thousand đồng buys nothing, only a smile.
+Mít rụng một ngàn sợi lông mỗi ngày. => Mít sheds a thousand hairs a day.
+Má nói một ngàn lần rồi: đóng cửa lại! => Mum has said it a thousand times: close the door!
+@ tiền | money | cash | thing | - | "Money". Bao nhiêu tiền? is "How much does it cost?"
+Tiền của tôi đâu? Trong tô phở. => Where's my money? In the bowl of phở.
+Tiền không mua được hạnh phúc, nhưng mua được bánh mì. => Money can't buy happiness, but it can buy bánh mì.
+Con heo đất có nhiều tiền hơn tôi. => The piggy bank has more money than I do.
+@ bao nhiêu | how much | how many | question | nhiêu=short, casual | "How much" or "how many" for larger amounts. For a small number, under about ten, use mấy.
+Cái này bao nhiêu? Bao nhiêu?! Thôi, cảm ơn chị. => How much is this? How much?! Never mind, thank you.
+Bạn có bao nhiêu đôi giày? Đừng nói với chồng tôi. => How many pairs of shoes do you have? Don't tell my husband.
+Bao nhiêu tiền một ký xoài? Bà Sáu nhìn mặt rồi tính. => How much for a kilo of mangoes? Mrs Sáu looks at your face, then works it out.
+@ mắc | expensive | dear; costly; pricey | describing | đắt=Northern | "Expensive" in the South. Say Mắc quá! with a sad face to start bargaining.
+Mắc quá! Tôi chỉ muốn mua trái dừa, không mua cây dừa. => Too expensive! I just want a coconut, not the coconut tree.
+Cái áo này mắc, nên tôi mặc nó đi ngủ luôn. => This shirt was expensive, so I even wear it to bed.
+Ly cà phê này mắc vì có hình con mèo. => This coffee is expensive because it has a picture of a cat on it.
+@ rẻ | cheap | inexpensive | describing | - | "Cheap", and not an insult. Bà Sáu says rẻ about everything she sells.
+Rẻ quá! Tôi mua mười cái. Tôi cần một cái. => So cheap! I bought ten. I needed one.
+Cây dù này rẻ, và nó cũng sợ mưa. => This umbrella is cheap, and it's afraid of rain too.
+Đồ rẻ, mua ba lần, thành đồ mắc. => Cheap things, bought three times, become expensive things.
+
+## 4 | Tháp Chàm | A1 | Clock and calendar
+@ giờ | hour | o'clock; oclock; time | time | - | "Hour", and "o'clock" after a number: ba giờ is three o'clock. Mấy giờ rồi? asks what time it is.
+Mấy giờ rồi? Tới giờ ăn rồi! => What time is it? Time to eat!
+Anh Tèo hẹn bảy giờ và tới lúc chín giờ. => Tèo says seven o'clock and turns up at nine.
+Con mèo biết giờ ăn, không cần đồng hồ. => The cat knows when dinner time is, no clock needed.
+@ phút | minute | a minute; minutes | time | - | "Minute". Năm phút nữa, "in five minutes", is a promise nobody measures.
+Chờ một phút! Một phút của má là một tiếng. => Wait a minute! Mum's minute is an hour.
+Mì gói cần ba phút, tôi chờ được hai phút. => Instant noodles need three minutes, I can wait two.
+Còn một phút nữa xe chạy, anh Tèo đi mua bánh mì. => One minute before the bus leaves, Tèo goes to buy a bánh mì.
+@ rưỡi | half past | half; and a half; thirty | time | - | "And a half". Goes after the hour: bảy giờ rưỡi is half past seven.
+Bảy giờ rưỡi, tôi chạy. Tám giờ, tôi vẫn chạy. => At half past seven I run. At eight I'm still running.
+Con tôi ba tuổi rưỡi và là sếp của cả nhà. => My child is three and a half and is the boss of the whole house.
+Hai giờ rưỡi sáng, con mèo muốn chơi. => At half past two in the morning, the cat wants to play.
+@ sáng | morning | bright; light | time | buổi sáng=full form | "Morning", from waking up until about ten. It also means "bright".
+Sáng nào tôi cũng chạy bộ, từ giường tới ly cà phê. => Every morning I go running, from the bed to the cup of coffee.
+Sáng thứ hai, cả thành phố buồn. => Monday morning, the whole city is sad.
+Năm giờ sáng, bà Sáu đã bán hết rau. => At five in the morning, Mrs Sáu has already sold all her vegetables.
+@ trưa | noon | midday; late morning; lunchtime; early afternoon | time | buổi trưa=full form | The hot middle of the day, roughly eleven to one. Time for lunch and then a nap, ngủ trưa.
+Trưa nay nóng tới mức con gà uống trà đá. => It's so hot this noon that the chicken is drinking iced tea.
+Ngủ trưa mười phút, dậy lúc bốn giờ. => A ten-minute noon nap, up at four o'clock.
+Buổi trưa, đừng gọi cho ba. Ba đang "suy nghĩ". => Don't call Dad at noon. Dad is "thinking".
+@ chiều | afternoon | late afternoon | time | buổi chiều=full form | Afternoon, from about one until six. In the rainy season, afternoons often bring a downpour.
+Ba giờ chiều, mắt tôi đóng cửa. => At three in the afternoon, my eyes close for business.
+Chiều nay trời mưa, nên tôi "không thể" chạy bộ. => It's raining this afternoon, so I "can't" go running.
+Chiều nào con chó cũng chờ ông bán kem. => Every afternoon the dog waits for the ice cream man.
+@ tối | evening | night; dark | time | buổi tối=full form | "Evening", and also "dark". Tối nay is "tonight".
+Tối nay ăn gì? Câu hỏi khó nhất trong ngày. => What's for dinner tonight? The hardest question of the day.
+Phòng tối quá, tôi chào cái áo khoác. => The room is so dark that I said hello to the coat.
+Tối nào hàng xóm cũng hát, tối nào tôi cũng khóc. => Every evening the neighbour sings, every evening I cry.
+@ hôm nay | today | - | time | bữa nay=Southern, casual | "Today". Time words like this usually open the sentence, and the verb never changes.
+Hôm nay tôi ăn kiêng. Ăn kiêng được hai phút. => Today I'm on a diet. The diet lasted two minutes.
+Hôm nay con mèo không làm gì. Hôm qua cũng vậy. => Today the cat did nothing. Same as yesterday.
+Hôm nay bà Sáu vui: bà bán được cái quạt hư. => Mrs Sáu is happy today: she sold the broken fan.
+@ hôm qua | yesterday | - | time | bữa qua=Southern, casual, less common | "Yesterday". There is no past tense to learn: the time word does the job.
+Hôm qua tôi mua kem. Hôm qua tôi cũng ăn hết kem. => Yesterday I bought ice cream. Yesterday I also finished it.
+Hôm qua anh Tèo nói "ngày mai". => Yesterday Tèo said "tomorrow".
+Hôm qua tôi nói tiếng Việt, và cô ấy trả lời bằng tiếng Anh. => Yesterday I spoke Vietnamese, and she answered in English.
+@ ngày mai | tomorrow | - | time | mai=short form | "Tomorrow", often just mai. Mai mốt means "some day soon", in other words, maybe never.
+Ngày mai tôi tập thể dục. Tôi nói câu này mỗi ngày. => Tomorrow I'll exercise. I say this every day.
+Ngày mai trời đẹp, theo lời ông bán dù. => Tomorrow will be sunny, says the umbrella seller.
+Để ngày mai đi, con mèo đang ngủ trên giấy tờ. => Leave it for tomorrow, the cat is asleep on the paperwork.
+@ tuần | week | a week | time | - | "Week". Tuần này is this week, tuần sau next week, cuối tuần the weekend.
+Tuần này dài quá, mới thứ ba thôi! => This week is so long, and it's only Tuesday!
+Một tuần, bảy tô phở, không hối hận. => One week, seven bowls of phở, no regrets.
+Tuần sau anh Tèo trả tiền. Tuần nào cũng là tuần sau. => Tèo will pay me back next week. Every week is next week.
+@ tháng | month | a month | time | - | "Month". Months are just numbered: tháng một is January, tháng hai is February.
+Cuối tháng, tôi và con mèo cùng ăn cá hộp. => At the end of the month, the cat and I both eat tinned fish.
+Tháng này tôi tiết kiệm: tôi chỉ uống hai mươi ly trà sữa. => I'm saving money this month: only twenty bubble teas.
+Tháng một tôi mua giày chạy bộ. Tháng mười hai giày vẫn mới. => In January I bought running shoes. In December they're still new.
+@ năm | year | five; 5 | time | - | "Year", the same word as "five". Năm nay is this year, năm ngoái last year. The number comes first: năm năm is "five years".
+Năm năm rồi, anh Tèo vẫn chưa trả tôi cái nón. => Five years on, Tèo still hasn't given my hat back.
+Năm 2023 là năm con mèo. Mít rất vui. => 2023 was the Year of the Cat. Mít was delighted.
+Mỗi năm một lần, ba tìm thấy phòng tập thể dục. => Once a year, Dad finds the gym.
+@ sớm | early | soon | time | - | "Early". Hẹn sớm gặp lại means "see you soon".
+Anh Tèo tới sớm! Mọi người gọi bác sĩ. => Tèo came early! Everyone called a doctor.
+Tôi dậy sớm, nhìn đồng hồ, rồi ngủ tiếp. => I wake up early, look at the clock, then go back to sleep.
+Bà Sáu dậy sớm hơn con gà. => Mrs Sáu gets up earlier than the rooster.
+@ trễ | late | delayed; tardy | time | muộn=Northern | "Late" in the South. Xin lỗi, tôi tới trễ covers most mornings.
+Tôi trễ vì con mèo ngồi trên giày của tôi. => I'm late because the cat was sitting on my shoes.
+Xe trễ, tôi trễ, chỉ có sếp là đúng giờ. => The bus is late, I'm late, only the boss is on time.
+Trễ rồi! Chạy đi! Khoan, hôm nay chủ nhật. => We're late! Run! Hold on, it's Sunday.
+@ sinh nhật | birthday | a birthday | time | - | Chúc mừng sinh nhật! is "Happy birthday!" At parties, people often sing the English song too. Expect cake on somebody's face.
+Sinh nhật con mèo có bánh, sinh nhật tôi có tin nhắn của ngân hàng. => The cat's birthday has a cake, mine has a text from the bank.
+Bà Sáu nói sinh nhật nào bà cũng sáu mươi tuổi. => Mrs Sáu says she turns sixty every birthday.
+Chúc mừng sinh nhật! Tôi ăn cái bánh của bạn rồi. => Happy birthday! I already ate your cake.
+
+## 5 | Nha Trang | A1 | Food and coffee
+@ ăn | to eat | eat | action | - | "To eat". Ăn cơm chưa?, "Have you eaten yet?", is really a warm way to say hello.
+Ăn đi, ăn nữa đi, sao ăn ít vậy? => Eat, eat some more, why are you eating so little?
+Con mèo ăn cá của tôi và nhìn tôi như người lạ. => The cat ate my fish and looks at me like a stranger.
+Tôi không ăn nhiều. Tôi ăn nhiều lần. => I don't eat a lot. I eat a lot of times.
+@ uống | to drink | drink | action | - | "To drink". You also uống medicine in Vietnamese: uống thuốc.
+Tôi uống cà phê để tỉnh ngủ, và uống trà để quên. => I drink coffee to wake up, and tea to forget.
+Con mèo uống nước trong ly của tôi, không uống trong tô của nó. => The cat drinks from my glass, not from its own bowl.
+Uống nước đi! Trời nóng tới bốn mươi độ! => Drink some water! It's forty degrees!
+@ muốn | to want | want; would like | action | - | "To want". Goes straight before another verb: Tôi muốn ăn. When ordering, cho tôi, "give me", sounds more natural than tôi muốn.
+Tôi muốn ngủ, nhưng con mèo muốn hát. => I want to sleep, but the cat wants to sing.
+Bạn muốn ăn gì? Gì cũng được. Phở? Không! => What do you want to eat? Anything. Phở? No!
+Anh Tèo muốn giàu, nhưng không muốn dậy. => Tèo wants to be rich, but doesn't want to get up.
+@ cà phê | coffee | a coffee | food | - | From French café. Cà phê sữa đá, iced coffee with condensed milk, is the Sài Gòn classic, and it is strong.
+Ly cà phê này đậm tới mức tôi nghe được màu sắc. => This coffee is so strong I can hear colours.
+Không có cà phê, không có tôi. => No coffee, no me.
+Một ly cà phê, ngồi bốn tiếng, nghe năm chuyện mới. => One coffee, four hours of sitting, five new pieces of gossip.
+@ sữa | milk | - | food | - | "Milk". In coffee it means sweet condensed milk unless you ask otherwise.
+Cho tôi cà phê sữa, nhiều sữa, ít cà phê. => A milk coffee please, lots of milk, not much coffee.
+Con mèo uống hết sữa, rồi nhìn con chó. => The cat drank all the milk, then looked at the dog.
+Trà sữa không phải là nước, nhưng tôi vẫn uống tám ly. => Bubble tea isn't water, but I still drink eight glasses.
+@ đá | ice | stone; rock; to kick; kick; iced | food | - | "Ice" in a glass, "stone" on the ground, and "to kick" on a football pitch. Trà đá is iced tea.
+Trà đá ở đây có chín phần đá, một phần trà. => The iced tea here is nine parts ice, one part tea.
+Cho tôi nhiều đá, trời nóng như cái lò! => Lots of ice please, it's as hot as an oven!
+Con mèo chơi với cục đá cho tới khi nó "biến mất". => The cat plays with the ice cube until it "disappears".
+@ trà | tea | - | food | chè=Northern for tea (a sweet dessert everywhere) | "Tea". Iced tea, trà đá, often lands on your table free or nearly free.
+Bà Sáu uống trà và biết ai sắp cưới. => Mrs Sáu drinks tea and knows who is about to get married.
+Tôi mời sếp uống trà. Sếp uống hết, vẫn không tăng lương. => I invite the boss for tea. The boss drinks it all, and still no raise.
+Trà này nóng quá, lưỡi tôi xin nghỉ một ngày. => This tea is so hot that my tongue is asking for a day off.
+@ cơm | cooked rice | rice; meal | food | - | Rice once it is cooked, and by extension "a meal". Ăn cơm often simply means "to have a meal".
+Cơm má nấu ngon nhất thế giới. Má đang đứng sau tôi. => Mum's cooking is the best in the world. Mum is standing behind me.
+Ăn ba tô phở rồi, nhưng chưa ăn cơm là chưa ăn. => Three bowls of phở, but if you haven't had rice, you haven't eaten.
+Anh Tèo nấu cơm. Bây giờ chúng tôi có cháo. => Tèo cooked rice. Now we have porridge.
+@ phở | noodle soup | pho; beef noodle soup; phở | food | - | The famous noodle soup. Say it with the hỏi tone, dipping then rising, a bit like a puzzled "fuh?"
+Phở sáng, phở trưa, phở tối. Tôi yêu cuộc sống. => Phở in the morning, phở at noon, phở at night. I love life.
+Tôi khóc. Không phải vì buồn, mà vì phở nhiều ớt. => I'm crying. Not from sadness, but from all the chilli in the phở.
+Bà bán phở hỏi: "Tô lớn hay tô rất lớn?" => The phở lady asks "Big bowl or very big bowl?"
+@ bánh mì | bread | baguette; sandwich; vietnamese sandwich; banh mi | food | - | "Bread", and the filled baguette the world queues for. Bánh covers many foods made of flour or rice: cakes, breads, dumplings.
+Bánh mì giòn tới mức cả xóm nghe tôi ăn. => The bánh mì is so crunchy the whole neighbourhood hears me eat.
+Ổ bánh mì này lớn hơn con mèo. => This bánh mì is bigger than the cat.
+Tôi mua bánh mì cho bạn, nhưng đường về nhà rất dài. => I bought you a bánh mì, but it was a very long way home.
+@ gà | chicken | hen; rooster | food | thịt gà=chicken meat | The bird, con gà, and the meat, thịt gà. Calling someone gà means they are hopeless at a game.
+Con gà qua đường. Xe máy cũng không biết vì sao. => The chicken crossed the road. The motorbikes don't know why either.
+Tôi gọi cơm gà, con gà ngoài sân nhìn tôi. => I ordered chicken rice, and the chicken in the yard is looking at me.
+Con gà này gáy sai giờ, giống anh Tèo. => This rooster crows at the wrong time, just like Tèo.
+@ cá | fish | a fish | food | - | "Fish", alive or on a plate. Cá is in fish sauce too, even though the sauce itself is called nước mắm.
+Bà Sáu nói con cá này tươi. Con cá không nói gì. => Mrs Sáu says this fish is fresh. The fish says nothing.
+Con cá bơi, con mèo mơ. => The fish swims, the cat dreams.
+Tôi đi câu cá, rồi mang về con cá mua ở chợ. => I went fishing, and came home with a fish from the market.
+@ trứng | egg | eggs; an egg | food | hột gà=Southern, casual | "Egg". Cơm tấm with trứng ốp la, a fried egg, is a fine Sài Gòn breakfast.
+Tôi chỉ biết nấu một món: trứng. Trứng cháy. => I can only cook one thing: eggs. Burnt eggs.
+Con gà nhìn tôi ăn trứng. Bữa sáng rất im lặng. => The chicken watches me eat an egg. Breakfast is very quiet.
+Mười trái trứng trong giỏ, một ổ gà trên đường, không còn trái nào. => Ten eggs in the basket, one pothole in the road, no eggs left.
+@ ngon | delicious | tasty; good; yummy | describing | - | "Delicious". Ngon quá! is the best thing you can say to any cook.
+Ngon quá! Đây là cái gì? Thôi, đừng nói. => So delicious! What is it? No, don't tell me.
+Món này ngon tới mức tôi quên chụp hình. => This dish is so good I forgot to take a photo.
+Con chó nói cơm tôi nấu ngon. Chỉ có con chó. => The dog says my cooking is delicious. Only the dog.
+@ cay | spicy | hot (spicy); hot | describing | - | "Spicy". Order không cay for not spicy, or ít cay for a little, and keep water nearby anyway.
+"Không cay đâu," bà Sáu nói. Tôi vẫn đang khóc. => "It's not spicy," said Mrs Sáu. I am still crying.
+Cay quá! Tôi thấy ông bà tổ tiên! => So spicy! I can see my ancestors!
+Tôi ăn cay giỏi lắm. Cho tôi năm ly nước. => I'm great with spicy food. Five glasses of water, please.
+@ đói | hungry | starving | describing | đói bụng=full form | "Hungry". No "to be" needed: Tôi đói is a complete sentence and a complete emergency.
+Tôi đói tới mức cái gối cũng giống bánh bao. => I'm so hungry that even the pillow looks like a steamed bun.
+Con mèo mới ăn năm phút trước mà đã đói muốn chết. => The cat ate five minutes ago and is already starving.
+Đừng nói chuyện với má khi má đói. => Don't talk to Mum when she's hungry.
+@ tính tiền | the bill, please | bill; check; the bill; check please; pay the bill; to pay the bill | phrase | thanh toán=formal | What you call out to get the bill: Em ơi, tính tiền! Word for word, "calculate money".
+Em ơi, tính tiền! Bạn tôi vừa chạy vào nhà vệ sinh. => Excuse me, the bill! My friend just ran to the bathroom.
+Lúc tính tiền, anh Tèo luôn luôn quên ví. => When the bill comes, Tèo always forgets his wallet.
+Hai người giành nhau tính tiền, quán ăn thành võ đài. => Two people fight over the bill, and the restaurant becomes a boxing ring.

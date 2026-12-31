@@ -1,0 +1,17 @@
+{
+ "use": {
+  "Tôi học tiêng Tàu ở Anh.": "Tôi học tiếng Tàu ở Anh.",
+  "Tôi học tiếng Bắc ở Nửu-Ước.": "Tôi học tiếng Bắc ở Nữu-Ước."
+ },
+ "drop": [],
+ "respell": {
+  "cảm": "cám",
+  "dây": "giây",
+  "này": "nầy"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "nu": "nuu",
+  "jonathan": "johnson"
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "vocab", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1", "--directory", "research/vocab"], "port": 8765 },
+    { "name": "lessons", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8766", "--bind", "127.0.0.1", "--directory", "research/lessons"], "port": 8766 }
+  ]
+}

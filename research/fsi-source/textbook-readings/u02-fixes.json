@@ -1,0 +1,24 @@
+{
+ "use": {
+  "Xin lỗi ông. Tiệm ăn Ngọc-Lan-Dình ở đâu?": "Xin lỗi ông. Tiệm ăn Ngọc-Lan-Đình ở đâu?"
+ },
+ "drop": [],
+ "respell": {
+  "cảm": "cám",
+  "dây": "giây",
+  "này": "nầy"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "manchester": "majestic",
+  "raal": "grall",
+  "rall": "grall",
+  "roa": "grall",
+  "graal": "grall"
+ },
+ "en": {
+  "Dạ phải. Nhà băng ở cuối đường nầy.": "Yes. The bank is at the end of this street.",
+  "Nhà băng ở cuối đường nầy.": "The bank is at the end of this street.",
+  "Xin lỗi ông. Nhà ga ở đâu?": "I beg your pardon. Where is the railroad station? (to a man)"
+ }
+}

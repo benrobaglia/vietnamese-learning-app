@@ -1,0 +1,3554 @@
+[
+ {
+  "page": 205,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "cả hai",
+  "en": "both",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 205,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "cả ba",
+  "en": "all three",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 205,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "cả bốn",
+  "en": "all four",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 205,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông còn mua gì nữa không?",
+  "en": "Are you (still) going to buy anything else?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 205,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Hải đi. Tôi cũng đi.",
+  "en": "Mr. Hai is going. I am going, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 205,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi có xe hơi. Tôi cũng có xe máy nữa.",
+  "en": "I have a car. I have a bicycle, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 206,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi cũng đi lại nhà ga (nữa).",
+  "en": "I -- in addition to someone else -- am going to the station.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 206,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi cũng đi lại nhà ga nữa.",
+  "en": "I am going to the station -- in addition to someplace else.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 206,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông cho tôi cuốn tự-điển đó.",
+  "en": "Give me that dictionary.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 206,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông cho ông ấy đi.",
+  "en": "Let him go.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 206,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông mua cuốn sách nầy cho ông Hải.",
+  "en": "Buy this book for Mr. Hai.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "một ngàn",
+  "en": "1000",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hai ngàn",
+  "en": "2000",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "ba ngàn hai trăm ba mươi lăm",
+  "en": "3235",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Rưỡi",
+  "en": "+ a half",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hai trăm sáu",
+  "en": "260$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hai ngàn sáu",
+  "en": "2600$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "bốn trăm mốt",
+  "en": "410$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "bốn ngàn mốt",
+  "en": "4100$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "tám trăm rưỡi",
+  "en": "850$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "tám ngàn rưỡi",
+  "en": "8500$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "một ngàn bốn trăm rưỡi",
+  "en": "1450$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "bảy trăm tư",
+  "en": "740$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "bảy ngàn tư",
+  "en": "7400$",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hai ngàn lẽ hai",
+  "en": "2002",
+  "pair": null,
+  "unclear": [
+   "lẽ"
+  ]
+ },
+ {
+  "page": 207,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hai trăm lẽ một",
+  "en": "201",
+  "pair": null,
+  "unclear": [
+   "lẽ"
+  ]
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông ấy có tự-điển Anh-Việt.",
+  "en": "He has an English-Vietnamese dictionary.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "tự-điển Việt-Anh",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông ấy cũng có tự-điển Việt-Anh nữa.",
+  "en": "He has a Vietnamese-English Dictionary, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông Châu chưa hiểu.",
+  "en": "Mr. Chau doesn't understand yet.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "tôi",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi cũng chưa hiểu (nữa).",
+  "en": "I don't understand yet, either.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Cô Liên lại.",
+  "en": "Miss Lien is going.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "bà Đoàn",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Bà Đoàn cũng lại (nữa).",
+  "en": "Mrs. Doan is going, too.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Bà ấy có dù.",
+  "en": "She has an umbrella.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "áo mưa",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Bà ấy cũng có áo mưa nữa.",
+  "en": "She has a raincoat, too.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông ấy muốn học tiếng Việt.",
+  "en": "He wants to study Vietnamese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "tiếng Tàu",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông ấy cũng muốn học tiếng Tàu nữa.",
+  "en": "He wants to study Chinese, too.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông Long chưa biết.",
+  "en": "Mr. Long doesn't know yet.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "ông Hải",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông Hải cũng chưa biết (nữa).",
+  "en": "Mr. Hai doesn't know yet, either.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi muốn mươn cuốn nầy.",
+  "en": "I want to borrow this one (volume).",
+  "pair": 6,
+  "unclear": [
+   "mươn"
+  ]
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "cuốn đó",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Tôi cũng muốn mượn cuốn đó nữa.",
+  "en": "I want to borrow that one (volume), too.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông ấy định ghé lại Đà-Nẵng.",
+  "en": "He plans to stop in Da-Nang.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "cue",
+  "vi": "Nha-Trang",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 208,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông ấy cũng định ghé lại Nha-Trang nữa.",
+  "en": "He plans to stop in Nha-Trang, too.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông ấy có tự-điển Anh-Việt.",
+  "en": "He has an English-Vietnamese dictionary.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "tự-điển Việt-Anh",
+  "en": "Vietnamese-English dictionary",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông ấy có tự-điển Việt-Anh không?",
+  "en": "Does he have a Vietnamese-English dictionary?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy cũng có tự-điển Việt-Anh nữa.",
+  "en": "He has a Vietnamese-English dictionary, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Cô ấy định ghé lại Nha-Trang.",
+  "en": "She plans to stop at Nha-Trang.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "Biên-Hòa",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Cô ấy định ghé lại Biên-Hòa không?",
+  "en": "Does she plan to stop at Bien-Hoa?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ cô ấy cũng định ghé lại Biên-Hòa nữa.",
+  "en": "She plans to stop at Bien-Hoa, too.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông Hải có xe hơi.",
+  "en": "Mr. Hai has a car.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "ông Đoàn",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông Đoàn có xe hơi không?",
+  "en": "Does Mr. Doan have a car?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 209,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ ông Đoàn cũng có xe hơi (nữa).",
+  "en": "Mr. Doan has a car, too.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông ấy muốn mượn cuốn nầy.",
+  "en": "He wants to borrow this (volume).",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "cuốn đó",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông ấy muốn mượn cuốn đó không?",
+  "en": "Does he want to borrow that (volume)?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy cũng muốn mượn cuốn đó nữa.",
+  "en": "He wants to borrow that (volume), too.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông ấy muốn đi ngay.",
+  "en": "He wants to go right away.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "cô Liên",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Cô Liên muốn đi ngay không?",
+  "en": "Does Miss Lien want to go right away?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ cô Liên cũng muốn đi ngay (nữa).",
+  "en": "Miss Lien wants to go right away, too.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Bà ấy biết nói tiếng Pháp.",
+  "en": "She knows how to speak French.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "tiếng Anh",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Bà ấy biết nói tiếng Anh không?",
+  "en": "Does she know how to speak English?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ bà ấy cũng biết nói tiếng Anh nữa.",
+  "en": "She knows how to speak English, too.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Chiếc nầy tốt.",
+  "en": "This (vehicle) is good.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "chiếc đó",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Chiếc đó tốt không?",
+  "en": "Is that (vehicle) good?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 210,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ chiếc đó cũng tốt (nữa).",
+  "en": "That (vehicle) is good, too.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông ấy phải làm cái nầy.",
+  "en": "He has to do this.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "cái đó",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông ấy phải làm cái đó không?",
+  "en": "Does he have to do that?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy cũng phải làm cái đó nữa.",
+  "en": "He has to do that, too.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông Long phải có mặt ở đó.",
+  "en": "Mr. Long has to be there.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "cue",
+  "vi": "ông Liên",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông Liên phải có mặt ở đó không?",
+  "en": "Does Mr. Lien have to be there?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Dạ ông Liên cũng phải có mặt ở đó (nữa).",
+  "en": "Mr. Lien has to be there, too.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy còn ghé lại Nha-Trang nữa.",
+  "en": "It remains for him to stop in Nha-Trang, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy cũng ghé lại Nha-Trang nữa.",
+  "en": "He will also stop in Nha-Trang.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi còn phải đi mua đồ nữa.",
+  "en": "I still have to go shopping.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi cũng phải đi mua đồ nữa.",
+  "en": "I'm going shopping, too.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Chị ấy còn đi chợ nữa.",
+  "en": "She's still to go marketing.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Chị ấy cũng đi chợ nữa.",
+  "en": "She's going marketing, too.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Cô Phương còn mua một cuốn tự-điển nữa.",
+  "en": "Miss Phuong's still to buy a dictionary.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 211,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Cô Phương cũng mua một cuốn tự-điển nữa.",
+  "en": "Miss Phuong is buying a dictionary, too.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Anh ấy còn phải đi mua xăng nữa.",
+  "en": "He still has to go and buy gas.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Anh ấy cũng phải đi mua xăng nữa.",
+  "en": "He has to go and buy gas, too.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Cô ấy còn phải làm cái đó nữa.",
+  "en": "She still has to do this.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Cô ấy cũng phải làm cái đó nữa.",
+  "en": "She has to do this, too.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi còn đi lại Sở Thông-Tin Hoa-Kỳ nữa.",
+  "en": "I'm still to go to U.S.I.S.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi cũng đi lại Sở Thông-Tin Hoa-Kỳ nữa.",
+  "en": "I'm going to U.S.I.S., too.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy còn đợi ông Châu nữa.",
+  "en": "He's still to wait for Mr. Chau.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Ông ấy cũng đợi ông Châu nữa.",
+  "en": "He's also going to wait for Mr. Chau.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi.",
+  "en": "Let me see [it].",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi trả tiền.",
+  "en": "Let me pay.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi mượn.",
+  "en": "Let me borrow [it].",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi làm.",
+  "en": "Let me do [it].",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi nghe.",
+  "en": "Let me hear [it].",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi đọc.",
+  "en": "Let me read [it].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi nói.",
+  "en": "Let me speak (or say [it]).",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi đi.",
+  "en": "Let me go.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi biết.",
+  "en": "Let me know.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 212,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông cho tôi kiếm.",
+  "en": "Let me look for [it].",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông Hải không có sách.",
+  "en": "Mr. Hai doesn't have a book.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho ông ấy cuốn nầy.",
+  "en": "Well, give him this (volume).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Chị Liên không có áo mưa.",
+  "en": "Lien doesn't have a raincoat.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho chị ấy cái nầy.",
+  "en": "Well, give her this one.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh Phương không có xe máy.",
+  "en": "Phuong doesn't have a bicycle.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho anh ấy chiếc nầy.",
+  "en": "Well, give him this one.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Cô Đoàn không có viết.",
+  "en": "Miss Doan doesn't have a pen.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho cô ấy cây nầy.",
+  "en": "Well, give her this one.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông Long không có báo.",
+  "en": "Mr. Long doesn't have a newspaper.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho ông ấy tờ nầy.",
+  "en": "Well, give him this one.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông Jones không có tự-điển.",
+  "en": "Mr. Jones doesn't have a dictionary.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho ông ấy cuốn nầy.",
+  "en": "Well, give him this one.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Anh ấy không có đồng-hồ.",
+  "en": "He doesn't have a watch.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho anh ấy cái nầy.",
+  "en": "Well, give him this one.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông ấy không có viết chì.",
+  "en": "He doesn't have a pencil.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 213,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho ông ấy cây nầy.",
+  "en": "Well, give him this one.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Cô ấy không có dù.",
+  "en": "She doesn't have an umbrella.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cho cô ấy cây nầy.",
+  "en": "Well, give her this one.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi.",
+  "en": "Let me look at [it].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông coi cho tôi.",
+  "en": "Look at [it] for me.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi kiếm.",
+  "en": "Let me look for [it].",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông kiếm cho tôi.",
+  "en": "Look for [it] for me.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi làm.",
+  "en": "Let me do [it].",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông làm cho tôi.",
+  "en": "Do [it] for me.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi nghe.",
+  "en": "Let me hear [it].",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông nghe cho tôi.",
+  "en": "You listen to [it] for me.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi mua.",
+  "en": "Let me buy [it].",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông mua cho tôi.",
+  "en": "Buy [it] for me.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi trả.",
+  "en": "Let me return [it] (or pay).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông trả cho tôi.",
+  "en": "Return [it] (or pay) for me.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi mượn.",
+  "en": "Let me borrow [it].",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 214,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông mượn cho tôi.",
+  "en": "Borrow [it] for me.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi đi.",
+  "en": "Let me go.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông đi cho tôi.",
+  "en": "Go for me.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi đọc.",
+  "en": "Let me read [it].",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông đọc cho tôi.",
+  "en": "Read [it] for me.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông cho tôi bán.",
+  "en": "Let me sell [it].",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông bán cho tôi.",
+  "en": "Sell [it] for (or to) me.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi.",
+  "en": "Let me look at [it].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Xin ông cứ coi.",
+  "en": "Go ahead and look at [it].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông coi cho tôi.",
+  "en": "Look at it for me.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ được. Tôi coi cho ông.",
+  "en": "Okay. I'll look at it for you.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông làm cho tôi.",
+  "en": "Do [it] for me.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ được. Tôi làm cho ông.",
+  "en": "Okay. I'll do [it] for you.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông cho tôi đọc.",
+  "en": "Let me read.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 215,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Xin ông cứ đọc.",
+  "en": "Go ahead and read.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông kiếm cho tôi.",
+  "en": "Look for [it] for me.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ được. Tôi kiếm cho ông.",
+  "en": "Okay. I'll look for [it] for you.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông mượn cho tôi.",
+  "en": "Borrow [it] for me.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ được. Tôi mượn cho ông.",
+  "en": "Okay. I'll borrow [it] for you.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông cho tôi nghe.",
+  "en": "Let me listen.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Xin ông cứ nghe.",
+  "en": "Go ahead and listen.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông cho tôi đi.",
+  "en": "Let me go.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Xin ông cứ đi.",
+  "en": "Go ahead and go.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông mua cho tôi.",
+  "en": "Buy [it] for me.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Dạ được. Tôi mua cho ông.",
+  "en": "Okay. I'll buy [it] for you.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông cho tôi nói.",
+  "en": "Let me speak.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Xin ông cứ nói.",
+  "en": "Go ahead and speak.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông bán cho tôi một cây viết.",
+  "en": "Sell me a pen.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "viết chì",
+  "en": "pencil",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 216,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông bán cho tôi một cây viết. Ồ! Ông bán cho tôi một cây viết chì nữa.",
+  "en": "Sell me a pen. Oh, sell me a pencil, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi một cái áo mưa.",
+  "en": "Let me see a raincoat.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "dù",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi một cái áo mưa. Ồ! Ông cho tôi coi một cây dù nữa.",
+  "en": "Let me see a raincoat. Oh, let me see an umbrella, too.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô kiếm cho tôi một cây viết.",
+  "en": "Look for a pen for me.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "viết chì",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô kiếm cho tôi một cây viết. Ồ! Cô kiếm cho tôi một cây viết-chì nữa.",
+  "en": "Look for a pen for me. Oh, look for a pencil for me, too.",
+  "pair": 2,
+  "unclear": [
+   "viết-chì"
+  ]
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Anh mua cho tôi một cuốn tự-điển.",
+  "en": "Buy me a dictionary.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "báo",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Anh mua cho tôi một cuốn tự-điển. Ồ! Anh mua cho tôi một tờ báo nữa.",
+  "en": "Buy me a dictionary. Oh, buy me a newspaper, too.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông cho tôi mượn một cuốn sách.",
+  "en": "Let me borrow a book.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "tự-điển",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông cho tôi mượn một cuốn sách. Ồ! Ông cho tôi mượn một cuốn tự-điển nữa.",
+  "en": "Let me borrow a book. Oh, let me borrow a dictionary, too.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô đi kiếm cho tôi một cây viết chì.",
+  "en": "Go and look for a pencil for me.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "báo",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 217,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô đi kiếm cho tôi một cây viết chì. Ồ! Cô đi kiếm cho tôi một tờ báo nữa.",
+  "en": "Go and look for a pencil for me. Oh, go and look for a newspaper for me, too.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô đi mượn cho tôi một cây dù.",
+  "en": "Go and borrow an umbrella for me.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill H",
+  "kind": "cue",
+  "vi": "áó mưa",
+  "en": null,
+  "pair": 6,
+  "unclear": [
+   "áó"
+  ]
+ },
+ {
+  "page": 218,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô đi mượn cho tôi một cây dù. Ồ! Cô đi mượn cho tôi một cái áo mưa nữa.",
+  "en": "Go and borrow an umbrella for me. Oh, go and borrow a raincoat for me, too.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có bốn cái.",
+  "en": "I have four (things).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hai",
+  "en": "two",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "bốn",
+  "en": "four",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi hai cái đi!",
+  "en": "Well, okay. Sell me two, will you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi cả bốn cái đi!",
+  "en": "Well, okay. Sell me all four, will you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có sáu cái.",
+  "en": "I have six.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "ba",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi ba cái đi!",
+  "en": "Well, okay. Sell me three, will you?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có năm cái.",
+  "en": "I have five.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "năm",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi cả năm cái đi!",
+  "en": "Well, okay. Sell me all five, will you?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có hai cái.",
+  "en": "I have two.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "một",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi một cái đi!",
+  "en": "Well, okay. Sell me one, will you?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có bảy cái.",
+  "en": "I have seven.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "bảy",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 218,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi cả bảy cái đi!",
+  "en": "Well, okay. Sell me all seven, will you?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có hai chục cái.",
+  "en": "I have twenty.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "một chục",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi một chục cái đi!",
+  "en": "Well, okay. Sell me ten, will you.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có mười cái",
+  "en": "I have ten.",
+  "pair": 6,
+  "unclear": [
+   "cái"
+  ]
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "mười",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi cả mười cái đi!",
+  "en": "Well,okay. Sell me all ten, will you?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có mười hai cái.",
+  "en": "I have twelve.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "tám",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi tám cái đi!",
+  "en": "Well, okay. Sell me eight, will you?",
+  "pair": 7,
+  "unclear": [
+   "đi!"
+  ]
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Tôi có hai mươi bốn cái.",
+  "en": "I have twenty-four.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hai mươi bốn",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi cả hai mươi bốn cái đi!",
+  "en": "Well, okay. Sell me all twenty-four, will you?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy một trăm. Cái đó ba trăm.",
+  "en": "This one's one hundred. That one's three hundred.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy một trăm. Cái đó ba trăm. Tất cả bốn trăm.",
+  "en": "This one's one hundred. That one's three hundred. Altogether four hundred.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy hai chục. Cái đó sáu chục.",
+  "en": "This one's twenty. That one's sixty.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 219,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy hai chục. Cái đó sáu chục. Tất cả tám chục.",
+  "en": "This one's twenty. That one's sixty. Altogether eighty.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy hai trăm. Cái đó một trăm.",
+  "en": "This one's two hundred. That one's one hundred.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy hai trăm. Cái đó một trăm. Tất cả ba trăm.",
+  "en": "This one's two hundred. That one's one hundred. Altogether three hundred.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy bốn chục. Cái đó ba chục.",
+  "en": "This one's forty. That one's thirty.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy bốn chục. Cái đó ba chục. Tất cả bảy chục.",
+  "en": "This one's forty. That one's thirty. Altogether seventy.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy ba ngàn. Cái đó bốn trăm.",
+  "en": "This one's three thousand. That one's four hundred.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy ba ngàn. Cái đó bốn trăm. Tất cả ba ngàn bốn trăm.",
+  "en": "This one's three thousand. That one's four hundred. Altogether three thousand four hundred.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy ba trăm. Cái đó hai chục.",
+  "en": "This one's three hundred. That one's twenty.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy ba trăm. Cái đó hai chục. Tất cả ba trăm hai chục.",
+  "en": "This one's three hundred. That one's twenty. Altogether three hundred and twenty.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy sáu trăm. Cái đó ba trăm.",
+  "en": "This one's six hundred. That one's three hundred.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 220,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cái nầy sáu trăm. Cái đó ba trăm. Tất cả chín trăm.",
+  "en": "This one's six hundred. That one's three hundred. Altogether nine hundred.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái đó giá bốn trăm ba mươi đồng.",
+  "en": "That one costs 430$.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái đó giá bốn trăm ba.",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái nầy giá hai trám sáu mươi đồng, phải không?",
+  "en": "This one costs 260$, doesn't it?",
+  "pair": 1,
+  "unclear": [
+   "trám"
+  ]
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái nầy giá hai trám sáu, phải không?",
+  "en": null,
+  "pair": 1,
+  "unclear": [
+   "trám"
+  ]
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông Hải muốn mượn bốn ngàn tám trăm đồng.",
+  "en": "Mr. Hai wants to borrow 4800$.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Ông Hải muốn mượn bốn ngàn tám.",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi gởi bốn trăm ba mươi đồng.",
+  "en": "I'm sending 430$.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi gởi bốn trám ba.",
+  "en": null,
+  "pair": 3,
+  "unclear": [
+   "trám"
+  ]
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái đó giá một trăm bốn mươi đồng, phải không?",
+  "en": "That one costs 140$, doesn't it?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái đó giá một trăm tư, phải không?",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái nầy giá hai ngàn bảy trăm đồng.",
+  "en": "This one costs 2700$.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái nầy giá hai ngàn bảy.",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Chiếc đó giá một ngàn năm trăm đồng.",
+  "en": "That one costs 1500$.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Chiếc đó giá một ngàn rưỡi.",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi có sáu trăm chín mươi đồng.",
+  "en": "I have 690$.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi có sáu trăm chín.",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái đó giá ba trăm mười đồng.",
+  "en": "That one costs 310$.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 221,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Cái đó giá ba trăm mốt.",
+  "en": null,
+  "pair": 8,
+  "unclear": [
+   "mốt"
+  ]
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông mua gì?",
+  "en": "What are you going to buy?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông còn mua gì nữa không?",
+  "en": "Are you going to buy anything else?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông phải đi đâu?",
+  "en": "Where do you have to go?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông còn phải đi đâu nữa không?",
+  "en": "Do you have to go anywhere else?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông biết khách-sạn nào?",
+  "en": "Which hotels do you know?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông còn biết khách-sạn nào nữa không?",
+  "en": "Do you know any other hotels?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô ấy phải làm gì?",
+  "en": "What does she have to do?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô ấy còn phải làm gì nữa không?",
+  "en": "Does she have to do anything else?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Bà định ghé đâu?",
+  "en": "Where do you plan to stop?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Bà còn định ghé đâu nữa không?",
+  "en": "Do you plan to stop anywhere else?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông muốn coi cái nào?",
+  "en": "Which ones do you want to look at?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông còn muốn coi cái nào nữa không?",
+  "en": "Do you want to look at any other ones?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông ấy nói gì?",
+  "en": "What is he going to say?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông ấy còn nói gì nữa không?",
+  "en": "Is he going to say anything else?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô kiếm ở đâu?",
+  "en": "Where are you going to look for [it]?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 222,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô còn kiếm ở đâu nữa không?",
+  "en": "Are you going to look for [it] anywhere else?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Hải biết nói tiếng gì?",
+  "en": "What languages does Mr. Hai know how to speak?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Hải còn biết nói tiếng gì nữa không?",
+  "en": "Does Mr. Hai know how to speak any other languages?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông còn phải mua gì nữa không?",
+  "en": "Do you have to buy anything else?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "cue",
+  "vi": "một tờ báo",
+  "en": "a newspaper",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ tôi còn phải mua một tờ báo nữa.",
+  "en": "I still have to buy a newspaper.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cô ấy còn phải làm gì nữa không?",
+  "en": "Does she have to do anything else?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "cue",
+  "vi": "cái nầy",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ cô ấy còn phải làm cái nầy nữa.",
+  "en": "She still has to do this.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông còn ghé đâu nữa không?",
+  "en": "Are you stopping anywhere else?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "cue",
+  "vi": "Nha-Trang",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ tôi còn ghé Nha-Trang nữa.",
+  "en": "I'm still going to stop in Nha-Trang.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông còn định đi kiếm ở đâu nữa không?",
+  "en": "Do you plan to go and look anywhere else?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "cue",
+  "vi": "Chợ-Lớn",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ tôi còn định đi kiếm ở Chợ-Lớn nữa.",
+  "en": "I still plan to go and look in Cho-Lon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Anh ấy còn phải đi đâu nữa không?",
+  "en": "Does he have to go anywhere else?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "cue",
+  "vi": "nhà giây thép",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ anh ấy còn phải đi nhà giây thép nữa.",
+  "en": "He still has to go to the post-office.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông còn mua cuốn nào nữa không?",
+  "en": "Are you going to buy any other books (i.e. volumes)?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "cue",
+  "vi": "một cuốn tự-điển Pháp-Anh",
+  "en": null,
+  "pair": 5,
+  "unclear": [
+   "tự-điển"
+  ]
+ },
+ {
+  "page": 223,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ tôi còn mua một cuốn tự-điển Pháp-Anh nữa.",
+  "en": "I'm still going to buy a French-English dictionary.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ấy còn muốn gởi gì nữa không?",
+  "en": "Does he want to send anything else?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill M",
+  "kind": "cue",
+  "vi": "hai cái nầy",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy còn muốn gởi hai cái nầy nữa.",
+  "en": "He still wants to send these two things.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông ấy còn nói gì nữa không?",
+  "en": "Is he going to say anything else?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Ông ấy không còn nói gì nữa hết.",
+  "en": "No. He isn't going to say anything else at all.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Cô ấy còn phải làm gì nữa không?",
+  "en": "Does she have to do anything else?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Cô ấy không còn phải làm gì nữa hết.",
+  "en": "No. She doesn't have to do anything else at all.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông còn ghé đâu nữa không?",
+  "en": "Are you stopping anywhere else?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi không còn ghé đâu nữa hết.",
+  "en": "No. I'm not stopping anywhere else at all.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông còn biết khách-sạn nào nữa không?",
+  "en": "Do you know of any other hotels?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 224,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi không còn biết khách-sạn nào nữa hết.",
+  "en": "No. I don't know of any other hotels at all.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Anh ấy còn phải đi đâu nữa không?",
+  "en": "Does he have to go anywhere else?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Anh ấy không còn phải đi đâu nữa hết.",
+  "en": "No. He doesn't have to go anywhere else at all.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông còn mua gì nữa không?",
+  "en": "Are you buying anything else?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi không còn mua gì nữa hết.",
+  "en": "No. I'm not buying anything else at all.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông còn phải đi lại Sứ-Quán nào nữa không?",
+  "en": "Do you have to go to any other embassies?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi không còn phải đi lại Sứ-Quán nào nữa hết.",
+  "en": "No. I don't have to go to any other embassies at all.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Bà ấy còn kiếm ở đâu nữa không?",
+  "en": "Is she looking anywhere else?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Bà ấy không còn kiếm ở đâu nữa hết.",
+  "en": "No. She's not looking anywhere else at all.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông còn gởi gì nữa không?",
+  "en": "Are you sending anything else?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi không còn gởi gì nữa hết.",
+  "en": "No. I'm not sending anything else at all.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Hải, ông mượn cuốn nầy ở đâu?",
+  "en": "Mr. Hai. Where did you borrow this [book]?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi mượn ở thư-viện.",
+  "en": "I borrowed [it] at the library.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thư-viện nào?",
+  "en": "Which library?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 225,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ Thư-Viện Lincoln. Ông đọc cuốn đó chưa?",
+  "en": "The Lincoln Library. Have you read it (lit. that volume)yet?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa. Có hay không?",
+  "en": "No. Is it good?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ hay lắm.",
+  "en": "Very good.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cho tôi mượn cuốn nầy đi!",
+  "en": "Let me borrow it (lit. this volume), will you?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không được, tại tôi phải đi trả ngay.",
+  "en": "[I] can't, because I have to go and return [it] right away.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông cũng mượn cuốn nầy nữa ở Thư-Viện Lincoln, phải không?",
+  "en": "Then you borrowed this one at the Lincoln Library, too, didn't you?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cuốn nào?",
+  "en": "Which one?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cuốn nầy.",
+  "en": "This one.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mua.",
+  "en": "No, I bought [that one].",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông mua ở đâu?",
+  "en": "Where did you buy it?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở Chợ-Lớn.",
+  "en": "In Cho-Lon.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bao nhiêu?",
+  "en": "How much?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ sáu chục.",
+  "en": "Sixty [piasters].",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì rẻ lắm. Ông đọc cuốn nầy chưa?",
+  "en": "In that case, it was cheap. Have you read this (volume) yet?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ rồi.",
+  "en": "Yes.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì tôi mượn cuốn nầy được, phải không?",
+  "en": "Then I can borrow this (volume), can't I?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải.",
+  "en": "Yes.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Anh có báo hôm nay không?",
+  "en": "Do you have today's paper?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ có. Ở đằng kia.",
+  "en": "Yes. Over there.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tờ nầy bao nhiêu?",
+  "en": "How much is this one?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi. Dạ tờ nầy là báo hôm qua. Báo hôm nay ở đằng kia kìa.",
+  "en": "Let me see. This is yesterday's paper. Today's paper is right over there.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 226,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, vậy à? Ở đây, phải không?",
+  "en": "Oh, really? Here, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải.",
+  "en": "Yes.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tờ nầy bao nhiêu?",
+  "en": "How much is this one?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ hai đồng.",
+  "en": "Two piasters.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Còn tờ nầy bao nhiêu?",
+  "en": "And how much is this one?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cũng hai đồng.",
+  "en": "Two piasters, too.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thôi được. Tôi mua hai tờ nầy. Tất cả bốn đồng, phải không?",
+  "en": "Well, okay. I'll buy these two. Four piasters altogether, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Tôi cũng có báo tiếng Anh nữa. Ông muốn coi không?",
+  "en": "Right. I have English newspapers, too. Do you want to see [them]?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ở đâu?",
+  "en": "Where?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở đây.",
+  "en": "Here.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, tôi có rồi.",
+  "en": "Oh, I have [it] already.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi cũng có báo tiếng Pháp nữa. Ông muốn mua không?",
+  "en": "I have French newspapers, too. Do you want to buy [one]?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Không. Cám ơn anh. Tôi không biết tiếng Pháp.",
+  "en": "No. Thank you. I don't know French.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông mua tự-điển chưa?",
+  "en": "Have you bought a dictionary yet?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ rồi.",
+  "en": "Yes.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông mua tự-điển gì?",
+  "en": "What kind of dictionary did you buy?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi mua hai cuốn: một cuốn Việt-Anh, một cuốn Anh-Việt.",
+  "en": "I bought two; one Vietnamese-English, one English-Vietnamese.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cả hai cuốn bao nhiêu?",
+  "en": "How much were the two (lit. both)?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cuốn Việt-Anh một trăm rưỡi, cuốn Anh-Việt hai trăm. Tất cả ba trăm rưỡi.",
+  "en": "The Vietnamese-English [was] one hundred fifty, the English-Vietnamese [was] two hundred. Altogether three hundred fifty.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì rẻ lắm. Ông mua ở đâu vậy?",
+  "en": "In that case, they were cheap. Where did you buy them(like that)?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi mua ở đường Lê-Lợi.",
+  "en": "I bought them on Le-Loi Street.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi.",
+  "en": "Let me see [them].",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 227,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ đây.",
+  "en": "Here.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi muốn mua một cây viết.",
+  "en": "I want to buy a pen.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở đây.",
+  "en": "Here.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cây nầy giá bao nhiêu?",
+  "en": "How much does this one cost?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ một trăm rưỡi.",
+  "en": "One hundred fifty.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Còn cây nầy bao nhiêu?",
+  "en": "And how much [is] this one?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cây đó một trăm bảy mươi lăm đồng.",
+  "en": "That one [is] one hundred seventy-five piasters.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao cây nầy mắc hơn?",
+  "en": "How come this one is more expensive?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tại cây đó tốt hơn.",
+  "en": "Because that one is better.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông có cây nào rẻ hơn cây đó không?",
+  "en": "Do you have any that are cheaper than that one?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ có chớ! Cây nầy tám chục.",
+  "en": "Sure have. This one's eighty.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi cây đó.",
+  "en": "Let me see that one.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ đây.",
+  "en": "Here.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thôi được. Ông bán cho tôi cây nầy.",
+  "en": "Well, okay. I'll buy this one.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông còn mua gì nữa không?",
+  "en": "Is there anything else?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, ông có viết chì không?",
+  "en": "Oh, do you have pencils?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ có chớ!",
+  "en": "Sure have.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông bán cho tôi sáu cây đi! Một cây bao nhiêu?",
+  "en": "Sell me six, will you? How much for one?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ một cây năm đồng. Sáu cây ba chục.",
+  "en": "One [is] five piasters. Six are thirty.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Được. Một cây viết tám chục. Sáu cây viết chì ba chục. Tất cả một trăm mốt, phải không?",
+  "en": "Okay. One pen, eighty. Six pencils, thirty. Altogether, one hundred and ten piasters, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 228,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông trả tiền ở đằng kia!",
+  "en": "Right. Pay over there.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông. Ông muốn mua gì?",
+  "en": "Hello. May I help you?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông. Tôi muốn mua một cái đồng-hồ.",
+  "en": "Hello. I want to buy a watch.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ đồng-hồ gì?",
+  "en": "What kind of watch?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông có đồng-hồ Ô-Mê-Ga không?",
+  "en": "Do you have any Omegas?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ có chớ! Dạ ở đây. Xin ông cứ coi.",
+  "en": "Sure have. Here. Take a look.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cám ơn ông. Cái nầy giá bao nhiêu?",
+  "en": "Thank you. How much does this one cost?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi. Dạ cái nầy tám ngàn.",
+  "en": "Let me see. This one [is] eight thousand.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao mắc vậy? Còn cái đó bao nhiêu?",
+  "en": "How come so expensive? And how much [is] that one?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cái đó bảy ngàn rưỡi.",
+  "en": "That one [is] 7500$.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông có cái nào rẻ hơn không?",
+  "en": "In that case, do you have any cheaper ones?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cũng có. Dạ cái nầy bốn ngàn rưỡi. Cũng tốt lắm.",
+  "en": "I have [some of those] too. This one [is] four thousand five hundred. [It]'s good too.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cho tôi coi. ...Thôi được. Tôi mua cái nầy.",
+  "en": "Let me see. ....Well, okay. I'll buy this one.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông còn mua gì nữa không?",
+  "en": "Is there anything else?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi trả tiền ở đâu?",
+  "en": "No. Where do I pay?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở đằng kia kìa.",
+  "en": "Right over there.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 229,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cám ơn ông.",
+  "en": "Thank you.",
+  "pair": 5,
+  "unclear": []
+ }
+]

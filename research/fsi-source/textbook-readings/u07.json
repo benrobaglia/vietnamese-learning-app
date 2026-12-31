@@ -1,0 +1,3087 @@
+{
+ "source": "FSI Vietnamese Basic Course, Volume 1, Lesson 7 (US public domain)",
+ "respell": {
+  "cảm": "cám",
+  "này": "nầy",
+  "từ": "tự",
+  "lẻ": "lẽ",
+  "gửi": "gởi"
+ },
+ "aliases": {
+  "quay": "coi",
+  "diem": "dien",
+  "tri": "chi",
+  "gui": "goi",
+  "tim": "tiem",
+  "go": "goi",
+  "ral": "grall"
+ },
+ "entries": [
+  {
+   "vi": "Ông có sách không?",
+   "en": "Do you have book/s/?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "một cuốn sách",
+   "en": "one book",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "hai chiếc xe máy",
+   "en": "two bicycles",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "ba cây viết",
+   "en": "three pens",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "bốn tờ báo",
+   "en": "four newspapers",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "năm cái đồng-hồ",
+   "en": "five watches",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "ba khách-sạn",
+   "en": "three hotels",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "ba cái khách-sạn",
+   "en": "three hotels",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nầy",
+   "en": "this ——",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đó",
+   "en": "that ——",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "cuốn sách nầy",
+   "en": "this book",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "cuốn nầy",
+   "en": "this one",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "nhà ga nầy",
+   "en": "this station",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "ông nầy",
+   "en": "this gentleman",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông cứ đi bây giờ.",
+   "en": "Go ahead and go now.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông cứ đi xe tắc-xi.",
+   "en": "Go ahead and take a cab.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông cứ nói tiếng Việt.",
+   "en": "Go ahead and speak Vietnamese.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "một trăm hai mươi ba",
+   "en": "123",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "mười",
+   "en": "ten",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree; English: drill cue, two readings agree; English from the response that uses it: Dạ không. Tôi muốn mua mười cây. = No. I want to buy ten."
+  },
+  {
+   "vi": "một chục",
+   "en": "10",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "mười lăm",
+   "en": "15",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "ba trăm mười ba",
+   "en": "313",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "một trăm lẽ một",
+   "en": "101",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "chín trăm lẽ ba",
+   "en": "903",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "sáu trăm",
+   "en": "600",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "sáu mươi",
+   "en": "60",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "sáu chục",
+   "en": "60",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Rưỡi",
+   "en": "+ a half",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "ba trăm rưỡi",
+   "en": "350",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "ba trăm năm mươi",
+   "en": "350",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "ba trăm năm chục",
+   "en": "350",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua cái gì?",
+   "en": "What kind of thing are you going to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua cái nào?",
+   "en": "Which one are you going to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông kiếm tiệm ăn gì?",
+   "en": "What kind of restaurant are you looking for?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông kiếm tiệm ăn nào?",
+   "en": "What restaurant are you looking for?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn gì rẻ?",
+   "en": "What kind of hotel is cheap?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn nào rẻ?",
+   "en": "Which hotel is cheap?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đường Tự-Do là đường gì?",
+   "en": "What kind of street is Tu-Do Street?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đường Tự-Do là đường nào?",
+   "en": "Which street is Tu-Do Street?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "gì",
+   "en": "what?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "đâu",
+   "en": "where?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "cuốn nào",
+   "en": "which volume?",
+   "kind": "word",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông làm gì?",
+   "en": "What are you doing?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông làm gì không?",
+   "en": "Are you doing anything?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông làm gì chưa?",
+   "en": "Have you done anything yet?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi đâu?",
+   "en": "Where are you going?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi đâu không?",
+   "en": "Are you going anywhere?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông đi đâu chưa?",
+   "en": "Have you gone anywhere yet?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua cuốn nào?",
+   "en": "Which volume are you buying?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua cuốn nào không?",
+   "en": "Are you buying any (volume)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua cuốn nào chưa?",
+   "en": "Have you bought any (volume) yet?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không làm gì hết.",
+   "en": "I'm not doing anything at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa làm gì hết.",
+   "en": "I haven't done anything at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không đi đâu hết.",
+   "en": "I'm not going anywhere at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa đi đâu hết.",
+   "en": "I haven't gone anywhere at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không mua cuốn nào hết.",
+   "en": "I'm not buying any (volume) at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi chưa mua cuốn nào hết.",
+   "en": "I haven't bought any (volume) at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy rẻ lắm. Cuốn đó rẻ hơn.",
+   "en": "This book is cheap. That one is cheaper.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách đó rẻ hơn cuốn nầy.",
+   "en": "That book is cheaper than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy nhỏ lắm. Cái đó có lớn hơn không?",
+   "en": "This raincoat is small. Is that one bigger?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có xe máy nào mới hơn không?",
+   "en": "Do you have any bicycles that are newer?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua một cuốn tự-điển.",
+   "en": "I want to buy a dictionary.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua một cái đồng-hồ.",
+   "en": "I want to buy a watch.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua một cây viết.",
+   "en": "I want to buy a pen.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua một tờ báo.",
+   "en": "I want to buy a newspaper.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua một chiếc xe hơi.",
+   "en": "I want to buy a car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua một cây dù.",
+   "en": "I want to buy an umbrella.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua một cuốn tự-điển, phải không?",
+   "en": "You want to buy one dictionary, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi muốn mua hai cuốn.",
+   "en": "No. I want to buy two.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua một cây viết, phải không?",
+   "en": "You want to buy one pen, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi muốn mua sáu cây.",
+   "en": "No. I want to buy six.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua một tờ báo, phải không?",
+   "en": "You want to buy one newspaper, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi muốn mua bốn tờ.",
+   "en": "No. I want to buy four.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua một cái đồng-hồ, phải không?",
+   "en": "You want to buy one watch, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi muốn mua hai cái.",
+   "en": "No. I want to buy two.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua một chiếc xe máy, phải không?",
+   "en": "You want to buy one bicycle, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi muốn mua hai chiếc.",
+   "en": "No, I want to buy two.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua một cuốn sách, phải không?",
+   "en": "You want to buy one book, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi muốn mua năm cuốn.",
+   "en": "No. I want to buy five.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua một cây viết chì, phải không?",
+   "en": "You want to buy one pencil, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không. Tôi muốn mua mười cây.",
+   "en": "No. I want to buy ten.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua tự-điển gì?",
+   "en": "What kind of dictionary do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mượn một tờ báo.",
+   "en": "I want to borrow a newspaper.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mượn báo gì?",
+   "en": "What kind of newspaper do you want to borrow?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn coi một cái đồng-hồ.",
+   "en": "I want to look at a watch.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn coi đồng-hồ gì?",
+   "en": "What kind of watch do you want to look at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn kiếm một chiếc xe máy.",
+   "en": "I want to look for a bicycle.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn kiếm xe máy gì?",
+   "en": "What kind of bicycle do you want to look for?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn gởi một cuốn sách.",
+   "en": "I want to send a book.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn gởi sách gì?",
+   "en": "What kind of book do you want to send?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn mua một cái áo mưa.",
+   "en": "I want to buy a rain coat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua áo mưa gì?",
+   "en": "What kind of rain coat do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn có một chiếc xe hơi.",
+   "en": "I want (to have) a car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn có xe hơi gì?",
+   "en": "What kind of car do you want (to have)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi muốn coi một cây dù.",
+   "en": "I want to look at an umbrella.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn coi dù gì?",
+   "en": "What kind of umbrella do you want to look at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ coi.",
+   "en": "(Please) go ahead and look.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ đi.",
+   "en": "(Please) go ahead and go.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ nói.",
+   "en": "(Please) go ahead and talk.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ nghe.",
+   "en": "(Please) go ahead and listen.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ ăn.",
+   "en": "(Please) go ahead and eat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ làm.",
+   "en": "(Please) go ahead and do it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ đọc.",
+   "en": "(Please) go ahead and read.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin ông cứ gởi.",
+   "en": "(Please) go ahead and send it.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn tự-điển nầy giá bao nhiêu?",
+   "en": "How much does this dictionary cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy giá bao nhiêu?",
+   "en": "How much does this book cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy giá bao nhiêu?",
+   "en": "How much does this watch cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy giá bao nhiêu?",
+   "en": "How much does this raincoat cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết nầy giá bao nhiêu?",
+   "en": "How much does this pen cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây dù nầy giá bao nhiêu?",
+   "en": "How much does this umbrella cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe hơi nầy giá bao nhiêu?",
+   "en": "How much does this car cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe máy nầy giá bao nhiêu?",
+   "en": "How much does this bicycle cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua tự-điển, phải không?",
+   "en": "You want to buy a dictionary, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Cuốn nầy giá bao nhiêu?",
+   "en": "Yes. How much does this one cost?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua báo, phải không?",
+   "en": "You want to buy a newspaper, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Tờ nầy giá bao nhiêu?",
+   "en": "Yes. How much does this one cost?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua đồng-hồ, phải không?",
+   "en": "You want to buy a watch, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Cái nầy giá bao nhiêu?",
+   "en": "Yes. How much does this one cost?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua dù, phải không?",
+   "en": "You want to buy an umbrella, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Cây nầy giá bao nhiêu?",
+   "en": "Yes. How much does this one cost?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua xe máy, phải không?",
+   "en": "You want to buy a bicycle, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải. Chiếc nầy giá bao nhiêu?",
+   "en": "Yes. How much does this one cost?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua sách, phải không?",
+   "en": "You want to buy a book, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua áo mưa, phải không?",
+   "en": "You want to buy a raincoat, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua xe hơi, phải không?",
+   "en": "You want to buy a car, don't you?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết nầy giá năm mươi đồng.",
+   "en": "This pen costs fifty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Còn cây đó giá bao nhiêu?",
+   "en": "And how much does that one cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn tự-điển nầy giá hai trăm đồng.",
+   "en": "This dictionary costs two hundred piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Còn cuốn đó giá bao nhiêu?",
+   "en": "And how much does that one cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo nầy giá hai đồng.",
+   "en": "This newspaper costs two piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Còn tờ đó giá bao nhiêu?",
+   "en": "And how much does that one cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây dù nầy giá ba trăm đồng.",
+   "en": "This umbrella costs three hundred piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy giá bốn trăm đồng.",
+   "en": "This raincoat costs four hundred piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Còn cái đó giá bao nhiêu?",
+   "en": "And how much does that one cost?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy giá sáu mươi đồng.",
+   "en": "This book costs sixty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết nầy giá hai trăm đồng.",
+   "en": "This pen costs two hundred piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn nầy giá tám mươi đồng.",
+   "en": "This one costs eighty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn nầy giá tám chục đồng.",
+   "en": "This one costs eighty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây nầy giá sáu mươi đồng.",
+   "en": "This one costs sixty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây nầy giá sáu chục đồng.",
+   "en": "This one costs sixty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cái nầy giá bốn mươi đồng.",
+   "en": "This one costs forty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái nầy giá bốn chục đồng.",
+   "en": "This one costs forty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Tờ nầy giá hai mươi đồng.",
+   "en": "This one costs twenty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ nầy giá hai chục đồng.",
+   "en": "This one costs twenty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Chiếc nầy giá chín mươi đồng.",
+   "en": "This one costs ninety piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc nầy giá chín chục đồng.",
+   "en": "This one costs ninety piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cuốn nầy giá năm mươi đồng.",
+   "en": "This one costs fifty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn nầy giá năm chục đồng.",
+   "en": "This one costs fifty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cái nầy giá tám mươi đồng.",
+   "en": "This one costs eighty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái nầy giá tám chục đồng.",
+   "en": "This one costs eighty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cây nầy giá bảy mươi đồng.",
+   "en": "This one costs seventy piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây nầy giá bảy chục đồng.",
+   "en": "This one costs seventy piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Tờ nầy giá ba mươi đồng.",
+   "en": "This one costs thirty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ nầy giá ba chục đồng.",
+   "en": "This one costs thirty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cái nầy giá sáu trăm năm mươi đồng.",
+   "en": "This one costs 650 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái nầy giá sáu trăm rưỡi.",
+   "en": "This one costs 650 (lit. six hundred and one half).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn đó giá ba trăm năm mươi đồng.",
+   "en": "That one costs 350 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn đó giá ba trăm rưỡi.",
+   "en": "That one costs 350.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cái nầy giá bảy trăm năm chục đồng.",
+   "en": "This one costs 750 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái nầy giá bảy trăm rưỡi.",
+   "en": "This one costs 750.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cây đó giá hai trăm năm mươi đồng.",
+   "en": "That one costs 250 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây đó giá hai trăm rưỡi.",
+   "en": "That one costs 250.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cái đó giá chín trăm năm chục đồng.",
+   "en": "That one costs 950 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đó giá chín trăm rưỡi.",
+   "en": "That one costs 950.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Tờ nầy giá một trăm năm mươi đồng.",
+   "en": "This one costs 150 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ nầy giá một trăm rưỡi.",
+   "en": "This one costs 150.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cái đó giá tám trăm năm chục đồng.",
+   "en": "That one costs 850 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đó giá tám trăm rưỡi.",
+   "en": "That one costs 850.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cuốn nầy giá bốn trăm năm mươi đồng.",
+   "en": "This one costs 450 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn nầy giá bốn trăm rưỡi.",
+   "en": "This one costs 450.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Cây nầy giá năm trăm năm mươi đồng.",
+   "en": "This one costs 550 piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây nầy giá năm trăm rưỡi.",
+   "en": "This one costs 550.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree",
+   "printed_english": null
+  },
+  {
+   "vi": "Ông ở khách-sạn nào?",
+   "en": "Which hotel are you staying at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn kiếm đường nào?",
+   "en": "Which street are you looking for?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định mượn ở thư-viện nào?",
+   "en": "Which library do you plan to borrow it at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi ăn ở nhà hàng nào?",
+   "en": "Which restaurant do you plan to go and eat at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn kiếm nhà thương nào?",
+   "en": "Which hospital are you looking for?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ở đường nào?",
+   "en": "Which street do you live on?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi lại Sứ-Quán nào?",
+   "en": "Which embassy do you want to go to?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn ăn ở tiệm ăn nào?",
+   "en": "Which restaurant do you want to eat at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông thấy cái đó ở đường nào?",
+   "en": "Which street did you see that thing on?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy muốn mượn cuốn sách nầy.",
+   "en": "He wants to borrow this book.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ cuốn nầy.",
+   "en": "This one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy chưa thấy cái đồng-hồ nầy.",
+   "en": "He hasn't seen this watch.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái nào?",
+   "en": "Which one?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ cái nầy.",
+   "en": "This one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Phương mới trả cuốn tự-điển đó.",
+   "en": "Miss Phuong just returned that dictionary.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ cuốn đó.",
+   "en": "That one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà ấy muốn mua chiếc xe máy đó.",
+   "en": "She wants to buy that bicycle.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc nào?",
+   "en": "Which one?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ chiếc đó.",
+   "en": "That one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Đoàn muốn mượn tờ báo nầy.",
+   "en": "Mr. Doan wants to borrow this newspaper.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ nào?",
+   "en": "Which one?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tờ nầy.",
+   "en": "This one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Liên mới mua chiếc xe hơi đó.",
+   "en": "Mr. Lien just bought that car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy muốn mua cái áo mưa nầy.",
+   "en": "He wants to buy this raincoat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua cuốn nào?",
+   "en": "Which one do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua sách gì?",
+   "en": "What kind of book do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn coi cái nào?",
+   "en": "Which one do you want to look at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua xe hơi gì?",
+   "en": "What kind of car do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua chiếc nào?",
+   "en": "Which one do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đọc báo gì?",
+   "en": "What kind of newspaper do you want to read?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đọc tờ nào?",
+   "en": "Which one do you want to read?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua viết gì?",
+   "en": "What kind of pen do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua cây nào?",
+   "en": "Which one do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đọc sách gì?",
+   "en": "What kind of book do you want to read?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đọc cuốn nào?",
+   "en": "Which one do you want to read?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn coi áo mưa gì?",
+   "en": "What kind of raincoat do you want to look at?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua xe máy gì?",
+   "en": "What kind of bicycle do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định mua chiếc nào?",
+   "en": "Which vehicle do you plan to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định mua chiếc nào không?",
+   "en": "Do you plan to buy any (of the vehicles)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua gì?",
+   "en": "What are you buying?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông mua gì không?",
+   "en": "Are you buying anything?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn gởi gì?",
+   "en": "What do you want to send?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn gởi gì không?",
+   "en": "Do you want to send anything?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Mai ông đi đâu?",
+   "en": "Where are you going tomorrow?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Mai ông đi đâu không?",
+   "en": "Are you going anywhere tomorrow?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông biết khách-sạn nào?",
+   "en": "Which hotel/s/ do you know?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông biết khách-sạn nào không?",
+   "en": "Do you know any hotels?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đọc gì?",
+   "en": "What do you want to read?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đọc gì không?",
+   "en": "Do you want to read anything?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mượn cuốn nào?",
+   "en": "Which (book) do you want to borrow?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mượn cuốn nào không?",
+   "en": "Do you want to borrow any (of the books)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ghé lại đâu?",
+   "en": "Where are you stopping?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ghé lại đâu không?",
+   "en": "Are you stopping anywhere?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định làm gì?",
+   "en": "What do you plan to do?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định làm gì không?",
+   "en": "Do you plan to do anything?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào rẻ không?",
+   "en": "Do you have any that are cheap?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào hay không?",
+   "en": "Do you have any that are interesting?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào tốt không?",
+   "en": "Do you have any that are of good quality?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào đẹp không?",
+   "en": "Do you have any that are good-looking?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào ngon không?",
+   "en": "Do you have any that are tasty?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào xấu không?",
+   "en": "Do you have any that are unattractive (or no good)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào dở không?",
+   "en": "Do you have any that are of poor quality (or bad tasting or uninteresting)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn Caravelle có xa không?",
+   "en": "Is the Caravelle Hotel far?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, gần lắm.",
+   "en": "No, it's near.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy có mắc không?",
+   "en": "Is this raincoat expensive?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, rẻ lắm.",
+   "en": "No, it's cheap.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe máy nầy có tốt không?",
+   "en": "Is this bicycle good?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, xấu lắm.",
+   "en": "No, it's no good.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ đó có đẹp không?",
+   "en": "Is that watch good-looking?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn đó có ngon không?",
+   "en": "Is that restaurant good?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, dở lắm.",
+   "en": "No, the food is bad.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo nầy có hay không?",
+   "en": "Is this newspaper interesting?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông Hải có giỏi không?",
+   "en": "Is Mr. Hai good (i.e. capable)?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đà-Lạt có lớn không?",
+   "en": "Is Da-Lat big?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, nhỏ lắm.",
+   "en": "No, it's small.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe hơi đó có mới không?",
+   "en": "Is that car new?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không, cũ lắm.",
+   "en": "No, it's old.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe hơi nầy không mắc.",
+   "en": "This car is not expensive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe hơi nầy rẻ lắm.",
+   "en": "This car is cheap.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn đó không lớn.",
+   "en": "That hotel isn't big.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Khách-sạn đó nhỏ lắm.",
+   "en": "That hotel is small.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây dù nầy không mới.",
+   "en": "This umbrella isn't new.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây dù nầy cũ lắm.",
+   "en": "This umbrella is old.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn đó không ngon.",
+   "en": "That restaurant isn't good.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn đó dở lắm.",
+   "en": "That restaurant is bad.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đường đó không tốt.",
+   "en": "That road isn't good.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đường đó xấu lắm.",
+   "en": "That road is bad.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy không đẹp.",
+   "en": "This watch isn't good-looking.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy xấu lắm.",
+   "en": "This watch is unattractive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy không dở.",
+   "en": "This book isn't dull.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy hay lắm.",
+   "en": "This book is interesting.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy không xấu.",
+   "en": "This raincoat isn't unattractive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy đẹp lắm.",
+   "en": "This raincoat is good-looking.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy không dở.",
+   "en": "He's not bad (i.e. incapable).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ấy giỏi lắm.",
+   "en": "He's good (i.e. capable).",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy rẻ lắm.",
+   "en": "This watch is cheap.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đó rẻ hơn.",
+   "en": "That one is cheaper.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn đó hay hơn.",
+   "en": "That one is more interesting.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết nầy mắc lắm.",
+   "en": "This pen is expensive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây đó mắc hơn.",
+   "en": "That one is more expensive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây dù nầy đẹp lắm.",
+   "en": "This umbrella is pretty.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây đó đẹp hơn.",
+   "en": "That one is prettier.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn tự-điển nầy hay lắm.",
+   "en": "This dictionary is good.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe hơi nầy cũ lắm.",
+   "en": "This car is old.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc đó cũ hơn.",
+   "en": "That one is older.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy tốt lắm.",
+   "en": "This watch is good.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đó tốt hơn.",
+   "en": "That one is better.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy xấu lắm.",
+   "en": "This raincoat is of poor quality.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đó xấu hơn.",
+   "en": "That one is worse.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo nầy rẻ lắm.",
+   "en": "This newspaper is cheap.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ đó rẻ hơn.",
+   "en": "That one is cheaper.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy mắc hơn cái đó.",
+   "en": "This watch is more expensive than that one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ đó rẻ hơn cái nầy.",
+   "en": "That watch is cheaper than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy hay hơn cuốn đó.",
+   "en": "This book is more interesting than that one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách đó dở hơn cuốn nầy.",
+   "en": "That book is duller than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sài-gòn lớn hơn Đà-Nẵng.",
+   "en": "Saigon is bigger than Da-Nang.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đà-Nẵng nhỏ hơn Sài-gòn.",
+   "en": "Da-Nang is smaller than Saigon.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Biên-Hòa gần hơn Nha-Trang.",
+   "en": "Bien-Hoa is closer than Nha-Trang.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nha-Trang xa hơn Biên-Hòa.",
+   "en": "Nha-Trang is farther than Bien-Hoa.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn nầy dở hơn nhà hàng Thanh-Thế.",
+   "en": "This restaurant is worse than the Thanh-The Restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà hàng Thanh-Thế ngon hơn tiệm ăn nầy.",
+   "en": "The Thanh-The Restaurant is better than this restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết nầy tốt hơn cây đó.",
+   "en": "This pen is of better quality than that one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết đó xấu hơn cây nầy.",
+   "en": "That pen is of poorer quality than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Liên đẹp hơn cô đó.",
+   "en": "Miss Lien is prettier than that girl.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô đó xấu hơn cô Liên.",
+   "en": "That girl is less attractive than Miss Lien.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo nầy cũ hơn tờ đó.",
+   "en": "This newspaper is older than that one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo đó mới hơn tờ nầy.",
+   "en": "That newspaper is newer than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cơ-Quan Viện-Trợ Mỹ lớn hơn Sở Thông-tin Hoa-Kỳ.",
+   "en": "USOM is bigger than USIS.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sở Thông-tin Hoa-Kỳ nhỏ hơn Cơ-Quan Viện-Trợ Mỹ.",
+   "en": "USIS is smaller than USOM.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy tốt. Cái đó tốt hơn.",
+   "en": "This watch is of good quality. That one is better.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ đó tốt hơn cái nầy.",
+   "en": "That watch is better than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy hay. Cuốn đó hay hơn.",
+   "en": "This book is interesting. That one is more interesting.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách đó hay hơn cuốn nầy.",
+   "en": "That book is more interesting than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe hơi nầy mắc. Chiếc đó mắc hơn.",
+   "en": "This car is expensive. That one is more expensive.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe hơi đó mắc hơn chiếc nầy.",
+   "en": "That car is more expensive than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa nầy đẹp. Cái đó đẹp hơn.",
+   "en": "This raincoat is good-looking. That one is better-looking.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái áo mưa đó đẹp hơn cái nầy.",
+   "en": "That raincoat is better-looking than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo nầy cũ. Tờ đó cũ hơn.",
+   "en": "This newspaper is old. That one is older.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo đó cũ hơn tờ nầy.",
+   "en": "That newspaper is older than this one.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sở Thông-tin Hoa-Kỳ lớn. Cơ-Quan Viện-Trợ Mỹ lớn hơn.",
+   "en": "USIS is big. USOM is bigger.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương Grall xa. Nhà thương đó xa hơn.",
+   "en": "The Grall Hospital is far. That hospital is farther.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà thương đó xa hơn nhà thương Grall.",
+   "en": "That hospital is farther than the Grall Hospital.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tiệm ăn đó ngon. Nhà hàng Thanh-Thế ngon hơn.",
+   "en": "That restaurant is good. The Thanh-The Restaurant is better.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Nhà hàng Thanh-Thế ngon hơn tiệm ăn đó.",
+   "en": "The Thanh-The Restaurant is better than that restaurant.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Đoàn đẹp. Cô Liên đẹp hơn.",
+   "en": "Miss Doan is pretty. Miss Lien is prettier.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cô Liên đẹp hơn cô Đoàn.",
+   "en": "Miss Lien is prettier than Miss Doan.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có áo mưa nào rẻ không?",
+   "en": "Do you have any cheap raincoats?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào rẻ hơn không?",
+   "en": "Do you have any cheaper ones?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có tự-điển nào rẻ không?",
+   "en": "Do you have any cheap dictionaries?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cuốn nào rẻ hơn không?",
+   "en": "Do you have any cheaper ones?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có đồng-hồ nào tốt không?",
+   "en": "Do you have any good watches?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào tốt hơn không?",
+   "en": "Do you have any better ones?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có xe máy nào mới không?",
+   "en": "Do you have any new bicycles?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có chiếc nào mới hơn không?",
+   "en": "Do you have any newer ones?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có sách nào hay không?",
+   "en": "Do you have any interesting books?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cuốn nào hay hơn không?",
+   "en": "Do you have any that are more interesting?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có tự-điển nào nhỏ không?",
+   "en": "Do you have any small dictionaries?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cuốn nào nhỏ hơn không?",
+   "en": "Do you have any smaller ones?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có áo mưa nào đẹp không?",
+   "en": "Do you have any good-looking raincoats?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông có cái nào đẹp hơn không?",
+   "en": "Do you have any better-looking ones?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy mắc lắm.",
+   "en": "This book is expensive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách nầy mắc lắm. Ông có cuốn nào rẻ hơn không?",
+   "en": "This book is expensive. Do you have any cheaper ones?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo nầy cũ lắm.",
+   "en": "This newspaper is old.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tờ báo nầy cũ lắm. Ông có tờ nào mới hơn không?",
+   "en": "This newspaper is old. Do you have any newer ones?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy xấu lắm. Ông có cái nào tốt hơn không?",
+   "en": "This watch is no good. Do you have any better ones?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách đó dở lắm.",
+   "en": "That book is dull.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn sách đó dở lắm. Ông có cuốn nào hay hơn không?",
+   "en": "That book is dull. Do you have any that are more interesting?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe máy nầy nhỏ lắm.",
+   "en": "This bicycle is small.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chiếc xe máy nầy nhỏ lắm. Ông có chiếc nào lớn hơn không?",
+   "en": "This bicycle is small. Do you have any bigger ones?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết đó xấu lắm.",
+   "en": "That pen is no good.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cây viết đó xấu lắm. Ông có cây nào tốt hơn không?",
+   "en": "That pen is no good. Do you have any better ones?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn tự-điển nầy mắc lắm.",
+   "en": "This dictionary is expensive.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn tự-điển nầy mắc lắm. Ông có cuốn nào rẻ hơn không?",
+   "en": "This dictionary is expensive. Do you have any cheaper ones?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có khách-sạn nào rẻ hơn không?",
+   "en": "Are there any cheaper hotels?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có cái nào rẻ hơn hết.",
+   "en": "There aren't any cheaper ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có khách-sạn nào tốt hơn không?",
+   "en": "Are there any better hotels?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có cái nào tốt hơn hết.",
+   "en": "There aren't any better ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có nhà thờ nào gần hơn không?",
+   "en": "Are there any churches that are closer?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có cái nào gần hơn hết.",
+   "en": "There aren't any closer ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có tiệm ăn nào ngon hơn không?",
+   "en": "Are there any better restaurants?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có cái nào ngon hơn hết.",
+   "en": "There aren't any better ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có cuốn tự-điển nào hay hơn không?",
+   "en": "Are there any better dictionaries?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có cuốn nào hay hơn hết.",
+   "en": "There aren't any better ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có chiếc xe máy nào mới hơn không?",
+   "en": "Are there any newer bicycles?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có chiếc nào mới hơn hết.",
+   "en": "There aren't any newer ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có thư-viện nào lớn hơn không?",
+   "en": "Are there any bigger libraries?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có cái nào lớn hơn hết.",
+   "en": "There aren't any bigger ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Có cái áo mưa nào đẹp hơn không?",
+   "en": "Are there any better-looking raincoats?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không có cái nào đẹp hơn hết.",
+   "en": "There aren't any better-looking ones at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn làm gì?",
+   "en": "What do you want to do?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không muốn làm gì hết.",
+   "en": "I don't want to do anything at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định đi đâu?",
+   "en": "Where do you plan to go?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không định đi đâu hết.",
+   "en": "I don't plan to go anywhere at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn mua gì?",
+   "en": "What do you want to buy?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không muốn mua gì hết.",
+   "en": "I don't want to buy anything at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông biết tiệm ăn nào ở Chợ-Lớn?",
+   "en": "Which restaurants do you know in Cho-Lon?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không biết tiệm ăn nào ở Chợ-Lớn hết.",
+   "en": "I don't know any restaurants in Cho-Lon at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định ghé đâu?",
+   "en": "Where do you plan to stop?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không định ghé đâu hết.",
+   "en": "I don't plan to stop anywhere at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông ăn gì?",
+   "en": "What are you going to eat?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không ăn gì hết.",
+   "en": "I'm not going to eat anything at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không muốn đọc cuốn nào hết.",
+   "en": "I don't want to read any of them at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông biết nói tiếng gì?",
+   "en": "What languages do you know how to speak?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không biết nói tiếng gì hết.",
+   "en": "I don't know how to speak any languages (i.e. foreign) at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn cho cái nào?",
+   "en": "Which one do you want to give?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi không muốn cho cái nào hết.",
+   "en": "I don't want to give any of them at all.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông muốn đi phố với tôi không?",
+   "en": "Do you want to go downtown with me?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Được. Ông đi mua gì?",
+   "en": "Okay. What are you going to go and buy?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi đi mua một cái áo mưa.",
+   "en": "I'm going to go and buy a raincoat.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Ông định mua ở đâu?",
+   "en": "Where do you plan to buy it?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ở đường Lê-Lợi.",
+   "en": "On Le-Loi Street.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Sao ông không mua ở Chợ-Lớn? Rẻ hơn.",
+   "en": "How come you're not buying it in Cho-Lon? They're cheaper.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy à? Thôi, vậy thì chúng ta đi Chợ-Lớn đi.",
+   "en": "Really? Well then, let's go to Cho-Lon!",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy cũng được. Chúng ta đi bằng gì?",
+   "en": "That'll be fine. How shall we go?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi có xe hơi.",
+   "en": "I've got a car.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì hay lắm. À, tôi không đi lâu được, tại bốn giờ tôi phải gặp ông Jones ở Sở Thông-Tin Hoa-Kỳ.",
+   "en": "Great! Oh, I can't be gone long, because I have to meet Mr. Jones at U.S.I.S. at four o'clock.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bây giờ mấy giờ rồi?",
+   "en": "What time is it now?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ hai giờ mười lăm.",
+   "en": "Two-fifteen.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì không sao. Thôi, đi.",
+   "en": "If that's the case, it doesn't matter. (Let's) go.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Chào ông. Ông muốn mua gì?",
+   "en": "Hello. May I help you?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tôi muốn mua một cuốn tự-điển.",
+   "en": "I want to buy a dictionary.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ tự-điển gì?",
+   "en": "What kind of dictionary?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tự-điển Anh-Việt. Bà có không?",
+   "en": "An English-Vietnamese dictionary. Do you have any?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ có chớ! Dạ đây. Xin ông cứ coi.",
+   "en": "Sure (I have). Here. Take a look.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn bà. Cuốn nầy giá bao nhiêu?",
+   "en": "Thank you. How much does this one cost?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ ba trăm rưỡi.",
+   "en": "350.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Bà có cuốn nào rẻ hơn không?",
+   "en": "Do you have any cheaper ones?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ có. Cuốn nầy rẻ hơn.",
+   "en": "Yes. This one is cheaper.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cuốn nầy bao nhiêu?",
+   "en": "How much is this one?",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ hai trăm tám chục đồng.",
+   "en": "Two hundred eighty piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì tôi mua cuốn nầy. Bà có tự-điển Pháp-Việt không?",
+   "en": "In that case. I'll buy this one. Do you have French-Vietnamese dictionaries?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ không.",
+   "en": "No.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Xin lỗi cô. Cái nầy giá bao nhiêu?",
+   "en": "Excuse me. How much does this cost?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ hai trăm mười đồng.",
+   "en": "Two hundred ten piasters.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy à! Cô có cái nào rẻ hơn không?",
+   "en": "Really? Do you have any cheaper ones?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ một trăm rưỡi.",
+   "en": "One hundred fifty.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Vậy thì tôi mua cái nầy. À, cô có viết chì không?",
+   "en": "In that case, I'll take this one. Oh, do you have pencils?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ có. Dạ đây.",
+   "en": "Yes. Here.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Tôi mua sáu cây nầy. Bao nhiêu cô?",
+   "en": "I'll buy these six. How much, (Miss)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Một cây ba đồng. Sáu cây mười tám đồng.",
+   "en": "One is three piasters. Six are eighteen piasters.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cái nầy một trăm rưỡi, sáu cây nầy mười tám đồng. Một trăm sáu mươi tám đồng, phải không cô?",
+   "en": "This one is one hundred fifty, these six are eighteen piasters. One hundred sixty-eight piasters, right (Miss)?",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Dạ phải.",
+   "en": "Yes.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Đây. Một trăm, một trăm mười, một trăm sáu mươi tám.",
+   "en": "Here. One hundred, one hundred ten, one hundred sixty-eight.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn ông.",
+   "en": "Thank you.",
+   "kind": "phrase",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "Cám ơn cô. Chào cô.",
+   "en": "Thank you. Good-bye.",
+   "kind": "line",
+   "basis": "two readings of the drill pages agree"
+  },
+  {
+   "vi": "một cuốn",
+   "en": "one bound volume",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "một cuốn tự-điển",
+   "en": "one dictionary",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Việt-Anh",
+   "en": "Vietnamese-English",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Tự-điển Việt-Anh.",
+   "en": "A Vietnamese-English dictionary.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "coi",
+   "en": "look at, watch",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "cứ coi",
+   "en": "go ahead and look",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Dạ ở đây. Xin ông cứ coi.",
+   "en": "Here they are. Please take a look.",
+   "kind": "line",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "giá",
+   "en": "cost",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "bao nhiêu?",
+   "en": "how much?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "giá bao nhiêu",
+   "en": "how much does it cost?",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Cuốn nầy giá bao nhiêu?",
+   "en": "How much does this one cost?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "năm chục",
+   "en": "50 (5 tens)",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "sáu trăm năm chục",
+   "en": "650",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "sáu trăm năm chục đồng",
+   "en": "650 piasters",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Dạ sáu trăm năm chục đồng.",
+   "en": "Six hundred and fifty piasters.",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "có cuốn nào không",
+   "en": "do you have any bound volumes?",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "có cuốn nào rẻ không",
+   "en": "do you have any cheap bound volumes?",
+   "kind": "word",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "có cuốn nào rẻ hơn không?",
+   "en": "do you have any cheaper bound volumes?",
+   "kind": "phrase",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Sao mắc vậy? Ông có cuốn nào rẻ hơn không?",
+   "en": "Why so expensive? Do you have any that are cheaper?",
+   "kind": "line",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "Thôi được. Tôi mua cuốn nầy.",
+   "en": "Well, O.K. I'll buy this one.",
+   "kind": "line",
+   "basis": "dialogue pages, one reading"
+  },
+  {
+   "vi": "hai",
+   "en": "two",
+   "kind": "word",
+   "basis": "drill cue, two readings agree; English from the response that uses it: Dạ không. Tôi muốn mua hai cuốn. = No. I want to buy two."
+  },
+  {
+   "vi": "sáu",
+   "en": "six",
+   "kind": "word",
+   "basis": "drill cue, two readings agree; English from the response that uses it: Dạ không. Tôi muốn mua sáu cây. = No. I want to buy six."
+  },
+  {
+   "vi": "bốn",
+   "en": "four",
+   "kind": "word",
+   "basis": "drill cue, two readings agree; English from the response that uses it: Dạ không. Tôi muốn mua bốn tờ. = No. I want to buy four."
+  },
+  {
+   "vi": "năm",
+   "en": "five",
+   "kind": "word",
+   "basis": "drill cue, two readings agree; English from the response that uses it: Dạ không. Tôi muốn mua năm cuốn. = No. I want to buy five."
+  },
+  {
+   "vi": "Cuốn sách nầy rẻ lắm.",
+   "en": "This book is cheap.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cuốn sách nầy rẻ lắm. Cuốn đó rẻ hơn."
+  },
+  {
+   "vi": "Cuốn đó rẻ hơn.",
+   "en": "That one is cheaper.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cuốn sách nầy rẻ lắm. Cuốn đó rẻ hơn."
+  },
+  {
+   "vi": "Cái áo mưa nầy nhỏ lắm.",
+   "en": "This raincoat is small.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cái áo mưa nầy nhỏ lắm. Cái đó có lớn hơn không?"
+  },
+  {
+   "vi": "Cái đó có lớn hơn không?",
+   "en": "Is that one bigger?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cái áo mưa nầy nhỏ lắm. Cái đó có lớn hơn không?"
+  },
+  {
+   "vi": "Tôi muốn mua hai cuốn.",
+   "en": "I want to buy two.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Tôi muốn mua hai cuốn."
+  },
+  {
+   "vi": "Tôi muốn mua sáu cây.",
+   "en": "I want to buy six.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Tôi muốn mua sáu cây."
+  },
+  {
+   "vi": "Tôi muốn mua bốn tờ.",
+   "en": "I want to buy four.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Tôi muốn mua bốn tờ."
+  },
+  {
+   "vi": "Tôi muốn mua hai cái.",
+   "en": "I want to buy two.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Tôi muốn mua hai cái."
+  },
+  {
+   "vi": "Tôi muốn mua năm cuốn.",
+   "en": "I want to buy five.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Tôi muốn mua năm cuốn."
+  },
+  {
+   "vi": "Tôi muốn mua mười cây.",
+   "en": "I want to buy ten.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ không. Tôi muốn mua mười cây."
+  },
+  {
+   "vi": "Tờ nầy giá bao nhiêu?",
+   "en": "How much does this one cost?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Tờ nầy giá bao nhiêu?"
+  },
+  {
+   "vi": "Cái nầy giá bao nhiêu?",
+   "en": "How much does this one cost?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Cái nầy giá bao nhiêu?"
+  },
+  {
+   "vi": "Cây nầy giá bao nhiêu?",
+   "en": "How much does this one cost?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Cây nầy giá bao nhiêu?"
+  },
+  {
+   "vi": "Chiếc nầy giá bao nhiêu?",
+   "en": "How much does this one cost?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ phải. Chiếc nầy giá bao nhiêu?"
+  },
+  {
+   "vi": "Cái đồng-hồ nầy tốt.",
+   "en": "This watch is of good quality.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cái đồng-hồ nầy tốt. Cái đó tốt hơn."
+  },
+  {
+   "vi": "Cuốn sách nầy hay.",
+   "en": "This book is interesting.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cuốn sách nầy hay. Cuốn đó hay hơn."
+  },
+  {
+   "vi": "Chiếc xe hơi nầy mắc.",
+   "en": "This car is expensive.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chiếc xe hơi nầy mắc. Chiếc đó mắc hơn."
+  },
+  {
+   "vi": "Chiếc đó mắc hơn.",
+   "en": "That one is more expensive.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chiếc xe hơi nầy mắc. Chiếc đó mắc hơn."
+  },
+  {
+   "vi": "Cái áo mưa nầy đẹp.",
+   "en": "This raincoat is good-looking.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cái áo mưa nầy đẹp. Cái đó đẹp hơn."
+  },
+  {
+   "vi": "Cái đó đẹp hơn.",
+   "en": "That one is better-looking.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cái áo mưa nầy đẹp. Cái đó đẹp hơn."
+  },
+  {
+   "vi": "Tờ báo nầy cũ.",
+   "en": "This newspaper is old.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tờ báo nầy cũ. Tờ đó cũ hơn."
+  },
+  {
+   "vi": "Tờ đó cũ hơn.",
+   "en": "That one is older.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tờ báo nầy cũ. Tờ đó cũ hơn."
+  },
+  {
+   "vi": "Sở Thông-tin Hoa-Kỳ lớn.",
+   "en": "USIS is big.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Sở Thông-tin Hoa-Kỳ lớn. Cơ-Quan Viện-Trợ Mỹ lớn hơn."
+  },
+  {
+   "vi": "Cơ-Quan Viện-Trợ Mỹ lớn hơn.",
+   "en": "USOM is bigger.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Sở Thông-tin Hoa-Kỳ lớn. Cơ-Quan Viện-Trợ Mỹ lớn hơn."
+  },
+  {
+   "vi": "Nhà thương Grall xa.",
+   "en": "The Grall Hospital is far.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Nhà thương Grall xa. Nhà thương đó xa hơn."
+  },
+  {
+   "vi": "Nhà thương đó xa hơn.",
+   "en": "That hospital is farther.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Nhà thương Grall xa. Nhà thương đó xa hơn."
+  },
+  {
+   "vi": "Tiệm ăn đó ngon.",
+   "en": "That restaurant is good.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tiệm ăn đó ngon. Nhà hàng Thanh-Thế ngon hơn."
+  },
+  {
+   "vi": "Nhà hàng Thanh-Thế ngon hơn.",
+   "en": "The Thanh-The Restaurant is better.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tiệm ăn đó ngon. Nhà hàng Thanh-Thế ngon hơn."
+  },
+  {
+   "vi": "Cô Đoàn đẹp.",
+   "en": "Miss Doan is pretty.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cô Đoàn đẹp. Cô Liên đẹp hơn."
+  },
+  {
+   "vi": "Cô Liên đẹp hơn.",
+   "en": "Miss Lien is prettier.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cô Đoàn đẹp. Cô Liên đẹp hơn."
+  },
+  {
+   "vi": "Ông có tờ nào mới hơn không?",
+   "en": "Do you have any newer ones?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tờ báo nầy cũ lắm. Ông có tờ nào mới hơn không?"
+  },
+  {
+   "vi": "Ông có chiếc nào lớn hơn không?",
+   "en": "Do you have any bigger ones?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chiếc xe máy nầy nhỏ lắm. Ông có chiếc nào lớn hơn không?"
+  },
+  {
+   "vi": "Ông có cây nào tốt hơn không?",
+   "en": "Do you have any better ones?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cây viết đó xấu lắm. Ông có cây nào tốt hơn không?"
+  },
+  {
+   "vi": "Được.",
+   "en": "Okay.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Được. Ông đi mua gì?"
+  },
+  {
+   "vi": "Ông đi mua gì?",
+   "en": "What are you going to go and buy?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Được. Ông đi mua gì?"
+  },
+  {
+   "vi": "Sao ông không mua ở Chợ-Lớn?",
+   "en": "How come you're not buying it in Cho-Lon?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Sao ông không mua ở Chợ-Lớn? Rẻ hơn."
+  },
+  {
+   "vi": "Rẻ hơn.",
+   "en": "They're cheaper.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Sao ông không mua ở Chợ-Lớn? Rẻ hơn."
+  },
+  {
+   "vi": "Vậy à?",
+   "en": "Really?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy à? Thôi, vậy thì chúng ta đi Chợ-Lớn đi."
+  },
+  {
+   "vi": "Thôi, vậy thì chúng ta đi Chợ-Lớn đi.",
+   "en": "Well then, let's go to Cho-Lon!",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy à? Thôi, vậy thì chúng ta đi Chợ-Lớn đi."
+  },
+  {
+   "vi": "Vậy cũng được.",
+   "en": "That'll be fine.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy cũng được. Chúng ta đi bằng gì?"
+  },
+  {
+   "vi": "Chúng ta đi bằng gì?",
+   "en": "How shall we go?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy cũng được. Chúng ta đi bằng gì?"
+  },
+  {
+   "vi": "Chào ông.",
+   "en": "Hello.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Chào ông. Ông muốn mua gì?"
+  },
+  {
+   "vi": "Tự-điển Anh-Việt.",
+   "en": "An English-Vietnamese dictionary.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tự-điển Anh-Việt. Bà có không?"
+  },
+  {
+   "vi": "Bà có không?",
+   "en": "Do you have any?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tự-điển Anh-Việt. Bà có không?"
+  },
+  {
+   "vi": "Dạ có chớ!",
+   "en": "Sure (I have).",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ có chớ! Dạ đây. Xin ông cứ coi."
+  },
+  {
+   "vi": "Dạ đây.",
+   "en": "Here.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ có chớ! Dạ đây. Xin ông cứ coi."
+  },
+  {
+   "vi": "Cám ơn bà.",
+   "en": "Thank you.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cám ơn bà. Cuốn nầy giá bao nhiêu?"
+  },
+  {
+   "vi": "Dạ có.",
+   "en": "Yes.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ có. Cuốn nầy rẻ hơn."
+  },
+  {
+   "vi": "Cuốn nầy rẻ hơn.",
+   "en": "This one is cheaper.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ có. Cuốn nầy rẻ hơn."
+  },
+  {
+   "vi": "Xin lỗi cô.",
+   "en": "Excuse me.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Xin lỗi cô. Cái nầy giá bao nhiêu?"
+  },
+  {
+   "vi": "Cô có cái nào rẻ hơn không?",
+   "en": "Do you have any cheaper ones?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy à! Cô có cái nào rẻ hơn không?"
+  },
+  {
+   "vi": "Vậy thì tôi mua cái nầy.",
+   "en": "In that case, I'll take this one.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy thì tôi mua cái nầy. À, cô có viết chì không?"
+  },
+  {
+   "vi": "À, cô có viết chì không?",
+   "en": "Oh, do you have pencils?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Vậy thì tôi mua cái nầy. À, cô có viết chì không?"
+  },
+  {
+   "vi": "Tôi mua sáu cây nầy.",
+   "en": "I'll buy these six.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi mua sáu cây nầy. Bao nhiêu cô?"
+  },
+  {
+   "vi": "Bao nhiêu cô?",
+   "en": "How much, (Miss)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Tôi mua sáu cây nầy. Bao nhiêu cô?"
+  },
+  {
+   "vi": "Một cây ba đồng.",
+   "en": "One is three piasters.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Một cây ba đồng. Sáu cây mười tám đồng."
+  },
+  {
+   "vi": "Sáu cây mười tám đồng.",
+   "en": "Six are eighteen piasters.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Một cây ba đồng. Sáu cây mười tám đồng."
+  },
+  {
+   "vi": "Cái nầy một trăm rưỡi, sáu cây nầy mười tám đồng.",
+   "en": "This one is one hundred fifty, these six are eighteen piasters.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cái nầy một trăm rưỡi, sáu cây nầy mười tám đồng. Một trăm sáu mươi tám đồng, phải không cô?"
+  },
+  {
+   "vi": "Một trăm sáu mươi tám đồng, phải không cô?",
+   "en": "One hundred sixty-eight piasters, right (Miss)?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cái nầy một trăm rưỡi, sáu cây nầy mười tám đồng. Một trăm sáu mươi tám đồng, phải không cô?"
+  },
+  {
+   "vi": "Đây.",
+   "en": "Here.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Đây. Một trăm, một trăm mười, một trăm sáu mươi tám."
+  },
+  {
+   "vi": "Một trăm, một trăm mười, một trăm sáu mươi tám.",
+   "en": "One hundred, one hundred ten, one hundred sixty-eight.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Đây. Một trăm, một trăm mười, một trăm sáu mươi tám."
+  },
+  {
+   "vi": "Cám ơn cô.",
+   "en": "Thank you.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cám ơn cô. Chào cô."
+  },
+  {
+   "vi": "Chào cô.",
+   "en": "Good-bye.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Cám ơn cô. Chào cô."
+  },
+  {
+   "vi": "Dạ ở đây.",
+   "en": "Here they are.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Dạ ở đây. Xin ông cứ coi."
+  },
+  {
+   "vi": "Sao mắc vậy?",
+   "en": "Why so expensive?",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Sao mắc vậy? Ông có cuốn nào rẻ hơn không?"
+  },
+  {
+   "vi": "Thôi được.",
+   "en": "Well, O.K.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Thôi được. Tôi mua cuốn nầy."
+  },
+  {
+   "vi": "Tôi mua cuốn nầy.",
+   "en": "I'll buy this one.",
+   "kind": "phrase",
+   "basis": "one sentence of a longer printed line: Thôi được. Tôi mua cuốn nầy."
+  }
+ ]
+}

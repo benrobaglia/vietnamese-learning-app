@@ -1,0 +1,137 @@
+[
+ {
+  "vi": "một cuốn",
+  "en": "one bound volume",
+  "kind": "word"
+ },
+ {
+  "vi": "một cuốn tự-điển",
+  "en": "one dictionary",
+  "kind": "word"
+ },
+ {
+  "vi": "Chào ông. Ông muốn mua gì?",
+  "en": "Hello. What do you want to buy? (to a man)",
+  "kind": "line"
+ },
+ {
+  "vi": "Tôi muốn mua một cuốn tự-điển.",
+  "en": "I want to buy a dictionary.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Dạ tự-điển gì?",
+  "en": "What kind of dictionary?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Việt-Anh",
+  "en": "Vietnamese-English",
+  "kind": "word"
+ },
+ {
+  "vi": "Tự-điển Việt-Anh.",
+  "en": "A Vietnamese-English dictionary.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "coi",
+  "en": "look at, watch",
+  "kind": "word"
+ },
+ {
+  "vi": "cứ coi",
+  "en": "go ahead and look",
+  "kind": "word"
+ },
+ {
+  "vi": "Dạ ở đây. Xin ông cứ coi.",
+  "en": "Here they are. Please take a look.",
+  "kind": "line"
+ },
+ {
+  "vi": "cuốn nầy",
+  "en": "this bound volume",
+  "kind": "word"
+ },
+ {
+  "vi": "giá",
+  "en": "cost",
+  "kind": "word"
+ },
+ {
+  "vi": "bao nhiêu?",
+  "en": "how much?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "giá bao nhiêu",
+  "en": "how much does it cost?",
+  "kind": "word"
+ },
+ {
+  "vi": "Cuốn nầy giá bao nhiêu?",
+  "en": "How much does this one cost?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "sáu trăm",
+  "en": "600",
+  "kind": "word"
+ },
+ {
+  "vi": "năm chục",
+  "en": "50 (5 tens)",
+  "kind": "word"
+ },
+ {
+  "vi": "sáu trăm năm chục",
+  "en": "650",
+  "kind": "word"
+ },
+ {
+  "vi": "sáu trăm năm chục đồng",
+  "en": "650 piasters",
+  "kind": "word"
+ },
+ {
+  "vi": "Dạ sáu trăm năm chục đồng.",
+  "en": "Six hundred and fifty piasters.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "cuốn nào",
+  "en": "which bound volume?",
+  "kind": "word"
+ },
+ {
+  "vi": "có cuốn nào không",
+  "en": "do you have any bound volumes?",
+  "kind": "word"
+ },
+ {
+  "vi": "có cuốn nào rẻ không",
+  "en": "do you have any cheap bound volumes?",
+  "kind": "word"
+ },
+ {
+  "vi": "có cuốn nào rẻ hơn không?",
+  "en": "do you have any cheaper bound volumes?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Sao mắc vậy? Ông có cuốn nào rẻ hơn không?",
+  "en": "Why so expensive? Do you have any that are cheaper?",
+  "kind": "line"
+ },
+ {
+  "vi": "Dạ không.",
+  "en": "No.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Thôi được. Tôi mua cuốn nầy.",
+  "en": "Well, O.K. I'll buy this one.",
+  "kind": "line"
+ }
+]

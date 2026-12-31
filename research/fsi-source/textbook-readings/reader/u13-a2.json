@@ -1,0 +1,4064 @@
+[
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy ăn rồi hay chưa?",
+  "en": "Has he eaten already, or hasn't he?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy ăn rồi.",
+  "en": "He's eaten already.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy chưa ăn.",
+  "en": "He hasn't eaten yet.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Cô ấy biết hay không?",
+  "en": "Does she know, or doesn't she?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ cô ấy biết.",
+  "en": "She knows.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ cô ấy không biết.",
+  "en": "She doesn't know.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Được hay không?",
+  "en": "Is [it] O.K., or isn't [it]?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ được.",
+  "en": "[It's] O.K.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ không được.",
+  "en": "[It] isn't O.K.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Đó là khách-sạn Majestic hay không phải là khách-sạn Majestic?",
+  "en": "Is that the Majestic Hotel, or isn't it (the Majestic Hotel)?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ đó là khách-sạn Majestic.",
+  "en": "That is the Majestic Hotel.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ đó không phải là khách-sạn Majestic.",
+  "en": "That isn't the Majestic Hotel.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Tiệm đó lớn hay nhỏ?",
+  "en": "Is that shop big, or small?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ tiệm đó lớn.",
+  "en": "That shop is big.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ tiệm đó nhỏ.",
+  "en": "That shop is small.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông gặp ông Long rồi hay chưa?",
+  "en": "Have you met Mr. Long yet, or haven't you?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ tôi gặp ông Long rồi.",
+  "en": "I've met Mr. Long already.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 140,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ tôi chưa gặp ông Long.",
+  "en": "I haven't met Mr. Long yet.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông muốn đi hay không?",
+  "en": "Do you want to go, or don't you?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ tôi muốn đi.",
+  "en": "I want to go.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ tôi không muốn đi.",
+  "en": "I don't want to go.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy là ông Châu hay không phải là ông Châu?",
+  "en": "Is he Mr. Chau, or isn't he (Mr. Chau)?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy là ông Châu.",
+  "en": "He is Mr. Chau.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy không phải là ông Châu.",
+  "en": "He isn't Mr. Chau.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy đi có lâu không?",
+  "en": "Is he going for long?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá lâu.",
+  "en": "Pretty long.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông thấy có ngon không?",
+  "en": "Do you find it tasty?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá ngon.",
+  "en": "Pretty tasty.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy nói tiếng Việt có giỏi không?",
+  "en": "Does he speak Vietnamese well?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 141,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá giỏi.",
+  "en": "Pretty well.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Chỗ đó có xa không?",
+  "en": "Is that place far?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá xa.",
+  "en": "Pretty far.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Bây giờ Sài-gòn có nóng không?",
+  "en": "Is Saigon hot now?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá nóng.",
+  "en": "Pretty hot.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Thịt đó có mặn không?",
+  "en": "Is that meat salty?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá mặn.",
+  "en": "Pretty salty.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Cà-phê ở đây có ngon không?",
+  "en": "Is the coffee here good?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá ngon.",
+  "en": "Pretty good.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông nói hai ngàn có mắc không?",
+  "en": "Would you say that 2000[$] is expensive?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá mắc.",
+  "en": "Pretty expensive.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông thấy có cay không?",
+  "en": "Do you find it spicy?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ khá cay.",
+  "en": "Pretty spicy.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ cũng lâu.",
+  "en": "Pretty long.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 142,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ cũng khá lâu.",
+  "en": "Quite long.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Tôi qua đây cũng khá lâu rồi.",
+  "en": "I've been over here for quite a long time already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) tôi qua đây cũng khá lâu rồi.",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông muốn gặp ai?",
+  "en": "Who do you want to see?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) ông muốn gặp ai?",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Tôi chưa gặp ông ấy lần nào hết.",
+  "en": "I've never met him.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) tôi chưa gặp ông ấy lần nào hết.",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Bây giờ ông làm việc ở đâu?",
+  "en": "Where do you work now?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) bây giờ ông làm việc ở đâu?",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Cái gì cũng ngon.",
+  "en": "Everything is delicious.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) cái gì cũng ngon.",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông dạy gì ở trường đó?",
+  "en": "What are you teaching at that school?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) ông dạy gì ở trường đó?",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ nhì.",
+  "en": "This is the second time.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) đây là lần thứ nhì.",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông qua đây hồi nào?",
+  "en": "When did you come over here?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) ông qua đây hồi nào?",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy đi Mỹ-Tho chưa về.",
+  "en": "He hasn't come back from My-Tho yet.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 143,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "(Dạ) (thưa) ông ấy đi Mỹ-Tho chưa về.",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây bao lâu rồi?",
+  "en": "How long has he been over here?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây bao lâu?",
+  "en": "How long was he over here?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Cô dạy ở trường đó bao lâu rồi?",
+  "en": "How long have you taught at that school?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Cô dạy ở trường đó bao lâu?",
+  "en": "How long did you teach at that school?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông Smith làm lãnh-sự ở đó bao lâu rồi?",
+  "en": "How long has Mr. Smith been a consul there?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông Smith làm lãnh-sự ở đó bao lâu?",
+  "en": "How long was Mr. Smith a consul there?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông ở Hoa-Thịnh-Đốn bao lâu rồi?",
+  "en": "How long have you been (or lived) in Washington?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông ở Hoa-Thịnh-Đốn bao lâu?",
+  "en": "How long were you (or did you live) in Washington?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt bao lâu rồi?",
+  "en": "How long have you studied Vietnamese?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt bao lâu?",
+  "en": "How long did you study Vietnamese?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông mượn cuốn đó bao lâu rồi?",
+  "en": "How long have you borrowed that (volume)?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông mượn cuốn đó bao lâu?",
+  "en": "How long did you borrow that (volume)?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Cô ấy làm ở đây bao lâu rồi?",
+  "en": "How long has she worked here?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Cô ấy làm ở đây bao lâu?",
+  "en": "How long did she work here?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông ấy qua Phi-Luật-Tân bao lâu rồi?",
+  "en": "How long has he been over in the Philippines.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông ấy qua Phi-Luật-Tân bao lâu?",
+  "en": "How long was he over in the Philippines?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông đợi ông ấy bao lâu rồi?",
+  "en": "How long have you been waiting for him?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông đợi ông ấy bao lâu?",
+  "en": "How long did you wait for him?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông đứng ở đây bao lâu rồi?",
+  "en": "How long have you been standing here?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông đứng ở đây bao lâu?",
+  "en": "How long did you stand here?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Cô ngồi ở đây bao lâu rồi?",
+  "en": "How long have you been sitting here?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 144,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Cô ngồi ở đây bao lâu?",
+  "en": "How long did you sit here?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi định ghé Nhựt chơi.",
+  "en": "I plan to stop in Japan (for fun).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông định ghé bao lâu?",
+  "en": "How long do you plan to stop?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi muốn mượn cuốn nầy.",
+  "en": "I want to borrow this (volume).",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông muốn mượn bao lâu?",
+  "en": "How long do you want to borrow [it]?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi phải đi Cần-Thơ.",
+  "en": "I have to go to Can-Tho.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông phải đi bao lâu?",
+  "en": "How long do you have to be there (lit. go)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi muốn đợi ông ấy.",
+  "en": "I want to wait for him.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông muốn đợi bao lâu?",
+  "en": "How long do you want to wait?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi sẽ ở khách-sạn Majestic.",
+  "en": "I will be at the Majestic Hotel.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông sẽ ở bao lâu?",
+  "en": "How long will you be [there]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi phải học tiếng Việt.",
+  "en": "I have to study Vietnamese.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông phải học bao lâu?",
+  "en": "How long do you have to study?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi sẽ nằm ở nhà thương Grall.",
+  "en": "I will stay (lit. lie) in Grall Hospital.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông sẽ nằm bao lâu?",
+  "en": "How long will you stay (lit. lie)?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi phải dạy buổi chiều.",
+  "en": "I have to teach in the afternoon.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông phải dạy bao lâu?",
+  "en": "How long do you have to teach?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Tôi cần sáu người.",
+  "en": "I need six people.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 145,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông cần bao lâu?",
+  "en": "How long will you need [them]?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi học bốn tháng rồi.",
+  "en": "I've studied for four months already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn học bao lâu nữa?",
+  "en": "Oh? How much longer are you going to study?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi ở đây một tuần rồi.",
+  "en": "I've been here for one week already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn ở đây bao lâu nữa?",
+  "en": "Oh? How much longer are you going to be here?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi ngồi đợi mười lăm phút rồi.",
+  "en": "I've been sitting and waiting for fifteen minutes already.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn ngồi đợi bao lâu nữa?",
+  "en": "Oh? How much longer are you going to sit and wait?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi làm hai giờ rồi.",
+  "en": "I've been working for two hours already.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn làm bao lâu nữa?",
+  "en": "Oh? How much longer are you going to work?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi mượn ba ngày rồi.",
+  "en": "I've borrowed [it] for three days already.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn mượn bao lâu nữa?",
+  "en": "Oh? How much longer are you going to borrow [it]?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi dạy bốn giờ rồi.",
+  "en": "I've been teaching for four hours already.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn dạy bao lâu nữa?",
+  "en": "Oh? How much longer are you going to teach?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi ngồi ở đây mười phút rồi.",
+  "en": "I've been sitting here for ten minutes already.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn ngồi ở đây bao lâu nữa?",
+  "en": "Oh? How much longer are you going to sit here?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi làm ở Việt-Nam một năm rồi.",
+  "en": "I've been working in Vietnam for a year already.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn làm ở Việt-Nam bao lâu nữa?",
+  "en": "Oh? How much longer are you going to work in Vietnam?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Tôi nằm ở nhà thương nầy ba tuần rồi.",
+  "en": "I've been (lying) in this hospital for three weeks already.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 146,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông còn nằm ở nhà thương nầy bao lâu nữa?",
+  "en": "Oh? How much longer will you be (lit. lie) in this hospital?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Hai ngày nữa ông ấy mới đi.",
+  "en": "He won't go for two more days.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa ông ấy mới đi?",
+  "en": "How much longer will it be before he goes?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ hai ngày nữa (ông ấy mới đi).",
+  "en": "(He won't go for) two more days.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Một tuần nữa bà ấy mới về.",
+  "en": "She won't be back for one more week.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa bà ấy mới về?",
+  "en": "How much longer will it be before she's back?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ một tuần nữa (bà ấy mới về).",
+  "en": "(She won't be back for) one more week.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bốn tháng nữa ông Smith qua Việt-Nam.",
+  "en": "Mr. Smith is going over to Vietnam in four more months.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa ông Smith qua Việt-Nam?",
+  "en": "Mr. Smith is going over to Vietnam in how much more time?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ bốn tháng nữa (ông Smith qua Việt-Nam).",
+  "en": "(Mr. Smith is going over to Vietnam) in four more months.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Mười lăm phút nữa máy bay mới đến.",
+  "en": "The plane won't arrive for fifteen more minutes.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa máy bay mới đến?",
+  "en": "How much longer will it be before the plane arrives?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 147,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ mười lăm phút nữa (máy bay mới đến).",
+  "en": "(The plane won't arrive for) fifteen more minutes.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Chừng một giờ nữa ông ấy kêu lại.",
+  "en": "He'll call again in about one more hour.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Chừng bao lâu nữa ông ấy kêu lại?",
+  "en": "He'll call again in about how much more time?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ chừng một giờ nữa (ông ấy kêu lại).",
+  "en": "(He'll call again) in about one more hour.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Một năm nữa chúng ta mới biết chắc được.",
+  "en": "We won't be able to know for sure for one more year.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa chúng ta mới biết chắc được?",
+  "en": "How much longer will it be before we can know for sure?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ một năm nữa (chúng ta mới biết chắc được).",
+  "en": "(We won't be able to know for sure for) one more year.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Ba ngày nữa ông ấy đi Đà-Nẵng về.",
+  "en": "He'll be back from Da-Nang in three more days.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa ông ấy đi Đà-Nẵng về?",
+  "en": "He'll be back from Da-Nang in how much more time?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ ba ngày nữa (ông ấy đi Đà-Nẵng về).",
+  "en": "(He'll be back from Da-Nang) in three more days.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Chừng sáu tháng nữa ông ấy mới nói giỏi.",
+  "en": "He won't speak well for about six more months.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Chừng bao lâu nữa ông ấy mới nói giỏi.",
+  "en": "About how much longer will it be before he will speak well?",
+  "pair": 7,
+  "unclear": [
+   "giỏi."
+  ]
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ chừng sáu tháng nữa (ông ấy mới nói giỏi).",
+  "en": "(He won't speak well for) about six more months.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Mười phút nữa bác-sĩ mới cần dùng cái đó?",
+  "en": "The doctor won't need to use that for ten more minutes.",
+  "pair": 8,
+  "unclear": [
+   "đó?"
+  ]
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa bác-sĩ mới cần dùng cái đó?",
+  "en": "How much longer will it be before the doctor needs to use that?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 148,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Dạ mười phút nữa (bác-sĩ mới cần dùng cái đó).",
+  "en": "(The doctor won't need to use that for) ten more minutes.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông ở đây bao lâu rồi?",
+  "en": "How long have you been (or lived) here already?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông ở đây được bao lâu rồi?",
+  "en": "How long (lit. for what extent of time) have you been (or lived) here already?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi qua đây sáu tháng rồi.",
+  "en": "I've been over here six months already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi qua đây được sáu tháng rồi.",
+  "en": "I've been over here for six months already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở đó bao lâu?",
+  "en": "How long did you study Vietnamese there?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở đó được bao lâu?",
+  "en": "For how long did you study Vietnamese there?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi uống một tách cà-phê thôi.",
+  "en": "I drank just one cup of coffee.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi uống được một tách cà-phê thôi.",
+  "en": "I drank (to the extent of) just one cup of coffee.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông ấy làm bốn ngày.",
+  "en": "He worked four days.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông ấy làm được bốn ngày.",
+  "en": "He worked for four days.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi gặp ông ấy mười phút.",
+  "en": "I saw him ten minutes.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi gặp ông ấy được mười phút.",
+  "en": "I saw him for ten minutes.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi mượn hai ngàn đồng thôi.",
+  "en": "I borrowed just 2000$.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi mượn được hai ngàn đồng thôi.",
+  "en": "I borrowed (to the extent of) just 2000$.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông ấy về đây ba tháng rồi.",
+  "en": "He's been back here three months already.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Ông ấy về đây được ba tháng rồi.",
+  "en": "He's been back here for three months already.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi có bốn cái muỗng rồi.",
+  "en": "I have four spoons already.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 149,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Tôi có được bốn cái muỗng rồi.",
+  "en": "I have (to the extent of) four spoons already.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông ở Việt-Nam được bao lâu rồi?",
+  "en": "For how long have you been in Vietnam?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/tháng/",
+  "en": "/months/",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi ở Việt-Nam) được năm tháng rồi.",
+  "en": "(I've been in Vietnam) for five months already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông muốn mượn bao lâu?",
+  "en": "How long do you want to borrow [it]?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/ngày/",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi muốn mượn) năm ngày.",
+  "en": "(I want to borrow it) five days.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông làm ở Mỹ-Tho được bao lâu?",
+  "en": "For how long did you work in My-Tho?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/năm/",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi làm ở Mỹ-Tho) được năm năm.",
+  "en": "(I worked in My-Tho) for five years.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông phải ở đây bao lâu nữa?",
+  "en": "How much longer do you have to stay here?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/tuần/",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi phải ở đây) năm tuần nữa.",
+  "en": "(I have to stay here) five more weeks.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa ông qua Việt-Nam?",
+  "en": "How much longer will it be before you go to Vietnam?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/tháng/",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ năm tháng nữa (tôi qua Việt-Nam).",
+  "en": "(I will go over to Vietnam) in five more months.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông dạy ở đây bao lâu rồi?",
+  "en": "How long have you taught here?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/năm/",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi dạy ở đây) năm năm rồi.",
+  "en": "(I've taught here) five years already.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông sẽ đi bao lâu?",
+  "en": "How many days will you be gone?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/ngày/",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi sẽ đi) năm ngày.",
+  "en": "(I will be gone) five days.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông muốn đợi chừng bao lâu nữa?",
+  "en": "About how much longer do you want to wait?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/phút/",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi muốn đợi) chừng năm phút nữa.",
+  "en": "(I want to wait) about five more minutes.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông ghé lại Nha-Trang bao lâu?",
+  "en": "How long are you stopping (or did you stop) in Nha-Trang?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/ngày/",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi ghé lại Nha-Trang) năm ngày.",
+  "en": "(I'm stopping--or I stopped--in Nha-Trang) five days.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa ông biết?",
+  "en": "How much longer will it be before you know?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/tuần/",
+  "en": null,
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ năm tuần nữa (tôi biết).",
+  "en": "(I will know) in five more weeks.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở đây bao lâu rồi?",
+  "en": "How long have you studied Vietnamese here?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/tháng/",
+  "en": null,
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 150,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi học tiếng Việt ở đây) năm tháng rồi.",
+  "en": "(I've studied Vietnamese here) five months.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông phải nằm ở nhà thương đó bao lâu?",
+  "en": "How long do (or did) you have to be in that hospital?",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/tuần/",
+  "en": null,
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ (tôi phải nằm ở nhà thương đó) năm tuần.",
+  "en": "(I have--or had--to be in that hospital) five weeks.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Bao lâu nữa ông đi?",
+  "en": "How much longer will it be before you go?",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill CC",
+  "kind": "cue",
+  "vi": "/phút/",
+  "en": null,
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Dạ năm phút nữa (tôi đi).",
+  "en": "(I'm going) in five more minutes.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng giêng.",
+  "en": "He came over here this past January.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng hai.",
+  "en": "He came over here this past February.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng ba.",
+  "en": "He came over here this past March.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng tư.",
+  "en": "He came over here this past April.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng năm.",
+  "en": "He came over here this past May.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng sáu.",
+  "en": "He came over here this past June.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng bảy.",
+  "en": "He came over here this past July.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng tám.",
+  "en": "He came over here this past August.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng chín.",
+  "en": "He came over here this past September.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng mười.",
+  "en": "He came over here this past October.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng mười một.",
+  "en": "He came over here this past November.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng chạp.",
+  "en": "He came over here this past December.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 151,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây hồi tháng mấy?",
+  "en": "(This past) what month did he come over here?",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông qua đây hồi tháng giêng, phải không?",
+  "en": "You came over here this past January, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi qua đây hồi tháng hai.",
+  "en": "No. I came over here this past February.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông mua hồi tháng sáu, phải không?",
+  "en": "You bought [it] this past June, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mua hồi tháng bảy.",
+  "en": "No. I bought [it] this past July.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông bán hồi tháng ba, phải không?",
+  "en": "You sold [it] this past March, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi bán hồi tháng tư.",
+  "en": "No. I sold [it] this past April.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông đến Việt-Nam hồi tháng mười một, phải không?",
+  "en": "You arrived in Vietnam this past November, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi đến Việt-Nam hồi tháng chạp.",
+  "en": "No. I arrived in Vietnam this past December.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông gởi hồi tháng tám, phải không?",
+  "en": "You sent [it] this past August, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi gởi hồi tháng chín.",
+  "en": "No. I sent [it] this past September.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông về Mỹ hồi tháng năm, phải không?",
+  "en": "You went back to America this past May, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi về Mỹ hồi tháng sáu.",
+  "en": "No. I went back to America this past June.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông trở lại Việt-Nam hồi tháng bảy, phải không?",
+  "en": "You returned to Vietnam this past July, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi trở lại Việt-Nam hồi tháng tám.",
+  "en": "No. I returned to Vietnam this past August.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông gặp ông ấy hồi tháng chạp, phải không?",
+  "en": "You saw him this past December, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi gặp ông ấy hồi tháng giêng.",
+  "en": "No. I saw him this past January.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông ở Việt-Nam về hồi tháng mười, phải không?",
+  "en": "You returned from Vietnam this past October, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 152,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi ở Việt-Nam về hồi tháng mười một.",
+  "en": "No. I returned from Vietnam this past November.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi tháng sáu.",
+  "en": "He went this past June.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi tháng mấy?",
+  "en": "What month (in the past twelve months) did he go?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi chín giờ.",
+  "en": "He went at 9 o'clock (just past).",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi mấy giờ?",
+  "en": "What time (in the past twelve hours) did he go?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi nào?",
+  "en": "When did he go?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi sáng.",
+  "en": "He went this morning.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi trưa.",
+  "en": "He went this noon.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi chiều.",
+  "en": "He went this afternoon.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi chiều tối.",
+  "en": "He went this evening.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi năm sáu mươi ba.",
+  "en": "He went in '63.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 153,
+  "section": "Drill FF",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi năm sáu mươi mấy?",
+  "en": "He went in '60-what?",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Ông ấy qua hồi tháng tư.",
+  "en": "He came over this past April.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Tháng tư ông ấy qua.",
+  "en": "He's coming over in April.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Cô ấy đi hồi mười giờ.",
+  "en": "She went at 10 o'clock (i.e. today).",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Mười giờ cô ấy đi.",
+  "en": "She's going at 10 o'clock.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Ông ấy ghé lại đây hồi mấy giờ?",
+  "en": "What time (i.e. today) did he stop in here?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Mấy giờ ông ấy ghé lại đây?",
+  "en": "What time will he stop in here?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Ông Jones qua Việt-Nam hồi tháng mấy?",
+  "en": "What month (i.e. of the past twelve) did Mr. Jones go over to Vietnam?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Tháng mấy ông Jones qua Việt-Nam?",
+  "en": "What month is Mr. Jones going over to Vietnam?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Máy bay đó đến hồi mấy giờ?",
+  "en": "What time (i.e. today) did that plane arrive?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Mấy giờ máy bay đó đến?",
+  "en": "What time is that plane arriving?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Tôi mua hồi tháng chạp.",
+  "en": "I bought [it] this past December.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Tháng chạp tôi mua.",
+  "en": "I'm buying [it] in December.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Ông biết hồi nào?",
+  "en": "When did you find out?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Chừng nào ông biết?",
+  "en": "When will you find out?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Ông ấy về đây hồi năm sáu mươi mấy?",
+  "en": "What year (lit. '60-what year) did he come back here?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Năm sáu mươi mấy ông ấy về đây?",
+  "en": "What year (lit. '60-what year) will he come back here?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Ông ấy bán nhà hồi tháng giêng.",
+  "en": "He sold the house this past January.",
+  "pair": 8,
+  "unclear": [
+   "nhà"
+  ]
+ },
+ {
+  "page": 154,
+  "section": "Drill GG",
+  "kind": "sentence",
+  "vi": "Tháng giêng ông ấy bán nhà.",
+  "en": "He's selling the house in January.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Ông ấy ở đây hai năm rồi.",
+  "en": "He's been here two years already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Ông ấy ở đây gần hai năm rồi.",
+  "en": "He's been here nearly two years already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Tôi làm việc cho ông ấy được ba năm.",
+  "en": "I worked for him for three years.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Tôi làm việc cho ông ấy được gần ba năm.",
+  "en": "I worked for him for nearly three years.",
+  "pair": 1,
+  "unclear": [
+   "làm"
+  ]
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Bốn giờ rồi.",
+  "en": "It's four o'clock (already).",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Gần bốn giờ rồi.",
+  "en": "It's nearly four o'clock (already).",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Có hai chục người ở đó.",
+  "en": "There were twenty people there.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Có gần hai chục người ở đó.",
+  "en": "There were nearly twenty people there.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Ông ấy nằm ở nhà thương nầy một tháng rồi sao?",
+  "en": "He has been in this hospital a month already?!",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Ông ấy nằm ở nhà thương nầy gần một tháng rồi sao?",
+  "en": "He has been in this hospital nearly a month already?!",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Cuốn đó năm trăm đồng.",
+  "en": "That (volume) is 500$.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Cuốn đó gần năm trăm đồng.",
+  "en": "That (volume) is nearly 500$.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Bà ấy mua một ngàn cuốn sách.",
+  "en": "She bought 1000 books.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Bà ấy mua gần một ngàn cuốn sách.",
+  "en": "She bought nearly 1000 books.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Ông ấy làm tỉnh-trưởng ở đây được ba năm rồi.",
+  "en": "He has been a province chief here for three years.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Ông ấy làm tỉnh-trưởng ở đây được gần ba năm rồi.",
+  "en": "He has been a province chief here for nearly three years.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Tôi phải ở nhà hai tuần.",
+  "en": "I had to stay home two weeks.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 155,
+  "section": "Drill HH",
+  "kind": "sentence",
+  "vi": "Tôi phải ở nhà gần hai tuần.",
+  "en": "I had to stay home nearly two weeks.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi qua đây gần một năm rồi.",
+  "en": "I've been over here nearly a year already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi qua đây hơn một năm rồi.",
+  "en": "I've been over here more than a year already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở đây gần sáu tháng rồi.",
+  "en": "He has studied here nearly six months already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở đây hơn sáu tháng rồi.",
+  "en": "He has studied here more than six months already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Bà ấy đi được gần hai tuần.",
+  "en": "She went for nearly two weeks.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Bà ấy đi được hơn hai tuần.",
+  "en": "She went for more than two weeks.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi làm cái nầy được gần bốn ngày rồi.",
+  "en": "I've done this for nearly four days.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi làm cái nầy được hơn bốn ngày rồi.",
+  "en": "I've done this for more than four days.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Ông ấy đến trễ gần mười lăm phút.",
+  "en": "He arrived nearly fifteen minutes late.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Ông ấy đến trễ hơn mười lăm phút.",
+  "en": "He arrived more than fifteen minutes late.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Gần mười một giờ rồi, phải không?",
+  "en": "It's nearly 11 o'clock, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Hơn mười một giờ rồi, phải không?",
+  "en": "It's later than (lit. more than) 11 o'clock, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Có lẽ cái đó cũng gần ba ngàn đồng.",
+  "en": "Maybe that is pretty nearly 3000$.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Có lẽ cái đó cũng hơn ba ngàn đồng.",
+  "en": "Maybe that is (rather) more than 3000$.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi thấy gần hai chục chiếc máy bay ở đó.",
+  "en": "I saw nearly twenty airplanes there.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Tôi thấy hơn hai chục chiếc máy bay ở đó.",
+  "en": "I saw more than twenty airplanes there.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Có gần bốn chục người lại.",
+  "en": "There were nearly forty people who came.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 156,
+  "section": "Drill II",
+  "kind": "sentence",
+  "vi": "Có hơn bốn chục người lại.",
+  "en": "There were more than forty people who came.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Tôi qua đây hồi tháng giêng. Tôi ở đây gần một năm rồi.",
+  "en": "I came over here this past January. I've been here nearly a year already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Tôi qua đây hồi tháng giêng, nghĩa là tôi ở đây gần một năm rồi.",
+  "en": "I came over here this past January, that is to say, I've been here nearly a year already.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi tháng bảy. Hơn bốn tháng rồi.",
+  "en": "He went this past July. It's more than four months already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông ấy đi hồi tháng bảy, nghĩa là hơn bốn tháng rồi.",
+  "en": "He went this past July, that is to say, it's nearly four months already.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Cái đó giá một ngàn tám. Gần hai ngàn đồng.",
+  "en": "That costs 1800$. It's nearly 2000$.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Cái đó giá một ngàn tám, nghĩa là gần hai ngàn đồng.",
+  "en": "That costs 1800$, that is to say, nearly 2000$.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông Châu và tôi đi. Có hai người đi thôi.",
+  "en": "Mr. Chau and I are going. There are just two people going.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông Châu và tôi đi, nghĩa là có hai người đi thôi.",
+  "en": "Mr. Chau and I are going, that is to say, there are just two people going.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Cái đó có bỏ ớt. Cũng khá cay.",
+  "en": "That has red pepper in it. It's pretty spicy.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Cái đó có bỏ ớt, nghĩa là cũng khá cay.",
+  "en": "That has red pepper in it, that is to say, it's pretty spicy.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Tôi gặp ông ấy hai lần rồi. Đây là lần thứ ba.",
+  "en": "I've seen him twice already. This is the third time.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 157,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Tôi gặp ông ấy hai lần rồi, nghĩa là đây là lần thứ ba.",
+  "en": "I've seen him twice already, that is to say, this is the third time.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Mười giờ tôi phải có mặt ở đó. Có lẽ tôi phải đi ngay.",
+  "en": "I have to be there at 10 o'clock. Maybe I should leave right away.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Mười giờ tôi phải có mặt ở đó, nghĩa là có lẽ tôi phải đi ngay.",
+  "en": "I have to be there at 10 o'clock, that is to say, maybe I should leave right away.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông Smith biết nói tiếng Việt. Ông ấy không cần thông-ngôn.",
+  "en": "Mr. Smith knows how to speak Vietnamese. He does not need an interpreter.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông Smith biết nói tiếng Việt, nghĩa là ông ấy không cần thông-ngôn.",
+  "en": "Mr. Smith knows how to speak Vietnamese, that is to say, he does not need an interpreter.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe hơi. Chiều mai ông ấy mới đến.",
+  "en": "He's going by car. He won't arrive until tomorrow afternoon.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 158,
+  "section": "Drill JJ",
+  "kind": "sentence",
+  "vi": "Ông ấy đi bằng xe hơi, nghĩa là chiều mai ông ấy mới đến.",
+  "en": "He's going by car, that is to say, he won't arrive until tomorrow afternoon.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cô ngồi ở đằng kia là ai vậy?",
+  "en": "Who is the young lady sitting over there?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cô Phương. Cô ấy làm cùng một sở với tôi.",
+  "en": "Miss Phuong. She works in the same office as I do.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Hoàng, tôi xin giới-thiệu. Đây là ông Brown.",
+  "en": "Mr. Hoang, may I make an introduction? This is Mr. Brown.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chào ông. Hai ông dùng gì không?",
+  "en": "How do you do? Will you two gentlemen have anything (to eat or drink)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông chưa nói với cô Liên sao?",
+  "en": "You haven't spoken with Miss Lien then?!",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi nói với cô ấy rồi mà!",
+  "en": "But I have spoken with her!",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Long đi lâu rồi hay là mới đi?",
+  "en": "Has Mr. Long been gone long, or did he just go?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy đi hồi mười giờ, nghĩa là cũng gần bốn mươi lăm phút rồi.",
+  "en": "He went at 10 o'clock, that is to say, it's pretty nearly 45 minutes already.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Đoàn nói tiếng Anh có giỏi không?",
+  "en": "Does Mr. Doan speak English well?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cũng khá giỏi. Ông ấy nói giỏi hơn tôi.",
+  "en": "Pretty well. He speaks better than I do.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Jones qua đây hồi tháng mấy? Ông nhớ không?",
+  "en": "What month did Mr. Jones come over here? Do you remember?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy qua đây hồi tháng tư, nghĩa là ông ấy làm việc ở đây cũng hơn sáu tháng rồi.",
+  "en": "He came over here this past April, that is to say, he's worked here rather more than six months already.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chúng ta phải ngồi đợi ở đây bao lâu nữa?",
+  "en": "How much longer do we have to sit and wait here?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chừng năm phút nữa thôi.",
+  "en": "Only about five more minutes.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Xin lỗi, anh qua học ở đây được bao lâu rồi?",
+  "en": "Excuse me [for asking, but] how long have you been over here studying?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi qua đây năm sáu mươi bốn, nghĩa là hơn hai năm rưỡi rồi.",
+  "en": "I came over here in '64, that is to say, it's more than two and a half years already.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông quen ai ở Nha-Trang không?",
+  "en": "Do you know anyone in Nha-Trang?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi không quen ai ở đó hết. Ông sắp đi Nha-Trang sao?",
+  "en": "I don't know anyone there. Are you about to go to Nha-Trang then?!",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ăn gì chưa?",
+  "en": "Have you eaten anything yet?",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 159,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa. Sáng nay tôi phải đến sớm, nên tôi chưa ăn gì hết.",
+  "en": "Not yet. This morning I had to come early, so I haven't eaten anything at all yet.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Hải đi Đà-Nẵng về chưa?",
+  "en": "Has Mr. Hai returned from Da-Nang yet?",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ rồi. Ông ấy về hôm thứ ba.",
+  "en": "Yes. He came back this past Tuesday.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ai muốn đọc cái đó?",
+  "en": "Who wants to read that?",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ai cũng muốn đọc cái đó (hết).",
+  "en": "Everyone wants to read that.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông kêu ai rồi?",
+  "en": "Who have you called already?",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ai tôi cũng kêu rồi (hết).",
+  "en": "I've called everyone (already).",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cái nào tốt?",
+  "en": "Which one is good?",
+  "pair": 14,
+  "unclear": [
+   "tốt?"
+  ]
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cái nào cũng tốt (hết), nhưng có lẽ cái ở đằng kia thì tốt hơn hết.",
+  "en": "Every one of them is good, but maybe the one over there is the best.",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao không ai muốn đi ăn hết vậy?",
+  "en": "How come nobody wants to go and eat?",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tại ai cũng ăn rồi (hết).",
+  "en": "Because everybody has eaten already.",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao ông không để anh Châu đi? Anh ấy cũng biết lái xe hơi mà!",
+  "en": "How come you don't have Chau go? He also knows how to drive a car!",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi biết. Anh ấy lái xe hơi được, nhưng anh ấy không biết đường.",
+  "en": "I know. He can drive a car, but he doesn't know the way.",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cái nầy hai ngàn mốt. Ông thấy mắc hay rẻ?",
+  "en": "This was 2100$. Do you find it expensive, or cheap?",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Hai ngàn mốt thì rẻ lắm. Ông mua ở đâu vậy?",
+  "en": "If it was 2100$, it was very cheap. Where did you buy it (like that)?",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Liên, ông dùng cà-phê hay nước trà?",
+  "en": "Will you have coffee, or tea, Mr. Lien?",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông cho tôi xin một tách nước trà thôi. Tôi uống cà-phê không được.",
+  "en": "Let me have (lit. ask for) just a cup of tea. I can't drink coffee.",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Anh ấy làm được hay không?",
+  "en": "Can he do it, or not?",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ anh ấy làm được mà! Ông cứ để anh ấy làm.",
+  "en": "He can do it. Go ahead and have him do it.",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông hỏi ông ấy rồi hay là chưa hỏi?",
+  "en": "Have you asked him already, or haven't [you] asked [him] yet?",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 160,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi chưa hỏi. Sáng mai tôi mới hỏi.",
+  "en": "I haven't asked [him] yet. I'm not asking [him] until tomorrow morning.",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "À, ông Hải.",
+  "en": "Ah, Mr. Hai.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "À, ông Brown. Tôi xin giới-thiệu một người bạn. Đây là cô Phương.",
+  "en": "Ah, Mr. Brown! I'd like to introduce a friend. This is Miss Phuong.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chào cô.",
+  "en": "How do you do?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chào ông.",
+  "en": "How do you do?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Xin lỗi, cô dùng gì không? Tôi có la-ve, cà-phê, nước trà và \"Coke\".",
+  "en": "Excuse me. Will you have something? I have beer, coffee, tea, and \"Coke\".",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ \"Coke\" là Coca-Cola, phải không ông?",
+  "en": "\"Coke\" is Coca-Cola, right?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải.",
+  "en": "Yes.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ vậy thì ông cho tôi xin một ly \"Coke\".",
+  "en": "Then let me have (let me ask for) a glass of \"Coke\".",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ được. Còn ông? Ông dùng gì, ông Hải?",
+  "en": "O.K. (Turning to Mr. Hai) And you? What will you have, Mr. Hai?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cho tôi xin một ly la-ve thôi.",
+  "en": "Let me have just a glass of beer.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ được. Một ly \"Coke\" và một ly la-ve.",
+  "en": "O.K. One glass of \"Coke\" and one glass of beer.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Anh Hải, anh uống Coca-Cola lần nào chưa?",
+  "en": "Hai, have you ever drunk Coca-Cola?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ rồi. Tôi uống rồi. Cũng ngon, nhưng phải bỏ nước đá. Chị chưa uống thử lần nào hết sao?",
+  "en": "Yes. I've drunk it. It's pretty good, but you have to put ice in it. You've never tried drinking it?!",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa.",
+  "en": "Not yet.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ đây. Đây là \"Coke\", đây là la-ve.",
+  "en": "Here. This is \"Coke\", this is beer.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cám ơn ông.",
+  "en": "Thank you.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cám ơn. Ông Brown, đây là lần thứ nhứt cô Phương uống Coca-Cola đó.",
+  "en": "Thanks. Mr. Brown, this is the first time that Miss Phuong has drunk Coca-Cola.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à? Cô thấy có ngon không?",
+  "en": "Really! Do you find it tasty?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ngon lắm. Nhưng uống Coca-Cola thì phải bỏ nước đá, phải không ông?",
+  "en": "Very tasty. But if you drink Coca-Cola, you have to put ice in it, right?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Phải bỏ nước đá. Nghĩa là không bỏ nước đá thì cũng được, nhưng \"Coke\" phải lạnh. Không lạnh thì không ngon.",
+  "en": "Yes. You have to put ice in it. That is to say, if there isn't any ice in it, it's O.K., but \"Coke\" must be cold. If it isn't cold, it doesn't taste good.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Anh Long, tôi xin giới-thiệu một người bạn. Đây là ông Smith.",
+  "en": "Long, I'd like to introduce a friend. This is Mr. Smith.",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông.",
+  "en": "How do you do?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chào ông.",
+  "en": "How do you do?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ xin lỗi, ông làm ở Toà Đại-Sứ Mỹ, phải không?",
+  "en": "Excuse me [for asking, but] you work for the American Embassy, right?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 161,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thưa không phải. Tôi làm cho Cơ-Quan Viện-Trợ Mỹ, nghĩa là ông Châu và tôi làm cùng một sở.",
+  "en": "No. I work for USOM, that is to say, Mr. Chau and I work in the same office.",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ò, vậy à? Ông qua đây lâu chưa?",
+  "en": "Really? Have you been over here long?",
+  "pair": 22,
+  "unclear": [
+   "Ò,"
+  ]
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thưa chưa lâu lắm. Tôi mới qua đây hồi tháng tư.",
+  "en": "Not very (long yet). I just came over here last April.",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ bây giờ ông làm ở Sài-gòn hay ở tỉnh?",
+  "en": "Do you work in Saigon now, or in the provinces?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thưa bây giờ thì tôi làm ở Sài-gòn, nhưng tháng giêng năm tới, nghĩa là hai tháng nữa tôi sẽ đi làm ở Cần-Thơ. Ông quen ai ở Cần-Thơ không?",
+  "en": "Now, I'm working in Saigon, but in January of next year, that is to say, in two more months, I'm going to go and work in Can-Tho. Do you know anyone in Can-Tho?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Để tôi coi. Năm ngoái thì tôi có một người bạn làm ở đó, nhưng bây giờ ông ấy đi làm chỗ khác rồi. Anh quen ai ở Cần-Thơ không, anh Châu?",
+  "en": "Let me see. Last year I had a friend working there, but now he's gone to work in another place (already). Do you know anyone in Can-Tho, Chau?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi cũng không quen ai ở đó hết. Ông sẽ làm ở đó bao lâu, ông Smith?",
+  "en": "I don't know anyone there, either. How long are you going to work there, Mr. Smith?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi chưa biết. Có lẽ chừng một năm, nhưng cái đó chưa chắc.",
+  "en": "I don't know yet. Maybe about a year, but that isn't certain yet.",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao vậy? Sao chưa chắc?",
+  "en": "How come? How come it isn't certain yet?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tại Cơ-Quan Viện-Trợ Mỹ cần tôi ở đây thì tôi phải trở lại.",
+  "en": "Because if USOM needs me here, I'll have to come back.",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Brown, người ngồi bên tay trái ông Long ở đằng kia là ai? Ông biết không?",
+  "en": "Mr. Brown, who is the person sitting on Mr. Long's left over there? Do you know?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông Jones. Ông muốn tôi giới-thiệu ông với ông ấy không?",
+  "en": "Mr. Jones. Do you want me to introduce you to him?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thôi, để khi khác. Ông ấy làm ở đâu?",
+  "en": "Well, another time. Where does he work?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở Tòa Đại-Sứ Mỹ. Ông ấy qua đây lâu rồi.",
+  "en": "At the American Embassy. He's been over here a long time already.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông ấy ở Việt-Nam được bao lâu rồi?",
+  "en": "Really? How long has he been in Vietnam?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cũng gần ba năm rồi.",
+  "en": "Pretty nearly three years already.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy lo về việc gì ở Tòa Đại-Sứ?",
+  "en": "What kind of work does he do (lit. is he concerned with) at the Embassy?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ bây giờ ông ấy làm lãnh-sự, tại ông Thompson đi Đà-Nẵng rồi.",
+  "en": "He's the Consul now, because Mr. Thompson has gone to Da-Nang.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì bây giờ ông Thompson làm gì?",
+  "en": "Then what is Mr. Thompson doing now?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy cũng làm lãnh-sự nhưng làm ở Đà-Nẵng.",
+  "en": "He's a consul too, but in Da-Nang.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à? Nghĩa là bây giờ có hai ông lãnh-sự Mỹ: một ông ở Đà-Nẵng và một ông ở Sài-gòn, phải không?",
+  "en": "Really? That is to say, there are two American consuls now, one in Da-Nang and one in Saigon, right?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. ... Ông dùng gì nữa không, ông Hải? Tôi kêu thêm một chai la-ve nữa.",
+  "en": "Right. ... Will you have anything else, Mr. Hai? I'm going to order one more bottle of beer.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Mấy giờ rồi?",
+  "en": "What time is it?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ hai giờ thiếu hai mươi.",
+  "en": "Twenty to two.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 162,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì nhờ ông kêu giùm tôi một tách cà-phê nữa.",
+  "en": "In that case, please order one more cup of coffee for me.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ được. Mấy giờ ông phải có mặt ở sở?",
+  "en": "O.K. What time do you have to be at the office?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ hai giờ.",
+  "en": "Two o'clock.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông. Xin lỗi, dạ tôi xin gặp ông Châu.",
+  "en": "Good morning. Excuse me, [but] I'd like to see Mr. Chau.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thưa ông Châu ngồi đằng kia kìa.",
+  "en": "Mr. Chau is sitting right over there.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, cám ơn ông. Ông Châu!",
+  "en": "Oh, thank you. Mr. Chau!",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "À, ông Jones! Ông về Mỹ qua hồi nào vậy?",
+  "en": "Ah, Mr. Jones! When did you get back from your trip to America? (Lit. You returned to America and came over when then?)",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thưa tôi trở lại Việt-Nam cũng gần một tuần rồi.",
+  "en": "I've been back in Vietnam pretty nearly a week already.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ngồi chơi.",
+  "en": "(Offering a chair) Have a seat. (Lit. Sit for pleasure.)",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cám ơn.",
+  "en": "Thanks.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ở Mỹ được bao lâu?",
+  "en": "How long were you in the States?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ được gần bốn tuần, nghĩa là cũng gần một tháng.",
+  "en": "For nearly four weeks, that is to say pretty nearly a month.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông về hồi tháng ba. Sao ông ở Mỹ được một tháng thôi?",
+  "en": "You went home this past March. How come you were in the States for only one month?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tại tôi ghé Phi-Luật-Tân gần một tháng.",
+  "en": "Because I stopped in the Philippines for nearly a month.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, vậy à?",
+  "en": "Oh, really?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bây giờ ông ngồi ở đây sao?",
+  "en": "You are sitting here now, (then)?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Bây giờ tôi lo về việc khác. Làm việc khác thì phải ngồi ở chỗ khác. Còn ông? Bây giờ ông làm việc gì?",
+  "en": "Right. I'm concerned with other work now. If you do other work, then you have to sit in another place. And you? What kind of work are you doing now?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi làm ở chỗ cũ. Tôi xin đi làm ở tỉnh nhưng có lẽ tháng bảy mới đi được.",
+  "en": "I'm working at the old place. I asked to go and work in the provinces, but it may not be possible to go until July.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao vậy? Sao tháng bảy mới đi được?",
+  "en": "How come? How come it won't be possible to go until July?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tại đi bây giờ thì không có ai làm việc tôi làm ở đây.",
+  "en": "Because if I go now, there won't be anyone to do the work I'm doing here.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Hai tháng nữa ông đi thì ai làm việc đó?",
+  "en": "If you go in two months, who will do that work?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 163,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tháng bảy sẽ có một người khác ở Mỹ qua.",
+  "en": "In July there will be another person coming over from America.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Smith, mấy giờ máy bay đến?",
+  "en": "What time is the plane arriving, Mr. Smith?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ mười một giờ mười lăm.",
+  "en": "11:15.",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Nghĩa là chúng ta còn phải đợi bao lâu nữa?",
+  "en": "That means we still have to wait how much longer?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ hai mươi phút nữa.",
+  "en": "Twenty more minutes.",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy qua bằng máy bay gì?",
+  "en": "What kind of plane is he coming over on?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy đi máy bay Pan American.",
+  "en": "He's coming on a Pan American plane.",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Đây là lần thứ nhứt ông ấy qua Việt-Nam hay là ông ấy ở Việt-Nam rồi?",
+  "en": "Is this the first time he's come over to Vietnam, or has he been in Vietnam already?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thưa tôi không biết. Tôi chưa gặp ông ấy lần nào hết.",
+  "en": "I don't know. I've never met him.",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông ấy qua làm việc ở đâu?",
+  "en": "(Then) where is he coming over to work?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy cũng làm cho Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "He also works for USOM.",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Nghĩa là ông ấy sẽ làm cùng một chỗ với ông sao?",
+  "en": "That means that he will work in the same office as you then?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Ông ấy cũng làm cho Cơ-Quan Viện-Trợ Mỹ, nhưng sẽ làm ở một chỗ khác.",
+  "en": "No. He works for USOM, too, but [he] will work at another place.",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à?",
+  "en": "Really?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ đi làm ở Mỹ-Tho. Ồ, ông Brown đứng ở đằng kia kìa!",
+  "en": "He will go and work in My-Tho. Oh, Mr. Brown is standing right over there!",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ai?",
+  "en": "Who?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông Brown. Ông không quen ông ấy sao?",
+  "en": "Mr. Brown. You don't know him then?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không. Tôi không quen.",
+  "en": "No. I don't know [him].",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông lại đây. Để tôi giới-thiệu. Ông Brown! Ông ra đây đón ai vậy?",
+  "en": "(Walking toward Mr. Brown). Come here. Let me introduce [you]. Mr. Brown! Who've you come out here to meet?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ một người bạn ở Đà-Nẵng đến. Còn ông? Ông ra sân máy bay làm gì? Hôm nay ông không làm việc sao?",
+  "en": "A friend who's arriving from Da-Nang. And you? What did you come out to the airport to do? You're not working today (then)?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ làm chớ! Nhưng tôi phải ra đây đón một người ở Mỹ qua. Ông Brown, tôi xin giới-thiệu. Đây là ông Liên.",
+  "en": "Of course I'm working! But I had to come out here to meet a man (lit. person) coming over from the States. Mr. Brown, I'd like to introduce [Mr. Lien].",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chào ông.",
+  "en": "How do you do?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 164,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông.",
+  "en": "How do you do?",
+  "pair": 25,
+  "unclear": []
+ }
+]

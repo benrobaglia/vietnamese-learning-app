@@ -1,0 +1,46 @@
+{
+ "use": {
+  "Có đồng-hồ (ở) đằng kia kìa.": "Có đồng-hồ ở đằng kia kìa.",
+  "Đồng-hồ (ở) đằng kia kìa.": "Đồng-hồ ở đằng kia kìa.",
+  "(Dạ) đi.": "Dạ đi.",
+  "(Dạ) không.": "Dạ không.",
+  "(Dạ) rồi": "Dạ rồi.",
+  "(Dạ) chưa": "Dạ chưa.",
+  "Dạ chừng bốn giờ rưõi tôi mới đi.": "Dạ chừng bốn giờ rưỡi tôi mới đi.",
+  "Dạ chừng mười hái giờ tôi trở lại.": "Dạ chừng mười hai giờ tôi trở lại.",
+  "Hoa-thịnh-Đốn lớn lắm, phải không?": "Hoa-Thịnh-Đốn lớn lắm, phải không?",
+  "Bốn giờ tôi mới đi mua đồ tại tôi còn phải đi lại nhà ga nũa.": "Bốn giờ tôi mới đi mua đồ tại tôi còn phải đi lại nhà ga nữa."
+ },
+ "drop": [
+  "(đi) lại nhà thương"
+ ],
+ "respell": {
+  "cảm": "cám",
+  "dây": "giây",
+  "này": "nầy",
+  "từ": "tự",
+  "giấy": "giây"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "tri": "chi",
+  "trung": "chung",
+  "nu": "nuu",
+  "manchester": "majestic",
+  "jonathan": "johnson",
+  "rua": "ruoi",
+  "chinh": "chin",
+  "moc": "mot"
+ },
+ "en": {
+  "Bây giờ mười hai giờ rồi.": "It's twelve o'clock.",
+  "Bây giờ mười hai giờ rưỡi rồi.": "It's 12:30.",
+  "Dạ rồi.": "Yes, already.",
+  "Dạ chưa.": "Not yet.",
+  "Dạ thấy.": "Yes. (Literally: see.)",
+  "Dạ tôi hiểu rồi.": "I understand already.",
+  "Dạ tôi thấy rồi.": "I see it already.",
+  "Mấy giờ ông đi lại trường?": "What time are you going to the school?",
+  "Dạ ông Smith chưa đi Việt-Nam.": "Mr. Smith hasn't gone to Vietnam yet."
+ }
+}

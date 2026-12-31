@@ -1,0 +1,3818 @@
+[
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Mỹ. Ông ấy qua.",
+  "en": "He is in America. He is coming over.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Mỹ qua.",
+  "en": "He is coming over from America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Cần-Thơ. Ông ấy đi.",
+  "en": "He is in Can-Tho. He is going.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Cần-Thơ đi.",
+  "en": "He is going from Can-Tho.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Anh ấy ở nhà thương. Anh ấy mới ra.",
+  "en": "He was in the hospital. He just came (went) out.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Anh ấy ở nhà thương mới ra.",
+  "en": "He just came out of the hospital.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ở Việt-Nam. Ông mới qua, phải không?",
+  "en": "You were in Vietnam. You just came over, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ở Việt-Nam mới qua, phải không?",
+  "en": "You just came over from Vietnam, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Cô ấy đi Mỹ-Tho. Cô ấy mới về.",
+  "en": "She went to My-Tho. She just returned.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Cô ấy đi Mỹ-Tho mới về.",
+  "en": "She just returned from (i.e. having gone to) My-Tho.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chị Liên đi chợ. Chị Liên về rồi.",
+  "en": "Miss Lien went to market. Miss Lien has already returned.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chị Liên đi chợ về rồi.",
+  "en": "Miss Lien has already returned from (i.e. having gone to) market.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chị Liên đi chợ. Chị Liên chưa về.",
+  "en": "Miss Lien went to market. Miss Lien hasn't returned yet.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chị Liên đi chợ chưa về.",
+  "en": "Miss Lien hasn't returned from (i.e. having gone to) market.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chị Liên đi chợ. Chị Liên về chưa?",
+  "en": "Miss Lien went to market. Has Miss Lien returned yet?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Chị Liên đi chợ về chưa?",
+  "en": "Has Miss Lien returned from (i.e. having gone to) market yet?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông Brown về Mỹ. Ông Brown chưa qua.",
+  "en": "Mr. Brown returned to America. Mr. Brown hasn't come over yet.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 32,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông Brown về Mỹ chưa qua.",
+  "en": "Mr. Brown hasn't come over yet from (i.e. having returned to) America.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Cô ấy đi mua đồ. Cô ấy chưa về.",
+  "en": "She went shopping. She hasn't come back yet.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Cô ấy đi mua đồ chưa về.",
+  "en": "She hasn't come back yet from (i.e. having gone) shopping.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở Mỹ. Ông ấy về.",
+  "en": "He is studying in America. He is returning.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill S",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở Mỹ về.",
+  "en": "He is returning after studying in America.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Mỹ qua.",
+  "en": "He's going to go and meet a friend who's coming over from America.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Lào qua.",
+  "en": "He's going to go and meet a friend who's coming over from Laos.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Căm-Bốt qua.",
+  "en": "He's going to go and meet a friend who's coming over from Cambodia.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Thái-Lan qua.",
+  "en": "He's going to go and meet a friend who's coming over from Thailand.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Phi-Luật-Tân qua.",
+  "en": "He's going to go and meet a friend who's coming over from the Philippines.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Nhựt qua.",
+  "en": "He's going to go and meet a friend who's coming over from Japan.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Cao-Ly qua.",
+  "en": "He's going to go and meet a friend who's coming over from Korea.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 33,
+  "section": "Drill T",
+  "kind": "sentence",
+  "vi": "Ông ấy đi đón một người bạn ở Đài-Loan qua.",
+  "en": "He's going to go and meet a friend who's coming over from Taiwan.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Phi-Châu",
+  "en": "'Africa'",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Á-Châu",
+  "en": "'Asia'",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Úc",
+  "en": "'Australia'",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Úc-Đại-Lợi",
+  "en": "'Australia'",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ba-Tây",
+  "en": "'Brazil'",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Miến-Điện",
+  "en": "'Burma'",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Căm-Bốt",
+  "en": "'Cambodia'",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Cao-Mên",
+  "en": "'Cambodia'",
+  "pair": 6,
+  "unclear": [
+   "Cao-Mên"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Gia-Nã-Đại",
+  "en": "'Canada'",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Tích-Lan",
+  "en": "'Ceylon'",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Trung-Hoa",
+  "en": "'China'",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Đan-Mạch",
+  "en": "'Denmark'",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Đông-Đức",
+  "en": "'East Germany'",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ai-Cập",
+  "en": "'Egypt'",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Âu-Châu",
+  "en": "'Europe'",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Hy-Lạp",
+  "en": "'Greece'",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Hạ-Uy-Di",
+  "en": "'Hawaii'",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ấn-Độ",
+  "en": "'India'",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nam-Dương",
+  "en": "'Indonesia'",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ba-Tư",
+  "en": "'Iran'",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ý",
+  "en": "'Italy'",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ý-Đại-Lợi",
+  "en": "'Italy'",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nhựt",
+  "en": "'Japan'",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nhựt-Bổn",
+  "en": "'Japan'",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Cao-Ly",
+  "en": "'Korea'",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Triều-Tiên",
+  "en": "'Korea'",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Mã-Lai-Á",
+  "en": "'Malaysia'",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Mễ-Tây-Cơ",
+  "en": "'Mexico'",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Hòa-Lan",
+  "en": "'Netherlands'",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Tân-Tây-Lan",
+  "en": "'New Zealand'",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Bắc-Hàn",
+  "en": "'North Korea'",
+  "pair": 26,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Bắc-Việt",
+  "en": "'North Vietnam'",
+  "pair": 27,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Na-Uy",
+  "en": "'Norway'",
+  "pair": 28,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Á-Đông",
+  "en": "'Orient'",
+  "pair": 29,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Hồi-Quốc",
+  "en": "'Pakistan'",
+  "pair": 30,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ba-Lan",
+  "en": "'Poland'",
+  "pair": 31,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Trung-Cọng",
+  "en": "'Red China'",
+  "pair": 32,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nam-Mỹ",
+  "en": "'South America'",
+  "pair": 33,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nam-Hàn",
+  "en": "'South Korea'",
+  "pair": 34,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Đông-Nam-Á",
+  "en": "'Southeast Asia'",
+  "pair": 35,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nga",
+  "en": "'USSR'",
+  "pair": 36,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Tây-Ban-Nha",
+  "en": "'Spain'",
+  "pair": 37,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Thụy-Điển",
+  "en": "'Sweden'",
+  "pair": 38,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Thụy-Sĩ",
+  "en": "'Switzerland'",
+  "pair": 39,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Thổ-Nhĩ-Kỳ",
+  "en": "'Turkey'",
+  "pair": 40,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Liên-Hiệp-Quốc",
+  "en": "'UN'",
+  "pair": 41,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Hoa-Kỳ",
+  "en": "'USA'",
+  "pair": 42,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Huê-Kỳ",
+  "en": "'USA'",
+  "pair": 42,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Tây-Đức",
+  "en": "'West Germany'",
+  "pair": 43,
+  "unclear": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nam-Tư",
+  "en": "'Yugoslavia'",
+  "pair": 44,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy qua Mỹ.",
+  "en": "He is coming (or going) over to America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Mỹ qua.",
+  "en": "He is coming (or going) over from America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông Long đi Đà-Nẵng.",
+  "en": "Mr. Long is going to Da-Nang.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông Long ở Đà-Nẵng đi.",
+  "en": "Mr. Long is going from Da-Nang.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Cô ấy về Nhựt.",
+  "en": "She is returning to Japan.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Cô ấy ở Nhựt về.",
+  "en": "She is returning from Japan.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy ra nhà giây thép.",
+  "en": "He is going (or coming) out to the post office.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy ở nhà giây thép ra.",
+  "en": "He is going (or coming) out of the post office.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Bà ấy lại Tòa Đại-Sứ Mỹ.",
+  "en": "She is going to the American Embassy.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Bà ấy ở Tòa Đại-Sứ Mỹ lại.",
+  "en": "She is going from the American Embassy.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy qua Phi-Luật-Tân, phải không?",
+  "en": "He is going (or coming) over to the Philippines, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Phi-Luật-Tân qua, phải không?",
+  "en": "He is going (or coming) over from the Philippines, right?",
+  "pair": 5,
+  "unclear": [
+   "Phi-Luật-Tân"
+  ]
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chị ấy đến Biên-Hòa.",
+  "en": "She is arriving in Bien-Hoa.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Chị ấy ở Biên-Hòa đến.",
+  "en": "She is arriving from Bien-Hoa.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy về Việt-Nam chưa?",
+  "en": "Has he returned to Vietnam yet?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Việt-Nam về chưa?",
+  "en": "Has he returned from Vietnam yet?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy qua Thái-Lan.",
+  "en": "He is going (or coming) over to Thailand.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 35,
+  "section": "Drill U",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Thái-Lan qua.",
+  "en": "He is going (or coming) over from Thailand.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Mỹ qua.",
+  "en": "He is coming (or going) over from America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy ở đâu qua?",
+  "en": "Where is he coming (or going) over from?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ ở Mỹ qua.",
+  "en": "(Coming or going over) from America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Bà ấy ở Nha-Trang đến.",
+  "en": "She is arriving from Nha-Trang.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Bà ấy ở đâu đến?",
+  "en": "Where is she arriving from?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ ở Nha-Trang đến.",
+  "en": "(Arriving) from Nha-Trang.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Việt-Nam mới về.",
+  "en": "He just returned from Vietnam.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy ở đâu mới về?",
+  "en": "Where did he just return from?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ ở Việt-Nam mới về.",
+  "en": "(Just returned) from Vietnam.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Cô ấy ở Thái-Lan đi.",
+  "en": "She is going from Thailand.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Cô ấy ở đâu đi?",
+  "en": "Where is she going from?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ ở Thái-Lan đi.",
+  "en": "(Going) from Thailand.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Anh ấy ở Đà-Nẵng mới đến.",
+  "en": "He just arrived from Da-Nang.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Anh ấy ở đâu mới đến?",
+  "en": "Where did he just arrive from?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 36,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ ở Đà-Nẵng mới đến.",
+  "en": "(Just arrived) from Da-Nang.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Phi-Luật-Tân mới qua.",
+  "en": "He just came (or went) over from the Philippines.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy ở đâu mới qua?",
+  "en": "Where did he just come (or go) over from?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ ở Phi-Luật-Tân mới qua.",
+  "en": "(Just came over) from the Philippines.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông Brown đi Nhựt về.",
+  "en": "Mr. Brown is returning after going to Japan.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông Brown đi đâu về?",
+  "en": "Mr. Brown is returning after going where?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ đi Nhựt về.",
+  "en": "(Returning after going) to Japan.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở Mỹ về.",
+  "en": "He is returning after studying in America.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Ông ấy học ở đâu về?",
+  "en": "He is returning after studying where?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ học ở Mỹ về.",
+  "en": "(Returning after studying) in America.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Bà Châu đi Mỹ-Tho chưa về.",
+  "en": "Mrs. Chau hasn't returned yet after going to My-Tho.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Bà Châu đi đâu chưa về?",
+  "en": "Mrs. Chau hasn't returned yet after going where?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 37,
+  "section": "Drill V",
+  "kind": "sentence",
+  "vi": "Dạ đi Mỹ-Tho chưa về.",
+  "en": "(Hasn't returned yet after going) to My-Tho.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở Tòa Đại-Sứ Mỹ.",
+  "en": "He will work at the American Embassy.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "He will work at USOM.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở Sở Thông-Tin Hoa-Kỳ.",
+  "en": "He will work at USIS.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở nhà thương Grall.",
+  "en": "He will work at Grall Hospital.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở tỉnh.",
+  "en": "He will work in the Provinces.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở Lục-Tỉnh.",
+  "en": "He will work in the Delta.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở miền Trung.",
+  "en": "He will work in Central Vietnam.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill W",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở miền Cao-Nguyên.",
+  "en": "He will work in the Highlands.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông làm cái đó chưa?",
+  "en": "Have you done that yet?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ làm.",
+  "en": "Not yet, but I will (do [it]).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông kêu ông ấy chưa?",
+  "en": "Have you called him yet?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ kêu.",
+  "en": "Not yet, but I will (call).",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông gởi cái đó chưa?",
+  "en": "Have you sent that yet?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ gởi.",
+  "en": "Not yet, but I will (send [it]).",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông kiếm cái đó chưa?",
+  "en": "Have you looked for that yet?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 38,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ kiếm.",
+  "en": "Not yet, but I will (look).",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông đọc cuốn đó chưa?",
+  "en": "Have you read that (volume) yet?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ đọc.",
+  "en": "Not yet, but I will (read [it]).",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông gặp ông Hải chưa?",
+  "en": "Have you met Mr. Hai yet?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ gặp.",
+  "en": "Not yet, but I will (meet [him]).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông mua áo mưa chưa?",
+  "en": "Have you bought a raincoat yet?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ mua.",
+  "en": "Not yet, but I will (buy [it]).",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông trả xe hơi chưa?",
+  "en": "Have you returned the car yet?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ trả.",
+  "en": "Not yet, but I will (return [it]).",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Ông đi Đà-Nẵng chưa?",
+  "en": "Have you gone to Da-Nang yet?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill X",
+  "kind": "sentence",
+  "vi": "Dạ chưa, nhưng tôi sẽ đi.",
+  "en": "Not yet, but I will (go).",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm lãnh-sự.",
+  "en": "He's a consul. (Lit. He performs [work] as a consul.)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm thông-ngôn.",
+  "en": "He's an interpreter.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm thông-dịch-viên.",
+  "en": "He's a translator.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm giáo-sư.",
+  "en": "He's a teacher (or professor).",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm thơ-ký.",
+  "en": "He's a secretary.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm tỉnh-trưởng.",
+  "en": "He's a district chief.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm quận-trưởng.",
+  "en": "He's a province chief.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm đại-sứ.",
+  "en": "He's an ambassador.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 39,
+  "section": "Drill Y",
+  "kind": "sentence",
+  "vi": "Ông ấy làm bác-sĩ.",
+  "en": "He's a doctor.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "kỹ-sư",
+  "en": "'engineer'",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "luật-sư",
+  "en": "'lawyer'",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "kiến-trúc-sư",
+  "en": "'architect'",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "nhà báo",
+  "en": "'journalist'",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "y-tá",
+  "en": "'nurse'",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thợ hớt tóc",
+  "en": "'barber'",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thợ may",
+  "en": "'tailor'",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thợ mộc",
+  "en": "'carpenter'",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thợ sơn",
+  "en": "'painter'",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thị-trưởng",
+  "en": "'mayor'",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "cảnh-sát-trưởng",
+  "en": "'police chief'",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "ty-trưởng",
+  "en": "'division chief'",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "phó tỉnh-trưởng",
+  "en": "'deputy province chief'",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "giám-đốc",
+  "en": "'director'",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "phó giám-đốc",
+  "en": "'deputy director'",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "ủy-viên",
+  "en": "'commissioner'",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "bộ-trưởng",
+  "en": "'cabinet minister'",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thủ-tướng",
+  "en": "'premier'",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "tổng-thống",
+  "en": "'president'",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "dân-biểu Quốc-Hội",
+  "en": "'member of National Assembly'",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "hiệu-trưởng",
+  "en": "'school principal'",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "xã-trưởng",
+  "en": "'village chief'",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "ấp-trưởng",
+  "en": "'hamlet chief'",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đại-diện Du-Xom",
+  "en": "'USOM representative'",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đại-tướng",
+  "en": "'general'",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "trung-tướng",
+  "en": "'lieutenant general'",
+  "pair": 26,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thiếu-tướng",
+  "en": "'major general'",
+  "pair": 27,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "chuẩn-tướng",
+  "en": "'brigadier general'",
+  "pair": 28,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đại-tá",
+  "en": "'colonel'",
+  "pair": 29,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "trung-tá",
+  "en": "'lieutenant colonel'",
+  "pair": 30,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thiếu-tá",
+  "en": "'major'",
+  "pair": 31,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đại-úy",
+  "en": "'captain'",
+  "pair": 32,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "trung-úy",
+  "en": "'first lieutenant'",
+  "pair": 33,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "thiếu-úy",
+  "en": "'second lieutenant'",
+  "pair": 34,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "chuẩn-úy",
+  "en": "'third lieutenant'",
+  "pair": 35,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "tham-vụ",
+  "en": "'secretary of embassy' (diplomatic)",
+  "pair": 36,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đệ nhứt tham-vụ",
+  "en": "'first scretary'",
+  "pair": 37,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đệ nhị tham-vụ",
+  "en": "'second secretary'",
+  "pair": 38,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đệ tam tham-vụ",
+  "en": "'third secretary'",
+  "pair": 39,
+  "unclear": []
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "cố-vấn",
+  "en": "'counselor' or 'adviser'",
+  "pair": 40,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông ấy là tỉnh-trưởng, phải không?",
+  "en": "He's a province chief, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "tỉnh Biên-Hòa",
+  "en": "Bien-Hoa Province",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông ấy làm tỉnh-trưởng ở tỉnh Biên-Hòa.",
+  "en": "Yes. He's the Province Chief in Bien-Hoa Province.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông ấy là bác-sĩ, phải không?",
+  "en": "He's a doctor, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "nhà thương Grall",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông ấy làm bác-sĩ ở nhà thương Grall.",
+  "en": "Yes. He's a doctor at Grall Hospital.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông ấy là quận-trưởng, phải không?",
+  "en": "He's a district chief, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "quận An-Phú",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông ấy làm quận-trưởng ở quận An-Phú.",
+  "en": "Yes. He's the District Chief in An-Phu District.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Bà ấy là giáo-sư, phải không?",
+  "en": "She's a teacher, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "trường Gia-Long",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Bà ấy làm giáo-sư ở trường Gia-Long.",
+  "en": "Yes. She teaches at Gia-Long School.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Anh ấy là thông-ngôn, phải không?",
+  "en": "He's an interpreter, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "Cơ-Quan Viện-Trợ Mỹ",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Anh ấy làm thông-ngôn ở Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "Yes. He's an interpreter at USOM.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Cô ấy là thơ-ký, phải không?",
+  "en": "She's a secretary, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "Tòa Đại-Sứ Mỹ",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Cô ấy làm thơ-ký ở Tòa Đại-Sứ Mỹ.",
+  "en": "Yes. She's a secretary at the American Embassy.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông ấy là thông-dịch-viên, phải không?",
+  "en": "He's a translator, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "Sở Thông-Tin Hoa-Kỳ",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông ấy làm thông-dịch-viên ở Sở Thông-Tin Hoa-Kỳ.",
+  "en": "Yes. He's a translator at USIS.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông ấy là đại-sứ, phải không?",
+  "en": "He's an ambassador, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "Thái-Lan",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông ấy làm đại-sứ ở Thái-Lan.",
+  "en": "Yes. He's the ambassador in Thailand.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Ông ấy là lãnh-sự, phải không?",
+  "en": "He's a consul, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "cue",
+  "vi": "Đà-Nẵng",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 41,
+  "section": "Drill Z",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông ấy làm lãnh-sự ở Đà-Nẵng.",
+  "en": "Yes. He's the consul in Da-Nang.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một người thông-ngôn ở đó.",
+  "en": "There's an interpreter there.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một ông tỉnh-trưởng ở đó.",
+  "en": "There's a province chief there.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một cô thơ-ký ở đó.",
+  "en": "There's a secretary there.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một ông lãnh-sự ở đó.",
+  "en": "There's a consul there.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một anh thông-dịch-viên ở đó.",
+  "en": "There's a translator there.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một ông giáo-sư ở đó.",
+  "en": "There's a teacher there.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một ông quận-trưởng ở đó.",
+  "en": "There's a district chief there.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill AA",
+  "kind": "sentence",
+  "vi": "Có một ông đại-sứ ở đó.",
+  "en": "There's an ambassador there.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai ông đó là người Mỹ, phải không?",
+  "en": "Those two gentlemen are American, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "người Pháp",
+  "en": "French",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một ông là người Mỹ, một ông là người Pháp.",
+  "en": "No. One is American, [and] one is French.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai ông đó đi Đà-Nẵng, phải không?",
+  "en": "Those two gentlemen are going to Da-Nang, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "Huế",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một ông đi Đà-Nẵng, một ông đi Huế.",
+  "en": "No. One is going to Da-Nang, [and] one is going to Hue.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai ông đó làm bác-sĩ, phải không?",
+  "en": "Those two gentlemen are doctors, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "giáo-sư",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một ông làm bác-sĩ, một ông làm giáo-sư.",
+  "en": "No. One is a doctor, [and] one is a teacher.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai anh đó làm thông-ngôn, phải không?",
+  "en": "Those two fellows are interpreters, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "thông-dịch-viên",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một anh làm thông-ngôn, một anh làm thông-dịch-viên.",
+  "en": "No. One is an interpreter, [and] one is a translator.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai bà đó đi lại Thư-Viện Lincoln, phải không?",
+  "en": "Those two women are going to the Lincoln Library, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "Cơ-Quan Viện-Trợ Mỹ",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một bà đi lại Thư-Viện Lincoln, một bà đi lại Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "No. One is going to the Lincoln Library, [and] one is going to USOM.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai ông đó muốn đi bằng xe tắc-xi, phải không?",
+  "en": "Those two gentlemen want to go by taxi, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "xe xích-lô",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một ông muốn đi bằng xe tắc-xi, một ông muốn đi bằng xe xích-lô.",
+  "en": "No. One wants to go by taxi, [and] one wants to go by pedicab.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai ông đó đến hôm qua, phải không?",
+  "en": "Those two gentlemen arrived yesterday, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "tháng trước",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một ông đến hôm qua, một ông đến tháng trước.",
+  "en": "No. One arrived yesterday, [and] one arrived last month.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai người đó muốn đợi ở đây, phải không?",
+  "en": "Those two people want to wait here, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "sân máy bay",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một người muốn đợi ở đây, một người muốn đợi ở sân máy bay.",
+  "en": "No. One wants to wait here, [and] one wants to wait at the airport.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Hai chị đó là người Việt, phải không?",
+  "en": "Those two women are Vietnamese, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "cue",
+  "vi": "người Tàu",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill BB",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Một chị là người Việt, một chị là người Tàu.",
+  "en": "No. One is Vietnamese, [and] one is Chinese.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Tôi có bạn ở Nha-Trang.",
+  "en": "I have friends in Nha-Trang.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Tôi có hai người bạn ở Nha-Trang.",
+  "en": "I have two friends in Nha-Trang.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Sở Thông-Tin Hoa-Kỳ kiếm thêm thông-ngôn nữa.",
+  "en": "USIS is looking for more interpreters.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Sở Thông-Tin Hoa-Kỳ kiếm thêm hai người thông-ngôn nữa.",
+  "en": "USIS is looking for two more interpreters.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ở Tòa Đại-Sứ Mỹ có thông-dịch-viên tiếng Anh.",
+  "en": "At the American Embassy there are English language translators.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ở Tòa Đại-Sứ Mỹ có hai người thông-dịch-viên tiếng Anh.",
+  "en": "At the American Embassy there are two English language translators.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông ấy phải ra sân máy bay đón bạn.",
+  "en": "He has to go out to the airport to meet friends.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông ấy phải ra sân máy bay đón hai người bạn.",
+  "en": "He has to go out to the airport to meet two friends.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông Đoàn có thơ-ký.",
+  "en": "Mr. Doan has secretaries.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông Đoàn có hai người thơ-ký.",
+  "en": "Mr. Doan has two secretaries.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Thông-ngôn ở Cơ-Quan Viện-Trợ Mỹ giỏi hơn.",
+  "en": "The interpreters at USOM are better.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Hai người thông-ngôn ở Cơ-Quan Viện-Trợ Mỹ giỏi hơn.",
+  "en": "The two interpreters at USOM are better.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông ấy định đi coi với bạn.",
+  "en": "He plans to go and look at [it] with friends.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Ông ấy định đi coi với hai người bạn.",
+  "en": "He plans to go and look at [it] with two friends.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Tôi phải kiếm thơ-ký cho ông Lãnh-Sự Mỹ.",
+  "en": "I have to look for secretaries for the (lit. Mr.) American Consul.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Tôi phải kiếm hai người thơ-ký cho ông Lãnh-Sự Mỹ.",
+  "en": "I have to look for two secretaries for the American Consul.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Thông-dịch-viên ở Tòa Đại-Sứ Mỹ thì giỏi hơn hết.",
+  "en": "[If they're] the translators at the American Embassy, then [they're] the best.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill CC",
+  "kind": "sentence",
+  "vi": "Hai người thông-dịch-viên ở Tòa Đại-Sứ Mỹ thì giỏi hơn hết.",
+  "en": "[If they're] the two translators at the American Embassy, then [they're] the best.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một ông tỉnh-trưởng ở miền Trung.",
+  "en": "I know a province chief in Central Vietnam.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "miền Cao-Nguyên",
+  "en": "the Highlands",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết ông nào ở miền Cao-Nguyên không?",
+  "en": "Do you know any in the Highlands?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một người thông-ngôn ở Cơ-Quan Viện-Trợ Mỹ.",
+  "en": "I know an interpreter at USOM.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "Tòa Đại-Sứ Mỹ",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết người nào ở Tòa Đại-Sứ Mỹ không?",
+  "en": "Do you know any at the American Embassy?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một cô thơ-ký ở Sở Thông-Tin Hoa-Kỳ.",
+  "en": "I know a secretary at USIS.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "Tòa Đại-Sứ Anh",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết cô nào ở Tòa Đại-Sứ Anh không?",
+  "en": "Do you know any at the British Embassy?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một ông bác-sĩ ở Chợ-Lớn.",
+  "en": "I know a doctor in Cho-Lon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "Sài-gòn",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết ông nào ở Sài-gòn không?",
+  "en": "Do you know any in Saigon?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một bà giáo-sư ở trường đó.",
+  "en": "I know a teacher at that school.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "trường Gia-Long",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết bà nào ở trường Gia-Long không?",
+  "en": "Do you know any at the Gia-Long School?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một ông quận-trưởng ở tỉnh đó.",
+  "en": "I know a district chief in that province.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "tỉnh Biên-Hòa",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết ông nào ở tỉnh Biên-Hòa không?",
+  "en": "Do you know any in Bien-Hoa Province?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một ông lãnh-sự Mỹ ở đó.",
+  "en": "I know an American consul there.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "Nhựt",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết ông nào ở Nhựt không?",
+  "en": "Do you know any in Japan?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một ông đại-sứ ở Căm-Bốt.",
+  "en": "I know an ambassador in Cambodia.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "Lào",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết ông nào ở Lào không?",
+  "en": "Do you know any in Laos?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một ông giáo-sư ở Đà-Nẵng.",
+  "en": "I know a teacher in Da-Nang.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "Huế",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết ông nào ở Huế không?",
+  "en": "Do you know any in Hue?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một ông tỉnh-trưởng ở miền Cao-Nguyên.",
+  "en": "I know a province chief in the Highlands.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "cue",
+  "vi": "Lục-Tỉnh",
+  "en": null,
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Ông biết ông nào ở Lục-Tỉnh không?",
+  "en": "Do you know any in the Delta?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông Hải có hai cô thơ-ký.",
+  "en": "Mr. Hai has two (young lady) secretaries.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông Hải có mấy cô thơ-ký?",
+  "en": "How many secretaries does Mr. Hai have?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ hai cô.",
+  "en": "Two.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Sẽ có bốn ông đại-sứ đến.",
+  "en": "There will be four ambassadors coming.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Sẽ có mấy ông đại-sứ đến?",
+  "en": "How many ambassadors will there be coming?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ bốn ông.",
+  "en": "Four.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Cơ-Quan Viện-Trợ Mỹ có tám người thông-ngôn.",
+  "en": "USOM has eight interpreters.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Cơ-Quan Viện-Trợ Mỹ có mấy người thông-ngôn?",
+  "en": "How many interpreters does USOM have?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ tám người.",
+  "en": "Eight.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Trường đó có hai bà giáo-sư.",
+  "en": "That school has two (lady) teachers.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Trường đó có mấy bà giáo-sư?",
+  "en": "How many (lady) teachers does that school have?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ hai bà.",
+  "en": "Two.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông ấy đi với ba người bạn.",
+  "en": "He is going with three friends.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông ấy đi với mấy người bạn?",
+  "en": "How many friends is he going with?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ ba người.",
+  "en": "Three.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Có ba ông quận-trưởng muốn đi.",
+  "en": "There are three district chiefs who want to go.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Có mấy ông quận-trưởng muốn đi?",
+  "en": "How many district chiefs are there who want to go?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ ba ông.",
+  "en": "Three.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Có bốn ông bác-sĩ Mỹ làm ở nhà thương nầy.",
+  "en": "There are four American doctors working in this hospital.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Có mấy ông bác-sĩ Mỹ làm ở nhà thương nầy?",
+  "en": "How many American doctors are there working in this hospital?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ bốn ông.",
+  "en": "Four.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Bây giờ ở Tòa Đại-Sứ có năm người thông-dịch-viên.",
+  "en": "At the present time there are five translators at the Embassy.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Bây giờ ở Tòa Đại-Sứ có mấy người thông-dịch-viên?",
+  "en": "How many translators are there at the Embassy at the present time?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ năm người.",
+  "en": "Five.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông ấy biết ba ông tỉnh-trưởng ở Lục-Tỉnh.",
+  "en": "He knows three province chiefs in the Delta.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Ông ấy biết mấy ông tỉnh-trưởng ở Lục-Tỉnh?",
+  "en": "How many province chiefs does he know in the Delta?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill EE",
+  "kind": "sentence",
+  "vi": "Dạ ba ông.",
+  "en": "Three.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông Hải, chiều nay ông đi đâu không?",
+  "en": "Mr. Hai, are you going anywhere this afternoon?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ba giờ tôi phải đi lại nhà giây thép.",
+  "en": "At 3 o'clock I have to go to the post office.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Mấy giờ ông trở lại?",
+  "en": "What time will you be back?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chừng bốn giờ.",
+  "en": "About 4 o'clock.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì chừng bốn giờ rưỡi ông cho tôi mượn xe hơi, được không?",
+  "en": "Then would you let me borrow the car at about 4:30?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ được chớ. Ông mượn xe hơi đi đâu?",
+  "en": "Sure. Where are you going? (Lit. You are borrowing the car to go where?)",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi phải đi ra sân máy bay.",
+  "en": "I have to go out to the airport.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ra sân máy bay để làm gì?",
+  "en": "What are you going out to the airport to do?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ để đón một người bạn ở Mỹ qua.",
+  "en": "To meet a friend who's coming over from America.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ở đâu qua?",
+  "en": "Coming over from where?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở Mỹ qua.",
+  "en": "From America.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây làm gì?",
+  "en": "What is he coming over here to do?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy cũng như ông Thompson. Ông ấy qua làm việc cho Sở Thông-Tin Hoa-Kỳ.",
+  "en": "He's like Mr. Thompson. He's coming over to work for USIS.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông ấy sẽ làm việc ở đâu?",
+  "en": "Then where will he be working?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy sẽ làm việc ở Cần-Thơ. Bây giờ ở Cần-Thơ cũng có Sở Thông-Tin Hoa-Kỳ nữa.",
+  "en": "He will work in Can-Tho. There's a USIS in Can-Tho now, too.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, vậy à? Vậy thì ở Mỹ-Tho có không?",
+  "en": "Oh, really? Then is there [one] in My-Tho?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở Mỹ-Tho cũng có. Bây giờ ở Sài-gòn, ở Mỹ-Tho, ở Cần-Thơ, ở Đà-Lạt, ở Huế có. Tất cả năm chỗ.",
+  "en": "There's also [one] in My-Tho. They're now in Saigon, in My-Tho, in Can-Tho, in Da-Lat, in Hue. Five places all together.",
+  "pair": 1,
+  "unclear": [
+   "Mỹ-Tho",
+   "chỗ"
+  ]
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông Thompson làm ở chỗ nào?",
+  "en": "Then at which place is Mr. Thompson working?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông Thompson bây giờ làm ở Đà-Lạt.",
+  "en": "Mr. Thompson is working at Da-Lat at the present time.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Mai ông định đi đâu chơi không?",
+  "en": "Do you plan to go anywhere (for fun) tomorrow?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không, tại buổi sáng tôi phải đi làm.",
+  "en": "No, because in the morning I have to go to work.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Sao vậy? Sao sáng thứ bảy ông cũng phải đi làm nữa?",
+  "en": "How come? How come you have (to go) to work on Saturday morning too?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở Việt-Nam như vậy. Sáng thứ bảy cũng phải làm việc nữa.",
+  "en": "That's the way it is in Vietnam. You have to work on Saturday morning too.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à? Chiều thứ bảy phải đi làm không ông?",
+  "en": "Really? Do you have (to go) to work Saturday afternoon?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không.",
+  "en": "No.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi mới qua nên chưa biết. Vậy thì chiều mai ông đi đâu chơi không?",
+  "en": "I just came over so I didn't know (yet). Then are you going anywhere (for fun) tomorrow afternoon?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi chưa biết.",
+  "en": "I don't know yet.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi định đi Chợ-Lớn chơi, nhưng có lẽ phải đi với một người bạn Việt-Nam, tại tôi chưa biết đường ở Chợ-Lớn. Ông muốn đi chơi không?",
+  "en": "I'm planning to go to Cho-Lon (for fun), but maybe I'll have to go with a Vietnamese friend because I don't know my way around (lit. know the roads) in Cho-Lon yet. Do you want to go (for fun)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cũng được. Mấy giờ ông đi?",
+  "en": "O.K. What time are you going?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chừng ba giờ, được không?",
+  "en": "About 3 o'clock, O.K.?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Được, ba giờ cũng được. Tôi gặp ông ở đâu?",
+  "en": "O.K., 3 o'clock will be all right. Where will I meet you?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thôi, ba giờ ông đợi tôi ở trước mặt nhà hàng Thanh-Thế đi.",
+  "en": "Well, how about waiting for me at 3 o'clock in front of the Thanh-The Restaurant?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy cũng được. Ồ, chúng ta đi bằng gì?",
+  "en": "O.K. Oh, how shall we go?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi có xe. Tôi sẽ lại đón ông.",
+  "en": "I have a car. I'll come and meet you.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì hay lắm. Chiều mai, ba giờ, trước mặt Thanh-Thế, phải không?",
+  "en": "That will be fine. Tomorrow afternoon, three o'clock, in front of the Thanh-The, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ông cứ đợi tôi ở đó. Tôi sẽ lại đón.",
+  "en": "Right. You (go ahead and) wait for me there. I'll come and meet [you].",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "À, ông Jones. Ông sắp đi Đà-Nẵng, phải không?",
+  "en": "Oh, Mr. Jones. You're going to Da-Nang soon, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải, nhưng tuần tới tôi mới đi.",
+  "en": "Yes, but I'm not going until next week.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thứ mấy ông đi?",
+  "en": "What day are you going?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi chưa biết chắc. Có lẽ thứ tư tuần tới, năm ngày nữa.",
+  "en": "I don't know for sure. Probably Wednesday of next week — five more days.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông sẽ ở Đà-Nẵng lâu không?",
+  "en": "Will you be in Da-Nang long?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chừng năm ngày. Nhưng tôi sẽ ở miền Trung tất cả hai tuần.",
+  "en": "About five days. But I will be in Central Vietnam for two weeks altogether.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à? Vậy thì ông còn đi đâu nữa?",
+  "en": "Oh? Then where else are you going?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi còn phải đi Huế nữa.",
+  "en": "I also have to go to Hue.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi biết ông Lãnh-Sự Mỹ ở Huế: ông Brown. Ông gặp ông ấy lần nào chưa?",
+  "en": "I know the American Consul in Hue — Mr. Brown. Have you ever met him?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa. Tôi chưa gặp ông ấy lần nào hết, nhưng có lẽ lần nầy sẽ gặp. Ông Brown làm Lãnh-Sự ở Huế lâu chưa ông?",
+  "en": "No, I've never met him, but perhaps this time I will (meet [him]). Has Mr. Brown been the Consul in Hue long?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa. Ông ấy mới đi Huế tuần trước.",
+  "en": "No. He just went to Hue last week.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì ông ấy làm việc ở Việt-Nam lâu chưa?",
+  "en": "Then has he worked in Vietnam long?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ lâu rồi. Ông ấy ở Việt-Nam lâu rồi, hai năm rưỡi, ba năm rồi. Nhưng ông ấy làm ở Sài-gòn, ở Tòa Đại-Sứ Mỹ ở đây. Ông ấy mới đi Huế làm Lãnh-Sự hôm thứ hai.",
+  "en": "Yes. He's been in Vietnam for a long time (already) — two and a half or three years already. But he worked in Saigon, at the American Embassy here. He just went to Hue to be Consul this past Monday.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt ông định đi đâu chơi không?",
+  "en": "Do you plan to go anywhere Sunday (for a good time)?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi định đi Biên-Hòa chơi.",
+  "en": "I plan to go to Bien-Hoa (for fun).",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông định đi bằng gì?",
+  "en": "How are you going?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi đi bằng xe hơi.",
+  "en": "I'm going by car.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông mua xe hơi hồi nào?",
+  "en": "When did you buy a car?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi không có xe hơi. Tôi đi với một người bạn mới mua xe. Ông ấy muốn lái thử đi Biên-Hòa chơi.",
+  "en": "I don't have a car. I'm going with a friend who just bought a car. He wants to try driving it to Bien-Hoa (for fun).",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, vậy à? Đường đi Biên-Hòa có tốt không ông?",
+  "en": "Oh? Is the road to Bien-Hoa good?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tốt lắm. Đường lớn lắm.",
+  "en": "Yes. The road is wide (lit. big).",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi đi Biên-Hòa ba lần rồi, nhưng tôi đi bằng máy bay nên không biết.",
+  "en": "I've been to Bien-Hoa three times already, but I went by plane so I didn't know.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ đường Sài-gòn Biên-Hòa tốt lắm.",
+  "en": "The Saigon—Bien-Hoa road is very good.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy thì bây giờ đi bằng xe đò được không ông?",
+  "en": "Then can you go by bus now?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ được chớ. Ngày nào cũng có xe đò đi Biên-Hòa.",
+  "en": "Sure. There are buses going to Bien-Hoa every day.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à? Vậy thì có lẽ chủ-nhựt tuần tới sẽ đi Biên-Hòa chơi. Tôi có một người bạn bây giờ làm việc ở đó.",
+  "en": "Oh? Then perhaps I'll go to Bien Hoa (for fun) Sunday of next week. I have a friend who is working there now.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy làm gì ở Biên-Hòa ông?",
+  "en": "What does he do in Bien Hoa?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy là người Mỹ, làm cho Cơ-Quan-Viện-Trợ Mỹ ở đó.",
+  "en": "He is an American who works for USOM there.",
+  "pair": 4,
+  "unclear": [
+   "Cơ-Quan-Viện-Trợ"
+  ]
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy tên Thompson, phải không?",
+  "en": "His name is Thompson, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Sao ông biết?",
+  "en": "Yes. How do you know?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thứ bảy tuần trước tôi gặp ông ấy ở Thư-Viện Lincoln.",
+  "en": "Saturday of last week I met him at the Lincoln Library.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ồ, vậy à?",
+  "en": "Oh!",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi có một người bạn sắp qua đây làm việc.",
+  "en": "I have a friend who's about to come over here to work.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Vậy à? Chừng nào ông ấy qua?",
+  "en": "Oh? (About) when is he coming over?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ thứ sáu tuần nầy ông ấy đến Sài-gòn.",
+  "en": "He's getting to Saigon Friday of this week.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy qua đây làm việc ở đâu?",
+  "en": "Where will he be working? (Lit. He is coming over to work where?)",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy là bác-sĩ. Ông ấy sẽ làm việc ở nhà thương.",
+  "en": "He's a doctor. He's going to work at a hospital.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Nhà thương nào?",
+  "en": "Which hospital?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ chưa biết, nhưng chắc một nhà thương ở tỉnh.",
+  "en": "[I] don't know yet, but probably a hospital in the provinces.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm ở tỉnh nào ông?",
+  "en": "Which province will he work in?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ cũng chưa biết. Có lẽ ở một tỉnh ở miền Cao-Nguyên. Bây giờ nhà thương ở tỉnh có bác-sĩ Mỹ không ông?",
+  "en": "[I] don't know [that] either. Probably in one of the provinces in the Highlands. Do the hospitals in the provinces have American doctors now?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không có. Có ba bốn ông bác-sĩ Phi-Luật-Tân bây giờ làm ở Mỹ-Tho, nhưng bác-sĩ Mỹ thì chưa có.",
+  "en": "No, they don't. There are three or four Philippino doctors who are working in My-Tho now, but [if it's] American doctors (then) they don't have (any) yet.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ở miền Cao-Nguyên có nhà thương nào lớn không?",
+  "en": "Do they have any big hospitals in the Highlands?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ nhà thương lớn thì không có, nhưng nhà thương nhỏ thì tỉnh nào cũng có.",
+  "en": "Big hospitals (then) they don't have, but [if it's] small hospitals (then) every province has them.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ở Sài-gòn nhà thương nào tốt hơn hết?",
+  "en": "In Saigon which hospital is the best?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ có lẽ nhà thương Grall tốt hơn hết.",
+  "en": "Maybe Grall Hospital is the best.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Nhà thương đó ở đường nào ông?",
+  "en": "What street is that hospital on?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở đường Gia-Long.",
+  "en": "[It's] on Gia-Long Street.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Nhà thương Grall có lớn không ông?",
+  "en": "Is Grall Hospital big?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ lớn lắm.",
+  "en": "Yes.",
+  "pair": 5,
+  "unclear": []
+ }
+]

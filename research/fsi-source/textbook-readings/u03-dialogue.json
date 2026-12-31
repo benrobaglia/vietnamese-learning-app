@@ -1,0 +1,192 @@
+[
+{
+"vi": "tên",
+"en": "name; be named",
+"kind": "word"
+},
+{
+"vi": "Ông tên gì?",
+"en": "What is your name? (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "Xin lỗi ông. Ông tên gì?",
+"en": "Excuse me. What is your name? (to a man)",
+"kind": "line"
+},
+{
+"vi": "Tôi tên là Hải.",
+"en": "My name is Hai.",
+"kind": "phrase"
+},
+{
+"vi": "Tôi tên Hải.",
+"en": "My name is Hai.",
+"kind": "phrase"
+},
+{
+"vi": "Còn ông, ông tên gì?",
+"en": "And what's your name? (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "Tôi tên là John Smith.",
+"en": "My name is John Smith.",
+"kind": "phrase"
+},
+{
+"vi": "Tôi tên John Smith.",
+"en": "My name is John Smith.",
+"kind": "phrase"
+},
+{
+"vi": "người",
+"en": "person",
+"kind": "word"
+},
+{
+"vi": "người Anh",
+"en": "an Englishman",
+"kind": "word"
+},
+{
+"vi": "Ông là người Anh, phải không?",
+"en": "You're English, aren't you? (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "người Mỹ",
+"en": "an American",
+"kind": "word"
+},
+{
+"vi": "Tôi là người Mỹ.",
+"en": "I'm an American.",
+"kind": "phrase"
+},
+{
+"vi": "đến",
+"en": "come; arrive",
+"kind": "word"
+},
+{
+"vi": "đến Việt-Nam",
+"en": "come to Vietnam",
+"kind": "phrase"
+},
+{
+"vi": "Ông đến Việt-Nam hồi nào?",
+"en": "When did you come to Vietnam? (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "đến hôm qua",
+"en": "arrived yesterday",
+"kind": "phrase"
+},
+{
+"vi": "mới đến hôm qua",
+"en": "just arrived yesterday",
+"kind": "phrase"
+},
+{
+"vi": "Tôi mới đến hôm qua.",
+"en": "I just arrived yesterday.",
+"kind": "phrase"
+},
+{
+"vi": "nói",
+"en": "speak; say",
+"kind": "word"
+},
+{
+"vi": "nói tiếng Việt",
+"en": "speak Vietnamese",
+"kind": "phrase"
+},
+{
+"vi": "nói tiếng Việt giỏi lắm",
+"en": "speak Vietnamese very well",
+"kind": "phrase"
+},
+{
+"vi": "Ông nói tiếng Việt giỏi lắm!",
+"en": "You speak Vietnamese very well! (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "học",
+"en": "study",
+"kind": "word"
+},
+{
+"vi": "học ở đâu",
+"en": "study where?",
+"kind": "phrase"
+},
+{
+"vi": "Ông học ở đâu vậy?",
+"en": "Where did you study? (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "học ở Mỹ",
+"en": "study in the United States",
+"kind": "phrase"
+},
+{
+"vi": "Dạ tôi học ở Mỹ.",
+"en": "I studied in the United States. (polite)",
+"kind": "phrase"
+},
+{
+"vi": "người Pháp",
+"en": "a Frenchman",
+"kind": "word"
+},
+{
+"vi": "người Tàu",
+"en": "a Chinese",
+"kind": "word"
+},
+{
+"vi": "người Việt",
+"en": "a Vietnamese",
+"kind": "word"
+},
+{
+"vi": "người Sài-gòn",
+"en": "a person from Saigon",
+"kind": "word"
+},
+{
+"vi": "tiếng Anh",
+"en": "the English language",
+"kind": "word"
+},
+{
+"vi": "tiếng Pháp",
+"en": "the French language",
+"kind": "word"
+},
+{
+"vi": "tiếng Tàu",
+"en": "the Chinese language",
+"kind": "word"
+},
+{
+"vi": "tiếng Việt",
+"en": "the Vietnamese language",
+"kind": "word"
+},
+{
+"vi": "Không phải.",
+"en": "No. (Literally: not correct.)",
+"kind": "phrase"
+},
+{
+"vi": "Không phải. Tôi là người Mỹ.",
+"en": "No. I'm an American.",
+"kind": "line"
+}
+]

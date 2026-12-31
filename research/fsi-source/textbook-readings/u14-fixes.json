@@ -1,0 +1,26 @@
+{
+ "use": {},
+ "drop": [],
+ "respell": {
+  "cảm": "cám",
+  "này": "nầy",
+  "chứ": "chớ",
+  "gửi": "gởi",
+  "nhật": "nhựt",
+  "nhất": "nhứt"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "tri": "chi",
+  "gui": "goi",
+  "nhat": "nhut"
+ },
+ "rewrite": {
+  "taxi": "tắc xi"
+ },
+ "en": {
+  "Em mấy tuổi rồi?": "How old are you? (to a child)",
+  "Tôi đi với anh chị em tôi.": "I'm going with my brothers and sisters.",
+  "Dạ chị tôi ở đằng kia kìa.": "My older sister is right over there."
+ }
+}

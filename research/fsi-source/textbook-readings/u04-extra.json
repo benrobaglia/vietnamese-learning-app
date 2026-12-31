@@ -1,0 +1,367 @@
+[
+ {
+  "vi": "đi nhà băng",
+  "en": "go banking",
+  "kind": "word"
+ },
+ {
+  "vi": "chưa",
+  "en": "yet",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông đi nhà băng chưa?",
+  "en": "Have you gone to the bank yet?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "một",
+  "en": "one",
+  "kind": "word"
+ },
+ {
+  "vi": "một giờ",
+  "en": "one o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "chừng một giờ",
+  "en": "about one o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "Dạ chưa. Chừng một giờ tôi mới đi.",
+  "en": "Not yet. I'm not going until about 1:00.",
+  "kind": "line"
+ },
+ {
+  "vi": "bây giờ",
+  "en": "now",
+  "kind": "word"
+ },
+ {
+  "vi": "mấy giờ",
+  "en": "what time?",
+  "kind": "word"
+ },
+ {
+  "vi": "rồi",
+  "en": "already",
+  "kind": "word"
+ },
+ {
+  "vi": "Bây giờ mấy giờ rồi?",
+  "en": "What time is it now?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "đồng-hồ",
+  "en": "watch or clock",
+  "kind": "word"
+ },
+ {
+  "vi": "có đồng-hồ",
+  "en": "there's a watch",
+  "kind": "word"
+ },
+ {
+  "vi": "không có đồng-hồ",
+  "en": "there isn't a watch",
+  "kind": "word"
+ },
+ {
+  "vi": "Tôi không có đồng-hồ.",
+  "en": "I don't have a watch.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "đằng kia kìa",
+  "en": "right over there",
+  "kind": "word"
+ },
+ {
+  "vi": "Có đồng-hồ đằng kia kìa.",
+  "en": "There's a clock right over there.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "thấy",
+  "en": "see",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông thấy không?",
+  "en": "Do you see it?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Dạ thấy.",
+  "en": "Yes, I see it.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "chà",
+  "en": "oh! (surprise)",
+  "kind": "word"
+ },
+ {
+  "vi": "mười",
+  "en": "ten",
+  "kind": "word"
+ },
+ {
+  "vi": "hai",
+  "en": "two",
+  "kind": "word"
+ },
+ {
+  "vi": "mười hai",
+  "en": "twelve",
+  "kind": "word"
+ },
+ {
+  "vi": "mười hai giờ",
+  "en": "twelve o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "mười hai giờ rưỡi",
+  "en": "twelve thirty",
+  "kind": "word"
+ },
+ {
+  "vi": "Chà, mười hai giờ rưỡi rồi.",
+  "en": "Oh! It's 12:30 already!",
+  "kind": "phrase"
+ },
+ {
+  "vi": "trở lại",
+  "en": "come back",
+  "kind": "word"
+ },
+ {
+  "vi": "Mấy giờ ông trở lại?",
+  "en": "What time are you coming back?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "sáu",
+  "en": "six",
+  "kind": "word"
+ },
+ {
+  "vi": "sáu giờ",
+  "en": "six o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "chừng sáu giờ",
+  "en": "about six o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "Chừng sáu giờ tôi mới trở lại.",
+  "en": "I won't be back until about 6:00.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "lâu",
+  "en": "is long (of time)",
+  "kind": "word"
+ },
+ {
+  "vi": "đi lâu",
+  "en": "be gone long",
+  "kind": "word"
+ },
+ {
+  "vi": "đi lâu vậy",
+  "en": "be gone so long",
+  "kind": "word"
+ },
+ {
+  "vi": "Sao ông đi lâu vậy?",
+  "en": "How come you'll be gone so long?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "mua",
+  "en": "buy",
+  "kind": "word"
+ },
+ {
+  "vi": "mua đồ",
+  "en": "buy things",
+  "kind": "word"
+ },
+ {
+  "vi": "đi mua đồ",
+  "en": "go shopping",
+  "kind": "word"
+ },
+ {
+  "vi": "tôi phải đi",
+  "en": "I must go",
+  "kind": "word"
+ },
+ {
+  "vi": "tôi còn phải đi mua đồ nữa",
+  "en": "I must also go shopping",
+  "kind": "word"
+ },
+ {
+  "vi": "Tại tôi còn phải đi mua đồ nữa.",
+  "en": "Because I have to go shopping too.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "chín giờ",
+  "en": "9:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng chín giờ tôi mới đi. = I'm not going until about 9:00."
+ },
+ {
+  "vi": "ba giờ",
+  "en": "3:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng ba giờ tôi mới đi. = I'm not going until about 3:00."
+ },
+ {
+  "vi": "bốn giờ rưỡi",
+  "en": "4:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng bốn giờ rưõi tôi mới đi. = I'm not going until about 4:30."
+ },
+ {
+  "vi": "mười một giờ",
+  "en": "11:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng mười một giờ tôi mới đi. = I'm not going until about 11:00."
+ },
+ {
+  "vi": "hai giờ rưỡi",
+  "en": "2:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng hai giờ rưỡi tôi mới đi. = I'm not going until about 2:30."
+ },
+ {
+  "vi": "mười hai giờ",
+  "en": "12:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng mười hai giờ tôi mới đi. = I'm not going until about 12:00."
+ },
+ {
+  "vi": "năm giờ rưỡi",
+  "en": "5:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng năm giờ rưỡi tôi mới đi. = I'm not going until about 5:30."
+ },
+ {
+  "vi": "tám giờ",
+  "en": "8:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng tám giờ tôi mới đi. = I'm not going until about 8:00."
+ },
+ {
+  "vi": "mười hai giờ rưỡi",
+  "en": "12:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chừng mười hai giờ rưỡi tôi mới đi. = I'm not going until about 12:30."
+ },
+ {
+  "vi": "một giờ",
+  "en": "one o'clock",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Một giờ tôi mới đi. = Not yet. I'm not going until one o'clock."
+ },
+ {
+  "vi": "bốn giờ",
+  "en": "4:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Bốn giờ tôi mới đi. = Not yet. I'm not going until 4:00."
+ },
+ {
+  "vi": "năm giờ",
+  "en": "5:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Năm giờ tôi mới đi. = Not yet. I'm not going until 5:00."
+ },
+ {
+  "vi": "mười giờ rưỡi",
+  "en": "10:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Mười giờ rưỡi tôi mới đi. = Not yet. I'm not going until 10:30."
+ },
+ {
+  "vi": "ba giờ rưỡi",
+  "en": "3:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Ba giờ rưỡi tôi mới đi. = Not yet. I'm not going until 3:30."
+ },
+ {
+  "vi": "mười một giờ",
+  "en": "11:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Mười một giờ tôi mới đi. = Not yet. I'm not going until 11:00."
+ },
+ {
+  "vi": "chín giờ rưỡi",
+  "en": "9:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Chín giờ rưỡi tôi mới đi. = Not yet. I'm not going until 9:30."
+ },
+ {
+  "vi": "mười hai giờ",
+  "en": "12:00",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Mười hai giờ tôi mới đi. = Not yet. I'm not going until 12:00."
+ },
+ {
+  "vi": "bốn giờ rưỡi",
+  "en": "4:30",
+  "kind": "word",
+  "basis": "drill cue, two readings agree; English from the response that uses it: Dạ chưa. Bốn giờ rưỡi tôi mới đi. = Not yet. I'm not going until 4:30."
+ },
+ {
+  "vi": "bảy",
+  "en": "seven",
+  "kind": "word",
+  "basis": "number word spoken as a drill cue; both readings give it inside: Bây giờ bảy giờ rồi. = It's seven o'clock."
+ },
+ {
+  "vi": "năm",
+  "en": "five",
+  "kind": "word",
+  "basis": "number word spoken as a drill cue; both readings give it inside: Bây giờ năm giờ rồi. = It's five o'clock."
+ },
+ {
+  "vi": "mười một",
+  "en": "eleven",
+  "kind": "word",
+  "basis": "number word spoken as a drill cue; both readings give it inside: Bây giờ mười một giờ rồi. = It's eleven o'clock."
+ },
+ {
+  "vi": "chín",
+  "en": "nine",
+  "kind": "word",
+  "basis": "number word spoken as a drill cue; both readings give it inside: Bây giờ chín giờ rồi. = It's nine o'clock."
+ },
+ {
+  "vi": "ba",
+  "en": "three",
+  "kind": "word",
+  "basis": "number word spoken as a drill cue; both readings give it inside: Bây giờ ba giờ rồi. = It's three o'clock."
+ },
+ {
+  "vi": "bốn",
+  "en": "four",
+  "kind": "word",
+  "basis": "number word spoken as a drill cue; both readings give it inside: Bây giờ bốn giờ rồi. = It's four o'clock."
+ },
+ {
+  "vi": "tám",
+  "en": "eight",
+  "kind": "word",
+  "basis": "number word spoken as a drill cue; both readings give it inside: Bây giờ tám giờ rồi. = It's eight o'clock."
+ }
+]

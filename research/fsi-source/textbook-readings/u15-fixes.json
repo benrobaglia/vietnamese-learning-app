@@ -1,0 +1,22 @@
+{
+ "use": {},
+ "drop": [],
+ "respell": {
+  "cảm": "cám",
+  "này": "nầy",
+  "chứ": "chớ",
+  "gửi": "gởi",
+  "nhật": "nhựt",
+  "nhất": "nhứt"
+ },
+ "aliases": {
+  "tim": "tiem",
+  "tri": "chi",
+  "gui": "goi",
+  "nhat": "nhut"
+ },
+ "rewrite": {
+  "taxi": "tắc xi"
+ },
+ "en": {}
+}

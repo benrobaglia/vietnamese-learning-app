@@ -1,0 +1,122 @@
+[
+ {
+  "vi": "Anh-Việt",
+  "en": "English-Vietnamese",
+  "kind": "word"
+ },
+ {
+  "vi": "tự-điển Anh-Việt",
+  "en": "English-Vietnamese dictionary",
+  "kind": "word"
+ },
+ {
+  "vi": "À. Tôi cũng có tự-điển Anh-Việt nữa.",
+  "en": "Oh. I have English-Vietnamese dictionaries, too.",
+  "kind": "line"
+ },
+ {
+  "vi": "cho",
+  "en": "give",
+  "kind": "word"
+ },
+ {
+  "vi": "cho tôi",
+  "en": "give me",
+  "kind": "word"
+ },
+ {
+  "vi": "cho tôi coi",
+  "en": "let me look",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông cho tôi coi.",
+  "en": "Let me take a look. (to a man)",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Dạ đây.",
+  "en": "Here.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "bán",
+  "en": "sell",
+  "kind": "word"
+ },
+ {
+  "vi": "bán cho tôi",
+  "en": "sell to me",
+  "kind": "word"
+ },
+ {
+  "vi": "Thôi được. Ông bán cho tôi cuốn nầy nữa.",
+  "en": "Well, OK. Sell me this one, too.",
+  "kind": "line"
+ },
+ {
+  "vi": "cả hai cuốn",
+  "en": "both bound volumes",
+  "kind": "word"
+ },
+ {
+  "vi": "Cả hai cuốn bao nhiêu?",
+  "en": "How much for both of them?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "tất cả",
+  "en": "all together",
+  "kind": "word"
+ },
+ {
+  "vi": "một ngàn",
+  "en": "1000",
+  "kind": "word"
+ },
+ {
+  "vi": "một ngàn hai trăm đồng",
+  "en": "1200 piasters",
+  "kind": "word"
+ },
+ {
+  "vi": "một ngàn hai",
+  "en": "1200 (short form)",
+  "kind": "word"
+ },
+ {
+  "vi": "Dạ tất cả một ngàn hai.",
+  "en": "All together, 1200 piasters.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "ông mua gì không",
+  "en": "are you going to buy anything?",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông còn mua gì nữa không?",
+  "en": "Are you still going to buy anything else? (to a man)",
+  "kind": "phrase"
+ },
+ {
+  "vi": "trả tiền",
+  "en": "pay",
+  "kind": "word"
+ },
+ {
+  "vi": "Dạ không. Tôi trả tiền ở đâu?",
+  "en": "No. Where do I pay?",
+  "kind": "line"
+ },
+ {
+  "vi": "Dạ ở đằng kia.",
+  "en": "Over there.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Cám ơn ông.",
+  "en": "Thank you. (to a man)",
+  "kind": "phrase"
+ }
+]

@@ -1,0 +1,217 @@
+[
+{
+"vi": "Xin lỗi ông.",
+"en": "Excuse me. (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "Xin lỗi bà.",
+"en": "Excuse me. (to an older or married woman)",
+"kind": "phrase"
+},
+{
+"vi": "Xin lỗi cô.",
+"en": "Excuse me. (to a young woman)",
+"kind": "phrase"
+},
+{
+"vi": "khách-sạn",
+"en": "hotel",
+"kind": "word"
+},
+{
+"vi": "khách-sạn Majestic",
+"en": "the Majestic Hotel",
+"kind": "word"
+},
+{
+"vi": "khách-sạn Caravelle",
+"en": "the Caravelle Hotel",
+"kind": "word"
+},
+{
+"vi": "Đó là khách-sạn Majestic.",
+"en": "That's the Majestic Hotel.",
+"kind": "phrase"
+},
+{
+"vi": "Đó là khách-sạn Majestic, phải không?",
+"en": "That's the Majestic Hotel, isn't it?",
+"kind": "phrase"
+},
+{
+"vi": "Không phải.",
+"en": "No. (Literally: not correct.)",
+"kind": "phrase"
+},
+{
+"vi": "Dạ đó là khách-sạn Caravelle.",
+"en": "That's the Caravelle Hotel. (polite)",
+"kind": "phrase"
+},
+{
+"vi": "Đó là khách-sạn Caravelle.",
+"en": "That's the Caravelle Hotel.",
+"kind": "phrase"
+},
+{
+"vi": "ở đâu?",
+"en": "is located where?",
+"kind": "phrase"
+},
+{
+"vi": "Khách-sạn Majestic ở đâu?",
+"en": "Where's the Majestic Hotel?",
+"kind": "phrase"
+},
+{
+"vi": "Vậy, khách-sạn Majestic ở đâu?",
+"en": "Then where's the Majestic Hotel?",
+"kind": "phrase"
+},
+{
+"vi": "đường",
+"en": "street",
+"kind": "word"
+},
+{
+"vi": "đường nầy",
+"en": "this street",
+"kind": "word"
+},
+{
+"vi": "cuối đường nầy",
+"en": "the end of this street",
+"kind": "word"
+},
+{
+"vi": "ở cuối đường nầy",
+"en": "is at the end of this street",
+"kind": "phrase"
+},
+{
+"vi": "tay",
+"en": "hand",
+"kind": "word"
+},
+{
+"vi": "tay mặt",
+"en": "right hand",
+"kind": "word"
+},
+{
+"vi": "bên tay mặt",
+"en": "on the right hand side",
+"kind": "word"
+},
+{
+"vi": "Ở cuối đường nầy, bên tay mặt.",
+"en": "It's at the end of this street, on the right hand side.",
+"kind": "phrase"
+},
+{
+"vi": "xa",
+"en": "is far",
+"kind": "word"
+},
+{
+"vi": "Có xa không?",
+"en": "Is it far?",
+"kind": "phrase"
+},
+{
+"vi": "Có xa không ông?",
+"en": "Is it far? (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "gần",
+"en": "is near",
+"kind": "word"
+},
+{
+"vi": "gần lắm",
+"en": "is very near",
+"kind": "word"
+},
+{
+"vi": "Dạ không, gần lắm.",
+"en": "No, it's near.",
+"kind": "phrase"
+},
+{
+"vi": "Dạ không có gì.",
+"en": "You're welcome. (Literally: it's nothing.)",
+"kind": "phrase"
+},
+{
+"vi": "Dạ phải.",
+"en": "Yes. (Literally: correct.)",
+"kind": "phrase"
+},
+{
+"vi": "Xa lắm.",
+"en": "It's very far.",
+"kind": "phrase"
+},
+{
+"vi": "Dạ xa.",
+"en": "It's far. (polite)",
+"kind": "phrase"
+},
+{
+"vi": "Dạ xa lắm.",
+"en": "It's very far. (polite)",
+"kind": "phrase"
+},
+{
+"vi": "Có gần không?",
+"en": "Is it near?",
+"kind": "phrase"
+},
+{
+"vi": "Khách-sạn Majestic có xa không?",
+"en": "Is the Majestic Hotel far?",
+"kind": "phrase"
+},
+{
+"vi": "Dạ không.",
+"en": "No. (polite)",
+"kind": "phrase"
+},
+{
+"vi": "Dạ không phải.",
+"en": "No, not correct. (polite)",
+"kind": "phrase"
+},
+{
+"vi": "Tôi ở khách-sạn Majestic.",
+"en": "I am at the Majestic Hotel.",
+"kind": "phrase"
+},
+{
+"vi": "Khách-sạn nầy là khách-sạn Majestic.",
+"en": "This hotel is the Majestic Hotel.",
+"kind": "phrase"
+},
+{
+"vi": "Tôi là Smith.",
+"en": "I am Smith.",
+"kind": "phrase"
+},
+{
+"vi": "Ông đi lại nhà ga, phải không?",
+"en": "You're going to the station, aren't you? (to a man)",
+"kind": "phrase"
+},
+{
+"vi": "Cám ơn ông.",
+"en": "Thank you (to a man).",
+"kind": "phrase"
+},
+{
+"vi": "Cám ơn bà.",
+"en": "Thank you (to an older or married woman).",
+"kind": "phrase"
+}
+]

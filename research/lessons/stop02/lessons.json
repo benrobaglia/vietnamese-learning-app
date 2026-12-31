@@ -1,0 +1,4534 @@
+{
+ "stop": 2,
+ "station": "Biên Hòa",
+ "title": "Finding places, meeting people",
+ "built": "2026-12-28",
+ "manifests": [
+  "fsi-lesson02",
+  "fsi-lesson03",
+  "fsi-lesson01",
+  "fsi-lesson14"
+ ],
+ "credits": [
+  "Audio and phrases: FSI Vietnamese Basic Course, volume 1, lessons 1 to 3, volume 2, lesson 14, and pronunciation tapes (1967, US public domain). Southern Vietnamese.",
+  "Notes on present-day wording: Basic Vietnamese by Tung Hoang, Michigan State University (CC BY-NC), chapters 1 and 2."
+ ],
+ "audio": {
+  "file": "audio.wav",
+  "rate": 16000,
+  "clips": {
+   "p1-chao-ong-a": [
+    0,
+    11521
+   ],
+   "p1-da-toi-cung-manh-a": [
+    12321,
+    18559
+   ],
+   "p14-ba-ay-la-me-ong-lien-a": [
+    31680,
+    20480
+   ],
+   "p14-ba-ma-co-o-dau-a": [
+    52960,
+    17440
+   ],
+   "p14-ba-noi-a": [
+    71200,
+    10560
+   ],
+   "p14-da-chi-toi-o-dang-kia-kia-a": [
+    82560,
+    21440
+   ],
+   "p14-em-trai-co-ay-ten-hoang-a": [
+    104800,
+    22080
+   ],
+   "p14-ong-ay-co-vo-roi-phai-khong-a": [
+    127680,
+    25120
+   ],
+   "p14-ong-co-may-anh-chi-em-a": [
+    153600,
+    16960
+   ],
+   "p14-ong-ngoai-a": [
+    171360,
+    11840
+   ],
+   "p14-ong-noi-a": [
+    184000,
+    11040
+   ],
+   "p14-toi-co-vo-roi-a": [
+    195840,
+    16640
+   ],
+   "p14-toi-di-voi-anh-chi-em-toi-a": [
+    213280,
+    22560
+   ],
+   "p14-toi-di-voi-ba-ma-toi-a": [
+    236640,
+    20480
+   ],
+   "p14-toi-di-voi-ba-toi-a": [
+    257920,
+    16960
+   ],
+   "p14-toi-di-voi-cha-me-toi-a": [
+    275680,
+    20800
+   ],
+   "p14-toi-di-voi-cha-toi-a": [
+    297280,
+    19520
+   ],
+   "p14-toi-di-voi-chi-toi-a": [
+    317600,
+    16800
+   ],
+   "p14-toi-di-voi-ma-toi-a": [
+    335200,
+    17760
+   ],
+   "p14-toi-di-voi-me-toi-a": [
+    353760,
+    19840
+   ],
+   "p14-toi-di-voi-nha-toi-a": [
+    374400,
+    17920
+   ],
+   "p2-ben-xe-do-o-ben-tay-trai-a": [
+    393120,
+    26879
+   ],
+   "p2-cam-on-ong-a": [
+    420799,
+    12000
+   ],
+   "p2-co-gan-khong-a": [
+    433599,
+    15840
+   ],
+   "p2-co-lon-khong-a": [
+    450239,
+    17760
+   ],
+   "p2-co-moi-khong-a": [
+    468799,
+    15520
+   ],
+   "p2-co-re-khong-a": [
+    485119,
+    15840
+   ],
+   "p2-co-xa-khong-a": [
+    501759,
+    16320
+   ],
+   "p2-da-cu-lam-a": [
+    518879,
+    18080
+   ],
+   "p2-da-khong-co-gi-a": [
+    537759,
+    16960
+   ],
+   "p2-da-khong-cu-lam-a": [
+    555519,
+    19200
+   ],
+   "p2-da-khong-gan-lam-a": [
+    575519,
+    18560
+   ],
+   "p2-da-khong-mac-lam-a": [
+    594879,
+    19840
+   ],
+   "p2-da-khong-nho-lam-a": [
+    615519,
+    18720
+   ],
+   "p2-da-khong-xa-lam-a": [
+    635039,
+    17600
+   ],
+   "p2-da-lon-lam-a": [
+    653439,
+    13920
+   ],
+   "p2-da-mac-lam-a": [
+    668159,
+    13600
+   ],
+   "p2-da-moi-lam-a": [
+    682559,
+    15359
+   ],
+   "p2-da-nho-lam-a": [
+    698718,
+    14720
+   ],
+   "p2-da-re-lam-a": [
+    714238,
+    14720
+   ],
+   "p2-do-khong-phai-la-nha-bang-a": [
+    729758,
+    22560
+   ],
+   "p2-do-khong-phai-la-nha-ga-a": [
+    753118,
+    25600
+   ],
+   "p2-do-khong-phai-la-tiem-an-a": [
+    779518,
+    25760
+   ],
+   "p2-do-la-ba-hai-a": [
+    806078,
+    19840
+   ],
+   "p2-do-la-ba-phuong-a": [
+    826718,
+    18240
+   ],
+   "p2-do-la-co-lien-a": [
+    845758,
+    18720
+   ],
+   "p2-do-la-khach-san-b": [
+    865278,
+    17600
+   ],
+   "p2-do-la-nha-bang-a": [
+    883678,
+    15200
+   ],
+   "p2-do-la-nha-ga-a": [
+    899678,
+    17760
+   ],
+   "p2-do-la-nha-ga-phai-khong-a": [
+    918238,
+    23520
+   ],
+   "p2-do-la-nha-thuong-phai-khong-a": [
+    942558,
+    25280
+   ],
+   "p2-do-la-tiem-an-a": [
+    968638,
+    18400
+   ],
+   "p2-do-la-truong-hoc-a": [
+    987838,
+    16961
+   ],
+   "p2-khach-san-co-lon-khong-a": [
+    1005599,
+    21120
+   ],
+   "p2-khach-san-co-xa-khong-a": [
+    1027519,
+    24640
+   ],
+   "p2-khach-san-co-xa-khong-da-xa-lam-a": [
+    1052959,
+    40480
+   ],
+   "p2-khach-san-o-ben-tay-mat-a": [
+    1094239,
+    20320
+   ],
+   "p2-khach-san-o-ben-tay-trai-a": [
+    1115359,
+    23360
+   ],
+   "p2-khach-san-o-cuoi-duong-nay-a": [
+    1139519,
+    23040
+   ],
+   "p2-khach-san-o-dang-sau-nha-ga-a": [
+    1163359,
+    31680
+   ],
+   "p2-khach-san-o-truoc-mat-nha-ga-a": [
+    1195839,
+    29920
+   ],
+   "p2-khong-phai-do-la-nha-bang-a": [
+    1226559,
+    28800
+   ],
+   "p2-khong-phai-do-la-nha-ga-a": [
+    1256159,
+    31040
+   ],
+   "p2-nha-bang-o-ben-tay-mat-a": [
+    1287999,
+    20479
+   ],
+   "p2-nha-bang-o-cuoi-duong-nay-a": [
+    1309278,
+    22240
+   ],
+   "p2-nha-bang-o-dang-sau-nha-thuong-a": [
+    1332318,
+    29920
+   ],
+   "p2-nha-ga-o-cuoi-duong-nay-a": [
+    1363038,
+    23039
+   ],
+   "p2-nha-thuong-o-truoc-mat-nha-bang-a": [
+    1386877,
+    30079
+   ],
+   "p2-o-cuoi-duong-nay-ben-tay-mat-a": [
+    1417756,
+    26240
+   ],
+   "p2-ong-la-ong-phuong-phai-khong-a": [
+    1444796,
+    28000
+   ],
+   "p2-tiem-an-co-re-khong-a": [
+    1473596,
+    23840
+   ],
+   "p2-truong-hoc-co-moi-khong-a": [
+    1498236,
+    23360
+   ],
+   "p2-xin-loi-ong-a": [
+    1522396,
+    11360
+   ],
+   "p2-xin-loi-ong-nha-ga-o-dau-a": [
+    1534556,
+    23840
+   ],
+   "p3-co-lien-noi-tieng-anh-doi-lam-a": [
+    1559196,
+    27840
+   ],
+   "p3-con-ong-ong-ten-gi-a": [
+    1587836,
+    20320
+   ],
+   "p3-da-phai-a": [
+    1608956,
+    13280
+   ],
+   "p3-da-toi-hoc-o-my-a": [
+    1623036,
+    19040
+   ],
+   "p3-khong-phai-toi-la-nguoi-my-a": [
+    1642876,
+    22240
+   ],
+   "p3-nguoi-my-a": [
+    1665916,
+    14721
+   ],
+   "p3-noi-tieng-viet-a": [
+    1681437,
+    14560
+   ],
+   "p3-ong-den-viet-nam-hoi-nao-a": [
+    1696797,
+    20800
+   ],
+   "p3-ong-den-viet-nam-hoi-nao-toi-moi-den-hom-qua-a": [
+    1718397,
+    42720
+   ],
+   "p3-ong-hai-noi-tieng-anh-doi-lam-a": [
+    1761917,
+    28640
+   ],
+   "p3-ong-hoc-tieng-viet-o-dau-a": [
+    1791357,
+    24960
+   ],
+   "p3-ong-la-nguoi-anh-phai-khong-a": [
+    1817117,
+    21760
+   ],
+   "p3-ong-la-nguoi-my-phai-khong-a": [
+    1839677,
+    26400
+   ],
+   "p3-ong-la-nguoi-viet-phai-khong-a": [
+    1866877,
+    27040
+   ],
+   "p3-ong-noi-tieng-viet-doi-lam-a": [
+    1894717,
+    23360
+   ],
+   "p3-ong-noi-tieng-viet-doi-lam-ong-hoc-o-dau-vay-a": [
+    1918877,
+    37280
+   ],
+   "p3-toi-cung-hoc-tieng-viet-o-my-a": [
+    1956957,
+    26880
+   ],
+   "p3-toi-cung-noi-tieng-anh-a": [
+    1984637,
+    20160
+   ],
+   "p3-toi-cung-ten-la-phuong-a": [
+    2005597,
+    20480
+   ],
+   "p3-toi-den-tuan-truoc-a": [
+    2026877,
+    16000
+   ],
+   "p3-toi-di-lai-nha-ga-a": [
+    2043677,
+    20320
+   ],
+   "p3-toi-hoc-o-my-a": [
+    2064797,
+    16640
+   ],
+   "p3-toi-la-nguoi-my-a": [
+    2082237,
+    19200
+   ],
+   "p3-toi-la-nguoi-viet-a": [
+    2102237,
+    16800
+   ],
+   "p3-toi-moi-den-hom-qua-a": [
+    2119837,
+    18400
+   ],
+   "p3-toi-moi-den-nam-ngoai-a": [
+    2139037,
+    21600
+   ],
+   "p3-toi-moi-den-thang-truoc-a": [
+    2161437,
+    22240
+   ],
+   "p3-toi-moi-den-tuan-truoc-a": [
+    2184477,
+    20960
+   ],
+   "p3-toi-noi-tieng-anh-a": [
+    2206237,
+    18240
+   ],
+   "p3-toi-ten-hai-a": [
+    2225277,
+    13920
+   ],
+   "p3-toi-ten-hai-con-ong-ong-ten-gi-a": [
+    2239997,
+    34080
+   ],
+   "p3-toi-ten-hai-con-ong-ong-ten-gi-toi-ten-john-smith-a": [
+    2274877,
+    50720
+   ],
+   "p3-toi-ten-john-smith-a": [
+    2326397,
+    19200
+   ],
+   "p3-toi-ten-la-phuong-a": [
+    2346397,
+    19200
+   ],
+   "p3-xin-loi-ba-ba-ten-gi-a": [
+    2366397,
+    24800
+   ],
+   "p3-xin-loi-ong-ong-ten-gi-a": [
+    2391997,
+    20160
+   ],
+   "t-t2-12-r1-06-de": [
+    2412957,
+    9920
+   ],
+   "t-t2-12-r1-08-phi": [
+    2423677,
+    6560
+   ],
+   "t-t2-12-r2-04-gia": [
+    2431037,
+    9440
+   ],
+   "t-t2-12-r2-06-de": [
+    2441277,
+    8800
+   ],
+   "t-t2-12-r2-07-lo": [
+    2450877,
+    8800
+   ],
+   "t-t2-13-r1-01-mo": [
+    2460477,
+    9440
+   ],
+   "t-t2-13-r1-02-xa": [
+    2470717,
+    7840
+   ],
+   "t-t2-13-r1-07-phi": [
+    2479357,
+    7360
+   ],
+   "t-t2-13-r2-02-xa": [
+    2487517,
+    8480
+   ],
+   "t-t2-13-r2-03-gio": [
+    2496797,
+    10080
+   ],
+   "t-t2-13-r2-04-lu": [
+    2507677,
+    10080
+   ],
+   "t-t2-14-r1-04-mu": [
+    2518557,
+    8800
+   ],
+   "t-t2-14-r2-08-lu": [
+    2528157,
+    9600
+   ],
+   "t-t2-15-r1-02-lo": [
+    2538557,
+    9279
+   ],
+   "t-t2-15-r1-03-xa": [
+    2548636,
+    7840
+   ],
+   "t-t2-15-r2-03-xa": [
+    2557276,
+    8480
+   ],
+   "t-t2-15-r2-04-mo": [
+    2566556,
+    9440
+   ],
+   "t-t2-15-r2-07-no": [
+    2576796,
+    9280
+   ],
+   "t-t2-23-r2-04-lu": [
+    2586876,
+    9120
+   ],
+   "t-t2-23-r2-05-ha": [
+    2596796,
+    8000
+   ],
+   "t-t2-24-r1-03-lo": [
+    2605596,
+    9600
+   ],
+   "t-t2-24-r1-04-ho": [
+    2615996,
+    8320
+   ],
+   "t-t2-24-r1-05-phu": [
+    2625116,
+    7680
+   ],
+   "t-t2-24-r2-02-gia": [
+    2633596,
+    10560
+   ],
+   "t-t2-24-r2-04-ho": [
+    2644956,
+    8640
+   ],
+   "t-t2-34-r1-01-my": [
+    2654396,
+    8320
+   ],
+   "t-t2-34-r1-03-ha": [
+    2663516,
+    8480
+   ],
+   "t-t2-34-r2-03-ha": [
+    2672796,
+    8320
+   ],
+   "t-t2-34-r2-04-mo": [
+    2681916,
+    8800
+   ],
+   "t-t2-34-r2-05-lu": [
+    2691516,
+    8960
+   ],
+   "t-t3-25-r1-02-phu": [
+    2701276,
+    8000
+   ],
+   "t-t3-25-r1-03-gia": [
+    2710076,
+    9280
+   ],
+   "t-t3-25-r1-04-me": [
+    2720156,
+    9280
+   ],
+   "t-t3-25-r2-01-mi": [
+    2730236,
+    9440
+   ],
+   "t-t3-25-r2-04-me": [
+    2740476,
+    8960
+   ],
+   "t-t3-25-r2-05-no": [
+    2750236,
+    9440
+   ],
+   "t-t3-35-r1-04-phu": [
+    2760476,
+    9600
+   ],
+   "t-t3-35-r2-04-phu": [
+    2770876,
+    8480
+   ],
+   "t-t3-45-r1-04-phu": [
+    2780156,
+    8960
+   ],
+   "t-t3-45-r1-05-du": [
+    2789916,
+    10880
+   ],
+   "t-t3-45-r2-04-phu": [
+    2801596,
+    8000
+   ],
+   "t-t3-45-r2-05-du": [
+    2810396,
+    10080
+   ]
+  }
+ },
+ "tones": {
+  "1": {
+   "label": "level",
+   "vn": "ngang",
+   "mark": "no mark",
+   "curve": [
+    -0.1,
+    -0.0,
+    0.2,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    -0.1,
+    -0.3
+   ]
+  },
+  "2": {
+   "label": "high-rising",
+   "vn": "sắc",
+   "mark": "acute (á)",
+   "curve": [
+    1.1,
+    1.4,
+    1.9,
+    2.4,
+    2.9,
+    3.4,
+    4.1,
+    4.7,
+    5.2,
+    5.6,
+    5.8,
+    5.1
+   ]
+  },
+  "3": {
+   "label": "mid-rising",
+   "vn": "hỏi · ngã",
+   "mark": "hook or tilde (ả, ã)",
+   "curve": [
+    -3.3,
+    -3.5,
+    -3.6,
+    -3.5,
+    -3.2,
+    -2.4,
+    -1.3,
+    0.2,
+    2.0,
+    3.6,
+    4.7,
+    4.3
+   ]
+  },
+  "4": {
+   "label": "low-falling",
+   "vn": "huyền",
+   "mark": "grave (à)",
+   "curve": [
+    -3.2,
+    -3.2,
+    -3.3,
+    -3.5,
+    -3.5,
+    -3.5,
+    -3.6,
+    -3.7,
+    -3.7,
+    -3.8,
+    -4.0,
+    -4.0
+   ]
+  },
+  "5": {
+   "label": "low-rising",
+   "vn": "nặng",
+   "mark": "dot below (ạ)",
+   "curve": [
+    -4.3,
+    -4.4,
+    -4.6,
+    -4.7,
+    -4.7,
+    -4.4,
+    -4.0,
+    -3.4,
+    -2.8,
+    -2.4,
+    -2.1,
+    -2.5
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "is-that",
+   "title": "Is that the station?",
+   "goal": "Say what something is, check that you are right, and say what it is not.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-13-r1-02-xa",
+      "text": "xa",
+      "tone": 1,
+      "curve": [
+       0.3,
+       0.2,
+       -0.4,
+       -0.8,
+       -0.9,
+       -0.8,
+       -0.6,
+       -0.2,
+       -0.1,
+       -0.2,
+       -0.2,
+       -0.4
+      ]
+     },
+     "b": {
+      "src": "t-t2-13-r2-02-xa",
+      "text": "xã",
+      "tone": 3,
+      "curve": [
+       -1.5,
+       -2.9,
+       -3.1,
+       -3.3,
+       -2.8,
+       -2.6,
+       -1.8,
+       -0.2,
+       1.6,
+       2.9,
+       3.7,
+       2.8
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r2-03-gio",
+      "text": "giỏ",
+      "tone": 3,
+      "curve": [
+       -3.4,
+       -2.9,
+       -2.3,
+       -3.3,
+       -3.4,
+       -3.0,
+       -2.5,
+       -1.3,
+       0.1,
+       1.5,
+       2.9,
+       3.5
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r1-01-mo",
+      "text": "mơ",
+      "tone": 1,
+      "curve": [
+       -0.5,
+       -1.1,
+       -0.8,
+       -0.7,
+       -1.1,
+       -0.1,
+       -0.6,
+       -0.7,
+       -0.3,
+       0.0,
+       -0.4,
+       -1.2
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-12-r2-07-lo",
+      "text": "ló",
+      "tone": 2,
+      "curve": [
+       1.2,
+       1.6,
+       2.5,
+       2.3,
+       2.9,
+       3.2,
+       3.6,
+       4.7,
+       5.0,
+       5.0,
+       6.1,
+       4.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-24-r1-03-lo",
+      "text": "ló",
+      "tone": 2,
+      "curve": [
+       -0.8,
+       -0.6,
+       -0.3,
+       0.1,
+       0.4,
+       1.1,
+       1.8,
+       2.8,
+       4.2,
+       5.5,
+       4.9,
+       3.8
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r2-04-phu",
+      "text": "phụ",
+      "tone": 5,
+      "curve": [
+       -4.3,
+       -4.5,
+       -4.7,
+       -4.5,
+       -4.2,
+       -3.9,
+       -3.3,
+       -2.7,
+       -2.4,
+       -2.3,
+       -2.1,
+       -2.4
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-do-la-nha-ga-a",
+      "vi": "Đó là nhà ga.",
+      "en": "That's the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     },
+     "tip": "Đó is that. Là joins two names for the same thing: that is the station."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-do-la-khach-san-b",
+      "vi": "Đó là khách sạn.",
+      "en": "That's the (or a) hotel.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.1
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-do-la-nha-bang-a",
+      "vi": "Đó là nhà băng.",
+      "en": "That's the bank.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.95
+     },
+     "answer": "That's the bank.",
+     "options": [
+      "That's the bank.",
+      "That's the railroad station.",
+      "That's the restaurant."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-do-la-nha-ga-phai-khong-a",
+      "vi": "Đó là nhà ga, phải không?",
+      "en": "That's the railroad station, isn't it?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.47
+     },
+     "tip": "Phải không at the end asks if you are right: isn't it?"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-da-phai-a",
+      "vi": "Dạ phải.",
+      "en": "Yes.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.83
+     },
+     "tip": "Phải is correct."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-khong-phai-do-la-nha-bang-a",
+      "vi": "Không phải. Đó là nhà băng.",
+      "en": "No. (Lit. Not correct.) That's the bank.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.8
+     },
+     "tip": "Không phải: not correct."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p2-do-la-nha-ga-phai-khong-a",
+      "vi": "Đó là nhà ga, phải không?",
+      "en": "That's the railroad station, isn't it?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.47
+     },
+     "answer_clip": {
+      "src": "p3-da-phai-a",
+      "vi": "Dạ phải.",
+      "en": "Yes.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.83
+     },
+     "answer": "Dạ phải.",
+     "options": [
+      {
+       "vi": "Dạ phải.",
+       "en": "Yes."
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      },
+      {
+       "vi": "Cám ơn ông.",
+       "en": "Thank you (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-do-khong-phai-la-nha-ga-a",
+      "vi": "Đó không phải là nhà ga.",
+      "en": "That's not the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.6
+     },
+     "tip": "Không phải là: is not."
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p2-do-khong-phai-la-tiem-an-a",
+      "vi": "Đó không phải là tiệm ăn.",
+      "en": "That's not the restaurant.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.61
+     },
+     "answer": "Đó không phải là tiệm ăn.",
+     "options": [
+      "Đó không phải là tiệm ăn.",
+      "Đó là tiệm ăn.",
+      "Đó không phải là nhà băng."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-do-la-truong-hoc-a",
+      "vi": "Đó là trường học.",
+      "en": "That's the school.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     },
+     "tip": "Trường học is school. In stop 1 you met the short form, trường."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-do-la-nha-thuong-phai-khong-a",
+      "vi": "Đó là nhà thương, phải không?",
+      "en": "That's the hospital, isn't it?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "answer": [
+      "đó",
+      "là",
+      "nhà",
+      "thương",
+      "phải",
+      "không"
+     ],
+     "tiles": [
+      "đó",
+      "là",
+      "nhà",
+      "thương",
+      "phải",
+      "không",
+      "tôi",
+      "đi"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-khong-phai-do-la-nha-ga-a",
+      "vi": "Không phải. Đó là nhà ga.",
+      "en": "No. That's the railroad station.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.94
+     },
+     "answer": "No. That's the railroad station.",
+     "options": [
+      "No. That's the railroad station.",
+      "That's not the railroad station.",
+      "That's the railroad station, isn't it?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-do-khong-phai-la-nha-bang-a",
+      "vi": "Đó không phải là nhà băng.",
+      "en": "That's not the bank.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "answer": [
+      "đó",
+      "không",
+      "phải",
+      "là",
+      "nhà",
+      "băng"
+     ],
+     "tiles": [
+      "đó",
+      "không",
+      "phải",
+      "là",
+      "nhà",
+      "băng",
+      "ga",
+      "đi"
+     ]
+    }
+   ],
+   "n": 1
+  },
+  {
+   "id": "where-is-it",
+   "title": "Where is it?",
+   "goal": "Ask where a place is and follow the answer: end of the street, left, right, behind.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-24-r1-04-ho",
+      "text": "hố",
+      "tone": 2,
+      "curve": [
+       2.1,
+       1.2,
+       1.1,
+       1.5,
+       2.0,
+       2.5,
+       3.1,
+       3.8,
+       4.2,
+       4.5,
+       5.1,
+       5.0
+      ]
+     },
+     "b": {
+      "src": "t-t2-24-r2-04-ho",
+      "text": "hồ",
+      "tone": 4,
+      "curve": [
+       -3.8,
+       -3.4,
+       -3.7,
+       -3.7,
+       -3.7,
+       -3.8,
+       -4.0,
+       -4.1,
+       -4.2,
+       -4.0,
+       -3.9,
+       -4.2
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r2-02-gia",
+      "text": "già",
+      "tone": 4,
+      "curve": [
+       -3.6,
+       -3.2,
+       -2.9,
+       -3.1,
+       -3.8,
+       -3.8,
+       -3.8,
+       -3.8,
+       -4.1,
+       -4.0,
+       -3.7,
+       -4.0
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r1-05-phu",
+      "text": "phú",
+      "tone": 2,
+      "curve": [
+       1.4,
+       1.5,
+       1.8,
+       2.3,
+       2.7,
+       3.3,
+       3.8,
+       4.5,
+       5.2,
+       5.7,
+       5.6,
+       4.6
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-13-r2-04-lu",
+      "text": "lử",
+      "tone": 3,
+      "curve": [
+       -3.5,
+       -3.9,
+       -3.9,
+       -2.4,
+       -3.1,
+       -2.7,
+       -1.6,
+       -0.7,
+       0.6,
+       3.0,
+       3.8,
+       4.3
+      ]
+     },
+     "b": {
+      "src": "t-t2-23-r2-04-lu",
+      "text": "lử",
+      "tone": 3,
+      "curve": [
+       -2.9,
+       -3.1,
+       -3.2,
+       -3.0,
+       -3.2,
+       -2.3,
+       -1.4,
+       -0.1,
+       1.8,
+       3.5,
+       4.9,
+       5.1
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-14-r1-04-mu",
+      "text": "mu",
+      "tone": 1,
+      "curve": [
+       0.9,
+       0.2,
+       0.2,
+       -0.0,
+       0.5,
+       0.9,
+       1.0,
+       -0.2,
+       -0.1,
+       -0.1,
+       0.2,
+       0.2
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-xin-loi-ong-a",
+      "vi": "Xin lỗi ông.",
+      "en": "Excuse me. (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.71
+     },
+     "tip": "Xin lỗi: excuse me."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-xin-loi-ong-nha-ga-o-dau-a",
+      "vi": "Xin lỗi ông. Nhà ga ở đâu?",
+      "en": "I beg your pardon. Where is the railroad station? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.49
+     },
+     "tip": "Ở is to be at a place. Ở đâu: is where?"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-nha-ga-o-cuoi-duong-nay-a",
+      "vi": "Nhà ga ở cuối đường nầy.",
+      "en": "The railroad station is at the end of this street.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     },
+     "tip": "Đường is street, nầy is this, cuối is the end."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-khach-san-o-ben-tay-mat-a",
+      "vi": "Khách sạn ở bên tay mặt.",
+      "en": "The hotel is on the right.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "tip": "Tay is hand. Bên tay mặt: on the right-hand side."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-khach-san-o-ben-tay-trai-a",
+      "vi": "Khách sạn ở bên tay trái.",
+      "en": "The hotel is on the left.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.46
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-ben-xe-do-o-ben-tay-trai-a",
+      "vi": "Bến xe đò ở bên tay trái.",
+      "en": "The bus station is on the left.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.68
+     },
+     "answer": "The bus station is on the left.",
+     "options": [
+      "The bus station is on the left.",
+      "The hotel is on the right.",
+      "The bank is on the right."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p2-khach-san-o-ben-tay-mat-a",
+      "vi": "Khách sạn ở bên tay mặt.",
+      "en": "The hotel is on the right.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": "Khách sạn ở bên tay mặt.",
+     "options": [
+      "Khách sạn ở bên tay mặt.",
+      "Khách sạn ở bên tay trái.",
+      "Khách sạn ở cuối đường nầy."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p2-xin-loi-ong-nha-ga-o-dau-a",
+      "vi": "Xin lỗi ông. Nhà ga ở đâu?",
+      "en": "I beg your pardon. Where is the railroad station? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.49
+     },
+     "answer_clip": {
+      "src": "p2-nha-ga-o-cuoi-duong-nay-a",
+      "vi": "Nhà ga ở cuối đường nầy.",
+      "en": "The railroad station is at the end of this street.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     },
+     "answer": "Nhà ga ở cuối đường nầy.",
+     "options": [
+      {
+       "vi": "Nhà ga ở cuối đường nầy.",
+       "en": "The railroad station is at the end of this street."
+      },
+      {
+       "vi": "Đó là nhà ga.",
+       "en": "That's the railroad station."
+      },
+      {
+       "vi": "Dạ phải.",
+       "en": "Yes."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-nha-bang-o-cuoi-duong-nay-a",
+      "vi": "Nhà băng ở cuối đường nầy.",
+      "en": "The bank is at the end of this street.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": [
+      "nhà",
+      "băng",
+      "ở",
+      "cuối",
+      "đường",
+      "nầy"
+     ],
+     "tiles": [
+      "nhà",
+      "băng",
+      "ở",
+      "cuối",
+      "đường",
+      "nầy",
+      "đâu",
+      "tay"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-o-cuoi-duong-nay-ben-tay-mat-a",
+      "vi": "Ở cuối đường nầy, bên tay mặt.",
+      "en": "It's at the end of this street, on the right hand side.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.64
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-khach-san-o-dang-sau-nha-ga-a",
+      "vi": "Khách sạn ở đằng sau nhà ga.",
+      "en": "The hotel is in back of the station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.98
+     },
+     "tip": "Đằng sau: behind."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-khach-san-o-truoc-mat-nha-ga-a",
+      "vi": "Khách sạn ở trước mặt nhà ga.",
+      "en": "The hotel faces the station. or The hotel is in front of the station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.87
+     },
+     "tip": "Trước mặt: in front of, facing."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-nha-bang-o-dang-sau-nha-thuong-a",
+      "vi": "Nhà băng ở đằng sau nhà thương.",
+      "en": "The bank is behind the hospital.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.87
+     },
+     "answer": "The bank is behind the hospital.",
+     "options": [
+      "The bank is behind the hospital.",
+      "The hospital is in front of (or faces) the bank.",
+      "The bank is at the end of this street."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-khach-san-o-ben-tay-trai-a",
+      "vi": "Khách sạn ở bên tay trái.",
+      "en": "The hotel is on the left.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.46
+     },
+     "answer": [
+      "khách",
+      "sạn",
+      "ở",
+      "bên",
+      "tay",
+      "trái"
+     ],
+     "tiles": [
+      "khách",
+      "sạn",
+      "ở",
+      "bên",
+      "tay",
+      "trái",
+      "mặt",
+      "cuối"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Spelling then and now",
+     "body": "The 1967 textbook writes nầy for this. When a speech-recognition model listened to these same recordings it wrote này, the usual spelling today. Expect to see both.",
+     "basis": "Textbook spelling compared with speech-recognition output; not checked by a Vietnamese speaker"
+    }
+   ],
+   "n": 2
+  },
+  {
+   "id": "near-or-far",
+   "title": "Near or far?",
+   "goal": "Ask if something is far, big, new or cheap, and answer yes or no.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-15-r1-03-xa",
+      "text": "xa",
+      "tone": 1,
+      "curve": [
+       -0.3,
+       -0.5,
+       -1.0,
+       -1.2,
+       -1.2,
+       -1.2,
+       -1.2,
+       -1.1,
+       -0.9,
+       -0.9,
+       -1.4,
+       -1.6
+      ]
+     },
+     "b": {
+      "src": "t-t2-15-r2-03-xa",
+      "text": "xạ",
+      "tone": 5,
+      "curve": [
+       -3.9,
+       -3.5,
+       -3.9,
+       -3.7,
+       -3.5,
+       -3.2,
+       -2.8,
+       -2.5,
+       -2.3,
+       -2.0,
+       -2.1,
+       -2.4
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r2-04-mo",
+      "text": "mợ",
+      "tone": 5,
+      "curve": [
+       -2.9,
+       -3.2,
+       -3.5,
+       -4.5,
+       -4.5,
+       -4.1,
+       -3.8,
+       -3.3,
+       -2.9,
+       -2.2,
+       -1.7,
+       -2.1
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r1-02-lo",
+      "text": "lô",
+      "tone": 1,
+      "curve": [
+       -0.2,
+       -1.5,
+       -1.3,
+       -1.1,
+       -0.9,
+       -0.7,
+       -0.7,
+       -1.0,
+       -1.2,
+       -0.6,
+       -1.0,
+       -1.1
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-14-r2-08-lu",
+      "text": "lừ",
+      "tone": 4,
+      "curve": [
+       -4.3,
+       -3.8,
+       -3.5,
+       -3.1,
+       -3.3,
+       -3.2,
+       -3.2,
+       -3.5,
+       -3.6,
+       -3.5,
+       -3.2,
+       -4.2
+      ]
+     },
+     "b": {
+      "src": "t-t2-34-r2-05-lu",
+      "text": "lừ",
+      "tone": 4,
+      "curve": [
+       -4.1,
+       -3.5,
+       -3.1,
+       -3.7,
+       -3.6,
+       -3.5,
+       -3.5,
+       -3.8,
+       -3.5,
+       -3.5,
+       -3.7,
+       -4.3
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r1-02-phu",
+      "text": "phú",
+      "tone": 2,
+      "curve": [
+       2.6,
+       2.5,
+       3.4,
+       3.8,
+       4.1,
+       4.9,
+       4.8,
+       5.4,
+       6.0,
+       6.4,
+       6.7,
+       6.0
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-co-xa-khong-a",
+      "vi": "Có xa không?",
+      "en": "Is it far?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.02
+     },
+     "tip": "Xa is far. Có and không around a describing word make a yes-or-no question."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-da-khong-gan-lam-a",
+      "vi": "Dạ không, gần lắm.",
+      "en": "No, it's near.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "tip": "Gần is near. Lắm is very."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-co-gan-khong-a",
+      "vi": "Có gần không?",
+      "en": "Is it near?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.99
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-da-khong-xa-lam-a",
+      "vi": "Dạ không, xa lắm.",
+      "en": "No, it's far.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.1
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-da-khong-xa-lam-a",
+      "vi": "Dạ không, xa lắm.",
+      "en": "No, it's far.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.1
+     },
+     "answer": "No, it's far.",
+     "options": [
+      "No, it's far.",
+      "No, it's near.",
+      "Is it far?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-khach-san-co-xa-khong-da-xa-lam-a",
+      "vi": "Khách sạn có xa không? Dạ xa lắm.",
+      "en": "Is the hotel far? It's far.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.53
+     },
+     "tip": "What you ask about goes first. To say yes, repeat the word."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-co-lon-khong-a",
+      "vi": "Có lớn không?",
+      "en": "Is it big?",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-da-khong-nho-lam-a",
+      "vi": "Dạ không, nhỏ lắm.",
+      "en": "No, it's small.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.17
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-co-re-khong-a",
+      "vi": "Có rẻ không?",
+      "en": "Is it cheap?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.99
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-da-khong-mac-lam-a",
+      "vi": "Dạ không, mắc lắm.",
+      "en": "No, it's expensive.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.24
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-co-moi-khong-a",
+      "vi": "Có mới không?",
+      "en": "Is it new?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.97
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-da-khong-cu-lam-a",
+      "vi": "Dạ không, cũ lắm.",
+      "en": "No, it's old.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-da-re-lam-a",
+      "vi": "Dạ rẻ lắm.",
+      "en": "It's cheap.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "answer": "It's cheap.",
+     "options": [
+      "It's cheap.",
+      "It's expensive.",
+      "It's small."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p2-da-cu-lam-a",
+      "vi": "Dạ cũ lắm.",
+      "en": "It's old.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.13
+     },
+     "answer": "Dạ cũ lắm.",
+     "options": [
+      "Dạ cũ lắm.",
+      "Dạ mới lắm.",
+      "Dạ lớn lắm."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-khach-san-co-lon-khong-a",
+      "vi": "Khách sạn có lớn không?",
+      "en": "Is the hotel big?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.32
+     },
+     "answer": [
+      "khách",
+      "sạn",
+      "có",
+      "lớn",
+      "không"
+     ],
+     "tiles": [
+      "khách",
+      "sạn",
+      "có",
+      "lớn",
+      "không",
+      "xa",
+      "nhỏ"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-tiem-an-co-re-khong-a",
+      "vi": "Tiệm ăn có rẻ không?",
+      "en": "Is the restaurant cheap?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.49
+     },
+     "answer": "Is the restaurant cheap?",
+     "options": [
+      "Is the restaurant cheap?",
+      "Is the school new?",
+      "Is the hotel far?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-da-khong-co-gi-a",
+      "vi": "Dạ không có gì.",
+      "en": "You're welcome.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     },
+     "tip": "The answer to thank you."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p2-cam-on-ong-a",
+      "vi": "Cám ơn ông.",
+      "en": "Thank you (to a man).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.75
+     },
+     "answer_clip": {
+      "src": "p2-da-khong-co-gi-a",
+      "vi": "Dạ không có gì.",
+      "en": "You're welcome.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     },
+     "answer": "Dạ không có gì.",
+     "options": [
+      {
+       "vi": "Dạ không có gì.",
+       "en": "You're welcome."
+      },
+      {
+       "vi": "Dạ không, xa lắm.",
+       "en": "No, it's far."
+      },
+      {
+       "vi": "Xin lỗi ông.",
+       "en": "Excuse me. (to a man)"
+      }
+     ]
+    }
+   ],
+   "n": 3
+  },
+  {
+   "id": "your-name",
+   "title": "What's your name?",
+   "goal": "Ask someone's name, give yours, and say who someone is.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-25-r1-04-me",
+      "text": "mé",
+      "tone": 2,
+      "curve": [
+       1.7,
+       1.0,
+       2.0,
+       2.6,
+       3.2,
+       3.9,
+       4.3,
+       4.5,
+       5.1,
+       5.5,
+       6.3,
+       4.7
+      ]
+     },
+     "b": {
+      "src": "t-t3-25-r2-04-me",
+      "text": "mẹ",
+      "tone": 5,
+      "curve": [
+       -3.2,
+       -3.8,
+       -3.6,
+       -3.8,
+       -4.1,
+       -3.8,
+       -3.4,
+       -3.2,
+       -2.7,
+       -1.7,
+       -1.6,
+       0.1
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r1-03-gia",
+      "text": "giá",
+      "tone": 2,
+      "curve": [
+       -1.3,
+       -0.1,
+       1.2,
+       1.7,
+       1.6,
+       2.1,
+       2.6,
+       3.0,
+       3.7,
+       5.0,
+       6.0,
+       5.9
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r2-01-mi",
+      "text": "mị",
+      "tone": 5,
+      "curve": [
+       -5.1,
+       -3.4,
+       -4.0,
+       -3.8,
+       -3.5,
+       -3.4,
+       -3.2,
+       -2.7,
+       -2.2,
+       -1.8,
+       -1.4,
+       -1.5
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-12-r1-08-phi",
+      "text": "phi",
+      "tone": 1,
+      "curve": [
+       0.4,
+       0.3,
+       1.1,
+       1.5,
+       1.5,
+       1.9,
+       2.0,
+       1.8,
+       1.6,
+       1.3,
+       0.6,
+       0.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-13-r1-07-phi",
+      "text": "phi",
+      "tone": 1,
+      "curve": [
+       0.3,
+       1.1,
+       0.7,
+       0.9,
+       0.5,
+       0.1,
+       0.7,
+       0.3,
+       -0.4,
+       -0.8,
+       -0.9,
+       -0.7
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-23-r2-05-ha",
+      "text": "hả",
+      "tone": 3,
+      "curve": [
+       -2.3,
+       -2.8,
+       -2.9,
+       -2.7,
+       -1.9,
+       -1.2,
+       -0.5,
+       0.7,
+       1.9,
+       3.3,
+       4.0,
+       4.0
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-xin-loi-ong-ong-ten-gi-a",
+      "vi": "Xin lỗi ông. Ông tên gì?",
+      "en": "Excuse me. What's your name? (to a man)",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     },
+     "tip": "Tên is name. Gì is what."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-ten-hai-a",
+      "vi": "Tôi tên Hải.",
+      "en": "My name is Hai.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-ten-la-phuong-a",
+      "vi": "Tôi tên là Phương.",
+      "en": "My name is Phương.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "tip": "Là is optional here. Both forms mean the same."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-con-ong-ong-ten-gi-a",
+      "vi": "Còn ông, ông tên gì?",
+      "en": "And what's your name? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-xin-loi-ba-ba-ten-gi-a",
+      "vi": "Xin lỗi bà. Bà tên gì?",
+      "en": "Excuse me. What's your name? (to an older or married woman)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.55
+     },
+     "answer": "Excuse me. What's your name? (to an older or married woman)",
+     "options": [
+      "Excuse me. What's your name? (to an older or married woman)",
+      "Excuse me. What's your name? (to a man)",
+      "And what's your name? (to a man)"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-xin-loi-ong-ong-ten-gi-a",
+      "vi": "Xin lỗi ông. Ông tên gì?",
+      "en": "Excuse me. What's your name? (to a man)",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     },
+     "answer_clip": {
+      "src": "p3-toi-ten-hai-a",
+      "vi": "Tôi tên Hải.",
+      "en": "My name is Hai.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "answer": "Tôi tên Hải.",
+     "options": [
+      {
+       "vi": "Tôi tên Hải.",
+       "en": "My name is Hai."
+      },
+      {
+       "vi": "Dạ phải.",
+       "en": "Yes."
+      },
+      {
+       "vi": "Đó là nhà ga.",
+       "en": "That's the railroad station."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-ten-john-smith-a",
+      "vi": "Tôi tên John Smith.",
+      "en": "My name is John Smith.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.2
+     }
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-con-ong-ong-ten-gi-a",
+      "vi": "Còn ông, ông tên gì?",
+      "en": "And what's your name? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": [
+      "còn",
+      "ông",
+      "ông",
+      "tên",
+      "gì"
+     ],
+     "tiles": [
+      "còn",
+      "ông",
+      "ông",
+      "tên",
+      "gì",
+      "là",
+      "tôi"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-do-la-ba-hai-a",
+      "vi": "Đó là bà Hải.",
+      "en": "That's Mrs. Hai.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.24
+     },
+     "tip": "Ông, bà and cô also go in front of a name: Mr., Mrs., Miss."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-do-la-co-lien-a",
+      "vi": "Đó là cô Liên.",
+      "en": "That's Miss Lien.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.17
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p2-do-la-ba-phuong-a",
+      "vi": "Đó là bà Phương.",
+      "en": "That's Mrs. Phuong.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": "Đó là bà Phương.",
+     "options": [
+      "Đó là bà Phương.",
+      "Đó là bà Hải.",
+      "Tôi tên là Phương."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-ong-la-ong-phuong-phai-khong-a",
+      "vi": "Ông là ông Phương, phải không?",
+      "en": "Are you Mr. Phuong? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.75
+     }
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-toi-ten-la-phuong-a",
+      "vi": "Tôi tên là Phương.",
+      "en": "My name is Phương.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "answer": [
+      "tôi",
+      "tên",
+      "là",
+      "phương"
+     ],
+     "tiles": [
+      "tôi",
+      "tên",
+      "là",
+      "phương",
+      "gì",
+      "ông"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-toi-ten-hai-con-ong-ong-ten-gi-a",
+      "vi": "Tôi tên Hải. Còn ông, ông tên gì?",
+      "en": "My name is Hai. And what's your name? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.13
+     },
+     "answer_clip": {
+      "src": "p3-toi-ten-john-smith-a",
+      "vi": "Tôi tên John Smith.",
+      "en": "My name is John Smith.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.2
+     },
+     "answer": "Tôi tên John Smith.",
+     "options": [
+      {
+       "vi": "Tôi tên John Smith.",
+       "en": "My name is John Smith."
+      },
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Tôi đi lại nhà ga.",
+       "en": "I'm going to the railroad station."
+      }
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-toi-cung-ten-la-phuong-a",
+      "vi": "Tôi cũng tên là Phương.",
+      "en": "My name is Phuong, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.28
+     },
+     "answer": "My name is Phuong, too.",
+     "options": [
+      "My name is Phuong, too.",
+      "My name is Phương.",
+      "That's Mrs. Phuong."
+     ]
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "where-from",
+   "title": "American? Vietnamese?",
+   "goal": "Say your nationality, ask about someone else's, and say which languages you speak.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-34-r1-03-ha",
+      "text": "hả",
+      "tone": 3,
+      "curve": [
+       -2.3,
+       -2.3,
+       -2.6,
+       -2.6,
+       -1.9,
+       -1.2,
+       -0.6,
+       0.3,
+       1.2,
+       2.4,
+       3.2,
+       2.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-34-r2-03-ha",
+      "text": "hà",
+      "tone": 4,
+      "curve": [
+       -3.9,
+       -3.5,
+       -3.6,
+       -3.8,
+       -3.7,
+       -3.8,
+       -3.7,
+       -3.4,
+       -3.9,
+       -4.1,
+       -4.1,
+       -4.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r1-01-my",
+      "text": "mỹ",
+      "tone": 3,
+      "curve": [
+       -2.0,
+       -0.8,
+       -2.0,
+       -1.7,
+       -1.3,
+       -0.6,
+       0.3,
+       1.7,
+       3.2,
+       3.6,
+       4.9,
+       3.8
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r2-04-mo",
+      "text": "mờ",
+      "tone": 4,
+      "curve": [
+       -1.8,
+       -3.1,
+       -3.1,
+       -4.0,
+       -4.2,
+       -4.2,
+       -4.1,
+       -4.0,
+       -3.5,
+       -3.4,
+       -4.0,
+       -4.2
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-15-r2-07-no",
+      "text": "nọ",
+      "tone": 5,
+      "curve": [
+       -2.5,
+       -2.9,
+       -3.4,
+       -4.2,
+       -3.9,
+       -3.6,
+       -3.3,
+       -2.7,
+       -2.0,
+       -1.9,
+       -1.6,
+       -1.6
+      ]
+     },
+     "b": {
+      "src": "t-t3-25-r2-05-no",
+      "text": "nọ",
+      "tone": 5,
+      "curve": [
+       -2.3,
+       -4.0,
+       -4.4,
+       -4.6,
+       -4.8,
+       -4.5,
+       -4.3,
+       -3.5,
+       -2.7,
+       -2.1,
+       -1.1,
+       -1.6
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-12-r2-04-gia",
+      "text": "giá",
+      "tone": 2,
+      "curve": [
+       0.1,
+       1.0,
+       1.7,
+       1.5,
+       1.8,
+       2.8,
+       3.9,
+       4.6,
+       5.5,
+       5.5,
+       5.7,
+       5.3
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-nguoi-my-a",
+      "vi": "người Mỹ",
+      "en": "an American",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "tip": "Người is person. Mỹ is America."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-la-nguoi-my-a",
+      "vi": "Tôi là người Mỹ.",
+      "en": "I'm an American.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-ong-la-nguoi-anh-phai-khong-a",
+      "vi": "Ông là người Anh, phải không?",
+      "en": "You're English, aren't you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.36
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-khong-phai-toi-la-nguoi-my-a",
+      "vi": "Không phải. Tôi là người Mỹ.",
+      "en": "No. I'm an American.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-ong-la-nguoi-my-phai-khong-a",
+      "vi": "Ông là người Mỹ, phải không?",
+      "en": "You're an American, aren't you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "answer": "You're an American, aren't you? (to a man)",
+     "options": [
+      "You're an American, aren't you? (to a man)",
+      "You're English, aren't you? (to a man)",
+      "I'm an American."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-ong-la-nguoi-viet-phai-khong-a",
+      "vi": "Ông là người Việt, phải không?",
+      "en": "You're Vietnamese, aren't you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.69
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-la-nguoi-viet-a",
+      "vi": "Tôi là người Việt.",
+      "en": "I'm Vietnamese.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-toi-la-nguoi-viet-a",
+      "vi": "Tôi là người Việt.",
+      "en": "I'm Vietnamese.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "answer": "Tôi là người Việt.",
+     "options": [
+      "Tôi là người Việt.",
+      "Tôi là người Mỹ.",
+      "Ông là người Việt, phải không?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-noi-tieng-viet-a",
+      "vi": "nói tiếng Việt",
+      "en": "speak Vietnamese",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.91
+     },
+     "tip": "Nói is speak. Tiếng is language."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-noi-tieng-anh-a",
+      "vi": "Tôi nói tiếng Anh.",
+      "en": "I speak English.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-ong-noi-tieng-viet-doi-lam-a",
+      "vi": "Ông nói tiếng Việt giỏi lắm!",
+      "en": "You speak Vietnamese very well! (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     },
+     "tip": "Giỏi lắm: very well."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-toi-la-nguoi-my-a",
+      "vi": "Tôi là người Mỹ.",
+      "en": "I'm an American.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "answer": [
+      "tôi",
+      "là",
+      "người",
+      "mỹ"
+     ],
+     "tiles": [
+      "tôi",
+      "là",
+      "người",
+      "mỹ",
+      "nói",
+      "tiếng"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-ong-la-nguoi-anh-phai-khong-a",
+      "vi": "Ông là người Anh, phải không?",
+      "en": "You're English, aren't you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.36
+     },
+     "answer_clip": {
+      "src": "p3-khong-phai-toi-la-nguoi-my-a",
+      "vi": "Không phải. Tôi là người Mỹ.",
+      "en": "No. I'm an American.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "Không phải. Tôi là người Mỹ.",
+     "options": [
+      {
+       "vi": "Không phải. Tôi là người Mỹ.",
+       "en": "No. I'm an American."
+      },
+      {
+       "vi": "Tôi tên Hải.",
+       "en": "My name is Hai."
+      },
+      {
+       "vi": "Dạ không, gần lắm.",
+       "en": "No, it's near."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-cung-noi-tieng-anh-a",
+      "vi": "Tôi cũng nói tiếng Anh.",
+      "en": "I speak English, too.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     }
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-toi-noi-tieng-anh-a",
+      "vi": "Tôi nói tiếng Anh.",
+      "en": "I speak English.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": [
+      "tôi",
+      "nói",
+      "tiếng",
+      "anh"
+     ],
+     "tiles": [
+      "tôi",
+      "nói",
+      "tiếng",
+      "anh",
+      "người",
+      "là"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-co-lien-noi-tieng-anh-doi-lam-a",
+      "vi": "Cô Liên nói tiếng Anh giỏi lắm!",
+      "en": "Miss Lien speaks English very well!",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.74
+     },
+     "answer": "Miss Lien speaks English very well!",
+     "options": [
+      "Miss Lien speaks English very well!",
+      "Mr. Hai speaks English very well!",
+      "I speak English."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Then and now",
+     "body": "Người, tiếng, Mỹ, Anh and Việt Nam are all in a present-day textbook with the same meanings. One word has changed: the 1967 course calls China and Chinese Tàu, and today's textbook uses Trung Quốc and tiếng Trung. These lessons leave Tàu out.",
+     "basis": "Basic Vietnamese (Michigan State University), chapter 2 vocabulary"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "when-arrive",
+   "title": "When did you arrive?",
+   "goal": "Say when you arrived and where you studied, then follow a whole first meeting.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-12-r1-06-de",
+      "text": "dê",
+      "tone": 1,
+      "curve": [
+       -1.3,
+       -0.9,
+       1.2,
+       2.1,
+       1.5,
+       1.2,
+       0.7,
+       0.8,
+       0.9,
+       0.7,
+       0.2,
+       0.6
+      ]
+     },
+     "b": {
+      "src": "t-t2-12-r2-06-de",
+      "text": "dế",
+      "tone": 2,
+      "curve": [
+       -0.4,
+       0.5,
+       1.2,
+       4.1,
+       3.9,
+       4.1,
+       4.8,
+       5.4,
+       5.9,
+       6.7,
+       7.0,
+       6.6
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r1-04-phu",
+      "text": "phù",
+      "tone": 4,
+      "curve": [
+       -1.9,
+       -1.7,
+       -2.1,
+       -2.4,
+       -2.7,
+       -2.8,
+       -2.9,
+       -2.9,
+       -2.9,
+       -3.1,
+       -3.7,
+       -1.9
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r2-04-phu",
+      "text": "phụ",
+      "tone": 5,
+      "curve": [
+       -4.9,
+       -4.8,
+       -5.0,
+       -4.7,
+       -4.5,
+       -4.2,
+       -3.7,
+       -3.0,
+       -2.7,
+       -2.5,
+       -2.4,
+       -2.9
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-45-r1-05-du",
+      "text": "dừ",
+      "tone": 4,
+      "curve": [
+       -3.8,
+       -3.7,
+       -3.1,
+       -2.5,
+       -2.9,
+       -2.7,
+       -2.8,
+       -2.8,
+       -2.8,
+       -2.8,
+       -3.1,
+       -2.2
+      ]
+     },
+     "b": {
+      "src": "t-t3-45-r2-05-du",
+      "text": "dự",
+      "tone": 5,
+      "curve": [
+       -4.0,
+       -4.3,
+       -4.9,
+       -4.2,
+       -4.5,
+       -4.2,
+       -3.6,
+       -3.0,
+       -2.7,
+       -2.5,
+       -2.9,
+       -2.6
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-04-phu",
+      "text": "phủ",
+      "tone": 3,
+      "curve": [
+       -1.8,
+       -2.8,
+       -2.9,
+       -2.4,
+       -1.6,
+       -0.2,
+       0.8,
+       3.4,
+       5.5,
+       7.3,
+       7.9,
+       7.6
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-ong-den-viet-nam-hoi-nao-a",
+      "vi": "Ông đến Việt Nam hồi nào?",
+      "en": "When did you arrive in Vietnam? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "tip": "Đến is arrive. Hồi nào asks when, about the past."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-moi-den-hom-qua-a",
+      "vi": "Tôi mới đến hôm qua.",
+      "en": "I just arrived yesterday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.15
+     },
+     "tip": "Hôm qua is yesterday. Mới before the verb means just. In lesson 3 mới meant new."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-den-tuan-truoc-a",
+      "vi": "Tôi đến tuần trước.",
+      "en": "I arrived last week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.0
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-moi-den-thang-truoc-a",
+      "vi": "Tôi mới đến tháng trước.",
+      "en": "I just arrived last month.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-moi-den-nam-ngoai-a",
+      "vi": "Tôi mới đến năm ngoái.",
+      "en": "I just arrived last year.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.35
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-toi-moi-den-tuan-truoc-a",
+      "vi": "Tôi mới đến tuần trước.",
+      "en": "I just arrived last week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "answer": "I just arrived last week.",
+     "options": [
+      "I just arrived last week.",
+      "I just arrived last month.",
+      "I just arrived yesterday."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-toi-moi-den-nam-ngoai-a",
+      "vi": "Tôi mới đến năm ngoái.",
+      "en": "I just arrived last year.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.35
+     },
+     "answer": "Tôi mới đến năm ngoái.",
+     "options": [
+      "Tôi mới đến năm ngoái.",
+      "Tôi mới đến tuần trước.",
+      "Tôi mới đến hôm qua."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-ong-den-viet-nam-hoi-nao-a",
+      "vi": "Ông đến Việt Nam hồi nào?",
+      "en": "When did you arrive in Vietnam? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "answer_clip": {
+      "src": "p3-toi-moi-den-hom-qua-a",
+      "vi": "Tôi mới đến hôm qua.",
+      "en": "I just arrived yesterday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.15
+     },
+     "answer": "Tôi mới đến hôm qua.",
+     "options": [
+      {
+       "vi": "Tôi mới đến hôm qua.",
+       "en": "I just arrived yesterday."
+      },
+      {
+       "vi": "Tôi là người Mỹ.",
+       "en": "I'm an American."
+      },
+      {
+       "vi": "Tôi tên John Smith.",
+       "en": "My name is John Smith."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-ong-hoc-tieng-viet-o-dau-a",
+      "vi": "Ông học tiếng Việt ở đâu?",
+      "en": "Where did you study Vietnamese? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "tip": "Học is study."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-toi-hoc-o-my-a",
+      "vi": "Tôi học ở Mỹ.",
+      "en": "I studied in America.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.04
+     }
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-ong-den-viet-nam-hoi-nao-a",
+      "vi": "Ông đến Việt Nam hồi nào?",
+      "en": "When did you arrive in Vietnam? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "answer": [
+      "ông",
+      "đến",
+      "việt",
+      "nam",
+      "hồi",
+      "nào"
+     ],
+     "tiles": [
+      "ông",
+      "đến",
+      "việt",
+      "nam",
+      "hồi",
+      "nào",
+      "đâu",
+      "học"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-ong-noi-tieng-viet-doi-lam-ong-hoc-o-dau-vay-a",
+      "vi": "Ông nói tiếng Việt giỏi lắm! Ông học ở đâu vậy?",
+      "en": "You speak Vietnamese very well! (to a man) Where did you study? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.33
+     },
+     "answer_clip": {
+      "src": "p3-da-toi-hoc-o-my-a",
+      "vi": "Dạ tôi học ở Mỹ.",
+      "en": "I studied in America.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.19
+     },
+     "answer": "Dạ tôi học ở Mỹ.",
+     "options": [
+      {
+       "vi": "Dạ tôi học ở Mỹ.",
+       "en": "I studied in America."
+      },
+      {
+       "vi": "Tôi mới đến hôm qua.",
+       "en": "I just arrived yesterday."
+      },
+      {
+       "vi": "Dạ không có gì.",
+       "en": "You're welcome."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p3-ong-den-viet-nam-hoi-nao-toi-moi-den-hom-qua-a",
+      "vi": "Ông đến Việt Nam hồi nào? Tôi mới đến hôm qua.",
+      "en": "When did you arrive in Vietnam? (to a man) I just arrived yesterday.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.67
+     },
+     "question": "When did he arrive?",
+     "answer": "Yesterday",
+     "options": [
+      "Yesterday",
+      "Last week",
+      "Last year"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-toi-cung-hoc-tieng-viet-o-my-a",
+      "vi": "Tôi cũng học tiếng Việt ở Mỹ.",
+      "en": "I studied Vietnamese in America, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.68
+     },
+     "answer": [
+      "tôi",
+      "cũng",
+      "học",
+      "tiếng",
+      "việt",
+      "ở",
+      "mỹ"
+     ],
+     "tiles": [
+      "tôi",
+      "cũng",
+      "học",
+      "tiếng",
+      "việt",
+      "ở",
+      "mỹ",
+      "đến",
+      "người"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-ong-la-nguoi-anh-phai-khong-a",
+      "vi": "Ông là người Anh, phải không?",
+      "en": "You're English, aren't you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.36
+     },
+     "answer_clip": {
+      "src": "p3-khong-phai-toi-la-nguoi-my-a",
+      "vi": "Không phải. Tôi là người Mỹ.",
+      "en": "No. I'm an American.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "Không phải. Tôi là người Mỹ.",
+     "options": [
+      {
+       "vi": "Không phải. Tôi là người Mỹ.",
+       "en": "No. I'm an American."
+      },
+      {
+       "vi": "Dạ tôi học ở Mỹ.",
+       "en": "I studied in America."
+      },
+      {
+       "vi": "Tôi tên Hải.",
+       "en": "My name is Hai."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p3-toi-ten-hai-con-ong-ong-ten-gi-toi-ten-john-smith-a",
+      "vi": "Tôi tên Hải. Còn ông, ông tên gì? Tôi tên John Smith.",
+      "en": "My name is Hai. And what's your name? (to a man) My name is John Smith.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 3.17
+     },
+     "question": "What is the first speaker's name?",
+     "answer": "Hải",
+     "options": [
+      "Hải",
+      "John Smith",
+      "Phương"
+     ]
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "my-family",
+   "title": "My family",
+   "goal": "Name your parents, sister, wife or husband and grandparents, and ask about someone's family.",
+   "steps": [
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-ba-toi-a",
+      "vi": "Tôi đi với ba tôi.",
+      "en": "I'm going with Dad.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     },
+     "tip": "Ba: dad. Với: with. Tôi after a person means my, so ba tôi is my dad."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-ma-toi-a",
+      "vi": "Tôi đi với má tôi.",
+      "en": "I'm going with Mom.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     },
+     "tip": "Má: mom."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-ba-ma-toi-a",
+      "vi": "Tôi đi với ba má tôi.",
+      "en": "I'm going with my folks.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.28
+     },
+     "tip": "Ba má: mom and dad."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p14-toi-di-voi-ma-toi-a",
+      "vi": "Tôi đi với má tôi.",
+      "en": "I'm going with Mom.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     },
+     "answer": "I'm going with Mom.",
+     "options": [
+      "I'm going with Mom.",
+      "I'm going with Dad.",
+      "I'm going with my folks."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-cha-toi-a",
+      "vi": "Tôi đi với cha tôi.",
+      "en": "I'm going with my father.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.22
+     },
+     "tip": "Cha: father."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-me-toi-a",
+      "vi": "Tôi đi với mẹ tôi.",
+      "en": "I'm going with my mother.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.24
+     },
+     "tip": "Mẹ: mother."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-cha-me-toi-a",
+      "vi": "Tôi đi với cha mẹ tôi.",
+      "en": "I'm going with my parents.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "tip": "Cha mẹ: parents."
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p14-toi-di-voi-me-toi-a",
+      "vi": "Tôi đi với mẹ tôi.",
+      "en": "I'm going with my mother.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.24
+     },
+     "answer": "Tôi đi với mẹ tôi.",
+     "options": [
+      "Tôi đi với mẹ tôi.",
+      "Tôi đi với cha tôi.",
+      "Tôi đi với má tôi."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-chi-toi-a",
+      "vi": "Tôi đi với chị tôi.",
+      "en": "I'm going with my older sister.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "tip": "Chị: older sister."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-nha-toi-a",
+      "vi": "Tôi đi với nhà tôi.",
+      "en": "I'm going with my spouse.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "tip": "Nhà tôi, word for word my house: my wife, or my husband."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p14-toi-di-voi-nha-toi-a",
+      "vi": "Tôi đi với nhà tôi.",
+      "en": "I'm going with my spouse.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "answer": "I'm going with my spouse.",
+     "options": [
+      "I'm going with my spouse.",
+      "I'm going with my older sister.",
+      "I'm going with my parents."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-em-trai-co-ay-ten-hoang-a",
+      "vi": "Em trai cô ấy tên Hoàng.",
+      "en": "Her younger brother's name is Hoang.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.38
+     },
+     "tip": "Em: a younger brother or sister. Em trai: younger brother. Cô ấy: she, her."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-ba-ay-la-me-ong-lien-a",
+      "vi": "Bà ấy là mẹ ông Liên.",
+      "en": "She is Mr. Lien's mother.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.28
+     },
+     "tip": "Bà ấy: she, of an older woman."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-ba-ay-la-me-ong-lien-a",
+      "vi": "Bà ấy là mẹ ông Liên.",
+      "en": "She is Mr. Lien's mother.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.28
+     },
+     "question": "Who is she?",
+     "answer": "Mr. Liên's mother",
+     "options": [
+      "Mr. Liên's mother",
+      "Mr. Liên's wife",
+      "Mr. Liên's older sister"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-ba-ma-co-o-dau-a",
+      "vi": "Ba má cô ở đâu?",
+      "en": "Where are your mom and dad?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.09
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-da-chi-toi-o-dang-kia-kia-a",
+      "vi": "Dạ chị tôi ở đằng kia kìa.",
+      "en": "My older sister is right over there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.34
+     },
+     "tip": "Kìa: right there, said while pointing."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-ba-ma-co-o-dau-a",
+      "vi": "Ba má cô ở đâu?",
+      "en": "Where are your mom and dad?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.09
+     },
+     "question": "Who is the speaker asking about?",
+     "answer": "Her mom and dad",
+     "options": [
+      "Her mom and dad",
+      "Her older sister",
+      "Her husband"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-co-vo-roi-a",
+      "vi": "Tôi có vợ rồi.",
+      "en": "I have a wife (already).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.04
+     },
+     "tip": "Có: have. Vợ: wife. Rồi: already. This is how a man says he is married."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-ong-ay-co-vo-roi-phai-khong-a",
+      "vi": "Ông ấy có vợ rồi, phải không?",
+      "en": "He has a wife (already), right?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.57
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-ong-co-may-anh-chi-em-a",
+      "vi": "Ông có mấy anh chị em?",
+      "en": "How many brothers and sisters do you have?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.06
+     },
+     "tip": "Mấy: how many. Anh chị em: older brothers, older sisters and younger ones, so brothers and sisters."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-toi-di-voi-anh-chi-em-toi-a",
+      "vi": "Tôi đi với anh chị em tôi.",
+      "en": "I'm going with my brothers and sisters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     }
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p14-toi-di-voi-ba-ma-toi-a",
+      "vi": "Tôi đi với ba má tôi.",
+      "en": "I'm going with my folks.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.28
+     },
+     "answer": [
+      "tôi",
+      "đi",
+      "với",
+      "ba",
+      "má",
+      "tôi"
+     ],
+     "tiles": [
+      "tôi",
+      "đi",
+      "với",
+      "ba",
+      "má",
+      "tôi",
+      "cha",
+      "chị"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-em-trai-co-ay-ten-hoang-a",
+      "vi": "Em trai cô ấy tên Hoàng.",
+      "en": "Her younger brother's name is Hoang.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.38
+     },
+     "question": "Who is Hoàng?",
+     "answer": "Her younger brother",
+     "options": [
+      "Her younger brother",
+      "Her father",
+      "Her husband"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-ong-noi-a",
+      "vi": "ông nội",
+      "en": "paternal grandfather",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.69
+     },
+     "tip": "Nội: on the father's side."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-ba-noi-a",
+      "vi": "bà nội",
+      "en": "paternal grandmother",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.66
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-ong-ngoai-a",
+      "vi": "ông ngoại",
+      "en": "maternal grandfather",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.74
+     },
+     "tip": "Ngoại: on the mother's side."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p14-ong-ngoai-a",
+      "vi": "ông ngoại",
+      "en": "maternal grandfather",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.74
+     },
+     "answer": "maternal grandfather",
+     "options": [
+      "maternal grandfather",
+      "paternal grandfather",
+      "paternal grandmother"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p14-toi-di-voi-chi-toi-a",
+      "vi": "Tôi đi với chị tôi.",
+      "en": "I'm going with my older sister.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "answer": [
+      "tôi",
+      "đi",
+      "với",
+      "chị",
+      "tôi"
+     ],
+     "tiles": [
+      "tôi",
+      "đi",
+      "với",
+      "chị",
+      "tôi",
+      "má",
+      "em"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Two words for each parent",
+     "body": "These recordings give ba and má as dad and mom, and cha and mẹ as father and mother. Vietnamese has no single word for brother or sister: the word always says older or younger.",
+     "basis": "FSI Vietnamese Basic Course, lesson 14: the English printed beside each word"
+    }
+   ],
+   "n": 7
+  },
+  {
+   "id": "checkpoint",
+   "title": "Checkpoint",
+   "review": true,
+   "goal": "Review the whole stop: 24 questions on what you have met, and no new words.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-04-phu",
+      "text": "phủ",
+      "tone": 3,
+      "curve": [
+       -1.8,
+       -2.8,
+       -2.9,
+       -2.4,
+       -1.6,
+       -0.2,
+       0.8,
+       3.4,
+       5.5,
+       7.3,
+       7.9,
+       7.6
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r2-02-gia",
+      "text": "già",
+      "tone": 4,
+      "curve": [
+       -3.6,
+       -3.2,
+       -2.9,
+       -3.1,
+       -3.8,
+       -3.8,
+       -3.8,
+       -3.8,
+       -4.1,
+       -4.0,
+       -3.7,
+       -4.0
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r2-04-phu",
+      "text": "phụ",
+      "tone": 5,
+      "curve": [
+       -4.3,
+       -4.5,
+       -4.7,
+       -4.5,
+       -4.2,
+       -3.9,
+       -3.3,
+       -2.7,
+       -2.4,
+       -2.3,
+       -2.1,
+       -2.4
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-do-khong-phai-la-nha-ga-a",
+      "vi": "Đó không phải là nhà ga.",
+      "en": "That's not the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.6
+     },
+     "answer": "That's not the railroad station.",
+     "options": [
+      "That's not the railroad station.",
+      "That's the railroad station, isn't it?",
+      "No. (Lit. Not correct.) That's the bank."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-ong-hoc-tieng-viet-o-dau-a",
+      "vi": "Ông học tiếng Việt ở đâu?",
+      "en": "Where did you study Vietnamese? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "answer": [
+      "ông",
+      "học",
+      "tiếng",
+      "việt",
+      "ở",
+      "đâu"
+     ],
+     "tiles": [
+      "ông",
+      "học",
+      "tiếng",
+      "việt",
+      "ở",
+      "đâu",
+      "người",
+      "smith"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-ong-la-nguoi-anh-phai-khong-a",
+      "vi": "Ông là người Anh, phải không?",
+      "en": "You're English, aren't you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.36
+     },
+     "answer_clip": {
+      "src": "p3-khong-phai-toi-la-nguoi-my-a",
+      "vi": "Không phải. Tôi là người Mỹ.",
+      "en": "No. I'm an American.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "Không phải. Tôi là người Mỹ.",
+     "options": [
+      {
+       "vi": "Không phải. Tôi là người Mỹ.",
+       "en": "No. I'm an American."
+      },
+      {
+       "vi": "Tôi tên Hải.",
+       "en": "My name is Hai."
+      },
+      {
+       "vi": "Dạ không, gần lắm.",
+       "en": "No, it's near."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-co-lon-khong-a",
+      "vi": "Có lớn không?",
+      "en": "Is it big?",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     },
+     "answer": [
+      "có",
+      "lớn",
+      "không"
+     ],
+     "tiles": [
+      "có",
+      "lớn",
+      "không",
+      "là",
+      "trai"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p2-xin-loi-ong-nha-ga-o-dau-a",
+      "vi": "Xin lỗi ông. Nhà ga ở đâu?",
+      "en": "I beg your pardon. Where is the railroad station? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.49
+     },
+     "answer_clip": {
+      "src": "p2-nha-ga-o-cuoi-duong-nay-a",
+      "vi": "Nhà ga ở cuối đường nầy.",
+      "en": "The railroad station is at the end of this street.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     },
+     "answer": "Nhà ga ở cuối đường nầy.",
+     "options": [
+      {
+       "vi": "Nhà ga ở cuối đường nầy.",
+       "en": "The railroad station is at the end of this street."
+      },
+      {
+       "vi": "Đó là nhà ga.",
+       "en": "That's the railroad station."
+      },
+      {
+       "vi": "Dạ phải.",
+       "en": "Yes."
+      }
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p2-da-khong-gan-lam-a",
+      "vi": "Dạ không, gần lắm.",
+      "en": "No, it's near.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": "Dạ không, gần lắm.",
+     "options": [
+      "Dạ không, gần lắm.",
+      "Dạ không, cũ lắm.",
+      "Dạ không, nhỏ lắm."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-do-la-nha-ga-a",
+      "vi": "Đó là nhà ga.",
+      "en": "That's the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     },
+     "answer": [
+      "đó",
+      "là",
+      "nhà",
+      "ga"
+     ],
+     "tiles": [
+      "đó",
+      "là",
+      "nhà",
+      "ga",
+      "cô",
+      "lỗi"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p3-toi-ten-hai-con-ong-ong-ten-gi-a",
+      "vi": "Tôi tên Hải. Còn ông, ông tên gì?",
+      "en": "My name is Hai. And what's your name? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.13
+     },
+     "answer_clip": {
+      "src": "p3-toi-ten-john-smith-a",
+      "vi": "Tôi tên John Smith.",
+      "en": "My name is John Smith.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.2
+     },
+     "answer": "Tôi tên John Smith.",
+     "options": [
+      {
+       "vi": "Tôi tên John Smith.",
+       "en": "My name is John Smith."
+      },
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Tôi đi lại nhà ga.",
+       "en": "I'm going to the railroad station."
+      }
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-khong-phai-toi-la-nguoi-my-a",
+      "vi": "Không phải. Tôi là người Mỹ.",
+      "en": "No. I'm an American.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "No. I'm an American.",
+     "options": [
+      "No. I'm an American.",
+      "You're Vietnamese, aren't you? (to a man)",
+      "You're English, aren't you? (to a man)"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-toi-ten-hai-a",
+      "vi": "Tôi tên Hải.",
+      "en": "My name is Hai.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "answer": "Tôi tên Hải.",
+     "options": [
+      "Tôi tên Hải.",
+      "Tôi tên là Phương.",
+      "Tôi tên John Smith."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p2-xin-loi-ong-a",
+      "vi": "Xin lỗi ông.",
+      "en": "Excuse me. (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.71
+     },
+     "answer": [
+      "xin",
+      "lỗi",
+      "ông"
+     ],
+     "tiles": [
+      "xin",
+      "lỗi",
+      "ông",
+      "là",
+      "chị"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p14-ba-ma-co-o-dau-a",
+      "vi": "Ba má cô ở đâu?",
+      "en": "Where are your mom and dad?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.09
+     },
+     "answer": "Where are your mom and dad?",
+     "options": [
+      "Where are your mom and dad?",
+      "I'm going with my folks.",
+      "Where did you study Vietnamese? (to a man)"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p2-do-la-nha-ga-phai-khong-a",
+      "vi": "Đó là nhà ga, phải không?",
+      "en": "That's the railroad station, isn't it?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.47
+     },
+     "answer_clip": {
+      "src": "p3-da-phai-a",
+      "vi": "Dạ phải.",
+      "en": "Yes.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.83
+     },
+     "answer": "Dạ phải.",
+     "options": [
+      {
+       "vi": "Dạ phải.",
+       "en": "Yes."
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      },
+      {
+       "vi": "Cám ơn ông.",
+       "en": "Thank you (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p3-toi-ten-hai-con-ong-ong-ten-gi-toi-ten-john-smith-a",
+      "vi": "Tôi tên Hải. Còn ông, ông tên gì? Tôi tên John Smith.",
+      "en": "My name is Hai. And what's your name? (to a man) My name is John Smith.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 3.17
+     },
+     "question": "What is the first speaker's name?",
+     "answer": "Hải",
+     "options": [
+      "Hải",
+      "John Smith",
+      "Phương"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-xin-loi-ong-ong-ten-gi-a",
+      "vi": "Xin lỗi ông. Ông tên gì?",
+      "en": "Excuse me. What's your name? (to a man)",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     },
+     "answer": "Excuse me. What's your name? (to a man)",
+     "options": [
+      "Excuse me. What's your name? (to a man)",
+      "And what's your name? (to a man)",
+      "I beg your pardon. Where is the railroad station? (to a man)"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p14-toi-di-voi-anh-chi-em-toi-a",
+      "vi": "Tôi đi với anh chị em tôi.",
+      "en": "I'm going with my brothers and sisters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "answer": [
+      "tôi",
+      "đi",
+      "với",
+      "anh",
+      "chị",
+      "em",
+      "tôi"
+     ],
+     "tiles": [
+      "tôi",
+      "đi",
+      "với",
+      "anh",
+      "chị",
+      "em",
+      "tôi",
+      "lớn",
+      "nam"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-toi-den-tuan-truoc-a",
+      "vi": "Tôi đến tuần trước.",
+      "en": "I arrived last week.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.0
+     },
+     "answer": "Tôi đến tuần trước.",
+     "options": [
+      "Tôi đến tuần trước.",
+      "Tôi mới đến tháng trước.",
+      "Tôi mới đến hôm qua."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p14-da-chi-toi-o-dang-kia-kia-a",
+      "vi": "Dạ chị tôi ở đằng kia kìa.",
+      "en": "My older sister is right over there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.34
+     },
+     "answer": "Dạ chị tôi ở đằng kia kìa.",
+     "options": [
+      "Dạ chị tôi ở đằng kia kìa.",
+      "Tôi đi với anh chị em tôi.",
+      "Khách sạn ở đằng sau nhà ga."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p3-toi-cung-noi-tieng-anh-a",
+      "vi": "Tôi cũng nói tiếng Anh.",
+      "en": "I speak English, too.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     },
+     "answer": [
+      "tôi",
+      "cũng",
+      "nói",
+      "tiếng",
+      "anh"
+     ],
+     "tiles": [
+      "tôi",
+      "cũng",
+      "nói",
+      "tiếng",
+      "anh",
+      "băng",
+      "lắm"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p2-khach-san-o-ben-tay-mat-a",
+      "vi": "Khách sạn ở bên tay mặt.",
+      "en": "The hotel is on the right.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": "Khách sạn ở bên tay mặt.",
+     "options": [
+      "Khách sạn ở bên tay mặt.",
+      "Khách sạn ở bên tay trái.",
+      "Ở cuối đường nầy, bên tay mặt."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-co-xa-khong-a",
+      "vi": "Có xa không?",
+      "en": "Is it far?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.02
+     },
+     "answer": "Is it far?",
+     "options": [
+      "Is it far?",
+      "Is it cheap?",
+      "Is it big?"
+     ]
+    }
+   ],
+   "n": 8
+  }
+ ]
+}

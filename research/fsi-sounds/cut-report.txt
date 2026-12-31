@@ -1,0 +1,94 @@
+tape 4 chart 15D: no mimicry row of 10 syllables found
+tape 4 19D mimicry: the pitch does not follow the printed row; row not used
+
+tape 1: 318 syllables placed, 174 as whole clips, 174 measured
+mean formants per vowel (F1, F2 Hz): {'a': [901, 1491], 'e': [702, 1794], 'i': [337, 2180], 'o': [770, 1115], 'u': [363, 919], 'ê': [442, 1971], 'ô': [527, 886], 'ơ': [578, 1333], 'ư': [387, 1339]}
+vowel check, leave-one-out (rows = printed vowel, columns = closest vowel):
+        i    ê    e    a    o    ô    u    ư    ơ
+    i  34    1    0    0    0    0    0    0    0
+    ê   0   31    0    0    0    0    0    0    0
+    e   0    3   28    0    0    0    0    0    0
+    a   0    0    0   27    0    0    0    0    0
+    o   0    0    0    0   11    0    0    0    0
+    ô   0    0    0    0    0    7    0    0    0
+    u   1    0    0    0    0    0   10    0    0
+    ư   0    0    0    0    0    0    0    9    0
+    ơ   0    0    0    0    0    0    0    0   12
+agreement: 169/174
+
+tape 4: 214 clips, level tone 140 Hz
+tone check (rows = printed tone, columns = closest curve):
+      (1)  (2)  (3)  (4)  (5)
+  (1)  60    0    1    1    1
+  (2)   0   35    0    2    0
+  (3)   0    1   55    0    0
+  (4)   1    0    0   37    1
+  (5)   1    0    0    1   17
+pitch agrees: 204 / 214 | spelling read the same by machine: 181 / 214
+   not usable: s4-12a-01-ba             'ba' printed (1) pitch (5) ocr True heard Ba
+   not usable: s4-12d-05-bi             'bị' printed (5) pitch (4) ocr False heard bị
+   not usable: s4-19d-01-nha            'nha' printed (1) pitch (1) ocr True heard Nhà
+   not usable: s4-19d-02-nha            'nhà' printed (4) pitch (4) ocr True heard nhà
+   not usable: s4-19d-03-nhi            'nhì' printed (4) pitch (5) ocr True heard nhẹ
+   not usable: s4-19d-04-nhe            'nhẹ' printed (5) pitch (1) ocr False heard nhò
+   not usable: s4-19d-05-nho            'nho' printed (1) pitch (3) ocr True heard nhỏ
+   not usable: s4-19d-06-nho            'nhỏ' printed (3) pitch (2) ocr True heard nhớ
+   not usable: s4-19d-07-nho            'nhớ' printed (2) pitch (4) ocr True heard nhờ
+   not usable: s4-19d-08-nho            'nhờ' printed (4) pitch (1) ocr True heard như
+   not usable: s4-19d-09-nhu            'như' printed (1) pitch (4) ocr True heard nhì
+   not usable: s4-20d-08-su             'sứ' printed (2) pitch (4) ocr True heard sừ
+   not usable: s4-22a-07-cu             'cũ' printed (3) pitch (3) ocr False heard củ
+   not usable: s4-22d-07-cu             'cũ' printed (3) pitch (3) ocr False heard củ
+   not usable: s4-24a-02-ga             'gả' printed (3) pitch (3) ocr False heard gá
+   not usable: s4-24a-07-go             'gổ' printed (3) pitch (3) ocr False heard ghô
+   not usable: s4-24d-02-ga             'gả' printed (3) pitch (3) ocr False heard None
+   not usable: s4-24d-07-go             'gổ' printed (3) pitch (3) ocr False heard None
+   not usable: s4-25a-05-ngo            'ngổ' printed (3) pitch (3) ocr False heard ngủ
+   not usable: s4-25d-05-ngo            'ngổ' printed (3) pitch (3) ocr False heard None
+
+row check by speech recognition:
+  2A familiarization      6/ 7 consonants,  3 spelled the same | mi phi xi ni ly di hi | Mi Phi Thi Ni Li Ye He
+  2B mimicry              7/ 7 consonants,  3 spelled the same | mi phi xi ni ly di hi | mi phi si ni li ye he
+  3A familiarization      5/ 6 consonants,  5 spelled the same | mê phê xê nê lê hê | MÊ PHÊ CÊ NÊ LÊ HÊ
+  3C mimicry              6/ 7 consonants,  3 spelled the same | mê phê xê nê lê dê hê | MÝ PHÝ CÊ NÊ LÊ YÊ HÊ
+  4A familiarization      4/ 5 consonants,  0 spelled the same | me phe xe ne le | Má Fé Thé Né Lé
+  4C mimicry              7/ 7 consonants,  0 spelled the same | me phe xe ne le de he | Má phá sá ná lá ye há
+  5A familiarization      3/ 3 consonants,  0 spelled the same | ma pha xa | Má Fa Sa
+  5C mimicry              7/ 7 consonants,  3 spelled the same | ma pha xa na la gia ha | Má phá sa na la ya ha
+  6A familiarization      0/ 2 consonants,  0 spelled the same | pho xo | há há
+  6C mimicry              7/ 7 consonants,  0 spelled the same | mo pho xo no lo do ho | Ma fa sa na la ya ha
+  7C mimicry              7/ 7 consonants,  0 spelled the same | mô phô xô nô lô dô hô | Mâu phố sâu nâu lâu yếu hâu
+  8A familiarization      1/ 1 consonants,  0 spelled the same | xu | Seoul
+  8B mimicry              7/ 7 consonants,  1 spelled the same | mu phu xu nu lu du hu | Mu Phú Su Nú Lú Yú Hú
+  9A familiarization      0/ 1 consonants,  0 spelled the same | xư | Từ
+  9C mimicry              7/ 7 consonants,  6 spelled the same | mư phư xư nư lư dư hư | Mư Phư Sư Nư Lư Dư Hư
+  10A familiarization     2/ 2 consonants,  0 spelled the same | phơ xơ | Phở Sở
+  10C mimicry             7/ 7 consonants,  0 spelled the same | mơ phơ xơ nơ lơ giơ hơ | Mở pha sa na la ya ha
+  12A familiarization    10/10 consonants,  9 spelled the same | ba bà bế bể bị bổ bộ bò bỏ bờ | Ba bà bê bể bị bổ bộ bò bỏ bờ
+  12D mimicry             9/10 consonants,  7 spelled the same | ba bà bế bể bị bổ bộ bò bỏ bờ | ba bà bê bể bị bổ bọ bò bờ
+  13A familiarization     6/ 6 consonants,  0 spelled the same | va và về vô vỡ vợ | VIA VIA VIE VIO VIA VIA
+  13D mimicry             0/ 6 consonants,  0 spelled the same | va và về vô vỡ vợ | Ả Ả Ả Ả Ả Ả Ả
+  14A familiarization     8/ 8 consonants,  5 spelled the same | tà tế tệ tô tú tủ tò từ | Tà tế tệ tố tú tủ tờ tự
+  14D mimicry             8/ 8 consonants,  6 spelled the same | tà tế tệ tô tú tủ tò từ | Tà tế tệ tô tú tủ tờ tư
+  15A familiarization    10/10 consonants,  7 spelled the same | tha thả thê thế thi thì thu thủ thơ thợ | Tha thả thê thê thi thị thù thủ thơ thợ
+  16A familiarization     7/ 7 consonants,  7 spelled the same | đã để đệ đi đồ đó đò | Đã để đệ đi đồ đó đò
+  16D mimicry             7/ 7 consonants,  7 spelled the same | đã để đệ đi đồ đó đò | Đã để đệ đi đồ đó đò
+  17A familiarization     8/11 consonants,  8 spelled the same | cha chả chà chê chi chỉ chị cho chủ chớ chợ | Cha trả trà chê chi chỉ chị cho chú chớ chợ
+  17D mimicry             4/11 consonants,  8 spelled the same | cha chả chà chê chi chỉ chị cho chủ chớ chợ | Cha trả trà chê chi chỉ trị cho chủ chớ chợ
+  18A familiarization     5/ 8 consonants,  3 spelled the same | tra trả trà tre trễ tro trù trở | Tra trả trả te tế trò đù trở
+  18D mimicry             7/ 8 consonants,  6 spelled the same | tra trả trà tre trễ tro trù trở | Cà trả trà tre trễ trò trù trở
+  19A familiarization     9/ 9 consonants,  8 spelled the same | nha nhà nhì nhẹ nho nhỏ nhớ nhờ như | Nha nha nhì nhẹ nho nhỏ nhớ nhờ như
+  19D mimicry             9/ 9 consonants,  6 spelled the same | nha nhà nhì nhẹ nho nhỏ nhớ nhờ như | Nhà nhà nhẹ nhò nhỏ nhớ nhờ như nhì
+  20A familiarization     8/ 8 consonants,  6 spelled the same | sa sẽ sĩ so sọ số sờ sứ | Sa sẻ sỉ so sọ số sờ sứ
+  20D mimicry             8/ 8 consonants,  5 spelled the same | sa sẽ sĩ so sọ số sờ sứ | Sa sẻ sỉ so sọ số sờ sừ
+  21A familiarization     5/ 5 consonants,  3 spelled the same | ra rẻ rễ rõ rô | Ra rẽ rẽ rõ rô
+  21D mimicry             5/ 5 consonants,  4 spelled the same | ra rẻ rễ rõ rô | Ra rẽ rễ rõ rô
+  22A familiarization     9/ 9 consonants,  7 spelled the same | cá cà ký kỹ có cô cũ cơ cứ | Cá cà kí kỹ có cô củ cơ cứ
+  22D mimicry             9/ 9 consonants,  8 spelled the same | cá cà ký kỹ có cô cũ cơ cứ | Cá cà ký kỹ có cô củ cơ cứ
+  23A familiarization     7/ 7 consonants,  4 spelled the same | khá khi khí kho khó khổ khu | Khá khí khí khó khó khổ khú
+  23D mimicry             7/ 7 consonants,  5 spelled the same | khá khi khí kho khó khổ khu | Khá khi khi khó khó khổ khu
+  24A familiarization     6/ 7 consonants,  1 spelled the same | ga gả gà ghi ghé ghế gổ | Gá gá gá gí ghé ghê ghô
+  24D mimicry             5/ 7 consonants,  0 spelled the same | ga gả gà ghi ghé ghế gổ | G G G G G LÔU
+  25A familiarization     7/ 7 consonants,  4 spelled the same | nga nghe nghi nghĩ ngổ ngó ngủ | Nga nga nghi nghỉ ngủ ngó ngủ
+  25D mimicry             6/ 7 consonants,  3 spelled the same | nga nghe nghi nghĩ ngổ ngó ngủ | Nghe nghe nghỉ ngủ ngó ngủ
+usable clips: 363 of 388

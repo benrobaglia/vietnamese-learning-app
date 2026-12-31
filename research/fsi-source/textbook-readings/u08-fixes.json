@@ -1,0 +1,47 @@
+{
+ "use": {
+  "Tôi muốn mươn cuốn nầy.": "Tôi muốn mượn cuốn nầy.",
+  "Cái nầy giá hai trám sáu mươi đồng, phải không?": "Cái nầy giá hai trăm sáu mươi đồng, phải không?",
+  "Cái nầy giá hai trám sáu, phải không?": "Cái nầy giá hai trăm sáu, phải không?",
+  "Tôi gởi bốn trám ba.": "Tôi gởi bốn trăm ba.",
+  "Tôi có mười cái": "Tôi có mười cái.",
+  "Tôi cũng chưa hiểu (nữa).": "Tôi cũng chưa hiểu nữa.",
+  "Bà Đoàn cũng lại (nữa).": "Bà Đoàn cũng lại nữa.",
+  "Ông Hải cũng chưa biết (nữa).": "Ông Hải cũng chưa biết nữa.",
+  "Dạ ông Đoàn cũng có xe hơi (nữa).": "Dạ ông Đoàn cũng có xe hơi nữa.",
+  "Dạ cô Liên cũng muốn đi ngay (nữa).": "Dạ cô Liên cũng muốn đi ngay nữa.",
+  "Dạ chiếc đó cũng tốt (nữa).": "Dạ chiếc đó cũng tốt nữa.",
+  "Dạ ông Liên cũng phải có mặt ở đó (nữa).": "Dạ ông Liên cũng phải có mặt ở đó nữa."
+ },
+ "drop": [
+  "Tôi cũng đi lại nhà ga (nữa).",
+  "Ông cho tôi coi. ...Thôi được. Tôi mua cái nầy."
+ ],
+ "respell": {
+  "cảm": "cám",
+  "này": "nầy",
+  "từ": "tự",
+  "lẻ": "lẽ",
+  "gửi": "gởi"
+ },
+ "aliases": {
+  "quay": "coi",
+  "diem": "dien",
+  "tri": "chi",
+  "gui": "goi",
+  "tim": "tiem",
+  "go": "goi",
+  "ral": "grall"
+ },
+ "en": {
+  "Cái đó giá bốn trăm ba.": "That one costs 430.",
+  "Cái nầy giá hai trăm sáu, phải không?": "This one costs 260, doesn't it?",
+  "Ông Hải muốn mượn bốn ngàn tám.": "Mr. Hai wants to borrow 4800.",
+  "Tôi gởi bốn trăm ba.": "I'm sending 430.",
+  "Cái đó giá một trăm tư, phải không?": "That one costs 140, doesn't it?",
+  "Cái nầy giá hai ngàn bảy.": "This one costs 2700.",
+  "Chiếc đó giá một ngàn rưỡi.": "That one costs 1500.",
+  "Tôi có sáu trăm chín.": "I have 690.",
+  "Cái đó giá ba trăm mốt.": "That one costs 310."
+ }
+}

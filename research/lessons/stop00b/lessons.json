@@ -1,0 +1,6671 @@
+{
+ "stop": 0,
+ "station": "Chợ Lớn",
+ "title": "Endings and vowel pairs",
+ "built": "2026-12-30",
+ "credits": [
+  "Audio and words: FSI Vietnamese Basic Course, Guide to Pronunciation (tapes 1, 4, 6 and 7) and lessons 2 to 15 (1967, US public domain). Southern Vietnamese."
+ ],
+ "manifests": [
+  "fsi-lesson03",
+  "fsi-lesson04",
+  "fsi-lesson05",
+  "fsi-lesson02",
+  "fsi-lesson06",
+  "fsi-lesson11",
+  "fsi-lesson15"
+ ],
+ "audio": {
+  "file": "audio.wav",
+  "rate": 16000,
+  "clips": {
+   "e-s6-27a-01-tim": [
+    0,
+    8640
+   ],
+   "e-s6-27a-02-em": [
+    9440,
+    9120
+   ],
+   "e-s6-27a-03-kem": [
+    19360,
+    8800
+   ],
+   "e-s6-27a-04-tam": [
+    28960,
+    8800
+   ],
+   "e-s6-27a-05-gium": [
+    38560,
+    10080
+   ],
+   "e-s6-27a-06-hom": [
+    49440,
+    7840
+   ],
+   "e-s6-27a-07-tom": [
+    58080,
+    7999
+   ],
+   "e-s6-27a-08-com": [
+    66879,
+    8480
+   ],
+   "e-s6-27m-01-tim": [
+    76159,
+    8480
+   ],
+   "e-s6-27m-02-em": [
+    85439,
+    9920
+   ],
+   "e-s6-27m-03-kem": [
+    96159,
+    9120
+   ],
+   "e-s6-27m-04-tam": [
+    106079,
+    9120
+   ],
+   "e-s6-27m-05-gium": [
+    115999,
+    9600
+   ],
+   "e-s6-27m-06-hom": [
+    126399,
+    8800
+   ],
+   "e-s6-27m-07-tom": [
+    135999,
+    8800
+   ],
+   "e-s6-27m-08-com": [
+    145599,
+    9120
+   ],
+   "e-s6-28a-01-kinh": [
+    155519,
+    9920
+   ],
+   "e-s6-28a-02-dinh": [
+    166239,
+    11200
+   ],
+   "e-s6-28a-03-tinh": [
+    178239,
+    9920
+   ],
+   "e-s6-28a-04-anh": [
+    188959,
+    9440
+   ],
+   "e-s6-28a-05-hanh": [
+    199199,
+    8800
+   ],
+   "e-s6-28a-06-ranh": [
+    208799,
+    9760
+   ],
+   "e-s6-28a-07-in": [
+    219359,
+    8640
+   ],
+   "e-s6-28a-08-xin": [
+    228799,
+    8480
+   ],
+   "e-s6-28a-09-chin": [
+    238079,
+    9920
+   ],
+   "e-s6-28a-10-den": [
+    248799,
+    9280
+   ],
+   "e-s6-28a-11-ben": [
+    258879,
+    11040
+   ],
+   "e-s6-28m-01-kinh": [
+    270719,
+    10400
+   ],
+   "e-s6-28m-02-dinh": [
+    281919,
+    9920
+   ],
+   "e-s6-28m-03-tinh": [
+    292639,
+    9280
+   ],
+   "e-s6-28m-04-anh": [
+    302719,
+    8480
+   ],
+   "e-s6-28m-05-hanh": [
+    311999,
+    7840
+   ],
+   "e-s6-28m-06-ranh": [
+    320639,
+    9920
+   ],
+   "e-s6-28m-07-in": [
+    331359,
+    8320
+   ],
+   "e-s6-28m-08-xin": [
+    340479,
+    8480
+   ],
+   "e-s6-28m-09-chin": [
+    349759,
+    8960
+   ],
+   "e-s6-28m-10-den": [
+    359519,
+    10240
+   ],
+   "e-s6-28m-11-ben": [
+    370559,
+    9920
+   ],
+   "e-s6-29a-01-hang": [
+    381279,
+    9600
+   ],
+   "e-s6-29a-02-dang": [
+    391679,
+    10080
+   ],
+   "e-s6-29a-03-thang": [
+    402559,
+    8640
+   ],
+   "e-s6-29a-04-ken": [
+    411999,
+    9280
+   ],
+   "e-s6-29a-05-ngan": [
+    422079,
+    10560
+   ],
+   "e-s6-29a-06-con": [
+    433439,
+    10240
+   ],
+   "e-s6-29a-07-don": [
+    444479,
+    10400
+   ],
+   "e-s6-29a-08-on": [
+    455679,
+    10080
+   ],
+   "e-s6-29a-09-lon": [
+    466559,
+    9760
+   ],
+   "e-s6-29a-10-son": [
+    477119,
+    9120
+   ],
+   "e-s6-29m-01-hang": [
+    487039,
+    8800
+   ],
+   "e-s6-29m-02-dang": [
+    496639,
+    10400
+   ],
+   "e-s6-29m-03-thang": [
+    507839,
+    9760
+   ],
+   "e-s6-29m-04-ken": [
+    518399,
+    9601
+   ],
+   "e-s6-29m-05-ngan": [
+    528800,
+    10400
+   ],
+   "e-s6-29m-06-con": [
+    540000,
+    10080
+   ],
+   "e-s6-29m-07-don": [
+    550880,
+    9920
+   ],
+   "e-s6-29m-08-on": [
+    561600,
+    10080
+   ],
+   "e-s6-29m-09-lon": [
+    572480,
+    10881
+   ],
+   "e-s6-29m-10-son": [
+    584161,
+    9760
+   ],
+   "e-s6-30a-01-lam": [
+    594721,
+    9920
+   ],
+   "e-s6-30a-02-nam": [
+    605441,
+    10080
+   ],
+   "e-s6-30a-03-mang": [
+    616321,
+    9760
+   ],
+   "e-s6-30a-04-thang": [
+    626881,
+    8480
+   ],
+   "e-s6-30a-05-trang": [
+    636161,
+    8320
+   ],
+   "e-s6-30a-06-dang": [
+    645281,
+    9280
+   ],
+   "e-s6-30a-07-an": [
+    655361,
+    8480
+   ],
+   "e-s6-30a-09-ban": [
+    664641,
+    8800
+   ],
+   "e-s6-30a-10-can": [
+    674241,
+    8160
+   ],
+   "e-s6-30m-01-lam": [
+    683201,
+    9600
+   ],
+   "e-s6-30m-02-nam": [
+    693601,
+    9599
+   ],
+   "e-s6-30m-03-mang": [
+    704000,
+    9760
+   ],
+   "e-s6-30m-04-thang": [
+    714560,
+    8320
+   ],
+   "e-s6-30m-05-trang": [
+    723680,
+    8480
+   ],
+   "e-s6-30m-06-dang": [
+    732960,
+    9760
+   ],
+   "e-s6-30m-07-an": [
+    743520,
+    8960
+   ],
+   "e-s6-30m-09-ban": [
+    753280,
+    8800
+   ],
+   "e-s6-30m-10-can": [
+    762880,
+    7680
+   ],
+   "e-s6-31a-02-can": [
+    771360,
+    9120
+   ],
+   "e-s6-31a-03-ban": [
+    781280,
+    9760
+   ],
+   "e-s6-31a-04-han": [
+    791840,
+    8800
+   ],
+   "e-s6-31a-05-van": [
+    801440,
+    9280
+   ],
+   "e-s6-31a-08-tan": [
+    811520,
+    8320
+   ],
+   "e-s6-31m-01-dang": [
+    820640,
+    9920
+   ],
+   "e-s6-31m-02-can": [
+    831360,
+    9440
+   ],
+   "e-s6-31m-03-ban": [
+    841600,
+    9760
+   ],
+   "e-s6-31m-04-han": [
+    852160,
+    7840
+   ],
+   "e-s6-31m-05-van": [
+    860800,
+    9120
+   ],
+   "e-s6-31m-06-ngan": [
+    870720,
+    8640
+   ],
+   "e-s6-31m-08-tan": [
+    880160,
+    8000
+   ],
+   "e-s6-32a-01-kip": [
+    888960,
+    6720
+   ],
+   "e-s6-32a-02-bep": [
+    896480,
+    7840
+   ],
+   "e-s6-32a-03-dep": [
+    905120,
+    8000
+   ],
+   "e-s6-32a-04-gap": [
+    913920,
+    6720
+   ],
+   "e-s6-32a-05-ap": [
+    921440,
+    5600
+   ],
+   "e-s6-32a-06-chap": [
+    927840,
+    7360
+   ],
+   "e-s6-32a-07-dap": [
+    936000,
+    8160
+   ],
+   "e-s6-32a-08-giup": [
+    944960,
+    6240
+   ],
+   "e-s6-32a-09-lop": [
+    952000,
+    8320
+   ],
+   "e-s6-32m-01-kip": [
+    961120,
+    7039
+   ],
+   "e-s6-32m-02-bep": [
+    968959,
+    8000
+   ],
+   "e-s6-32m-03-dep": [
+    977759,
+    7360
+   ],
+   "e-s6-32m-04-gap": [
+    985919,
+    6560
+   ],
+   "e-s6-32m-05-ap": [
+    993279,
+    5920
+   ],
+   "e-s6-32m-06-chap": [
+    999999,
+    7520
+   ],
+   "e-s6-32m-07-dap": [
+    1008319,
+    10240
+   ],
+   "e-s6-32m-08-giup": [
+    1019359,
+    6400
+   ],
+   "e-s6-32m-09-lop": [
+    1026559,
+    7360
+   ],
+   "e-s6-33a-01-ech": [
+    1034719,
+    7520
+   ],
+   "e-s6-33a-03-cach": [
+    1043039,
+    6560
+   ],
+   "e-s6-33a-04-mach": [
+    1050399,
+    7360
+   ],
+   "e-s6-33a-06-met": [
+    1058559,
+    8000
+   ],
+   "e-s6-33a-07-chet": [
+    1067359,
+    7360
+   ],
+   "e-s6-33a-08-tet": [
+    1075519,
+    7200
+   ],
+   "e-s6-33m-01-ech": [
+    1083519,
+    7200
+   ],
+   "e-s6-33m-02-ach": [
+    1091519,
+    6080
+   ],
+   "e-s6-33m-03-cach": [
+    1098399,
+    5920
+   ],
+   "e-s6-33m-04-mach": [
+    1105119,
+    6720
+   ],
+   "e-s6-33m-06-met": [
+    1112639,
+    7200
+   ],
+   "e-s6-33m-07-chet": [
+    1120639,
+    7200
+   ],
+   "e-s6-33m-08-tet": [
+    1128639,
+    6560
+   ],
+   "e-s6-34a-01-cac": [
+    1135999,
+    7520
+   ],
+   "e-s6-34a-02-nhac": [
+    1144319,
+    8640
+   ],
+   "e-s6-34a-04-chuc": [
+    1153759,
+    5760
+   ],
+   "e-s6-34a-05-duc": [
+    1160319,
+    7360
+   ],
+   "e-s6-34a-06-met": [
+    1168479,
+    7040
+   ],
+   "e-s6-34a-07-mat": [
+    1176319,
+    6720
+   ],
+   "e-s6-34a-09-tat": [
+    1183839,
+    5441
+   ],
+   "e-s6-34m-01-cac": [
+    1190080,
+    7200
+   ],
+   "e-s6-34m-02-nhac": [
+    1198080,
+    9440
+   ],
+   "e-s6-34m-04-chuc": [
+    1208320,
+    5600
+   ],
+   "e-s6-34m-05-duc": [
+    1214720,
+    7040
+   ],
+   "e-s6-34m-06-met": [
+    1222560,
+    8001
+   ],
+   "e-s6-34m-07-mat": [
+    1231361,
+    6560
+   ],
+   "e-s6-34m-09-tat": [
+    1238721,
+    5600
+   ],
+   "e-s6-35a-01-long": [
+    1245121,
+    11040
+   ],
+   "e-s6-35a-02-xong": [
+    1256961,
+    11201
+   ],
+   "e-s6-35a-03-chong": [
+    1268962,
+    9760
+   ],
+   "e-s6-35a-04-ong": [
+    1279522,
+    10560
+   ],
+   "e-s6-35a-05-khong": [
+    1290882,
+    10400
+   ],
+   "e-s6-35a-07-cung": [
+    1302082,
+    10561
+   ],
+   "e-s6-35a-08-dung": [
+    1313443,
+    12320
+   ],
+   "e-s6-35a-09-trung": [
+    1326563,
+    9600
+   ],
+   "e-s6-35a-10-bon": [
+    1336963,
+    10880
+   ],
+   "e-s6-35a-11-lon": [
+    1348643,
+    11360
+   ],
+   "e-s6-35a-12-hon": [
+    1360803,
+    9921
+   ],
+   "e-s6-35a-13-khon": [
+    1371524,
+    10400
+   ],
+   "e-s6-35a-14-thun": [
+    1382724,
+    10240
+   ],
+   "e-s6-35a-15-bun": [
+    1393764,
+    9760
+   ],
+   "e-s6-35m-01-long": [
+    1404324,
+    10881
+   ],
+   "e-s6-35m-02-xong": [
+    1416005,
+    10560
+   ],
+   "e-s6-35m-03-chong": [
+    1427365,
+    9760
+   ],
+   "e-s6-35m-04-ong": [
+    1437925,
+    9921
+   ],
+   "e-s6-35m-05-khong": [
+    1448646,
+    11520
+   ],
+   "e-s6-35m-06-hong": [
+    1460966,
+    11680
+   ],
+   "e-s6-35m-08-dung": [
+    1473446,
+    12161
+   ],
+   "e-s6-35m-09-trung": [
+    1486407,
+    12640
+   ],
+   "e-s6-35m-10-bon": [
+    1499847,
+    13920
+   ],
+   "e-s6-36a-01-tot": [
+    1514567,
+    7200
+   ],
+   "e-s6-36a-02-lot": [
+    1522567,
+    8641
+   ],
+   "e-s6-36a-03-mot": [
+    1532008,
+    8640
+   ],
+   "e-s6-36a-05-phut": [
+    1541448,
+    5920
+   ],
+   "e-s6-36a-06-chut": [
+    1548168,
+    6240
+   ],
+   "e-s6-36a-07-doc": [
+    1555208,
+    6240
+   ],
+   "e-s6-36a-08-hoc": [
+    1562248,
+    5600
+   ],
+   "e-s6-36m-01-tot": [
+    1568648,
+    6560
+   ],
+   "e-s6-36m-02-lot": [
+    1576008,
+    8480
+   ],
+   "e-s6-36m-03-mot": [
+    1585288,
+    8000
+   ],
+   "e-s6-36m-04-mot": [
+    1594088,
+    7680
+   ],
+   "e-s6-36m-05-phut": [
+    1602568,
+    5760
+   ],
+   "e-s6-36m-06-chut": [
+    1609128,
+    6080
+   ],
+   "e-s6-36m-07-doc": [
+    1616008,
+    7040
+   ],
+   "e-s6-36m-08-hoc": [
+    1623848,
+    6560
+   ],
+   "e-s6-36m-09-chuc": [
+    1631208,
+    5600
+   ],
+   "e-s7-g1a-01-hai": [
+    1637608,
+    9600
+   ],
+   "e-s7-g1a-02-bai": [
+    1648008,
+    11040
+   ],
+   "e-s7-g1a-04-tai": [
+    1659848,
+    9279
+   ],
+   "e-s7-g1a-05-phai": [
+    1669927,
+    9760
+   ],
+   "e-s7-g1a-06-ngay": [
+    1680487,
+    10080
+   ],
+   "e-s7-g1a-07-ay": [
+    1691367,
+    8160
+   ],
+   "e-s7-g1a-08-thay": [
+    1700327,
+    8960
+   ],
+   "e-s7-g1a-09-day": [
+    1710087,
+    9120
+   ],
+   "e-s7-g1a-10-thoi": [
+    1720007,
+    9920
+   ],
+   "e-s7-g1a-11-toi": [
+    1730727,
+    9440
+   ],
+   "e-s7-g1a-12-noi": [
+    1740967,
+    9280
+   ],
+   "e-s7-g1a-13-coi": [
+    1751047,
+    9760
+   ],
+   "e-s7-g1a-15-moi": [
+    1761607,
+    9280
+   ],
+   "e-s7-g1a-16-toi": [
+    1771687,
+    9120
+   ],
+   "e-s7-g1a-17-vui": [
+    1781607,
+    11680
+   ],
+   "e-s7-g1a-18-tui": [
+    1794087,
+    9120
+   ],
+   "e-s7-g1a-19-tuoi": [
+    1804007,
+    8800
+   ],
+   "e-s7-g1a-20-cuoi": [
+    1813607,
+    9760
+   ],
+   "e-s7-g1a-21-ruoi": [
+    1824167,
+    10240
+   ],
+   "e-s7-g1a-22-nguoi": [
+    1835207,
+    10080
+   ],
+   "e-s7-g1m-01-hai": [
+    1846087,
+    9600
+   ],
+   "e-s7-g1m-02-bai": [
+    1856487,
+    10880
+   ],
+   "e-s7-g1m-03-cai": [
+    1868167,
+    9440
+   ],
+   "e-s7-g1m-04-tai": [
+    1878407,
+    9120
+   ],
+   "e-s7-g1m-05-phai": [
+    1888327,
+    9120
+   ],
+   "e-s7-g1m-06-ngay": [
+    1898247,
+    10080
+   ],
+   "e-s7-g1m-07-ay": [
+    1909127,
+    8480
+   ],
+   "e-s7-g1m-08-thay": [
+    1918407,
+    8000
+   ],
+   "e-s7-g1m-09-day": [
+    1927207,
+    9120
+   ],
+   "e-s7-g1m-10-thoi": [
+    1937127,
+    10240
+   ],
+   "e-s7-g1m-11-toi": [
+    1948167,
+    9120
+   ],
+   "e-s7-g1m-12-noi": [
+    1958087,
+    9760
+   ],
+   "e-s7-g1m-13-coi": [
+    1968647,
+    9920
+   ],
+   "e-s7-g1m-15-moi": [
+    1979367,
+    10080
+   ],
+   "e-s7-g1m-16-toi": [
+    1990247,
+    9279
+   ],
+   "e-s7-g1m-17-vui": [
+    2000326,
+    11520
+   ],
+   "e-s7-g1m-18-tui": [
+    2012646,
+    8800
+   ],
+   "e-s7-g1m-19-tuoi": [
+    2022246,
+    9120
+   ],
+   "e-s7-g1m-20-cuoi": [
+    2032166,
+    9280
+   ],
+   "e-s7-g1m-21-ruoi": [
+    2042246,
+    10400
+   ],
+   "e-s7-g1m-22-nguoi": [
+    2053446,
+    10720
+   ],
+   "e-s7-g2a-01-kia": [
+    2064966,
+    9280
+   ],
+   "e-s7-g2a-03-nghia": [
+    2075046,
+    9760
+   ],
+   "e-s7-g2a-04-thia": [
+    2085606,
+    9760
+   ],
+   "e-s7-g2a-06-mua": [
+    2096166,
+    9920
+   ],
+   "e-s7-g2a-07-lua": [
+    2106886,
+    9280
+   ],
+   "e-s7-g2a-09-bua": [
+    2116966,
+    9920
+   ],
+   "e-s7-g2a-11-mua": [
+    2127686,
+    9920
+   ],
+   "e-s7-g2a-12-lua": [
+    2138406,
+    9280
+   ],
+   "e-s7-g2a-13-nua": [
+    2148486,
+    9600
+   ],
+   "e-s7-g2a-15-lua": [
+    2158886,
+    8800
+   ],
+   "e-s7-g2a-17-muon": [
+    2168486,
+    10880
+   ],
+   "e-s7-g2a-18-cuon": [
+    2180166,
+    9440
+   ],
+   "e-s7-g2a-19-xuong": [
+    2190406,
+    9120
+   ],
+   "e-s7-g2a-20-cuoc": [
+    2200326,
+    6880
+   ],
+   "e-s7-g2a-21-buoc": [
+    2208006,
+    7520
+   ],
+   "e-s7-g2a-23-thuong": [
+    2216326,
+    9920
+   ],
+   "e-s7-g2a-24-duong": [
+    2227046,
+    9920
+   ],
+   "e-s7-g2a-25-truong": [
+    2237766,
+    9440
+   ],
+   "e-s7-g2a-26-duoc": [
+    2248006,
+    8320
+   ],
+   "e-s7-g2a-27-luot": [
+    2257126,
+    7840
+   ],
+   "e-s7-g2a-28-biet": [
+    2265766,
+    7999
+   ],
+   "e-s7-g2a-30-chiec": [
+    2274565,
+    6880
+   ],
+   "e-s7-g2a-31-viec": [
+    2282245,
+    7680
+   ],
+   "e-s7-g2a-32-mieng": [
+    2290725,
+    8800
+   ],
+   "e-s7-g2m-01-kia": [
+    2300325,
+    9280
+   ],
+   "e-s7-g2m-02-tia": [
+    2310405,
+    9120
+   ],
+   "e-s7-g2m-03-nghia": [
+    2320325,
+    10080
+   ],
+   "e-s7-g2m-04-thia": [
+    2331205,
+    8960
+   ],
+   "e-s7-g2m-06-mua": [
+    2340965,
+    10080
+   ],
+   "e-s7-g2m-07-lua": [
+    2351845,
+    8960
+   ],
+   "e-s7-g2m-09-bua": [
+    2361605,
+    10400
+   ],
+   "e-s7-g2m-11-mua": [
+    2372805,
+    9120
+   ],
+   "e-s7-g2m-12-lua": [
+    2382725,
+    8640
+   ],
+   "e-s7-g2m-13-nua": [
+    2392165,
+    9120
+   ],
+   "e-s7-g2m-15-lua": [
+    2402085,
+    8640
+   ],
+   "e-s7-g2m-16-uong": [
+    2411525,
+    8640
+   ],
+   "e-s7-g2m-17-muon": [
+    2420965,
+    8480
+   ],
+   "e-s7-g2m-18-cuon": [
+    2430245,
+    9280
+   ],
+   "e-s7-g2m-19-xuong": [
+    2440325,
+    8480
+   ],
+   "e-s7-g2m-20-cuoc": [
+    2449605,
+    7200
+   ],
+   "e-s7-g2m-21-buoc": [
+    2457605,
+    7040
+   ],
+   "e-s7-g2m-23-thuong": [
+    2465445,
+    9760
+   ],
+   "e-s7-g2m-24-duong": [
+    2476005,
+    10080
+   ],
+   "e-s7-g2m-25-truong": [
+    2486885,
+    9120
+   ],
+   "e-s7-g2m-26-duoc": [
+    2496805,
+    7680
+   ],
+   "e-s7-g2m-27-luot": [
+    2505285,
+    8160
+   ],
+   "e-s7-g2m-28-biet": [
+    2514245,
+    7680
+   ],
+   "e-s7-g2m-29-viet": [
+    2522725,
+    8480
+   ],
+   "e-s7-g2m-30-chiec": [
+    2532005,
+    6560
+   ],
+   "e-s7-g2m-31-viec": [
+    2539365,
+    7200
+   ],
+   "e-s7-g2m-32-mieng": [
+    2547365,
+    9120
+   ],
+   "e-s7-g3a-02-thieu": [
+    2557285,
+    9120
+   ],
+   "e-s7-g3a-03-hieu": [
+    2567205,
+    8800
+   ],
+   "e-s7-g3a-04-nhieu": [
+    2576805,
+    9280
+   ],
+   "e-s7-g3a-05-lieu": [
+    2586885,
+    9600
+   ],
+   "e-s7-g3a-06-theo": [
+    2597285,
+    9120
+   ],
+   "e-s7-g3a-09-meo": [
+    2607205,
+    9920
+   ],
+   "e-s7-g3a-10-meo": [
+    2617925,
+    10720
+   ],
+   "e-s7-g3a-11-keu": [
+    2629445,
+    8961
+   ],
+   "e-s7-g3a-12-neu": [
+    2639206,
+    8960
+   ],
+   "e-s7-g3a-14-leu": [
+    2648966,
+    9120
+   ],
+   "e-s7-g3a-15-reu": [
+    2658886,
+    9280
+   ],
+   "e-s7-g3a-16-lau": [
+    2668966,
+    10080
+   ],
+   "e-s7-g3a-17-bao": [
+    2679846,
+    9440
+   ],
+   "e-s7-g3a-18-bao": [
+    2690086,
+    11680
+   ],
+   "e-s7-g3a-19-chao": [
+    2702566,
+    9440
+   ],
+   "e-s7-g3a-21-lau": [
+    2712806,
+    9920
+   ],
+   "e-s7-g3a-23-mau": [
+    2723526,
+    10560
+   ],
+   "e-s7-g3a-25-dau": [
+    2734886,
+    10080
+   ],
+   "e-s7-g3a-27-cuu": [
+    2745766,
+    8960
+   ],
+   "e-s7-g3a-30-ruou": [
+    2755526,
+    9280
+   ],
+   "e-s7-g3m-01-nhieu": [
+    2765606,
+    9760
+   ],
+   "e-s7-g3m-02-thieu": [
+    2776166,
+    9920
+   ],
+   "e-s7-g3m-03-hieu": [
+    2786886,
+    9920
+   ],
+   "e-s7-g3m-04-nhieu": [
+    2797606,
+    9920
+   ],
+   "e-s7-g3m-05-lieu": [
+    2808326,
+    9920
+   ],
+   "e-s7-g3m-06-theo": [
+    2819046,
+    9280
+   ],
+   "e-s7-g3m-07-meo": [
+    2829126,
+    9760
+   ],
+   "e-s7-g3m-08-heo": [
+    2839686,
+    9120
+   ],
+   "e-s7-g3m-09-meo": [
+    2849606,
+    9919
+   ],
+   "e-s7-g3m-10-meo": [
+    2860325,
+    8960
+   ],
+   "e-s7-g3m-11-keu": [
+    2870085,
+    9760
+   ],
+   "e-s7-g3m-12-neu": [
+    2880645,
+    9120
+   ],
+   "e-s7-g3m-14-leu": [
+    2890565,
+    9920
+   ],
+   "e-s7-g3m-15-reu": [
+    2901285,
+    9600
+   ],
+   "e-s7-g3m-16-lau": [
+    2911685,
+    10560
+   ],
+   "e-s7-g3m-18-bao": [
+    2923045,
+    10720
+   ],
+   "e-s7-g3m-19-chao": [
+    2934565,
+    9920
+   ],
+   "e-s7-g3m-20-dao": [
+    2945285,
+    9280
+   ],
+   "e-s7-g3m-21-lau": [
+    2955365,
+    9279
+   ],
+   "e-s7-g3m-22-sau": [
+    2965444,
+    8800
+   ],
+   "e-s7-g3m-23-mau": [
+    2975044,
+    10240
+   ],
+   "e-s7-g3m-24-chau": [
+    2986084,
+    8800
+   ],
+   "e-s7-g3m-25-dau": [
+    2995684,
+    8960
+   ],
+   "e-s7-g3m-26-huu": [
+    3005444,
+    9919
+   ],
+   "e-s7-g3m-27-cuu": [
+    3016163,
+    8640
+   ],
+   "e-s7-g3m-28-cuu": [
+    3025603,
+    9600
+   ],
+   "e-s7-g3m-30-ruou": [
+    3036003,
+    9440
+   ],
+   "e-s7-g4a-01-truy": [
+    3046243,
+    8639
+   ],
+   "e-s7-g4a-03-luy": [
+    3055682,
+    9120
+   ],
+   "e-s7-g4a-05-nguy": [
+    3065602,
+    9920
+   ],
+   "e-s7-g4a-07-xoe": [
+    3076322,
+    9760
+   ],
+   "e-s7-g4a-08-nhoe": [
+    3086882,
+    10880
+   ],
+   "e-s7-g4a-09-khoe": [
+    3098562,
+    8480
+   ],
+   "e-s7-g4a-10-hue": [
+    3107842,
+    8960
+   ],
+   "e-s7-g4a-11-toa": [
+    3117602,
+    9120
+   ],
+   "e-s7-g4a-13-hoan": [
+    3127522,
+    10560
+   ],
+   "e-s7-g4a-14-toan": [
+    3138882,
+    10080
+   ],
+   "e-s7-g4a-15-thoang": [
+    3149762,
+    9920
+   ],
+   "e-s7-g4a-19-ngoai": [
+    3160482,
+    10560
+   ],
+   "e-s7-g4a-20-khuya": [
+    3171842,
+    10240
+   ],
+   "e-s7-g4a-21-nguyen": [
+    3182882,
+    12000
+   ],
+   "e-s7-g4a-22-chuyen": [
+    3195682,
+    9279
+   ],
+   "e-s7-g4a-23-tuyet": [
+    3205761,
+    6240
+   ],
+   "e-s7-g4m-01-truy": [
+    3212801,
+    9440
+   ],
+   "e-s7-g4m-02-suy": [
+    3223041,
+    10080
+   ],
+   "e-s7-g4m-03-luy": [
+    3233921,
+    9760
+   ],
+   "e-s7-g4m-05-nguy": [
+    3244481,
+    11200
+   ],
+   "e-s7-g4m-06-huynh": [
+    3256481,
+    9279
+   ],
+   "e-s7-g4m-07-xoe": [
+    3266560,
+    9760
+   ],
+   "e-s7-g4m-08-nhoe": [
+    3277120,
+    11040
+   ],
+   "e-s7-g4m-09-khoe": [
+    3288960,
+    9440
+   ],
+   "e-s7-g4m-10-hue": [
+    3299200,
+    9600
+   ],
+   "e-s7-g4m-11-toa": [
+    3309600,
+    9920
+   ],
+   "e-s7-g4m-12-hoa": [
+    3320320,
+    11040
+   ],
+   "e-s7-g4m-13-hoan": [
+    3332160,
+    11040
+   ],
+   "e-s7-g4m-14-toan": [
+    3344000,
+    9440
+   ],
+   "e-s7-g4m-15-thoang": [
+    3354240,
+    10080
+   ],
+   "e-s7-g4m-16-oanh": [
+    3365120,
+    8960
+   ],
+   "e-s7-g4m-17-soat": [
+    3374880,
+    7679
+   ],
+   "e-s7-g4m-18-thuat": [
+    3383359,
+    6560
+   ],
+   "e-s7-g4m-19-ngoai": [
+    3390719,
+    11680
+   ],
+   "e-s7-g4m-20-khuya": [
+    3403199,
+    10880
+   ],
+   "e-s7-g4m-21-nguyen": [
+    3414879,
+    11200
+   ],
+   "e-s7-g4m-22-chuyen": [
+    3426879,
+    10080
+   ],
+   "e-s7-g4m-23-tuyet": [
+    3437759,
+    6880
+   ],
+   "e-s7-g4qa-01-qua": [
+    3445439,
+    10240
+   ],
+   "e-s7-g4qa-02-queo": [
+    3456479,
+    11199
+   ],
+   "e-s7-g4qa-04-quay": [
+    3468478,
+    11040
+   ],
+   "e-s7-g4qm-01-qua": [
+    3480318,
+    10560
+   ],
+   "e-s7-g4qm-02-queo": [
+    3491678,
+    10080
+   ],
+   "e-s7-g4qm-03-quay": [
+    3502558,
+    9120
+   ],
+   "e-s7-g4qm-04-quay": [
+    3512478,
+    10559
+   ],
+   "p11-ban-a": [
+    3523837,
+    9600
+   ],
+   "p15-ten-a": [
+    3534237,
+    8800
+   ],
+   "p2-khach-san-a": [
+    3543837,
+    12000
+   ],
+   "p3-den-a": [
+    3556637,
+    8160
+   ],
+   "p3-nguoi-a": [
+    3565597,
+    9600
+   ],
+   "p3-noi-a": [
+    3575997,
+    8480
+   ],
+   "p4-hai-a": [
+    3585277,
+    8000
+   ],
+   "p4-mua-a": [
+    3594077,
+    8160
+   ],
+   "p4-nam-a": [
+    3603037,
+    8160
+   ],
+   "p4-tam-a": [
+    3611997,
+    8320
+   ],
+   "p5-biet-a": [
+    3621117,
+    8640
+   ],
+   "p6-xe-hoi-a": [
+    3630557,
+    10240
+   ],
+   "s-s1-04a-01-e": [
+    3641597,
+    9920
+   ],
+   "s-s1-07c-07-ho-a": [
+    3652317,
+    9440
+   ],
+   "s-s4-14a-02-te": [
+    3662557,
+    8640
+   ],
+   "s-s4-14a-04-to": [
+    3671997,
+    9120
+   ],
+   "s-s4-14d-02-te": [
+    3681917,
+    8960
+   ],
+   "s-s4-14d-04-to": [
+    3691677,
+    8800
+   ],
+   "s-s4-22a-01-ca": [
+    3701277,
+    9440
+   ],
+   "s-s4-22a-08-co": [
+    3711517,
+    9760
+   ],
+   "s-s4-22d-01-ca": [
+    3722077,
+    8800
+   ],
+   "s-s4-22d-08-co": [
+    3731677,
+    10720
+   ]
+  }
+ },
+ "tones": {
+  "1": {
+   "label": "level",
+   "vn": "ngang",
+   "mark": "no mark",
+   "curve": [
+    -0.1,
+    -0.0,
+    0.2,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    -0.1,
+    -0.3
+   ]
+  },
+  "2": {
+   "label": "high-rising",
+   "vn": "sắc",
+   "mark": "acute (á)",
+   "curve": [
+    1.1,
+    1.4,
+    1.9,
+    2.4,
+    2.9,
+    3.4,
+    4.1,
+    4.7,
+    5.2,
+    5.6,
+    5.8,
+    5.1
+   ]
+  },
+  "3": {
+   "label": "mid-rising",
+   "vn": "hỏi · ngã",
+   "mark": "hook or tilde (ả, ã)",
+   "curve": [
+    -3.3,
+    -3.5,
+    -3.6,
+    -3.5,
+    -3.2,
+    -2.4,
+    -1.3,
+    0.2,
+    2.0,
+    3.6,
+    4.7,
+    4.3
+   ]
+  },
+  "4": {
+   "label": "low-falling",
+   "vn": "huyền",
+   "mark": "grave (à)",
+   "curve": [
+    -3.2,
+    -3.2,
+    -3.3,
+    -3.5,
+    -3.5,
+    -3.5,
+    -3.6,
+    -3.7,
+    -3.7,
+    -3.8,
+    -4.0,
+    -4.0
+   ]
+  },
+  "5": {
+   "label": "low-rising",
+   "vn": "nặng",
+   "mark": "dot below (ạ)",
+   "curve": [
+    -4.3,
+    -4.4,
+    -4.6,
+    -4.7,
+    -4.7,
+    -4.4,
+    -4.0,
+    -3.4,
+    -2.8,
+    -2.4,
+    -2.1,
+    -2.5
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "ending-m",
+   "title": "Ending in m",
+   "goal": "Hear a syllable close on m, and tell it from the open syllable.",
+   "steps": [
+    {
+     "type": "note",
+     "title": "The end of a syllable",
+     "body": "So far every syllable ended in a vowel. A Vietnamese syllable can also end in a consonant. The textbook describes all of them the same way: the mouth closes for the consonant and stays closed, with no puff of air and no extra sound after it, and the vowel before it is short. Start with m.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, charts 27 to 36"
+    },
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-m",
+     "hint": "'m' in 'jam'",
+     "note": "The vowel before it is short, and the lips stay closed.",
+     "examples": [
+      {
+       "src": "e-s6-27m-02-em",
+       "text": "em",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-27m-04-tam",
+       "text": "tám",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-27m-08-com",
+       "text": "cơm",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-27m-07-tom",
+       "text": "tôm",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-07-tom",
+      "text": "tôm",
+      "tone": 1
+     },
+     "answer": "tôm",
+     "options": [
+      "tôm",
+      "tô"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "cơm",
+     "answer": "e-s6-27a-08-com",
+     "options": [
+      {
+       "src": "e-s6-27a-08-com",
+       "text": "cơm",
+       "tone": 1
+      },
+      {
+       "src": "s-s4-22a-08-co",
+       "text": "cơ",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-02-em",
+      "text": "em",
+      "tone": 1
+     },
+     "answer": "em",
+     "options": [
+      "em",
+      "e"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-04-tam",
+      "text": "tám",
+      "tone": 2
+     },
+     "answer": "tám",
+     "options": [
+      "tám",
+      "tim",
+      "tôm"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tim",
+     "answer": "e-s6-27a-01-tim",
+     "options": [
+      {
+       "src": "e-s6-27a-01-tim",
+       "text": "tim",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-27a-07-tom",
+       "text": "tôm",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-27a-04-tam",
+       "text": "tám",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-06-hom",
+      "text": "hôm",
+      "tone": 1
+     },
+     "answer": "hôm",
+     "options": [
+      "hôm",
+      "hô"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-03-kem",
+      "text": "kém",
+      "tone": 2
+     },
+     "answer": "kém",
+     "options": [
+      "kém",
+      "cơm",
+      "em"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "giùm",
+     "answer": "e-s6-27a-05-gium",
+     "options": [
+      {
+       "src": "e-s6-27a-05-gium",
+       "text": "giùm",
+       "tone": 4
+      },
+      {
+       "src": "e-s6-27a-06-hom",
+       "text": "hôm",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-27a-03-kem",
+       "text": "kém",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-08-com",
+      "text": "cơm",
+      "tone": 1
+     },
+     "answer": "cơm",
+     "options": [
+      "cơm",
+      "cơ",
+      "kém"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tôm",
+     "answer": "e-s6-27a-07-tom",
+     "options": [
+      {
+       "src": "e-s6-27a-07-tom",
+       "text": "tôm",
+       "tone": 1
+      },
+      {
+       "src": "s-s4-14a-04-to",
+       "text": "tô",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-27a-06-hom",
+       "text": "hôm",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-01-tim",
+      "text": "tim",
+      "tone": 1
+     },
+     "answer": "tim",
+     "options": [
+      "tim",
+      "tôm",
+      "tám",
+      "tô"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-02-em",
+      "text": "em",
+      "tone": 1
+     },
+     "answer": "em",
+     "options": [
+      "em",
+      "e",
+      "kém"
+     ]
+    }
+   ],
+   "n": 1
+  },
+  {
+   "id": "ending-nh",
+   "title": "Ending in nh",
+   "goal": "The ending nh, and the n that sounds the same after i and ê.",
+   "steps": [
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-nh",
+     "hint": "'n' in 'ten'",
+     "note": "A final -n sounds the same after i or ê.",
+     "examples": [
+      {
+       "src": "e-s6-28m-04-anh",
+       "text": "anh",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28m-01-kinh",
+       "text": "kinh",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28m-03-tinh",
+       "text": "tính",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-28m-02-dinh",
+       "text": "đình",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-04-anh",
+      "text": "anh",
+      "tone": 1
+     },
+     "answer": "anh",
+     "options": [
+      "anh",
+      "em"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tính",
+     "answer": "e-s6-28a-03-tinh",
+     "options": [
+      {
+       "src": "e-s6-28a-03-tinh",
+       "text": "tính",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-27a-01-tim",
+       "text": "tim",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-01-kinh",
+      "text": "kinh",
+      "tone": 1
+     },
+     "answer": "kinh",
+     "options": [
+      "kinh",
+      "tim",
+      "cơm"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "After i and ê, n sounds the same",
+     "body": "The textbook puts in, xin, chín, đến and bến in the same chart as anh and kinh: after i or ê, a final n is the n of ten, the same sound as nh.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, chart 28"
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-08-xin",
+      "text": "xin",
+      "tone": 1
+     },
+     "answer": "xin",
+     "options": [
+      "xin",
+      "in",
+      "kinh"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "chín",
+     "answer": "e-s6-28a-09-chin",
+     "options": [
+      {
+       "src": "e-s6-28a-09-chin",
+       "text": "chín",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-28a-03-tinh",
+       "text": "tính",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-28a-08-xin",
+       "text": "xin",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-10-den",
+      "text": "đến",
+      "tone": 2
+     },
+     "answer": "đến",
+     "options": [
+      "đến",
+      "bến",
+      "đình"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "bến",
+     "answer": "e-s6-28a-11-ben",
+     "options": [
+      {
+       "src": "e-s6-28a-11-ben",
+       "text": "bến",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-28a-10-den",
+       "text": "đến",
+       "tone": 2
+      },
+      {
+       "src": "s-s4-14a-02-te",
+       "text": "tế",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-05-hanh",
+      "text": "hạnh",
+      "tone": 5
+     },
+     "answer": "hạnh",
+     "options": [
+      "hạnh",
+      "rãnh",
+      "anh"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-02-dinh",
+      "text": "đình",
+      "tone": 4
+     },
+     "answer": "đình",
+     "options": [
+      "đình",
+      "đến",
+      "chín",
+      "xin"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "in",
+     "answer": "e-s6-28a-07-in",
+     "options": [
+      {
+       "src": "e-s6-28a-07-in",
+       "text": "in",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-08-xin",
+       "text": "xin",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-01-kinh",
+       "text": "kinh",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-06-ranh",
+      "text": "rãnh",
+      "tone": 3
+     },
+     "answer": "rãnh",
+     "options": [
+      "rãnh",
+      "hạnh",
+      "anh"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-28a-03-tinh",
+      "text": "tính",
+      "tone": 2
+     },
+     "answer": "tính",
+     "options": [
+      "tính",
+      "tim",
+      "chín",
+      "tám"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "anh",
+     "answer": "e-s6-28a-04-anh",
+     "options": [
+      {
+       "src": "e-s6-28a-04-anh",
+       "text": "anh",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-07-in",
+       "text": "in",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-27a-02-em",
+       "text": "em",
+       "tone": 1
+      }
+     ]
+    }
+   ],
+   "n": 2
+  },
+  {
+   "id": "ending-ng",
+   "title": "Ending in ng",
+   "goal": "The ending ng, and the Southern n that sounds just like it.",
+   "steps": [
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-ng",
+     "hint": "'ng' in 'song'",
+     "note": "A final -n sounds the same after most vowels: not after i or ê, and not after ô or u.",
+     "examples": [
+      {
+       "src": "e-s6-29m-01-hang",
+       "text": "hàng",
+       "tone": 4
+      },
+      {
+       "src": "e-s6-29m-02-dang",
+       "text": "đang",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-29m-03-thang",
+       "text": "tháng",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-02-dang",
+      "text": "đang",
+      "tone": 1
+     },
+     "answer": "đang",
+     "options": [
+      "đang",
+      "anh",
+      "tháng"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tháng",
+     "answer": "e-s6-29a-03-thang",
+     "options": [
+      {
+       "src": "e-s6-29a-03-thang",
+       "text": "tháng",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-27a-04-tam",
+       "text": "tám",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-29a-02-dang",
+       "text": "đang",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-01-hang",
+      "text": "hàng",
+      "tone": 4
+     },
+     "answer": "hàng",
+     "options": [
+      "hàng",
+      "hạnh",
+      "tháng"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "In the South, n often sounds like ng",
+     "body": "The same chart lists kén, ngàn, còn, đón, ơn, lớn and sơn next to hàng and tháng. In this Southern speech a final n after most vowels is the ng of song. Only after i and ê is it the n of ten. So the spelling tells you the word, and your ear will hear ng.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, chart 29"
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-06-con",
+      "text": "còn",
+      "tone": 4
+     },
+     "answer": "còn",
+     "options": [
+      "còn",
+      "đón",
+      "kén"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "lớn",
+     "answer": "e-s6-29a-09-lon",
+     "options": [
+      {
+       "src": "e-s6-29a-09-lon",
+       "text": "lớn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-29a-10-son",
+       "text": "sơn",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-29a-08-on",
+       "text": "ơn",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-07-don",
+      "text": "đón",
+      "tone": 2
+     },
+     "answer": "đón",
+     "options": [
+      "đón",
+      "đến",
+      "còn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "sơn",
+     "answer": "e-s6-29a-10-son",
+     "options": [
+      {
+       "src": "e-s6-29a-10-son",
+       "text": "sơn",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-29a-08-on",
+       "text": "ơn",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-08-xin",
+       "text": "xin",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-08-on",
+      "text": "ơn",
+      "tone": 1
+     },
+     "answer": "ơn",
+     "options": [
+      "ơn",
+      "sơn",
+      "in"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-05-ngan",
+      "text": "ngàn",
+      "tone": 4
+     },
+     "answer": "ngàn",
+     "options": [
+      "ngàn",
+      "hàng",
+      "tháng",
+      "đang"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "kén",
+     "answer": "e-s6-29a-04-ken",
+     "options": [
+      {
+       "src": "e-s6-29a-04-ken",
+       "text": "kén",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-27a-03-kem",
+       "text": "kém",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-29a-06-con",
+       "text": "còn",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-03-thang",
+      "text": "tháng",
+      "tone": 2
+     },
+     "answer": "tháng",
+     "options": [
+      "tháng",
+      "tám",
+      "ngàn",
+      "đang"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "đang",
+     "answer": "e-s6-29a-02-dang",
+     "options": [
+      {
+       "src": "e-s6-29a-02-dang",
+       "text": "đang",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-04-anh",
+       "text": "anh",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-29a-07-don",
+       "text": "đón",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-09-lon",
+      "text": "lớn",
+      "tone": 2
+     },
+     "answer": "lớn",
+     "options": [
+      "lớn",
+      "sơn",
+      "ơn",
+      "cơm"
+     ]
+    }
+   ],
+   "n": 3
+  },
+  {
+   "id": "short-a",
+   "title": "Short vowels: ă, â",
+   "goal": "Two new letters that are always short and never end a syllable.",
+   "steps": [
+    {
+     "type": "sound",
+     "heading": "New vowel",
+     "letter": "ă",
+     "hint": "'ah' in 'bah', shortened, or 'a' in 'sofa'",
+     "note": "A short vowel. It is never the last letter of a syllable.",
+     "examples": [
+      {
+       "src": "e-s6-30m-07-an",
+       "text": "ăn",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-30m-02-nam",
+       "text": "năm",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-30m-01-lam",
+       "text": "lắm",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30m-04-thang",
+       "text": "thắng",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-30a-07-an",
+      "text": "ăn",
+      "tone": 1
+     },
+     "answer": "ăn",
+     "options": [
+      "ăn",
+      "năm",
+      "in"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "năm",
+     "answer": "e-s6-30a-02-nam",
+     "options": [
+      {
+       "src": "e-s6-30a-02-nam",
+       "text": "năm",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-30a-07-an",
+       "text": "ăn",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-30a-04-thang",
+       "text": "thắng",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-30a-04-thang",
+      "text": "thắng",
+      "tone": 2
+     },
+     "answer": "thắng",
+     "options": [
+      "thắng",
+      "tháng"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-30a-01-lam",
+      "text": "lắm",
+      "tone": 2
+     },
+     "answer": "lắm",
+     "options": [
+      "lắm",
+      "cắn",
+      "bắn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "đằng",
+     "answer": "e-s6-30a-06-dang",
+     "options": [
+      {
+       "src": "e-s6-30a-06-dang",
+       "text": "đằng",
+       "tone": 4
+      },
+      {
+       "src": "e-s6-29a-02-dang",
+       "text": "đang",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "New vowel",
+     "letter": "â",
+     "hint": "'a' in 'sofa'",
+     "note": "A short vowel, here before -n or -ng. It is never the last letter of a syllable. Before -m and -p, â and ă sound the same.",
+     "examples": [
+      {
+       "src": "e-s6-31m-02-can",
+       "text": "cần",
+       "tone": 4
+      },
+      {
+       "src": "e-s6-31m-03-ban",
+       "text": "bận",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-31m-08-tan",
+       "text": "tân",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-31m-05-van",
+       "text": "vân",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-31a-02-can",
+      "text": "cần",
+      "tone": 4
+     },
+     "answer": "cần",
+     "options": [
+      "cần",
+      "còn",
+      "vân"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "bận",
+     "answer": "e-s6-31a-03-ban",
+     "options": [
+      {
+       "src": "e-s6-31a-03-ban",
+       "text": "bận",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-31a-05-van",
+       "text": "vân",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-31a-08-tan",
+       "text": "tân",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-31a-08-tan",
+      "text": "tân",
+      "tone": 1
+     },
+     "answer": "tân",
+     "options": [
+      "tân",
+      "vân",
+      "tim"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-30a-05-trang",
+      "text": "trắng",
+      "tone": 2
+     },
+     "answer": "trắng",
+     "options": [
+      "trắng",
+      "cắn",
+      "bắn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "vân",
+     "answer": "e-s6-31a-05-van",
+     "options": [
+      {
+       "src": "e-s6-31a-05-van",
+       "text": "vân",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-31a-04-han",
+       "text": "hân",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-31a-08-tan",
+       "text": "tân",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-30a-03-mang",
+      "text": "măng",
+      "tone": 1
+     },
+     "answer": "măng",
+     "options": [
+      "măng",
+      "năm",
+      "ăn",
+      "cắn"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-31a-04-han",
+      "text": "hân",
+      "tone": 1
+     },
+     "answer": "hân",
+     "options": [
+      "hân",
+      "vân",
+      "tân"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "bắn",
+     "answer": "e-s6-30a-09-ban",
+     "options": [
+      {
+       "src": "e-s6-30a-09-ban",
+       "text": "bắn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-10-can",
+       "text": "cắn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-05-trang",
+       "text": "trắng",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-30a-02-nam",
+      "text": "năm",
+      "tone": 1
+     },
+     "answer": "năm",
+     "options": [
+      "năm",
+      "măng",
+      "ăn",
+      "cắn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "cắn",
+     "answer": "e-s6-30a-10-can",
+     "options": [
+      {
+       "src": "e-s6-30a-10-can",
+       "text": "cắn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-09-ban",
+       "text": "bắn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-05-trang",
+       "text": "trắng",
+       "tone": 2
+      }
+     ]
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "ending-p-ch",
+   "title": "Ending in p and ch",
+   "goal": "Two endings that stop the voice short: the lips close for p, and ch sounds like t.",
+   "steps": [
+    {
+     "type": "note",
+     "title": "Only two tones before p, t, c and ch",
+     "body": "A syllable that ends in one of these stops is cut off short. Every such word in the textbook's lists carries one of two tone marks: the acute accent (high-rising) or the dot below (low-rising).",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, charts 32 to 36"
+    },
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-p",
+     "hint": "'p' in 'stop'",
+     "note": "The lips close and do not open again.",
+     "examples": [
+      {
+       "src": "e-s6-32m-03-dep",
+       "text": "đẹp",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-32m-02-bep",
+       "text": "bếp",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-32m-08-giup",
+       "text": "giúp",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-32m-09-lop",
+       "text": "lớp",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-32a-03-dep",
+      "text": "đẹp",
+      "tone": 5
+     },
+     "answer": "đẹp",
+     "options": [
+      "đẹp",
+      "đấng",
+      "đón"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "bếp",
+     "answer": "e-s6-32a-02-bep",
+     "options": [
+      {
+       "src": "e-s6-32a-02-bep",
+       "text": "bếp",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-28a-11-ben",
+       "text": "bến",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-09-ban",
+       "text": "bắn",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-32a-08-giup",
+      "text": "giúp",
+      "tone": 2
+     },
+     "answer": "giúp",
+     "options": [
+      "giúp",
+      "giùm",
+      "vân"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-32a-09-lop",
+      "text": "lớp",
+      "tone": 2
+     },
+     "answer": "lớp",
+     "options": [
+      "lớp",
+      "lớn",
+      "lắm"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "gặp",
+     "answer": "e-s6-32a-04-gap",
+     "options": [
+      {
+       "src": "e-s6-32a-04-gap",
+       "text": "gặp",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-30a-10-can",
+       "text": "cắn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-09-ban",
+       "text": "bắn",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-32a-05-ap",
+      "text": "ấp",
+      "tone": 2
+     },
+     "answer": "ấp",
+     "options": [
+      "ấp",
+      "ngấn",
+      "đấng"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-ch",
+     "hint": "'t' in 'hat'",
+     "note": "A final -t sounds the same after i or ê.",
+     "examples": [
+      {
+       "src": "e-s6-33m-01-ech",
+       "text": "ếch",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-33m-02-ach",
+       "text": "ách",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-33m-03-cach",
+       "text": "cách",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-33m-04-mach",
+       "text": "mạch",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-33a-03-cach",
+      "text": "cách",
+      "tone": 2
+     },
+     "answer": "cách",
+     "options": [
+      "cách",
+      "cá",
+      "ách"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "mạch",
+     "answer": "e-s6-33a-04-mach",
+     "options": [
+      {
+       "src": "e-s6-33a-04-mach",
+       "text": "mạch",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-32a-07-dap",
+       "text": "đạp",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-32a-06-chap",
+       "text": "chạp",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-33a-08-tet",
+      "text": "tết",
+      "tone": 2
+     },
+     "answer": "tết",
+     "options": [
+      "tết",
+      "tế",
+      "chết"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "ếch",
+     "answer": "e-s6-33a-01-ech",
+     "options": [
+      {
+       "src": "e-s6-33a-01-ech",
+       "text": "ếch",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-33a-08-tet",
+       "text": "tết",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-33a-07-chet",
+       "text": "chết",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-33a-06-met",
+      "text": "mệt",
+      "tone": 5
+     },
+     "answer": "mệt",
+     "options": [
+      "mệt",
+      "mạch",
+      "tết",
+      "chết"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-32a-01-kip",
+      "text": "kịp",
+      "tone": 5
+     },
+     "answer": "kịp",
+     "options": [
+      "kịp",
+      "kinh",
+      "cách",
+      "cần"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "chạp",
+     "answer": "e-s6-32a-06-chap",
+     "options": [
+      {
+       "src": "e-s6-32a-06-chap",
+       "text": "chạp",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-33a-04-mach",
+       "text": "mạch",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-32a-07-dap",
+       "text": "đạp",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-33a-07-chet",
+      "text": "chết",
+      "tone": 2
+     },
+     "answer": "chết",
+     "options": [
+      "chết",
+      "tết",
+      "ếch",
+      "bếp"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "đạp",
+     "answer": "e-s6-32a-07-dap",
+     "options": [
+      {
+       "src": "e-s6-32a-07-dap",
+       "text": "đạp",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-29a-02-dang",
+       "text": "đang",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-33a-04-mach",
+       "text": "mạch",
+       "tone": 5
+      }
+     ]
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "ending-c-t",
+   "title": "Ending in c and t",
+   "goal": "The ending c, and the Southern t that sounds just like it.",
+   "steps": [
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-c",
+     "hint": "'k' in 'take'",
+     "note": "A final -t sounds the same after most vowels: not after i or ê, and not after ô or u.",
+     "examples": [
+      {
+       "src": "e-s6-34m-01-cac",
+       "text": "các",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-34m-02-nhac",
+       "text": "nhạc",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-34m-05-duc",
+       "text": "Đức",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-34m-04-chuc",
+       "text": "chực",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-01-cac",
+      "text": "các",
+      "tone": 2
+     },
+     "answer": "các",
+     "options": [
+      "các",
+      "cách"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "nhạc",
+     "answer": "e-s6-34a-02-nhac",
+     "options": [
+      {
+       "src": "e-s6-34a-02-nhac",
+       "text": "nhạc",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-33a-04-mach",
+       "text": "mạch",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-32a-07-dap",
+       "text": "đạp",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-05-duc",
+      "text": "Đức",
+      "tone": 2
+     },
+     "answer": "Đức",
+     "options": [
+      "Đức",
+      "chực",
+      "đạp"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "In the South, t often sounds like c",
+     "body": "The same chart lists mét, mặt and tất next to các and nhạc. In this Southern speech a final t after most vowels is the k of take. Only after i and ê is it the t of hat, as in tết.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, chart 34"
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-07-mat",
+      "text": "mặt",
+      "tone": 5
+     },
+     "answer": "mặt",
+     "options": [
+      "mặt",
+      "măng",
+      "mệt"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tất",
+     "answer": "e-s6-34a-09-tat",
+     "options": [
+      {
+       "src": "e-s6-34a-09-tat",
+       "text": "tất",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-31a-08-tan",
+       "text": "tân",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-33a-08-tet",
+       "text": "tết",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-06-met",
+      "text": "mét",
+      "tone": 2
+     },
+     "answer": "mét",
+     "options": [
+      "mét",
+      "mặt",
+      "mệt"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-04-chuc",
+      "text": "chực",
+      "tone": 5
+     },
+     "answer": "chực",
+     "options": [
+      "chực",
+      "chạp",
+      "Đức"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "các",
+     "answer": "e-s6-34a-01-cac",
+     "options": [
+      {
+       "src": "e-s6-34a-01-cac",
+       "text": "các",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-33a-03-cach",
+       "text": "cách",
+       "tone": 2
+      },
+      {
+       "src": "s-s4-22a-01-ca",
+       "text": "cá",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-09-tat",
+      "text": "tất",
+      "tone": 2
+     },
+     "answer": "tất",
+     "options": [
+      "tất",
+      "tân",
+      "tết",
+      "ấp"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "mặt",
+     "answer": "e-s6-34a-07-mat",
+     "options": [
+      {
+       "src": "e-s6-34a-07-mat",
+       "text": "mặt",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-33a-04-mach",
+       "text": "mạch",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-33a-06-met",
+       "text": "mệt",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-02-nhac",
+      "text": "nhạc",
+      "tone": 5
+     },
+     "answer": "nhạc",
+     "options": [
+      "nhạc",
+      "mạch",
+      "đạp",
+      "chạp"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-34a-06-met",
+      "text": "mét",
+      "tone": 2
+     },
+     "answer": "mét",
+     "options": [
+      "mét",
+      "mặt",
+      "mệt",
+      "mạch"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "Đức",
+     "answer": "e-s6-34a-05-duc",
+     "options": [
+      {
+       "src": "e-s6-34a-05-duc",
+       "text": "Đức",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-34a-04-chuc",
+       "text": "chực",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-32a-07-dap",
+       "text": "đạp",
+       "tone": 5
+      }
+     ]
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "ending-rounded",
+   "title": "After o, ô and u",
+   "goal": "After a rounded vowel the lips close at the end, on ng and on c.",
+   "steps": [
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-ong, -ông, -ung",
+     "hint": "'ng' in 'song' and 'm' in 'sum' pronounced simultaneously",
+     "note": "After o, ô or u the lips close at the end. A final -n sounds the same after ô or u. Ông is said as if spelled ong.",
+     "examples": [
+      {
+       "src": "e-s6-35m-04-ong",
+       "text": "ông",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-35m-05-khong",
+       "text": "không",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-35m-02-xong",
+       "text": "xong",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-35m-08-dung",
+       "text": "đúng",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-35a-04-ong",
+      "text": "ông",
+      "tone": 1
+     },
+     "answer": "ông",
+     "options": [
+      "ông",
+      "không",
+      "ăn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "xong",
+     "answer": "e-s6-35a-02-xong",
+     "options": [
+      {
+       "src": "e-s6-35a-02-xong",
+       "text": "xong",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-29a-10-son",
+       "text": "sơn",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-08-xin",
+       "text": "xin",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-35a-08-dung",
+      "text": "đúng",
+      "tone": 2
+     },
+     "answer": "đúng",
+     "options": [
+      "đúng",
+      "đấng",
+      "đón"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-35a-10-bon",
+      "text": "bốn",
+      "tone": 2
+     },
+     "answer": "bốn",
+     "options": [
+      "bốn",
+      "bún",
+      "khốn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "chồng",
+     "answer": "e-s6-35a-03-chong",
+     "options": [
+      {
+       "src": "e-s6-35a-03-chong",
+       "text": "chồng",
+       "tone": 4
+      },
+      {
+       "src": "e-s6-35a-13-khon",
+       "text": "khốn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-35a-12-hon",
+       "text": "hôn",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-35a-07-cung",
+      "text": "cũng",
+      "tone": 3
+     },
+     "answer": "cũng",
+     "options": [
+      "cũng",
+      "bún",
+      "thun"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "New ending",
+     "letter": "-oc, -ôc, -uc",
+     "hint": "'k' in 'take' and 'p' in 'stop' pronounced simultaneously",
+     "note": "After o, ô or u the lips close at the end. A final -t sounds the same after ô or u.",
+     "examples": [
+      {
+       "src": "e-s6-36m-08-hoc",
+       "text": "học",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-36m-07-doc",
+       "text": "đọc",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-36m-09-chuc",
+       "text": "chúc",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-36a-08-hoc",
+      "text": "học",
+      "tone": 5
+     },
+     "answer": "học",
+     "options": [
+      "học",
+      "đọc",
+      "hạnh"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "đọc",
+     "answer": "e-s6-36a-07-doc",
+     "options": [
+      {
+       "src": "e-s6-36a-07-doc",
+       "text": "đọc",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-29a-07-don",
+       "text": "đón",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-36a-08-hoc",
+       "text": "học",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-36a-01-tot",
+      "text": "tốt",
+      "tone": 2
+     },
+     "answer": "tốt",
+     "options": [
+      "tốt",
+      "tôm",
+      "tô"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "phút",
+     "answer": "e-s6-36a-05-phut",
+     "options": [
+      {
+       "src": "e-s6-36a-05-phut",
+       "text": "phút",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-36a-06-chut",
+       "text": "chút",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-32a-08-giup",
+       "text": "giúp",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-36a-03-mot",
+      "text": "một",
+      "tone": 5
+     },
+     "answer": "một",
+     "options": [
+      "một",
+      "lột",
+      "mặt"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-35a-05-khong",
+      "text": "không",
+      "tone": 1
+     },
+     "answer": "không",
+     "options": [
+      "không",
+      "hôn",
+      "ông",
+      "tôm"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "trung",
+     "answer": "e-s6-35a-09-trung",
+     "options": [
+      {
+       "src": "e-s6-35a-09-trung",
+       "text": "trung",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-36a-06-chut",
+       "text": "chút",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-35a-14-thun",
+       "text": "thun",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-36a-06-chut",
+      "text": "chút",
+      "tone": 2
+     },
+     "answer": "chút",
+     "options": [
+      "chút",
+      "trung",
+      "phút",
+      "chết"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "lộn",
+     "answer": "e-s6-35a-11-lon",
+     "options": [
+      {
+       "src": "e-s6-35a-11-lon",
+       "text": "lộn",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-36a-02-lot",
+       "text": "lột",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-36a-03-mot",
+       "text": "một",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-35a-01-long",
+      "text": "long",
+      "tone": 1
+     },
+     "answer": "long",
+     "options": [
+      "long",
+      "xong",
+      "lắm",
+      "lớn"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-36a-02-lot",
+      "text": "lột",
+      "tone": 5
+     },
+     "answer": "lột",
+     "options": [
+      "lột",
+      "lộn",
+      "một"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "thun",
+     "answer": "e-s6-35a-14-thun",
+     "options": [
+      {
+       "src": "e-s6-35a-14-thun",
+       "text": "thun",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-35a-09-trung",
+       "text": "trung",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-35a-15-bun",
+       "text": "bún",
+       "tone": 2
+      }
+     ]
+    }
+   ],
+   "n": 7
+  },
+  {
+   "id": "pairs-i",
+   "title": "Vowel + i or y",
+   "goal": "Two vowels in one syllable: start on the first and glide to i.",
+   "steps": [
+    {
+     "type": "note",
+     "title": "Vowels written together",
+     "body": "Two or three vowel letters together are still one syllable. A vowel followed by i or y: start on the first vowel and glide to the sound of i. Uôi is said like ui, and ươi like ưi.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, Diphthongs, group I"
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ai, ay",
+     "examples": [
+      {
+       "src": "e-s7-g1m-01-hai",
+       "text": "hai",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g1m-02-bai",
+       "text": "bài",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g1m-03-cai",
+       "text": "cái",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1m-06-ngay",
+       "text": "ngày",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ây",
+     "examples": [
+      {
+       "src": "e-s7-g1m-07-ay",
+       "text": "ấy",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1m-08-thay",
+       "text": "thấy",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1m-09-day",
+       "text": "đây",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-01-hai",
+      "text": "hai",
+      "tone": 1
+     },
+     "answer": "hai",
+     "options": [
+      "hai",
+      "hô",
+      "phải"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "thấy",
+     "answer": "e-s7-g1a-08-thay",
+     "options": [
+      {
+       "src": "e-s7-g1a-08-thay",
+       "text": "thấy",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1a-07-ay",
+       "text": "ấy",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1a-09-day",
+       "text": "đây",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-05-phai",
+      "text": "phải",
+      "tone": 3
+     },
+     "answer": "phải",
+     "options": [
+      "phải",
+      "tại",
+      "cái"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "oi, ôi, ơi",
+     "examples": [
+      {
+       "src": "e-s7-g1m-13-coi",
+       "text": "coi",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g1m-12-noi",
+       "text": "nói",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1m-11-toi",
+       "text": "tôi",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g1m-10-thoi",
+       "text": "thôi",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g1m-15-moi",
+       "text": "mới",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1m-16-toi",
+       "text": "tới",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-11-toi",
+      "text": "tôi",
+      "tone": 1
+     },
+     "answer": "tôi",
+     "options": [
+      "tôi",
+      "thôi",
+      "tô"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "nói",
+     "answer": "e-s7-g1a-12-noi",
+     "options": [
+      {
+       "src": "e-s7-g1a-12-noi",
+       "text": "nói",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1a-13-coi",
+       "text": "coi",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-30a-02-nam",
+       "text": "năm",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-15-moi",
+      "text": "mới",
+      "tone": 2
+     },
+     "answer": "mới",
+     "options": [
+      "mới",
+      "tới",
+      "mốt"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ui, uôi, ươi",
+     "examples": [
+      {
+       "src": "e-s7-g1m-17-vui",
+       "text": "vui",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g1m-18-tui",
+       "text": "túi",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1m-19-tuoi",
+       "text": "tuổi",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g1m-20-cuoi",
+       "text": "cuối",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1m-21-ruoi",
+       "text": "rưỡi",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g1m-22-nguoi",
+       "text": "người",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-17-vui",
+      "text": "vui",
+      "tone": 1
+     },
+     "answer": "vui",
+     "options": [
+      "vui",
+      "túi",
+      "vân"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "người",
+     "answer": "e-s7-g1a-22-nguoi",
+     "options": [
+      {
+       "src": "e-s7-g1a-22-nguoi",
+       "text": "người",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g1a-06-ngay",
+       "text": "ngày",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g1a-21-ruoi",
+       "text": "rưỡi",
+       "tone": 3
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-20-cuoi",
+      "text": "cuối",
+      "tone": 2
+     },
+     "answer": "cuối",
+     "options": [
+      "cuối",
+      "cái",
+      "cá"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-02-bai",
+      "text": "bài",
+      "tone": 4
+     },
+     "answer": "bài",
+     "options": [
+      "bài",
+      "phải",
+      "tại",
+      "cái"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tới",
+     "answer": "e-s7-g1a-16-toi",
+     "options": [
+      {
+       "src": "e-s7-g1a-16-toi",
+       "text": "tới",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1a-18-tui",
+       "text": "túi",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1a-15-moi",
+       "text": "mới",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-09-day",
+      "text": "đây",
+      "tone": 1
+     },
+     "answer": "đây",
+     "options": [
+      "đây",
+      "thấy",
+      "ấy",
+      "đang"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tại",
+     "answer": "e-s7-g1a-04-tai",
+     "options": [
+      {
+       "src": "e-s7-g1a-04-tai",
+       "text": "tại",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g1a-19-tuoi",
+       "text": "tuổi",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g1a-16-toi",
+       "text": "tới",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-10-thoi",
+      "text": "thôi",
+      "tone": 1
+     },
+     "answer": "thôi",
+     "options": [
+      "thôi",
+      "tôi",
+      "thấy",
+      "thun"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-21-ruoi",
+      "text": "rưỡi",
+      "tone": 3
+     },
+     "answer": "rưỡi",
+     "options": [
+      "rưỡi",
+      "người",
+      "rãnh"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "coi",
+     "answer": "e-s7-g1a-13-coi",
+     "options": [
+      {
+       "src": "e-s7-g1a-13-coi",
+       "text": "coi",
+       "tone": 1
+      },
+      {
+       "src": "s-s4-22a-08-co",
+       "text": "cơ",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g1a-20-cuoi",
+       "text": "cuối",
+       "tone": 2
+      }
+     ]
+    }
+   ],
+   "n": 8
+  },
+  {
+   "id": "pairs-ia-ua",
+   "title": "ia, ua, ưa",
+   "goal": "Three pairs that end in a neutral sound, not in a full a.",
+   "steps": [
+    {
+     "type": "note",
+     "title": "Gliding to a neutral sound",
+     "body": "Ia, ua and ưa, and inside a word iê, uô and ươ: start on the first vowel and glide to a neutral sound, about the a of sofa.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, Diphthongs, group II"
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ia",
+     "examples": [
+      {
+       "src": "e-s7-g2m-01-kia",
+       "text": "kia",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2m-02-tia",
+       "text": "tia",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2m-03-nghia",
+       "text": "nghĩa",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g2m-04-thia",
+       "text": "thia",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ua",
+     "examples": [
+      {
+       "src": "e-s7-g2m-06-mua",
+       "text": "mua",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2m-07-lua",
+       "text": "lúa",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-09-bua",
+       "text": "bùa",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-01-kia",
+      "text": "kia",
+      "tone": 1
+     },
+     "answer": "kia",
+     "options": [
+      "kia",
+      "thia",
+      "tia"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "mua",
+     "answer": "e-s7-g2a-06-mua",
+     "options": [
+      {
+       "src": "e-s7-g2a-06-mua",
+       "text": "mua",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2a-09-bua",
+       "text": "bùa",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2a-07-lua",
+       "text": "lúa",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-07-lua",
+      "text": "lúa",
+      "tone": 2
+     },
+     "answer": "lúa",
+     "options": [
+      "lúa",
+      "bùa",
+      "mua"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ưa",
+     "examples": [
+      {
+       "src": "e-s7-g2m-11-mua",
+       "text": "mưa",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2m-13-nua",
+       "text": "nữa",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g2m-12-lua",
+       "text": "lứa",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-15-lua",
+       "text": "lựa",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-11-mua",
+      "text": "mưa",
+      "tone": 1
+     },
+     "answer": "mưa",
+     "options": [
+      "mưa",
+      "mua"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "mua",
+     "answer": "e-s7-g2a-06-mua",
+     "options": [
+      {
+       "src": "e-s7-g2a-06-mua",
+       "text": "mua",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2a-11-mua",
+       "text": "mưa",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-13-nua",
+      "text": "nữa",
+      "tone": 3
+     },
+     "answer": "nữa",
+     "options": [
+      "nữa",
+      "lựa",
+      "mưa"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-03-nghia",
+      "text": "nghĩa",
+      "tone": 3
+     },
+     "answer": "nghĩa",
+     "options": [
+      "nghĩa",
+      "thia",
+      "tia",
+      "kia"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "bùa",
+     "answer": "e-s7-g2a-09-bua",
+     "options": [
+      {
+       "src": "e-s7-g2a-09-bua",
+       "text": "bùa",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g1a-02-bai",
+       "text": "bài",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2a-07-lua",
+       "text": "lúa",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-15-lua",
+      "text": "lựa",
+      "tone": 5
+     },
+     "answer": "lựa",
+     "options": [
+      "lựa",
+      "nữa",
+      "mưa",
+      "lúa"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tia",
+     "answer": "e-s7-g2m-02-tia",
+     "options": [
+      {
+       "src": "e-s7-g2m-02-tia",
+       "text": "tia",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2a-04-thia",
+       "text": "thia",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2a-01-kia",
+       "text": "kia",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-04-thia",
+      "text": "thia",
+      "tone": 1
+     },
+     "answer": "thia",
+     "options": [
+      "thia",
+      "tia",
+      "kia"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-12-lua",
+      "text": "lứa",
+      "tone": 2
+     },
+     "answer": "lứa",
+     "options": [
+      "lứa",
+      "lúa",
+      "nữa",
+      "mưa"
+     ]
+    }
+   ],
+   "n": 9
+  },
+  {
+   "id": "pairs-uo-ie",
+   "title": "uô, ươ, iê",
+   "goal": "The same three glides inside a word, before a final consonant.",
+   "steps": [
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "uô",
+     "examples": [
+      {
+       "src": "e-s7-g2m-16-uong",
+       "text": "uống",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-17-muon",
+       "text": "muốn",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-18-cuon",
+       "text": "cuốn",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-19-xuong",
+       "text": "xuống",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-20-cuoc",
+       "text": "cuộc",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2m-21-buoc",
+       "text": "buộc",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-17-muon",
+      "text": "muốn",
+      "tone": 2
+     },
+     "answer": "muốn",
+     "options": [
+      "muốn",
+      "xuống",
+      "cuốn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "xuống",
+     "answer": "e-s7-g2a-19-xuong",
+     "options": [
+      {
+       "src": "e-s7-g2a-19-xuong",
+       "text": "xuống",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2a-18-cuon",
+       "text": "cuốn",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2a-17-muon",
+       "text": "muốn",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-20-cuoc",
+      "text": "cuộc",
+      "tone": 5
+     },
+     "answer": "cuộc",
+     "options": [
+      "cuộc",
+      "cuốn",
+      "buộc"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ươ",
+     "examples": [
+      {
+       "src": "e-s7-g2m-23-thuong",
+       "text": "thường",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2m-24-duong",
+       "text": "đường",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2m-25-truong",
+       "text": "trường",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2m-26-duoc",
+       "text": "được",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2m-27-luot",
+       "text": "lượt",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-24-duong",
+      "text": "đường",
+      "tone": 4
+     },
+     "answer": "đường",
+     "options": [
+      "đường",
+      "được",
+      "trường"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "được",
+     "answer": "e-s7-g2a-26-duoc",
+     "options": [
+      {
+       "src": "e-s7-g2a-26-duoc",
+       "text": "được",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2a-24-duong",
+       "text": "đường",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2a-27-luot",
+       "text": "lượt",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-25-truong",
+      "text": "trường",
+      "tone": 4
+     },
+     "answer": "trường",
+     "options": [
+      "trường",
+      "đường",
+      "thường"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "iê",
+     "examples": [
+      {
+       "src": "e-s7-g2m-28-biet",
+       "text": "biết",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-29-viet",
+       "text": "Việt",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2m-30-chiec",
+       "text": "chiếc",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2m-31-viec",
+       "text": "việc",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2m-32-mieng",
+       "text": "miệng",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-28-biet",
+      "text": "biết",
+      "tone": 2
+     },
+     "answer": "biết",
+     "options": [
+      "biết",
+      "chiếc",
+      "bếp"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "miệng",
+     "answer": "e-s7-g2a-32-mieng",
+     "options": [
+      {
+       "src": "e-s7-g2a-32-mieng",
+       "text": "miệng",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2a-31-viec",
+       "text": "việc",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2a-17-muon",
+       "text": "muốn",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-30-chiec",
+      "text": "chiếc",
+      "tone": 2
+     },
+     "answer": "chiếc",
+     "options": [
+      "chiếc",
+      "biết",
+      "chút"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2m-16-uong",
+      "text": "uống",
+      "tone": 2
+     },
+     "answer": "uống",
+     "options": [
+      "uống",
+      "xuống",
+      "cuốn",
+      "muốn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "thường",
+     "answer": "e-s7-g2a-23-thuong",
+     "options": [
+      {
+       "src": "e-s7-g2a-23-thuong",
+       "text": "thường",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2a-25-truong",
+       "text": "trường",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2a-24-duong",
+       "text": "đường",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-21-buoc",
+      "text": "buộc",
+      "tone": 5
+     },
+     "answer": "buộc",
+     "options": [
+      "buộc",
+      "cuộc",
+      "biết",
+      "bếp"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "cuốn",
+     "answer": "e-s7-g2a-18-cuon",
+     "options": [
+      {
+       "src": "e-s7-g2a-18-cuon",
+       "text": "cuốn",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g2a-20-cuoc",
+       "text": "cuộc",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2a-19-xuong",
+       "text": "xuống",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-27-luot",
+      "text": "lượt",
+      "tone": 5
+     },
+     "answer": "lượt",
+     "options": [
+      "lượt",
+      "được",
+      "lột",
+      "lựa"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-31-viec",
+      "text": "việc",
+      "tone": 5
+     },
+     "answer": "việc",
+     "options": [
+      "việc",
+      "miệng",
+      "chiếc"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "đường",
+     "answer": "e-s7-g2a-24-duong",
+     "options": [
+      {
+       "src": "e-s7-g2a-24-duong",
+       "text": "đường",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g2a-26-duoc",
+       "text": "được",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g2a-25-truong",
+       "text": "trường",
+       "tone": 4
+      }
+     ]
+    }
+   ],
+   "n": 10
+  },
+  {
+   "id": "pairs-u",
+   "title": "Vowel + o or u",
+   "goal": "Glide from the first vowel to u: ao, au, âu, eo, êu, iêu, ưu.",
+   "steps": [
+    {
+     "type": "note",
+     "title": "Gliding to u",
+     "body": "A vowel followed by o or u: start on the first vowel and glide to the sound of u in flu. Iêu is said as if spelled iu, and ươu like ưu.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, Diphthongs, group III"
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "au, ao",
+     "examples": [
+      {
+       "src": "e-s7-g3m-16-lau",
+       "text": "lau",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3a-17-bao",
+       "text": "báo",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3m-18-bao",
+       "text": "bảo",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g3m-19-chao",
+       "text": "chào",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3m-20-dao",
+       "text": "đạo",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "âu",
+     "examples": [
+      {
+       "src": "e-s7-g3m-21-lau",
+       "text": "lâu",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3m-22-sau",
+       "text": "sấu",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3m-23-mau",
+       "text": "mẫu",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g3m-24-chau",
+       "text": "chầu",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3m-25-dau",
+       "text": "đậu",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-19-chao",
+      "text": "chào",
+      "tone": 4
+     },
+     "answer": "chào",
+     "options": [
+      "chào",
+      "chầu",
+      "đạo"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "lâu",
+     "answer": "e-s7-g3a-21-lau",
+     "options": [
+      {
+       "src": "e-s7-g3a-21-lau",
+       "text": "lâu",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3a-16-lau",
+       "text": "lau",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3a-25-dau",
+       "text": "đậu",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-25-dau",
+      "text": "đậu",
+      "tone": 5
+     },
+     "answer": "đậu",
+     "options": [
+      "đậu",
+      "đạo",
+      "chầu"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "eo",
+     "examples": [
+      {
+       "src": "e-s7-g3m-06-theo",
+       "text": "theo",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3m-07-meo",
+       "text": "méo",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3m-09-meo",
+       "text": "mèo",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3m-10-meo",
+       "text": "mẹo",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "êu",
+     "examples": [
+      {
+       "src": "e-s7-g3m-11-keu",
+       "text": "kêu",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3m-12-neu",
+       "text": "nếu",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3m-14-leu",
+       "text": "lều",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3m-15-reu",
+       "text": "rệu",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-06-theo",
+      "text": "theo",
+      "tone": 1
+     },
+     "answer": "theo",
+     "options": [
+      "theo",
+      "thia",
+      "thôi"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "kêu",
+     "answer": "e-s7-g3a-11-keu",
+     "options": [
+      {
+       "src": "e-s7-g3a-11-keu",
+       "text": "kêu",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g2a-01-kia",
+       "text": "kia",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g1a-13-coi",
+       "text": "coi",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-09-meo",
+      "text": "mèo",
+      "tone": 4
+     },
+     "answer": "mèo",
+     "options": [
+      "mèo",
+      "hẻo",
+      "theo"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "iêu",
+     "examples": [
+      {
+       "src": "e-s7-g3m-01-nhieu",
+       "text": "nhiêu",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3m-02-thieu",
+       "text": "thiếu",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3m-03-hieu",
+       "text": "hiểu",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g3m-04-nhieu",
+       "text": "nhiều",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3m-05-lieu",
+       "text": "liệu",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "ưu, ươu",
+     "examples": [
+      {
+       "src": "e-s7-g3m-26-huu",
+       "text": "hưu",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g3m-27-cuu",
+       "text": "cứu",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3m-28-cuu",
+       "text": "cừu",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3m-30-ruou",
+       "text": "rượu",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-03-hieu",
+      "text": "hiểu",
+      "tone": 3
+     },
+     "answer": "hiểu",
+     "options": [
+      "hiểu",
+      "hẻo",
+      "hưu"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "nhiều",
+     "answer": "e-s7-g3a-04-nhieu",
+     "options": [
+      {
+       "src": "e-s7-g3a-04-nhieu",
+       "text": "nhiều",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3a-05-lieu",
+       "text": "liệu",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g3a-03-hieu",
+       "text": "hiểu",
+       "tone": 3
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-30-ruou",
+      "text": "rượu",
+      "tone": 5
+     },
+     "answer": "rượu",
+     "options": [
+      "rượu",
+      "rệu",
+      "rưỡi"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-16-lau",
+      "text": "lau",
+      "tone": 1
+     },
+     "answer": "lau",
+     "options": [
+      "lau",
+      "lâu",
+      "liệu",
+      "lều"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "nếu",
+     "answer": "e-s7-g3a-12-neu",
+     "options": [
+      {
+       "src": "e-s7-g3a-12-neu",
+       "text": "nếu",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1a-12-noi",
+       "text": "nói",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3a-15-reu",
+       "text": "rệu",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-23-mau",
+      "text": "mẫu",
+      "tone": 3
+     },
+     "answer": "mẫu",
+     "options": [
+      "mẫu",
+      "mẹo",
+      "đậu",
+      "chầu"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "thiếu",
+     "answer": "e-s7-g3a-02-thieu",
+     "options": [
+      {
+       "src": "e-s7-g3a-02-thieu",
+       "text": "thiếu",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g1a-08-thay",
+       "text": "thấy",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g3a-05-lieu",
+       "text": "liệu",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-18-bao",
+      "text": "bảo",
+      "tone": 3
+     },
+     "answer": "bảo",
+     "options": [
+      "bảo",
+      "đạo",
+      "chào",
+      "bùa"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-27-cuu",
+      "text": "cứu",
+      "tone": 2
+     },
+     "answer": "cứu",
+     "options": [
+      "cứu",
+      "cuối",
+      "cái"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "lều",
+     "answer": "e-s7-g3a-14-leu",
+     "options": [
+      {
+       "src": "e-s7-g3a-14-leu",
+       "text": "lều",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g3a-05-lieu",
+       "text": "liệu",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g3a-15-reu",
+       "text": "rệu",
+       "tone": 5
+      }
+     ]
+    }
+   ],
+   "n": 11
+  },
+  {
+   "id": "glide-w",
+   "title": "oa, oe, uy and qu",
+   "goal": "A quick w sound before the vowel, and the spelling qu.",
+   "steps": [
+    {
+     "type": "note",
+     "title": "A w before the vowel",
+     "body": "U or o before another vowel is a quick w-like glide, said with rounded lips: oa, oe, uy, uê. Careful: in lua the main vowel is u, in loa it is a; in tui it is u, in tuy it is y.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, Diphthongs, group IV"
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "oa",
+     "examples": [
+      {
+       "src": "e-s7-g4m-11-toa",
+       "text": "tòa",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g4m-12-hoa",
+       "text": "hòa",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g4m-13-hoan",
+       "text": "hoàn",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g4m-14-toan",
+       "text": "toàn",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "oe, uê",
+     "examples": [
+      {
+       "src": "e-s7-g4m-07-xoe",
+       "text": "xoe",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4m-08-nhoe",
+       "text": "nhoe",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4m-09-khoe",
+       "text": "khỏe",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g4m-10-hue",
+       "text": "Huế",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-11-toa",
+      "text": "tòa",
+      "tone": 4
+     },
+     "answer": "tòa",
+     "options": [
+      "tòa",
+      "toàn",
+      "hòa"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "khỏe",
+     "answer": "e-s7-g4a-09-khoe",
+     "options": [
+      {
+       "src": "e-s7-g4a-09-khoe",
+       "text": "khỏe",
+       "tone": 3
+      },
+      {
+       "src": "e-s7-g4a-08-nhoe",
+       "text": "nhoe",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4a-07-xoe",
+       "text": "xoe",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-10-hue",
+      "text": "Huế",
+      "tone": 2
+     },
+     "answer": "Huế",
+     "options": [
+      "Huế",
+      "hòa",
+      "hưu"
+     ]
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "uy",
+     "examples": [
+      {
+       "src": "e-s7-g4m-01-truy",
+       "text": "truy",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4m-02-suy",
+       "text": "súy",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g4m-03-luy",
+       "text": "lụy",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g4m-05-nguy",
+       "text": "nguy",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-05-nguy",
+      "text": "nguy",
+      "tone": 1
+     },
+     "answer": "nguy",
+     "options": [
+      "nguy",
+      "truy",
+      "ngoài"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "truy",
+     "answer": "e-s7-g4a-01-truy",
+     "options": [
+      {
+       "src": "e-s7-g4a-01-truy",
+       "text": "truy",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4a-05-nguy",
+       "text": "nguy",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4a-03-luy",
+       "text": "lụy",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-22-chuyen",
+      "text": "chuyện",
+      "tone": 5
+     },
+     "answer": "chuyện",
+     "options": [
+      "chuyện",
+      "nguyên",
+      "trường"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "The letters qu",
+     "body": "Q is always followed by u, and the u is the w glide: the textbook calls q the special symbol for a k said with rounded lips. In the speech of some Southerners qu is the w alone, with no k.",
+     "basis": "FSI Vietnamese Basic Course, Guide to Pronunciation, Diphthongs, group IV, note"
+    },
+    {
+     "type": "sound",
+     "heading": "Vowels together",
+     "letter": "qu",
+     "examples": [
+      {
+       "src": "e-s7-g4qm-01-qua",
+       "text": "qua",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4qm-02-queo",
+       "text": "quẹo",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g4qm-03-quay",
+       "text": "quấy",
+       "tone": 2
+      },
+      {
+       "src": "e-s7-g4qm-04-quay",
+       "text": "quay",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4qa-01-qua",
+      "text": "qua",
+      "tone": 1
+     },
+     "answer": "qua",
+     "options": [
+      "qua",
+      "quay",
+      "quẹo"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "quẹo",
+     "answer": "e-s7-g4qa-02-queo",
+     "options": [
+      {
+       "src": "e-s7-g4qa-02-queo",
+       "text": "quẹo",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g3a-10-meo",
+       "text": "mẹo",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g4qa-04-quay",
+       "text": "quay",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4qa-04-quay",
+      "text": "quay",
+      "tone": 1
+     },
+     "answer": "quay",
+     "options": [
+      "quay",
+      "qua",
+      "quẹo"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-13-hoan",
+      "text": "hoàn",
+      "tone": 4
+     },
+     "answer": "hoàn",
+     "options": [
+      "hoàn",
+      "hòa",
+      "huỳnh",
+      "toàn"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "khuya",
+     "answer": "e-s7-g4a-20-khuya",
+     "options": [
+      {
+       "src": "e-s7-g4a-20-khuya",
+       "text": "khuya",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4a-09-khoe",
+       "text": "khỏe",
+       "tone": 3
+      },
+      {
+       "src": "e-s6-35a-05-khong",
+       "text": "không",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-23-tuyet",
+      "text": "tuyết",
+      "tone": 2
+     },
+     "answer": "tuyết",
+     "options": [
+      "tuyết",
+      "tốt",
+      "tất",
+      "tết"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "toàn",
+     "answer": "e-s7-g4a-14-toan",
+     "options": [
+      {
+       "src": "e-s7-g4a-14-toan",
+       "text": "toàn",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g4a-11-toa",
+       "text": "tòa",
+       "tone": 4
+      },
+      {
+       "src": "e-s7-g4a-13-hoan",
+       "text": "hoàn",
+       "tone": 4
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-19-ngoai",
+      "text": "ngoài",
+      "tone": 4
+     },
+     "answer": "ngoài",
+     "options": [
+      "ngoài",
+      "người",
+      "ngày",
+      "nguy"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-15-thoang",
+      "text": "thoáng",
+      "tone": 2
+     },
+     "answer": "thoáng",
+     "options": [
+      "thoáng",
+      "oánh",
+      "thắng"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "nguyên",
+     "answer": "e-s7-g4a-21-nguyen",
+     "options": [
+      {
+       "src": "e-s7-g4a-21-nguyen",
+       "text": "nguyên",
+       "tone": 1
+      },
+      {
+       "src": "e-s7-g4a-22-chuyen",
+       "text": "chuyện",
+       "tone": 5
+      },
+      {
+       "src": "e-s7-g4a-05-nguy",
+       "text": "nguy",
+       "tone": 1
+      }
+     ]
+    }
+   ],
+   "n": 12
+  },
+  {
+   "id": "more-words",
+   "title": "Twelve more words",
+   "goal": "Read twelve real words that use the endings and vowel pairs.",
+   "steps": [
+    {
+     "type": "note",
+     "title": "From sounds to words",
+     "body": "Many of the syllables in this stop are everyday words. The twelve in this lesson are spelled only with endings and vowel pairs you have met. Their meanings are the textbook's.",
+     "basis": "FSI Vietnamese Basic Course, lessons 2 to 15"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-nguoi-a",
+      "vi": "người",
+      "en": "person",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.6
+     },
+     "tip": "Ng at the start, then ươi, which the textbook says is said like ưi. The grave accent is the low-falling tone."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p11-ban-a",
+      "vi": "bạn",
+      "en": "friend/s/",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.6
+     },
+     "tip": "A final n after a: in the South it ends like the ng of song."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p15-ten-a",
+      "vi": "tên",
+      "en": "name",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.55
+     },
+     "tip": "After ê, the final n is the n of ten."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p11-ban-a",
+      "vi": "bạn",
+      "en": "friend/s/",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.6
+     },
+     "answer": "friend/s/",
+     "options": [
+      "friend/s/",
+      "person",
+      "name"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-nguoi-a",
+      "vi": "người",
+      "en": "person",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.6
+     },
+     "answer": "người",
+     "options": [
+      "người",
+      "bạn",
+      "tên"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-noi-a",
+      "vi": "nói",
+      "en": "speak; say",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.53
+     },
+     "tip": "Oi: start on o and glide to i."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p5-biet-a",
+      "vi": "biết",
+      "en": "know",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.54
+     },
+     "tip": "Iê glides to a neutral sound, and this final t is said like k."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-mua-a",
+      "vi": "mua",
+      "en": "buy",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "tip": "Ua: start on u and glide to a neutral sound."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p3-den-a",
+      "vi": "đến",
+      "en": "come; arrive",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "tip": "Ê and the n of ten."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p5-biet-a",
+      "vi": "biết",
+      "en": "know",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.54
+     },
+     "answer": "know",
+     "options": [
+      "know",
+      "speak; say",
+      "buy"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-den-a",
+      "vi": "đến",
+      "en": "come; arrive",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "answer": "đến",
+     "options": [
+      "đến",
+      "tên",
+      "biết"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-mua-a",
+      "vi": "mua",
+      "en": "buy",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "answer": "buy",
+     "options": [
+      "buy",
+      "come; arrive",
+      "speak; say"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-hai-a",
+      "vi": "hai",
+      "en": "two",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.5
+     },
+     "tip": "Ai: start on a and glide to i."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-nam-a",
+      "vi": "năm",
+      "en": "five",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "tip": "The short ă, closed with m."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-tam-a",
+      "vi": "tám",
+      "en": "eight",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.52
+     },
+     "tip": "A long a, closed with m."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-nam-a",
+      "vi": "năm",
+      "en": "five",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "answer": "five",
+     "options": [
+      "five",
+      "two",
+      "eight"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-tam-a",
+      "vi": "tám",
+      "en": "eight",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.52
+     },
+     "answer": "tám",
+     "options": [
+      "tám",
+      "năm",
+      "hai"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p2-khach-san-a",
+      "vi": "khách sạn",
+      "en": "hotel",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.75
+     },
+     "tip": "The ch of khách sounds like the t of hat. Sạn ends like ng."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-xe-hoi-a",
+      "vi": "xe hơi",
+      "en": "car",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.64
+     },
+     "tip": "Ơi: start on ơ and glide to i."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-khach-san-a",
+      "vi": "khách sạn",
+      "en": "hotel",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.75
+     },
+     "answer": "hotel",
+     "options": [
+      "hotel",
+      "car",
+      "person"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p6-xe-hoi-a",
+      "vi": "xe hơi",
+      "en": "car",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.64
+     },
+     "answer": "xe hơi",
+     "options": [
+      "xe hơi",
+      "khách sạn",
+      "hai"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p15-ten-a",
+      "vi": "tên",
+      "en": "name",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.55
+     },
+     "answer": "name",
+     "options": [
+      "name",
+      "friend/s/",
+      "eight"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p3-noi-a",
+      "vi": "nói",
+      "en": "speak; say",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.53
+     },
+     "answer": "speak; say",
+     "options": [
+      "speak; say",
+      "know",
+      "come; arrive"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-hai-a",
+      "vi": "hai",
+      "en": "two",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.5
+     },
+     "answer": "two",
+     "options": [
+      "two",
+      "five",
+      "buy"
+     ]
+    }
+   ],
+   "n": 13
+  },
+  {
+   "id": "checkpoint",
+   "title": "Checkpoint",
+   "review": true,
+   "goal": "Review the whole stop: 30 questions on endings, vowel pairs and words, and nothing new.",
+   "steps": [
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-02-em",
+      "text": "em",
+      "tone": 1
+     },
+     "answer": "em",
+     "options": [
+      "em",
+      "e",
+      "kém"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-27a-04-tam",
+      "text": "tám",
+      "tone": 2
+     },
+     "answer": "tám",
+     "options": [
+      "tám",
+      "tim",
+      "tôm"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "in",
+     "answer": "e-s6-28a-07-in",
+     "options": [
+      {
+       "src": "e-s6-28a-07-in",
+       "text": "in",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-08-xin",
+       "text": "xin",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-01-kinh",
+       "text": "kinh",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "which",
+     "text": "bến",
+     "answer": "e-s6-28a-11-ben",
+     "options": [
+      {
+       "src": "e-s6-28a-11-ben",
+       "text": "bến",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-28a-10-den",
+       "text": "đến",
+       "tone": 2
+      },
+      {
+       "src": "s-s4-14a-02-te",
+       "text": "tế",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "which",
+     "text": "đang",
+     "answer": "e-s6-29a-02-dang",
+     "options": [
+      {
+       "src": "e-s6-29a-02-dang",
+       "text": "đang",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-28a-04-anh",
+       "text": "anh",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-29a-07-don",
+       "text": "đón",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-29a-01-hang",
+      "text": "hàng",
+      "tone": 4
+     },
+     "answer": "hàng",
+     "options": [
+      "hàng",
+      "hạnh",
+      "tháng"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-31a-04-han",
+      "text": "hân",
+      "tone": 1
+     },
+     "answer": "hân",
+     "options": [
+      "hân",
+      "vân",
+      "tân"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "bắn",
+     "answer": "e-s6-30a-09-ban",
+     "options": [
+      {
+       "src": "e-s6-30a-09-ban",
+       "text": "bắn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-10-can",
+       "text": "cắn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-30a-05-trang",
+       "text": "trắng",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-32a-08-giup",
+      "text": "giúp",
+      "tone": 2
+     },
+     "answer": "giúp",
+     "options": [
+      "giúp",
+      "giùm",
+      "vân"
+     ]
+    },
+    {
+     "type": "which",
+     "text": "chạp",
+     "answer": "e-s6-32a-06-chap",
+     "options": [
+      {
+       "src": "e-s6-32a-06-chap",
+       "text": "chạp",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-33a-04-mach",
+       "text": "mạch",
+       "tone": 5
+      },
+      {
+       "src": "e-s6-32a-07-dap",
+       "text": "đạp",
+       "tone": 5
+      }
+     ]
+    },
+    {
+     "type": "which",
+     "text": "các",
+     "answer": "e-s6-34a-01-cac",
+     "options": [
+      {
+       "src": "e-s6-34a-01-cac",
+       "text": "các",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-33a-03-cach",
+       "text": "cách",
+       "tone": 2
+      },
+      {
+       "src": "s-s4-22a-01-ca",
+       "text": "cá",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "which",
+     "text": "tất",
+     "answer": "e-s6-34a-09-tat",
+     "options": [
+      {
+       "src": "e-s6-34a-09-tat",
+       "text": "tất",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-31a-08-tan",
+       "text": "tân",
+       "tone": 1
+      },
+      {
+       "src": "e-s6-33a-08-tet",
+       "text": "tết",
+       "tone": 2
+      }
+     ]
+    },
+    {
+     "type": "which",
+     "text": "chồng",
+     "answer": "e-s6-35a-03-chong",
+     "options": [
+      {
+       "src": "e-s6-35a-03-chong",
+       "text": "chồng",
+       "tone": 4
+      },
+      {
+       "src": "e-s6-35a-13-khon",
+       "text": "khốn",
+       "tone": 2
+      },
+      {
+       "src": "e-s6-35a-12-hon",
+       "text": "hôn",
+       "tone": 1
+      }
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s6-36a-03-mot",
+      "text": "một",
+      "tone": 5
+     },
+     "answer": "một",
+     "options": [
+      "một",
+      "lột",
+      "mặt"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-09-day",
+      "text": "đây",
+      "tone": 1
+     },
+     "answer": "đây",
+     "options": [
+      "đây",
+      "thấy",
+      "ấy",
+      "đang"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g1a-20-cuoi",
+      "text": "cuối",
+      "tone": 2
+     },
+     "answer": "cuối",
+     "options": [
+      "cuối",
+      "cái",
+      "cá"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-15-lua",
+      "text": "lựa",
+      "tone": 5
+     },
+     "answer": "lựa",
+     "options": [
+      "lựa",
+      "nữa",
+      "mưa",
+      "lúa"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-01-kia",
+      "text": "kia",
+      "tone": 1
+     },
+     "answer": "kia",
+     "options": [
+      "kia",
+      "thia",
+      "tia"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-28-biet",
+      "text": "biết",
+      "tone": 2
+     },
+     "answer": "biết",
+     "options": [
+      "biết",
+      "chiếc",
+      "bếp"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g2a-21-buoc",
+      "text": "buộc",
+      "tone": 5
+     },
+     "answer": "buộc",
+     "options": [
+      "buộc",
+      "cuộc",
+      "biết",
+      "bếp"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-19-chao",
+      "text": "chào",
+      "tone": 4
+     },
+     "answer": "chào",
+     "options": [
+      "chào",
+      "chầu",
+      "đạo"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g3a-16-lau",
+      "text": "lau",
+      "tone": 1
+     },
+     "answer": "lau",
+     "options": [
+      "lau",
+      "lâu",
+      "liệu",
+      "lều"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-15-thoang",
+      "text": "thoáng",
+      "tone": 2
+     },
+     "answer": "thoáng",
+     "options": [
+      "thoáng",
+      "oánh",
+      "thắng"
+     ]
+    },
+    {
+     "type": "spell",
+     "focus": "letter",
+     "clip": {
+      "src": "e-s7-g4a-05-nguy",
+      "text": "nguy",
+      "tone": 1
+     },
+     "answer": "nguy",
+     "options": [
+      "nguy",
+      "truy",
+      "ngoài"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-nguoi-a",
+      "vi": "người",
+      "en": "person",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.6
+     },
+     "answer": "người",
+     "options": [
+      "người",
+      "bạn",
+      "tên"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p11-ban-a",
+      "vi": "bạn",
+      "en": "friend/s/",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.6
+     },
+     "answer": "friend/s/",
+     "options": [
+      "friend/s/",
+      "person",
+      "name"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p3-den-a",
+      "vi": "đến",
+      "en": "come; arrive",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "answer": "đến",
+     "options": [
+      "đến",
+      "tên",
+      "biết"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p2-khach-san-a",
+      "vi": "khách sạn",
+      "en": "hotel",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.75
+     },
+     "answer": "hotel",
+     "options": [
+      "hotel",
+      "car",
+      "person"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-hai-a",
+      "vi": "hai",
+      "en": "two",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.5
+     },
+     "answer": "two",
+     "options": [
+      "two",
+      "five",
+      "buy"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-mua-a",
+      "vi": "mua",
+      "en": "buy",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.51
+     },
+     "answer": "buy",
+     "options": [
+      "buy",
+      "come; arrive",
+      "speak; say"
+     ]
+    }
+   ],
+   "n": 14
+  }
+ ]
+}

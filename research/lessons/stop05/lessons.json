@@ -1,0 +1,4661 @@
+{
+ "stop": 5,
+ "station": "Nha Trang",
+ "title": "Going out to eat",
+ "built": "2026-12-29",
+ "credits": [
+  "Audio and phrases: FSI Vietnamese Basic Course, volume 1, lessons 1 to 8, volume 2, lesson 12, and pronunciation tapes (1967, US public domain). Southern Vietnamese."
+ ],
+ "manifests": [
+  "fsi-lesson06",
+  "fsi-lesson04",
+  "fsi-lesson05",
+  "fsi-lesson08",
+  "fsi-lesson07",
+  "fsi-lesson02",
+  "fsi-lesson03",
+  "fsi-lesson01",
+  "fsi-lesson12"
+ ],
+ "audio": {
+  "file": "audio.wav",
+  "rate": 16000,
+  "clips": {
+   "p12-anh-dem-cho-toi-hai-chai-la-ve-a": [
+    0,
+    30080
+   ],
+   "p12-anh-dem-cho-toi-hai-dia-ca-a": [
+    30880,
+    24960
+   ],
+   "p12-anh-dem-cho-toi-mot-chen-com-a": [
+    56640,
+    25600
+   ],
+   "p12-anh-dem-cho-toi-mot-dia-thit-a": [
+    83040,
+    23840
+   ],
+   "p12-anh-dem-cho-toi-mot-ly-nuoc-lanh-a": [
+    107680,
+    27840
+   ],
+   "p12-anh-dem-cho-toi-mot-ly-sua-a": [
+    136320,
+    25600
+   ],
+   "p12-anh-dem-cho-toi-mot-tach-ca-phe-a": [
+    162720,
+    26560
+   ],
+   "p12-anh-dem-cho-toi-mot-tach-nuoc-tra-a": [
+    190080,
+    28640
+   ],
+   "p12-anh-dem-cho-toi-mot-to-canh-a": [
+    219520,
+    24640
+   ],
+   "p12-ca-phe-a": [
+    244960,
+    10720
+   ],
+   "p12-co-lien-keu-ba-dia-thit-a": [
+    256480,
+    21280
+   ],
+   "p12-da-cung-ngon-a": [
+    278560,
+    14401
+   ],
+   "p12-da-duoc-a": [
+    293761,
+    10080
+   ],
+   "p12-da-hai-ong-dung-gi-a": [
+    304641,
+    17279
+   ],
+   "p12-dung-quen-cho-nuoc-da-nghe-a": [
+    322720,
+    21920
+   ],
+   "p12-hai-ong-an-gi-khong-a": [
+    345440,
+    14240
+   ],
+   "p12-nuoc-da-a": [
+    360480,
+    10880
+   ],
+   "p12-ong-cho-toi-xin-duong-a": [
+    372160,
+    20960
+   ],
+   "p12-ong-cho-toi-xin-muoi-a": [
+    393920,
+    18080
+   ],
+   "p12-ong-cho-toi-xin-nuoc-lanh-a": [
+    412800,
+    21120
+   ],
+   "p12-ong-cho-toi-xin-nuoc-mam-a": [
+    434720,
+    21600
+   ],
+   "p12-ong-cho-toi-xin-nuoc-tra-a": [
+    457120,
+    22720
+   ],
+   "p12-ong-dung-ca-phe-khong-a": [
+    480640,
+    19200
+   ],
+   "p12-ong-dung-duong-va-sua-khong-a": [
+    500640,
+    24160
+   ],
+   "p12-ong-smith-ong-uong-gi-a": [
+    525600,
+    20160
+   ],
+   "p12-ong-thay-cai-do-co-cay-khong-a": [
+    546560,
+    25920
+   ],
+   "p12-ong-thay-nuoc-mam-nay-co-ngon-khong-a": [
+    573280,
+    28800
+   ],
+   "p12-ong-thay-thit-nay-co-man-khong-a": [
+    602880,
+    26560
+   ],
+   "p12-thit-do-co-bo-ot-a": [
+    630240,
+    17920
+   ],
+   "p12-toi-an-canh-a": [
+    648960,
+    13920
+   ],
+   "p12-toi-keu-ca-phe-a": [
+    663680,
+    17120
+   ],
+   "p12-toi-keu-com-a": [
+    681600,
+    13760
+   ],
+   "p12-toi-keu-hai-dia-thoi-a": [
+    696160,
+    21280
+   ],
+   "p12-toi-keu-thit-a": [
+    718240,
+    11680
+   ],
+   "p12-toi-khong-muon-keu-canh-a": [
+    730720,
+    18880
+   ],
+   "p12-toi-uong-nuoc-tra-a": [
+    750400,
+    16320
+   ],
+   "p12-toi-uong-sua-a": [
+    767520,
+    14720
+   ],
+   "p4-bay-do-hai-do-roi-a": [
+    783040,
+    22720
+   ],
+   "p4-toi-khong-co-dong-ho-a": [
+    806560,
+    19680
+   ],
+   "p6-anh-co-xe-hoi-khong-toi-khong-co-a": [
+    827040,
+    30560
+   ],
+   "p6-anh-dinh-di-an-o-dau-a": [
+    858400,
+    18080
+   ],
+   "p6-chung-nam-do-nua-toi-di-a": [
+    877280,
+    24800
+   ],
+   "p6-chung-nam-nam-nua-toi-di-a": [
+    902880,
+    24480
+   ],
+   "p6-chung-nam-ngay-nua-toi-di-a": [
+    928160,
+    23680
+   ],
+   "p6-chung-nam-phut-nua-toi-di-a": [
+    952640,
+    24640
+   ],
+   "p6-chung-nam-thang-nua-toi-di-a": [
+    978080,
+    24160
+   ],
+   "p6-chung-nam-tuan-nua-toi-di-a": [
+    1003040,
+    25280
+   ],
+   "p6-chung-nao-chung-ta-di-an-a": [
+    1029120,
+    20320
+   ],
+   "p6-co-di-bang-xe-tac-xi-di-tai-muoi-do-ba-ay-phai-co-mat-o-do-a": [
+    1050240,
+    57280
+   ],
+   "p6-cung-duoc-a": [
+    1108320,
+    10560
+   ],
+   "p6-da-chac-duoc-a": [
+    1119680,
+    12320
+   ],
+   "p6-da-chung-bon-thang-nua-toi-moi-tro-lai-a": [
+    1132800,
+    32800
+   ],
+   "p6-da-chung-muoi-lam-phut-nua-toi-moi-di-a": [
+    1166400,
+    29920
+   ],
+   "p6-da-co-ay-den-day-bang-xe-xich-lo-a": [
+    1197120,
+    30400
+   ],
+   "p6-di-da-lat-bang-xe-hoi-duoc-khong-a": [
+    1228320,
+    30720
+   ],
+   "p6-di-da-nang-bang-xe-lua-duoc-khong-a": [
+    1259840,
+    30400
+   ],
+   "p6-di-nha-trang-bang-may-bay-duoc-khong-a": [
+    1291040,
+    31840
+   ],
+   "p6-mai-toi-khong-den-duoc-a": [
+    1323680,
+    21280
+   ],
+   "p6-muon-cho-a": [
+    1345760,
+    12480
+   ],
+   "p6-nha-hang-thanh-the-a": [
+    1359040,
+    20000
+   ],
+   "p6-ong-ay-di-bang-gi-a": [
+    1379840,
+    20960
+   ],
+   "p6-ong-ay-di-bang-may-bay-a": [
+    1401600,
+    24160
+   ],
+   "p6-ong-ay-di-bang-xe-buyt-a": [
+    1426560,
+    22560
+   ],
+   "p6-ong-ay-di-bang-xe-do-a": [
+    1449920,
+    23840
+   ],
+   "p6-ong-ay-di-bang-xe-hoi-a": [
+    1474560,
+    24160
+   ],
+   "p6-ong-ay-di-bang-xe-lua-a": [
+    1499520,
+    24000
+   ],
+   "p6-ong-ay-di-bang-xe-tac-xi-a": [
+    1524320,
+    26400
+   ],
+   "p6-ong-ay-di-bang-xe-xich-lo-a": [
+    1551520,
+    25920
+   ],
+   "p6-ong-den-duoc-khong-a": [
+    1578240,
+    17760
+   ],
+   "p6-ong-di-bay-do-duoc-khong-a": [
+    1596800,
+    24000
+   ],
+   "p6-ong-di-duoc-khong-a": [
+    1621600,
+    14560
+   ],
+   "p6-ong-dinh-di-an-o-dau-a": [
+    1636960,
+    20320
+   ],
+   "p6-ong-doi-duoc-khong-a": [
+    1658080,
+    18240
+   ],
+   "p6-ong-muon-di-an-voi-toi-khong-a": [
+    1677120,
+    20800
+   ],
+   "p6-ong-muon-di-an-voi-toi-khong-muon-cho-a": [
+    1698720,
+    33600
+   ],
+   "p6-ong-muon-di-hoc-voi-toi-khong-a": [
+    1733120,
+    26400
+   ],
+   "p6-ong-muon-di-mua-voi-toi-khong-a": [
+    1760320,
+    26880
+   ],
+   "p6-sao-mai-ong-khong-den-duoc-a": [
+    1788000,
+    20960
+   ],
+   "p6-sao-ong-khong-doi-duoc-a": [
+    1809760,
+    18080
+   ],
+   "p6-sao-vay-a": [
+    1828640,
+    8960
+   ],
+   "p6-tai-chung-mot-do-nua-toi-phai-co-mat-o-so-a": [
+    1838400,
+    40640
+   ],
+   "p6-thoi-chung-ta-di-bang-xe-tac-xi-di-vay-cung-duoc-a": [
+    1879840,
+    44000
+   ],
+   "p6-thoi-chung-ta-di-bang-xe-xich-lo-di-a": [
+    1924640,
+    32960
+   ],
+   "p6-thoi-chung-ta-di-bo-lai-do-di-a": [
+    1958400,
+    29120
+   ],
+   "p6-thoi-chung-ta-di-voi-anh-phuong-di-a": [
+    1988320,
+    26400
+   ],
+   "p6-thoi-di-a": [
+    2015520,
+    10240
+   ],
+   "p6-thoi-lai-khach-san-majestic-di-a": [
+    2026560,
+    32960
+   ],
+   "p6-thoi-lai-nha-hang-thanh-the-di-a": [
+    2060320,
+    29760
+   ],
+   "p6-thoi-lai-truong-di-a": [
+    2090880,
+    22240
+   ],
+   "p6-thoi-vay-thi-di-xe-tac-xi-di-a": [
+    2113920,
+    31520
+   ],
+   "p6-toi-an-o-day-duoc-a": [
+    2146240,
+    18240
+   ],
+   "p6-toi-chua-an-o-day-a": [
+    2165280,
+    19840
+   ],
+   "p6-toi-con-dinh-di-lai-nha-ga-nua-a": [
+    2185920,
+    30560
+   ],
+   "p6-toi-cung-khong-co-xe-hoi-a": [
+    2217280,
+    21600
+   ],
+   "p6-toi-dinh-di-lai-nha-ga-a": [
+    2239680,
+    22720
+   ],
+   "p6-toi-dinh-di-lai-truong-a": [
+    2263200,
+    21280
+   ],
+   "p6-toi-dinh-di-nha-bang-a": [
+    2285280,
+    21280
+   ],
+   "p6-toi-doi-bung-roi-a": [
+    2307360,
+    16160
+   ],
+   "p6-toi-khong-an-o-day-a": [
+    2324320,
+    19680
+   ],
+   "p6-toi-khong-di-lau-duoc-a": [
+    2344800,
+    18240
+   ],
+   "p6-toi-khong-doi-duoc-a": [
+    2363840,
+    15200
+   ],
+   "p6-toi-moi-an-o-day-a": [
+    2379840,
+    20320
+   ],
+   "p6-toi-muon-an-a": [
+    2400960,
+    15200
+   ],
+   "p6-toi-muon-an-o-day-a": [
+    2416960,
+    19680
+   ],
+   "p6-toi-muon-di-a": [
+    2437440,
+    15360
+   ],
+   "p6-toi-muon-di-an-a": [
+    2453600,
+    16480
+   ],
+   "p6-toi-muon-doi-ong-ay-a": [
+    2470880,
+    19200
+   ],
+   "p6-toi-muon-mua-a": [
+    2490880,
+    14720
+   ],
+   "p6-toi-muon-tro-lai-viet-nam-a": [
+    2506400,
+    23360
+   ],
+   "p6-toi-phai-co-mat-o-day-a": [
+    2530560,
+    22720
+   ],
+   "p6-toi-phai-co-mat-o-do-a": [
+    2554080,
+    24160
+   ],
+   "p6-toi-phai-co-mat-o-so-a": [
+    2579040,
+    25280
+   ],
+   "p6-vay-cung-duoc-a": [
+    2605120,
+    13920
+   ],
+   "p6-vay-cung-duoc-thoi-di-a": [
+    2619840,
+    25760
+   ],
+   "p6-vay-thi-bon-muoi-lam-phut-nua-toi-tro-lai-a": [
+    2646400,
+    33280
+   ],
+   "p6-vay-thi-chung-ta-di-bang-gi-a": [
+    2680480,
+    24639
+   ],
+   "p6-xe-hoi-a": [
+    2705919,
+    10240
+   ],
+   "p6-xe-tac-xi-a": [
+    2716959,
+    13440
+   ],
+   "p6-xe-xich-lo-a": [
+    2731199,
+    13600
+   ],
+   "t-t2-12-r1-02-xe": [
+    2745599,
+    8000
+   ],
+   "t-t2-12-r1-03-mo": [
+    2754399,
+    8960
+   ],
+   "t-t2-12-r2-03-mo": [
+    2764159,
+    8320
+   ],
+   "t-t2-13-r1-01-mo": [
+    2773279,
+    9440
+   ],
+   "t-t2-13-r1-02-xa": [
+    2783519,
+    7840
+   ],
+   "t-t2-13-r2-01-mo": [
+    2792159,
+    9120
+   ],
+   "t-t2-14-r2-02-ho": [
+    2802079,
+    9440
+   ],
+   "t-t2-15-r1-02-lo": [
+    2812319,
+    9279
+   ],
+   "t-t2-15-r1-03-xa": [
+    2822398,
+    7840
+   ],
+   "t-t2-15-r2-02-lo": [
+    2831038,
+    10240
+   ],
+   "t-t2-23-r1-01-mi": [
+    2842078,
+    8960
+   ],
+   "t-t2-23-r1-07-mo": [
+    2851838,
+    8960
+   ],
+   "t-t2-23-r2-07-mo": [
+    2861598,
+    9600
+   ],
+   "t-t2-24-r1-02-gia": [
+    2871998,
+    10880
+   ],
+   "t-t2-24-r1-03-lo": [
+    2883678,
+    9600
+   ],
+   "t-t2-24-r2-02-gia": [
+    2894078,
+    10560
+   ],
+   "t-t2-24-r2-03-lo": [
+    2905438,
+    10240
+   ],
+   "t-t2-34-r1-01-my": [
+    2916478,
+    8320
+   ],
+   "t-t2-34-r1-03-ha": [
+    2925598,
+    8480
+   ],
+   "t-t2-34-r1-06-xa": [
+    2934878,
+    7840
+   ],
+   "t-t2-34-r2-03-ha": [
+    2943518,
+    8320
+   ],
+   "t-t3-25-r1-02-phu": [
+    2952638,
+    8000
+   ],
+   "t-t3-25-r2-01-mi": [
+    2961438,
+    9440
+   ],
+   "t-t3-35-r1-02-la": [
+    2971678,
+    10560
+   ],
+   "t-t3-35-r2-02-la": [
+    2983038,
+    10240
+   ],
+   "t-t3-45-r1-03-he": [
+    2994078,
+    9120
+   ],
+   "t-t3-45-r1-04-phu": [
+    3003998,
+    8960
+   ],
+   "t-t3-45-r2-04-phu": [
+    3013758,
+    8000
+   ]
+  }
+ },
+ "tones": {
+  "1": {
+   "label": "level",
+   "vn": "ngang",
+   "mark": "no mark",
+   "curve": [
+    -0.1,
+    -0.0,
+    0.2,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    -0.1,
+    -0.3
+   ]
+  },
+  "2": {
+   "label": "high-rising",
+   "vn": "sắc",
+   "mark": "acute (á)",
+   "curve": [
+    1.1,
+    1.4,
+    1.9,
+    2.4,
+    2.9,
+    3.4,
+    4.1,
+    4.7,
+    5.2,
+    5.6,
+    5.8,
+    5.1
+   ]
+  },
+  "3": {
+   "label": "mid-rising",
+   "vn": "hỏi · ngã",
+   "mark": "hook or tilde (ả, ã)",
+   "curve": [
+    -3.3,
+    -3.5,
+    -3.6,
+    -3.5,
+    -3.2,
+    -2.4,
+    -1.3,
+    0.2,
+    2.0,
+    3.6,
+    4.7,
+    4.3
+   ]
+  },
+  "4": {
+   "label": "low-falling",
+   "vn": "huyền",
+   "mark": "grave (à)",
+   "curve": [
+    -3.2,
+    -3.2,
+    -3.3,
+    -3.5,
+    -3.5,
+    -3.5,
+    -3.6,
+    -3.7,
+    -3.7,
+    -3.8,
+    -4.0,
+    -4.0
+   ]
+  },
+  "5": {
+   "label": "low-rising",
+   "vn": "nặng",
+   "mark": "dot below (ạ)",
+   "curve": [
+    -4.3,
+    -4.4,
+    -4.6,
+    -4.7,
+    -4.7,
+    -4.4,
+    -4.0,
+    -3.4,
+    -2.8,
+    -2.4,
+    -2.1,
+    -2.5
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "hungry",
+   "title": "I'm hungry",
+   "goal": "Say you are hungry and ask someone to come and eat with you.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-12-r1-03-mo",
+      "text": "mơ",
+      "tone": 1,
+      "curve": [
+       1.8,
+       1.6,
+       2.1,
+       2.1,
+       1.8,
+       1.4,
+       1.7,
+       0.7,
+       0.6,
+       0.7,
+       1.2,
+       0.6
+      ]
+     },
+     "b": {
+      "src": "t-t2-12-r2-03-mo",
+      "text": "mớ",
+      "tone": 2,
+      "curve": [
+       -0.6,
+       1.0,
+       2.7,
+       3.0,
+       4.2,
+       4.4,
+       5.3,
+       6.2,
+       6.8,
+       6.8,
+       6.6,
+       6.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-12-r1-02-xe",
+      "text": "xe",
+      "tone": 1,
+      "curve": [
+       0.4,
+       0.8,
+       1.1,
+       0.6,
+       1.2,
+       1.4,
+       1.5,
+       1.7,
+       1.6,
+       1.9,
+       2.0,
+       1.3
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-14-r2-02-ho",
+      "text": "hồ",
+      "tone": 4,
+      "curve": [
+       -0.9,
+       -1.6,
+       -2.1,
+       -2.7,
+       -2.4,
+       -2.7,
+       -2.9,
+       -3.0,
+       -3.2,
+       -3.5,
+       -3.4,
+       -3.5
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-doi-bung-roi-a",
+      "vi": "Tôi đói bụng rồi.",
+      "en": "I'm hungry.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.01
+     },
+     "tip": "Đói bụng: hungry. Rồi: already."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-muon-an-a",
+      "vi": "Tôi muốn ăn.",
+      "en": "I want to eat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.95
+     },
+     "tip": "Muốn before a verb: want to. Ăn: eat."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-muon-di-an-a",
+      "vi": "Tôi muốn đi ăn.",
+      "en": "I want to go and eat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.03
+     },
+     "tip": "Đi before another verb: go and …"
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-toi-muon-di-a",
+      "vi": "Tôi muốn đi.",
+      "en": "I want to go.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.96
+     },
+     "answer": "I want to go.",
+     "options": [
+      "I want to go.",
+      "I want to eat.",
+      "I want to go and eat."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-muon-di-an-voi-toi-khong-a",
+      "vi": "Ông muốn đi ăn với tôi không?",
+      "en": "Do you want to go and eat with me?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "tip": "Với tôi: with me."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-muon-cho-a",
+      "vi": "Muốn chớ!",
+      "en": "Sure, I want to.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.78
+     },
+     "tip": "Chớ after the verb: of course. The verb of the question is repeated."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-ong-muon-di-an-voi-toi-khong-a",
+      "vi": "Ông muốn đi ăn với tôi không?",
+      "en": "Do you want to go and eat with me?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "answer_clip": {
+      "src": "p6-muon-cho-a",
+      "vi": "Muốn chớ!",
+      "en": "Sure, I want to.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.78
+     },
+     "answer": "Muốn chớ!",
+     "options": [
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Tôi không có đồng hồ.",
+       "en": "I don't have a watch."
+      },
+      {
+       "vi": "Bây giờ hai giờ rồi.",
+       "en": "It's two o'clock."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-muon-di-mua-voi-toi-khong-a",
+      "vi": "Ông muốn đi mua với tôi không?",
+      "en": "Do you want to go and buy it with me?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.68
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-ong-muon-di-hoc-voi-toi-khong-a",
+      "vi": "Ông muốn đi học với tôi không?",
+      "en": "Do you want to go and study with me?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "answer": "Do you want to go and study with me?",
+     "options": [
+      "Do you want to go and study with me?",
+      "Do you want to go and buy it with me?",
+      "Do you want to go and eat with me?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-chung-nao-chung-ta-di-an-a",
+      "vi": "Chừng nào chúng ta đi ăn?",
+      "en": "When are we going to eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "tip": "Chúng ta: we, you and I."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-muon-doi-ong-ay-a",
+      "vi": "Tôi muốn đợi ông ấy.",
+      "en": "I want to wait for him.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-muon-tro-lai-viet-nam-a",
+      "vi": "Tôi muốn trở lại Việt Nam.",
+      "en": "I want to return to Vietnam.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-toi-muon-mua-a",
+      "vi": "Tôi muốn mua.",
+      "en": "I want to buy it.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "question": "What does the speaker want?",
+     "answer": "To buy it",
+     "options": [
+      "To buy it",
+      "To go and eat",
+      "To wait for him"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-toi-muon-di-an-a",
+      "vi": "Tôi muốn đi ăn.",
+      "en": "I want to go and eat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.03
+     },
+     "answer": [
+      "tôi",
+      "muốn",
+      "đi",
+      "ăn"
+     ],
+     "tiles": [
+      "tôi",
+      "muốn",
+      "đi",
+      "ăn",
+      "đợi",
+      "mua"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-ong-muon-di-an-voi-toi-khong-muon-cho-a",
+      "vi": "Ông muốn đi ăn với tôi không? Muốn chớ!",
+      "en": "Do you want to go and eat with me? Sure, I want to.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.1
+     },
+     "question": "Does the second speaker want to come?",
+     "answer": "Yes, of course",
+     "options": [
+      "Yes, of course",
+      "No",
+      "Not yet"
+     ]
+    }
+   ],
+   "n": 1
+  },
+  {
+   "id": "where-to-eat",
+   "title": "Where shall we eat?",
+   "goal": "Ask where someone plans to eat, and suggest a place.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-34-r1-03-ha",
+      "text": "hả",
+      "tone": 3,
+      "curve": [
+       -2.3,
+       -2.3,
+       -2.6,
+       -2.6,
+       -1.9,
+       -1.2,
+       -0.6,
+       0.3,
+       1.2,
+       2.4,
+       3.2,
+       2.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-34-r2-03-ha",
+      "text": "hà",
+      "tone": 4,
+      "curve": [
+       -3.9,
+       -3.5,
+       -3.6,
+       -3.8,
+       -3.7,
+       -3.8,
+       -3.7,
+       -3.4,
+       -3.9,
+       -4.1,
+       -4.1,
+       -4.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r1-01-my",
+      "text": "mỹ",
+      "tone": 3,
+      "curve": [
+       -2.0,
+       -0.8,
+       -2.0,
+       -1.7,
+       -1.3,
+       -0.6,
+       0.3,
+       1.7,
+       3.2,
+       3.6,
+       4.9,
+       3.8
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-23-r1-01-mi",
+      "text": "mí",
+      "tone": 2,
+      "curve": [
+       3.0,
+       0.8,
+       1.4,
+       2.2,
+       2.5,
+       3.7,
+       3.9,
+       4.2,
+       4.6,
+       4.8,
+       4.9,
+       3.5
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-dinh-di-an-o-dau-a",
+      "vi": "Ông định đi ăn ở đâu?",
+      "en": "Where do you plan to go and eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "tip": "Định before a verb: plan to. Ăn ở đâu: eat where."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-nha-hang-thanh-the-a",
+      "vi": "nhà hàng Thanh Thế",
+      "en": "Thanh-The Restaurant",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.25
+     },
+     "tip": "Nhà hàng: a smart shop or restaurant. Thanh-Thế is its name."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-thoi-lai-nha-hang-thanh-the-di-a",
+      "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+      "en": "Well, how about going to the Thanh-The Restaurant?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "tip": "Thôi: well. Đi at the very end makes a suggestion: how about …"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-cung-duoc-a",
+      "vi": "cũng được",
+      "en": "That'll be O.K.",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.66
+     },
+     "tip": "Word for word: also possible."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-ong-dinh-di-an-o-dau-a",
+      "vi": "Ông định đi ăn ở đâu?",
+      "en": "Where do you plan to go and eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer_clip": {
+      "src": "p6-thoi-lai-nha-hang-thanh-the-di-a",
+      "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+      "en": "Well, how about going to the Thanh-The Restaurant?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "answer": "Thôi, lại nhà hàng Thanh Thế đi!",
+     "options": [
+      {
+       "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+       "en": "Well, how about going to the Thanh-The Restaurant?"
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Tôi đói bụng rồi.",
+       "en": "I'm hungry."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-thoi-lai-khach-san-majestic-di-a",
+      "vi": "Thôi, lại khách sạn Majestic đi!",
+      "en": "Well, how about going to the Majestic Hotel?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.06
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-thoi-lai-truong-di-a",
+      "vi": "Thôi, lại trường đi!",
+      "en": "Well, how about going to the school?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "Well, how about going to the school?",
+     "options": [
+      "Well, how about going to the school?",
+      "Well, how about going to the Majestic Hotel?",
+      "Well, how about going to the Thanh-The Restaurant?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-dinh-di-nha-bang-a",
+      "vi": "Tôi định đi nhà băng.",
+      "en": "I plan to go to the bank.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.33
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-dinh-di-lai-nha-ga-a",
+      "vi": "Tôi định đi lại nhà ga.",
+      "en": "I plan to go to the station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-con-dinh-di-lai-nha-ga-nua-a",
+      "vi": "Tôi còn định đi lại nhà ga nữa.",
+      "en": "I plan to go to the station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.91
+     },
+     "tip": "Còn … nữa: too, as well."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-toi-dinh-di-lai-truong-a",
+      "vi": "Tôi định đi lại trường.",
+      "en": "I plan to go to the school.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.33
+     },
+     "question": "Where does the speaker plan to go?",
+     "answer": "The school",
+     "options": [
+      "The school",
+      "The station",
+      "The bank"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-muon-an-o-day-a",
+      "vi": "Tôi muốn ăn ở đây.",
+      "en": "I want to eat here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-chua-an-o-day-a",
+      "vi": "Tôi chưa ăn ở đây.",
+      "en": "I haven't eaten here yet.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.24
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-moi-an-o-day-a",
+      "vi": "Tôi mới ăn ở đây.",
+      "en": "I just ate here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "tip": "Mới before the verb, with no time given: just."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-toi-khong-an-o-day-a",
+      "vi": "Tôi không ăn ở đây.",
+      "en": "I'm not eating here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "answer": "I'm not eating here.",
+     "options": [
+      "I'm not eating here.",
+      "I want to eat here.",
+      "I haven't eaten here yet."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-ong-dinh-di-an-o-dau-a",
+      "vi": "Ông định đi ăn ở đâu?",
+      "en": "Where do you plan to go and eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": [
+      "ông",
+      "định",
+      "đi",
+      "ăn",
+      "ở",
+      "đâu"
+     ],
+     "tiles": [
+      "ông",
+      "định",
+      "đi",
+      "ăn",
+      "ở",
+      "đâu",
+      "muốn",
+      "gì"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Muốn and định",
+     "body": "Muốn before a verb means want to, would like to. Định before a verb means plan to, expect to. Không goes in front of either: Tôi không muốn đợi is I don't want to wait.",
+     "basis": "FSI Vietnamese Basic Course, lesson 6, grammar notes"
+    }
+   ],
+   "n": 2
+  },
+  {
+   "id": "how-to-go",
+   "title": "How shall we go?",
+   "goal": "Ask how to get there, and name seven ways of travelling.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-24-r1-02-gia",
+      "text": "giá",
+      "tone": 2,
+      "curve": [
+       0.1,
+       -1.0,
+       -0.9,
+       0.7,
+       0.5,
+       0.6,
+       1.7,
+       2.5,
+       3.5,
+       4.8,
+       4.8,
+       3.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-24-r2-02-gia",
+      "text": "già",
+      "tone": 4,
+      "curve": [
+       -3.6,
+       -3.2,
+       -2.9,
+       -3.1,
+       -3.8,
+       -3.8,
+       -3.8,
+       -3.8,
+       -4.1,
+       -4.0,
+       -3.7,
+       -4.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r1-02-phu",
+      "text": "phú",
+      "tone": 2,
+      "curve": [
+       2.6,
+       2.5,
+       3.4,
+       3.8,
+       4.1,
+       4.9,
+       4.8,
+       5.4,
+       6.0,
+       6.4,
+       6.7,
+       6.0
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r2-01-mi",
+      "text": "mị",
+      "tone": 5,
+      "curve": [
+       -5.1,
+       -3.4,
+       -4.0,
+       -3.8,
+       -3.5,
+       -3.4,
+       -3.2,
+       -2.7,
+       -2.2,
+       -1.8,
+       -1.4,
+       -1.5
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-vay-thi-chung-ta-di-bang-gi-a",
+      "vi": "Vậy thì chúng ta đi bằng gì?",
+      "en": "Then how shall we go?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "tip": "Vậy thì: in that case. Bằng gì: by what means."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-thoi-chung-ta-di-bo-lai-do-di-a",
+      "vi": "Thôi, chúng ta đi bộ lại đó đi!",
+      "en": "Well, let's walk there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.82
+     },
+     "tip": "Đi bộ: walk. Lại đó: to that place."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-xe-tac-xi-a",
+      "vi": "xe tắc xi",
+      "en": "taxi",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.84
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-xe-hoi-a",
+      "vi": "xe hơi",
+      "en": "car",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.64
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-xe-xich-lo-a",
+      "vi": "xe xích lô",
+      "en": "pedicab",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     },
+     "tip": "A pedicab: the passenger sits in front, the driver pedals behind."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-gi-a",
+      "vi": "Ông ấy đi bằng gì?",
+      "en": "How is he going?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-xe-hoi-a",
+      "vi": "Ông ấy đi bằng xe hơi.",
+      "en": "He's going by car.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-xe-tac-xi-a",
+      "vi": "Ông ấy đi bằng xe tắc xi.",
+      "en": "He's going by taxi.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "question": "How is he going?",
+     "answer": "By taxi",
+     "options": [
+      "By taxi",
+      "By car",
+      "By pedicab"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-xe-lua-a",
+      "vi": "Ông ấy đi bằng xe lửa.",
+      "en": "He's going by train.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.5
+     },
+     "tip": "Xe lửa: train."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-may-bay-a",
+      "vi": "Ông ấy đi bằng máy bay.",
+      "en": "He's going by airplane.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "tip": "Máy bay: airplane."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-xe-buyt-a",
+      "vi": "Ông ấy đi bằng xe buýt.",
+      "en": "He's going by bus (in town).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.41
+     },
+     "tip": "Xe buýt: a bus in town. Xe đò runs between towns."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-xe-do-a",
+      "vi": "Ông ấy đi bằng xe đò.",
+      "en": "He's going by bus (between towns).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.49
+     },
+     "question": "How is he going?",
+     "answer": "By bus between towns",
+     "options": [
+      "By bus between towns",
+      "By train",
+      "By airplane"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-xe-xich-lo-a",
+      "vi": "Ông ấy đi bằng xe xích lô.",
+      "en": "He's going by pedicab.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.62
+     },
+     "answer": "Ông ấy đi bằng xe xích lô.",
+     "options": [
+      "Ông ấy đi bằng xe xích lô.",
+      "Ông ấy đi bằng xe tắc xi.",
+      "Ông ấy đi bằng xe hơi."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-vay-thi-chung-ta-di-bang-gi-a",
+      "vi": "Vậy thì chúng ta đi bằng gì?",
+      "en": "Then how shall we go?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer_clip": {
+      "src": "p6-thoi-chung-ta-di-bang-xe-xich-lo-di-a",
+      "vi": "Thôi, chúng ta đi bằng xe xích lô đi!",
+      "en": "Well, let's go by pedicab.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.06
+     },
+     "answer": "Thôi, chúng ta đi bằng xe xích lô đi!",
+     "options": [
+      {
+       "vi": "Thôi, chúng ta đi bằng xe xích lô đi!",
+       "en": "Well, let's go by pedicab."
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Tôi muốn ăn ở đây.",
+       "en": "I want to eat here."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-da-co-ay-den-day-bang-xe-xich-lo-a",
+      "vi": "Dạ cô ấy đến đây bằng xe xích lô.",
+      "en": "She's coming here by pedicab.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.9
+     },
+     "question": "How is she coming here?",
+     "answer": "By pedicab",
+     "options": [
+      "By pedicab",
+      "By taxi",
+      "On foot"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-cung-khong-co-xe-hoi-a",
+      "vi": "Tôi cũng không có xe hơi.",
+      "en": "I don't have a car, either.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.35
+     }
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-vay-thi-chung-ta-di-bang-gi-a",
+      "vi": "Vậy thì chúng ta đi bằng gì?",
+      "en": "Then how shall we go?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer": [
+      "vậy",
+      "thì",
+      "chúng",
+      "ta",
+      "đi",
+      "bằng",
+      "gì"
+     ],
+     "tiles": [
+      "vậy",
+      "thì",
+      "chúng",
+      "ta",
+      "đi",
+      "bằng",
+      "gì",
+      "đâu",
+      "bộ"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Với and bằng",
+     "body": "Với is with a person: đi ăn với tôi, go and eat with me. Bằng is by means of a thing: đi bằng xe tắc-xi, go by taxi. Đi xe tắc-xi, without bằng, is take a taxi.",
+     "basis": "FSI Vietnamese Basic Course, lesson 6, grammar notes"
+    }
+   ],
+   "n": 3
+  },
+  {
+   "id": "cant-be-long",
+   "title": "I can't be gone long",
+   "goal": "Say what you can and cannot do, and ask whether something is possible.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-15-r1-02-lo",
+      "text": "lô",
+      "tone": 1,
+      "curve": [
+       -0.2,
+       -1.5,
+       -1.3,
+       -1.1,
+       -0.9,
+       -0.7,
+       -0.7,
+       -1.0,
+       -1.2,
+       -0.6,
+       -1.0,
+       -1.1
+      ]
+     },
+     "b": {
+      "src": "t-t2-15-r2-02-lo",
+      "text": "lộ",
+      "tone": 5,
+      "curve": [
+       -2.9,
+       -3.6,
+       -4.0,
+       -4.6,
+       -4.8,
+       -4.2,
+       -3.9,
+       -3.1,
+       -2.5,
+       -1.8,
+       -1.4,
+       -2.7
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r1-03-xa",
+      "text": "xa",
+      "tone": 1,
+      "curve": [
+       -0.3,
+       -0.5,
+       -1.0,
+       -1.2,
+       -1.2,
+       -1.2,
+       -1.2,
+       -1.1,
+       -0.9,
+       -0.9,
+       -1.4,
+       -1.6
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r1-03-he",
+      "text": "hè",
+      "tone": 4,
+      "curve": [
+       -1.5,
+       -2.9,
+       -3.1,
+       -3.2,
+       -3.3,
+       -3.2,
+       -3.2,
+       -3.3,
+       -3.5,
+       -3.1,
+       -3.3,
+       -3.2
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-khong-di-lau-duoc-a",
+      "vi": "Tôi không đi lâu được.",
+      "en": "I can't be gone long.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "tip": "Được after the verb: can. Không … được: cannot. Lâu: long, of time."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-sao-vay-a",
+      "vi": "Sao vậy?",
+      "en": "How come?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.56
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-di-duoc-khong-a",
+      "vi": "Ông đi được không?",
+      "en": "Can you go?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.91
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-doi-duoc-khong-a",
+      "vi": "Ông đợi được không?",
+      "en": "Can you wait?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-khong-doi-duoc-a",
+      "vi": "Tôi không đợi được.",
+      "en": "I can't wait.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.95
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-ong-doi-duoc-khong-a",
+      "vi": "Ông đợi được không?",
+      "en": "Can you wait?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer_clip": {
+      "src": "p6-toi-khong-doi-duoc-a",
+      "vi": "Tôi không đợi được.",
+      "en": "I can't wait.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.95
+     },
+     "answer": "Tôi không đợi được.",
+     "options": [
+      {
+       "vi": "Tôi không đợi được.",
+       "en": "I can't wait."
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Ông ấy đi bằng xe hơi.",
+       "en": "He's going by car."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-sao-ong-khong-doi-duoc-a",
+      "vi": "Sao ông không đợi được?",
+      "en": "How come you can't wait?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.13
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-den-duoc-khong-a",
+      "vi": "Ông đến được không?",
+      "en": "Can you come?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-mai-toi-khong-den-duoc-a",
+      "vi": "Mai tôi không đến được.",
+      "en": "I can't come tomorrow.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.33
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-sao-mai-ong-khong-den-duoc-a",
+      "vi": "Sao mai ông không đến được?",
+      "en": "How come you can't come tomorrow?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     },
+     "answer": "How come you can't come tomorrow?",
+     "options": [
+      "How come you can't come tomorrow?",
+      "How come you can't wait?",
+      "Can you come?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-ong-di-bay-do-duoc-khong-a",
+      "vi": "Ông đi bây giờ được không?",
+      "en": "Can you go now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.5
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-da-chac-duoc-a",
+      "vi": "Dạ chắc được.",
+      "en": "I probably can.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.77
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-an-o-day-duoc-a",
+      "vi": "Tôi ăn ở đây được.",
+      "en": "I can eat here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-di-da-lat-bang-xe-hoi-duoc-khong-a",
+      "vi": "Đi Đà Lạt bằng xe hơi được không?",
+      "en": "Can you go to Da-Lat by car?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.92
+     },
+     "tip": "With no subject: can one go …"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-di-nha-trang-bang-may-bay-duoc-khong-a",
+      "vi": "Đi Nha Trang bằng máy bay được không?",
+      "en": "Can you go to Nha-Trang by plane?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.99
+     },
+     "tip": "Nha Trang is this stop's own station."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-di-da-nang-bang-xe-lua-duoc-khong-a",
+      "vi": "Đi Đà Nẵng bằng xe lửa được không?",
+      "en": "Can you go to Da-nang by train?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.9
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p6-di-nha-trang-bang-may-bay-duoc-khong-a",
+      "vi": "Đi Nha Trang bằng máy bay được không?",
+      "en": "Can you go to Nha-Trang by plane?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.99
+     },
+     "answer": "Đi Nha Trang bằng máy bay được không?",
+     "options": [
+      "Đi Nha Trang bằng máy bay được không?",
+      "Đi Đà Lạt bằng xe hơi được không?",
+      "Đi Đà Nẵng bằng xe lửa được không?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-toi-khong-di-lau-duoc-a",
+      "vi": "Tôi không đi lâu được.",
+      "en": "I can't be gone long.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": [
+      "tôi",
+      "không",
+      "đi",
+      "lâu",
+      "được"
+     ],
+     "tiles": [
+      "tôi",
+      "không",
+      "đi",
+      "lâu",
+      "được",
+      "chưa",
+      "muốn"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Được: can",
+     "body": "Được after the verb phrase means can: Tôi đi được is I can go. With không before the verb it means cannot: Tôi không đi Huế được is I can't go to Hue. Cũng được, word for word also possible, is how you say that will do.",
+     "basis": "FSI Vietnamese Basic Course, lesson 6, grammar notes"
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "in-an-hour",
+   "title": "In one more hour",
+   "goal": "Say how long from now something will happen, in minutes, hours, days, weeks, months or years.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-23-r1-07-mo",
+      "text": "mớ",
+      "tone": 2,
+      "curve": [
+       -0.5,
+       0.5,
+       1.6,
+       1.6,
+       1.5,
+       1.9,
+       2.7,
+       3.4,
+       4.1,
+       4.3,
+       4.5,
+       4.6
+      ]
+     },
+     "b": {
+      "src": "t-t2-23-r2-07-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -3.4,
+       -3.2,
+       -3.5,
+       -3.8,
+       -3.7,
+       -3.1,
+       -2.1,
+       -0.1,
+       1.8,
+       3.5,
+       4.3,
+       4.2
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-02-la",
+      "text": "lã",
+      "tone": 3,
+      "curve": [
+       -4.1,
+       -3.9,
+       -4.3,
+       -4.3,
+       -3.9,
+       -3.1,
+       -1.9,
+       0.2,
+       2.1,
+       4.3,
+       5.7,
+       5.7
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r2-02-la",
+      "text": "lạ",
+      "tone": 5,
+      "curve": [
+       -5.4,
+       -5.2,
+       -5.0,
+       -5.1,
+       -5.5,
+       -5.2,
+       -4.7,
+       -3.8,
+       -3.2,
+       -2.3,
+       -1.6,
+       -1.6
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-tai-chung-mot-do-nua-toi-phai-co-mat-o-so-a",
+      "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+      "en": "Because I have to be at the office in about one more hour.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.54
+     },
+     "tip": "Một giờ nữa: one more hour. Có mặt: be present. Sở: office."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-phai-co-mat-o-so-a",
+      "vi": "Tôi phải có mặt ở sở.",
+      "en": "I have to be at the office.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-toi-phai-co-mat-o-day-a",
+      "vi": "Tôi phải có mặt ở đây.",
+      "en": "I have to be here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-toi-phai-co-mat-o-do-a",
+      "vi": "Tôi phải có mặt ở đó.",
+      "en": "I have to be there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "answer": "I have to be there.",
+     "options": [
+      "I have to be there.",
+      "I have to be here.",
+      "I have to be at the office."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-chung-nam-phut-nua-toi-di-a",
+      "vi": "Chừng năm phút nữa tôi đi.",
+      "en": "I'm going in about five more minutes.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-chung-nam-do-nua-toi-di-a",
+      "vi": "Chừng năm giờ nữa tôi đi.",
+      "en": "I'm going in about five more hours.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.55
+     },
+     "tip": "Giờ is both o'clock and hour."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-chung-nam-ngay-nua-toi-di-a",
+      "vi": "Chừng năm ngày nữa tôi đi.",
+      "en": "I'm going in about five more days.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.48
+     },
+     "tip": "Ngày: day."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-chung-nam-tuan-nua-toi-di-a",
+      "vi": "Chừng năm tuần nữa tôi đi.",
+      "en": "I'm going in about five more weeks.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "tip": "Tuần: week."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-chung-nam-thang-nua-toi-di-a",
+      "vi": "Chừng năm tháng nữa tôi đi.",
+      "en": "I'm going in about five more months.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "tip": "Tháng: month."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-chung-nam-nam-nua-toi-di-a",
+      "vi": "Chừng năm năm nữa tôi đi.",
+      "en": "I'm going in about five more years.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.53
+     },
+     "tip": "Năm is both five and year."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-chung-nam-tuan-nua-toi-di-a",
+      "vi": "Chừng năm tuần nữa tôi đi.",
+      "en": "I'm going in about five more weeks.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "answer": "I'm going in about five more weeks.",
+     "options": [
+      "I'm going in about five more weeks.",
+      "I'm going in about five more days.",
+      "I'm going in about five more months."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-da-chung-muoi-lam-phut-nua-toi-moi-di-a",
+      "vi": "Dạ chừng mười lăm phút nữa tôi mới đi.",
+      "en": "I won't go for about fifteen more minutes.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.87
+     },
+     "question": "When will the speaker go?",
+     "answer": "In about 15 minutes",
+     "options": [
+      "In about 15 minutes",
+      "In about 50 minutes",
+      "At about 3:15"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-da-chung-bon-thang-nua-toi-moi-tro-lai-a",
+      "vi": "Dạ chừng bốn tháng nữa tôi mới trở lại.",
+      "en": "I won't come back for about four more months.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.05
+     },
+     "question": "When will the speaker come back?",
+     "answer": "In about four months",
+     "options": [
+      "In about four months",
+      "In about four weeks",
+      "At about 4:00"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-vay-thi-bon-muoi-lam-phut-nua-toi-tro-lai-a",
+      "vi": "Vậy thì bốn mươi lăm phút nữa tôi trở lại.",
+      "en": "Well then, I'll come back in forty-five more minutes.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.08
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-sao-vay-a",
+      "vi": "Sao vậy?",
+      "en": "How come?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.56
+     },
+     "answer_clip": {
+      "src": "p6-tai-chung-mot-do-nua-toi-phai-co-mat-o-so-a",
+      "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+      "en": "Because I have to be at the office in about one more hour.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.54
+     },
+     "answer": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+     "options": [
+      {
+       "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+       "en": "Because I have to be at the office in about one more hour."
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+       "en": "Well, how about going to the Thanh-The Restaurant?"
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-toi-phai-co-mat-o-so-a",
+      "vi": "Tôi phải có mặt ở sở.",
+      "en": "I have to be at the office.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "answer": [
+      "tôi",
+      "phải",
+      "có",
+      "mặt",
+      "ở",
+      "sở"
+     ],
+     "tiles": [
+      "tôi",
+      "phải",
+      "có",
+      "mặt",
+      "ở",
+      "sở",
+      "nữa",
+      "bộ"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Ba giờ and ba giờ nữa",
+     "body": "Ba giờ ông ấy trở lại is he'll be back at three o'clock. Ba giờ nữa ông ấy trở lại is he'll be back in three more hours. Nữa after a length of time counts forward from now.",
+     "basis": "FSI Vietnamese Basic Course, lesson 6, grammar notes"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "lets-take-a-taxi",
+   "title": "Let's take a taxi",
+   "goal": "Follow the whole conversation, from being hungry to getting in the taxi.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-45-r1-04-phu",
+      "text": "phù",
+      "tone": 4,
+      "curve": [
+       -1.9,
+       -1.7,
+       -2.1,
+       -2.4,
+       -2.7,
+       -2.8,
+       -2.9,
+       -2.9,
+       -2.9,
+       -3.1,
+       -3.7,
+       -1.9
+      ]
+     },
+     "b": {
+      "src": "t-t3-45-r2-04-phu",
+      "text": "phụ",
+      "tone": 5,
+      "curve": [
+       -4.9,
+       -4.8,
+       -5.0,
+       -4.7,
+       -4.5,
+       -4.2,
+       -3.7,
+       -3.0,
+       -2.7,
+       -2.5,
+       -2.4,
+       -2.9
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r1-06-xa",
+      "text": "xã",
+      "tone": 3,
+      "curve": [
+       -3.0,
+       -3.5,
+       -3.6,
+       -3.3,
+       -2.9,
+       -1.9,
+       -0.6,
+       0.4,
+       0.8,
+       1.9,
+       2.7,
+       3.1
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r1-01-mo",
+      "text": "mơ",
+      "tone": 1,
+      "curve": [
+       -0.5,
+       -1.1,
+       -0.8,
+       -0.7,
+       -1.1,
+       -0.1,
+       -0.6,
+       -0.7,
+       -0.3,
+       0.0,
+       -0.4,
+       -1.2
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-thoi-vay-thi-di-xe-tac-xi-di-a",
+      "vi": "Thôi vậy thì đi xe tắc xi đi!",
+      "en": "Well in that case, how about taking a taxi?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.97
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-vay-cung-duoc-a",
+      "vi": "Vậy cũng được.",
+      "en": "Then that'll be O.K.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-thoi-di-a",
+      "vi": "Thôi, đi.",
+      "en": "Well, let's go.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.64
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-ong-muon-di-an-voi-toi-khong-a",
+      "vi": "Ông muốn đi ăn với tôi không?",
+      "en": "Do you want to go and eat with me?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "answer_clip": {
+      "src": "p6-muon-cho-a",
+      "vi": "Muốn chớ!",
+      "en": "Sure, I want to.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.78
+     },
+     "answer": "Muốn chớ!",
+     "options": [
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Sao vậy?",
+       "en": "How come?"
+      },
+      {
+       "vi": "Tôi không đợi được.",
+       "en": "I can't wait."
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-ong-dinh-di-an-o-dau-a",
+      "vi": "Ông định đi ăn ở đâu?",
+      "en": "Where do you plan to go and eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer_clip": {
+      "src": "p6-thoi-lai-nha-hang-thanh-the-di-a",
+      "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+      "en": "Well, how about going to the Thanh-The Restaurant?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "answer": "Thôi, lại nhà hàng Thanh Thế đi!",
+     "options": [
+      {
+       "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+       "en": "Well, how about going to the Thanh-The Restaurant?"
+      },
+      {
+       "vi": "Ông ấy đi bằng xe lửa.",
+       "en": "He's going by train."
+      },
+      {
+       "vi": "Tôi phải có mặt ở đây.",
+       "en": "I have to be here."
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-vay-thi-chung-ta-di-bang-gi-a",
+      "vi": "Vậy thì chúng ta đi bằng gì?",
+      "en": "Then how shall we go?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer_clip": {
+      "src": "p6-thoi-chung-ta-di-bo-lai-do-di-a",
+      "vi": "Thôi, chúng ta đi bộ lại đó đi!",
+      "en": "Well, let's walk there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.82
+     },
+     "answer": "Thôi, chúng ta đi bộ lại đó đi!",
+     "options": [
+      {
+       "vi": "Thôi, chúng ta đi bộ lại đó đi!",
+       "en": "Well, let's walk there."
+      },
+      {
+       "vi": "Tôi mới ăn ở đây.",
+       "en": "I just ate here."
+      },
+      {
+       "vi": "Dạ chắc được.",
+       "en": "I probably can."
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-thoi-chung-ta-di-bo-lai-do-di-a",
+      "vi": "Thôi, chúng ta đi bộ lại đó đi!",
+      "en": "Well, let's walk there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.82
+     },
+     "answer_clip": {
+      "src": "p6-toi-khong-di-lau-duoc-a",
+      "vi": "Tôi không đi lâu được.",
+      "en": "I can't be gone long.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": "Tôi không đi lâu được.",
+     "options": [
+      {
+       "vi": "Tôi không đi lâu được.",
+       "en": "I can't be gone long."
+      },
+      {
+       "vi": "Tôi đói bụng rồi.",
+       "en": "I'm hungry."
+      },
+      {
+       "vi": "Ông ấy đi bằng gì?",
+       "en": "How is he going?"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-sao-vay-a",
+      "vi": "Sao vậy?",
+      "en": "How come?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.56
+     },
+     "answer_clip": {
+      "src": "p6-tai-chung-mot-do-nua-toi-phai-co-mat-o-so-a",
+      "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+      "en": "Because I have to be at the office in about one more hour.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.54
+     },
+     "answer": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+     "options": [
+      {
+       "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+       "en": "Because I have to be at the office in about one more hour."
+      },
+      {
+       "vi": "Tôi muốn ăn ở đây.",
+       "en": "I want to eat here."
+      },
+      {
+       "vi": "Chừng năm năm nữa tôi đi.",
+       "en": "I'm going in about five more years."
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-thoi-vay-thi-di-xe-tac-xi-di-a",
+      "vi": "Thôi vậy thì đi xe tắc xi đi!",
+      "en": "Well in that case, how about taking a taxi?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.97
+     },
+     "answer_clip": {
+      "src": "p6-vay-cung-duoc-thoi-di-a",
+      "vi": "Vậy cũng được. Thôi, đi.",
+      "en": "Then that'll be O.K. Well, let's go.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.61
+     },
+     "answer": "Vậy cũng được. Thôi, đi.",
+     "options": [
+      {
+       "vi": "Vậy cũng được. Thôi, đi.",
+       "en": "Then that'll be O.K. Well, let's go."
+      },
+      {
+       "vi": "Tôi đói bụng rồi.",
+       "en": "I'm hungry."
+      },
+      {
+       "vi": "Sao vậy?",
+       "en": "How come?"
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-anh-dinh-di-an-o-dau-a",
+      "vi": "Anh định đi ăn ở đâu?",
+      "en": "Where do you plan to go and eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.13
+     },
+     "tip": "Between friends, anh takes the place of ông."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-anh-co-xe-hoi-khong-toi-khong-co-a",
+      "vi": "Anh có xe hơi không? Tôi không có.",
+      "en": "Do you have a car? I don't.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.91
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-anh-co-xe-hoi-khong-toi-khong-co-a",
+      "vi": "Anh có xe hơi không? Tôi không có.",
+      "en": "Do you have a car? I don't.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.91
+     },
+     "answer_clip": {
+      "src": "p6-toi-cung-khong-co-xe-hoi-a",
+      "vi": "Tôi cũng không có xe hơi.",
+      "en": "I don't have a car, either.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.35
+     },
+     "answer": "Tôi cũng không có xe hơi.",
+     "options": [
+      {
+       "vi": "Tôi cũng không có xe hơi.",
+       "en": "I don't have a car, either."
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Tôi không đi lâu được.",
+       "en": "I can't be gone long."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p6-thoi-chung-ta-di-bang-xe-tac-xi-di-vay-cung-duoc-a",
+      "vi": "Thôi, chúng ta đi bằng xe tắc xi đi! Vậy cũng được.",
+      "en": "Well, let's go by taxi. Then that'll be O.K.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.75
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-co-di-bang-xe-tac-xi-di-tai-muoi-do-ba-ay-phai-co-mat-o-do-a",
+      "vi": "Cô đi bằng xe tắc xi đi! Tại mười giờ bà ấy phải có mặt ở đó.",
+      "en": "Go by taxi, O.K.? Because she has to be there at 10 o'clock.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 3.58
+     },
+     "question": "When does she have to be there?",
+     "answer": "At 10:00",
+     "options": [
+      "At 10:00",
+      "In ten minutes",
+      "At 12:00"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-thoi-chung-ta-di-voi-anh-phuong-di-a",
+      "vi": "Thôi, chúng ta đi với anh Phương đi!",
+      "en": "Well, let's go with Phuong.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "question": "What does the speaker suggest?",
+     "answer": "Going with Phuong",
+     "options": [
+      "Going with Phuong",
+      "Waiting for Phuong",
+      "Going by pedicab"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-ong-muon-di-an-voi-toi-khong-a",
+      "vi": "Ông muốn đi ăn với tôi không?",
+      "en": "Do you want to go and eat with me?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.3
+     },
+     "answer": [
+      "ông",
+      "muốn",
+      "đi",
+      "ăn",
+      "với",
+      "tôi",
+      "không"
+     ],
+     "tiles": [
+      "ông",
+      "muốn",
+      "đi",
+      "ăn",
+      "với",
+      "tôi",
+      "không",
+      "định",
+      "bằng"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Thôi … đi!",
+     "body": "Thôi at the start is well, said when settling something. Đi at the very end of a sentence turns it into a suggestion: Lại khách-sạn Majestic đi! is how about going to the Majestic Hotel?",
+     "basis": "FSI Vietnamese Basic Course, lesson 6, grammar notes"
+    },
+    {
+     "type": "note",
+     "title": "Chúng ta: we",
+     "body": "Chúng ta is we only when the person you are talking to is included: you and I, or we and you.",
+     "basis": "FSI Vietnamese Basic Course, lesson 6, notes on the basic dialogue"
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "what-to-drink",
+   "title": "What will you have?",
+   "goal": "Understand the waiter's question and order something to drink.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r1-02-xa",
+      "text": "xa",
+      "tone": 1,
+      "curve": [
+       0.3,
+       0.2,
+       -0.4,
+       -0.8,
+       -0.9,
+       -0.8,
+       -0.6,
+       -0.2,
+       -0.1,
+       -0.2,
+       -0.2,
+       -0.4
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r2-01-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -2.5,
+       -2.8,
+       -3.1,
+       -3.8,
+       -3.7,
+       -3.1,
+       -2.3,
+       -0.7,
+       1.8,
+       3.8,
+       4.3,
+       3.8
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-da-hai-ong-dung-gi-a",
+      "vi": "Dạ hai ông dùng gì?",
+      "en": "What will you two gentlemen have?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.08
+     },
+     "tip": "Dùng: a polite word for have, whether it is food or drink. Hai ông: you two gentlemen."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-smith-ong-uong-gi-a",
+      "vi": "Ông Smith, ông uống gì?",
+      "en": "Mr. Smith, what are you going to drink?",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     },
+     "tip": "Uống: drink."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ca-phe-a",
+      "vi": "cà phê",
+      "en": "coffee",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.67
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-tach-ca-phe-a",
+      "vi": "Anh đem cho tôi một tách cà phê.",
+      "en": "Bring me a cup of coffee.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "tip": "Anh: you, to a waiter or to a man of about your own age. Đem cho tôi: bring me. Tách: cup."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-tach-nuoc-tra-a",
+      "vi": "Anh đem cho tôi một tách nước trà.",
+      "en": "Bring me a cup of tea.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "tip": "Nước trà: tea. Nước is water, and it starts the names of many drinks."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-ly-sua-a",
+      "vi": "Anh đem cho tôi một ly sữa.",
+      "en": "Bring me a glass of milk.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.6
+     },
+     "tip": "Ly: glass. Sữa: milk."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-tach-nuoc-tra-a",
+      "vi": "Anh đem cho tôi một tách nước trà.",
+      "en": "Bring me a cup of tea.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "answer": "Bring me a cup of tea.",
+     "options": [
+      "Bring me a cup of tea.",
+      "Bring me a cup of coffee.",
+      "Bring me a glass of milk."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-ly-nuoc-lanh-a",
+      "vi": "Anh đem cho tôi một ly nước lạnh.",
+      "en": "Bring me a glass of water.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.74
+     },
+     "tip": "Nước lạnh: cold water."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p12-da-hai-ong-dung-gi-a",
+      "vi": "Dạ hai ông dùng gì?",
+      "en": "What will you two gentlemen have?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.08
+     },
+     "answer_clip": {
+      "src": "p12-anh-dem-cho-toi-mot-tach-ca-phe-a",
+      "vi": "Anh đem cho tôi một tách cà phê.",
+      "en": "Bring me a cup of coffee.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "answer": "Anh đem cho tôi một tách cà phê.",
+     "options": [
+      {
+       "vi": "Anh đem cho tôi một tách cà phê.",
+       "en": "Bring me a cup of coffee."
+      },
+      {
+       "vi": "Tôi đói bụng rồi.",
+       "en": "I'm hungry."
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-nuoc-da-a",
+      "vi": "nước đá",
+      "en": "ice",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.68
+     },
+     "tip": "Ice."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-dung-quen-cho-nuoc-da-nghe-a",
+      "vi": "Đừng quên cho nước đá nghe!",
+      "en": "Don't forget (to give) ice, will you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     },
+     "tip": "Đừng: don't. Quên: forget. Nghe at the end makes it friendly: will you?"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-da-duoc-a",
+      "vi": "Dạ được.",
+      "en": "O.K.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.63
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p12-dung-quen-cho-nuoc-da-nghe-a",
+      "vi": "Đừng quên cho nước đá nghe!",
+      "en": "Don't forget (to give) ice, will you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     },
+     "answer_clip": {
+      "src": "p12-da-duoc-a",
+      "vi": "Dạ được.",
+      "en": "O.K.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.63
+     },
+     "answer": "Dạ được.",
+     "options": [
+      {
+       "vi": "Dạ được.",
+       "en": "O.K."
+      },
+      {
+       "vi": "Dạ hai ông dùng gì?",
+       "en": "What will you two gentlemen have?"
+      },
+      {
+       "vi": "Ông Smith, ông uống gì?",
+       "en": "Mr. Smith, what are you going to drink?"
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-hai-chai-la-ve-a",
+      "vi": "Anh đem cho tôi hai chai la ve.",
+      "en": "Bring me two bottles of beer.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.88
+     },
+     "tip": "Chai: bottle. La-ve: beer."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-toi-keu-ca-phe-a",
+      "vi": "Tôi kêu cà phê.",
+      "en": "I'm ordering coffee.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.07
+     },
+     "tip": "Kêu: order."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-toi-uong-sua-a",
+      "vi": "Tôi uống sữa.",
+      "en": "I'm drinking milk.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p12-toi-uong-nuoc-tra-a",
+      "vi": "Tôi uống nước trà.",
+      "en": "I'm drinking tea",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.02
+     },
+     "question": "What is the speaker drinking?",
+     "answer": "Tea",
+     "options": [
+      "Tea",
+      "Milk",
+      "Coffee"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-dung-ca-phe-khong-a",
+      "vi": "Ông dùng cà phê không?",
+      "en": "Will you have some (coffee)?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-dung-duong-va-sua-khong-a",
+      "vi": "Ông dùng đường và sữa không?",
+      "en": "Will you have sugar and milk?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "tip": "Đường: sugar. Và: and."
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-ly-nuoc-lanh-a",
+      "vi": "Anh đem cho tôi một ly nước lạnh.",
+      "en": "Bring me a glass of water.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.74
+     },
+     "answer": "Anh đem cho tôi một ly nước lạnh.",
+     "options": [
+      "Anh đem cho tôi một ly nước lạnh.",
+      "Anh đem cho tôi một ly sữa.",
+      "Anh đem cho tôi một tách nước trà."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-ly-sua-a",
+      "vi": "Anh đem cho tôi một ly sữa.",
+      "en": "Bring me a glass of milk.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.6
+     },
+     "answer": [
+      "anh",
+      "đem",
+      "cho",
+      "tôi",
+      "một",
+      "ly",
+      "sữa"
+     ],
+     "tiles": [
+      "anh",
+      "đem",
+      "cho",
+      "tôi",
+      "một",
+      "ly",
+      "sữa",
+      "tách",
+      "hai"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "La-ve",
+     "body": "La-ve is the word for beer on these 1967 recordings. I believe the usual word today is bia; that is my own knowledge, and there is no recording of it here.",
+     "basis": "FSI Vietnamese Basic Course, lesson 12, drills"
+    }
+   ],
+   "n": 7
+  },
+  {
+   "id": "ordering-food",
+   "title": "Ordering food",
+   "goal": "Order rice, soup, meat and fish, ask for what is missing on the table, and say how it tastes.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r1-03-lo",
+      "text": "ló",
+      "tone": 2,
+      "curve": [
+       -0.8,
+       -0.6,
+       -0.3,
+       0.1,
+       0.4,
+       1.1,
+       1.8,
+       2.8,
+       4.2,
+       5.5,
+       4.9,
+       3.8
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r2-03-lo",
+      "text": "lò",
+      "tone": 4,
+      "curve": [
+       -2.7,
+       -3.5,
+       -3.2,
+       -3.7,
+       -3.8,
+       -3.7,
+       -4.0,
+       -4.0,
+       -3.8,
+       -4.0,
+       -4.5,
+       -4.2
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-hai-ong-an-gi-khong-a",
+      "vi": "Hai ông ăn gì không?",
+      "en": "Are you (two gentlemen) going to eat anything?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.89
+     },
+     "tip": "With không at the end, gì is anything, not what."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-toi-keu-com-a",
+      "vi": "Tôi kêu cơm.",
+      "en": "I'm ordering rice.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.86
+     },
+     "tip": "Cơm: cooked rice."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-toi-an-canh-a",
+      "vi": "Tôi ăn canh.",
+      "en": "I'm having (lit. eating) soup.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "tip": "Canh: soup."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-toi-keu-thit-a",
+      "vi": "Tôi kêu thịt.",
+      "en": "I'm ordering meat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.73
+     },
+     "tip": "Thịt: meat."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p12-toi-keu-com-a",
+      "vi": "Tôi kêu cơm.",
+      "en": "I'm ordering rice.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.86
+     },
+     "answer": "I'm ordering rice.",
+     "options": [
+      "I'm ordering rice.",
+      "I'm ordering meat.",
+      "I'm ordering coffee."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-chen-com-a",
+      "vi": "Anh đem cho tôi một chén cơm.",
+      "en": "Bring me a small bowl of rice.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.6
+     },
+     "tip": "Chén: small bowl."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-to-canh-a",
+      "vi": "Anh đem cho tôi một tô canh.",
+      "en": "Bring me a large bowl of soup.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "tip": "Tô: large bowl."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-dia-thit-a",
+      "vi": "Anh đem cho tôi một dĩa thịt.",
+      "en": "Bring me a dish of meat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.49
+     },
+     "tip": "Dĩa: dish, plate."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-hai-dia-ca-a",
+      "vi": "Anh đem cho tôi hai dĩa cá.",
+      "en": "Bring me two dishes of fish.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "tip": "Cá: fish."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-to-canh-a",
+      "vi": "Anh đem cho tôi một tô canh.",
+      "en": "Bring me a large bowl of soup.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer": "Bring me a large bowl of soup.",
+     "options": [
+      "Bring me a large bowl of soup.",
+      "Bring me a small bowl of rice.",
+      "Bring me a dish of meat."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p12-co-lien-keu-ba-dia-thit-a",
+      "vi": "Cô Liên kêu ba dĩa thịt.",
+      "en": "Miss Lien ordered three dishes of meat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.33
+     },
+     "question": "What did Miss Lien order?",
+     "answer": "Three dishes of meat",
+     "options": [
+      "Three dishes of meat",
+      "Two dishes of fish",
+      "Three bowls of rice"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-cho-toi-xin-nuoc-mam-a",
+      "vi": "Ông cho tôi xin nước mắm.",
+      "en": "May I have fish sauce?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.35
+     },
+     "tip": "Cho tôi xin: may I have. Nước mắm: fish sauce."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-cho-toi-xin-muoi-a",
+      "vi": "Ông cho tôi xin muối.",
+      "en": "May I have salt?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.13
+     },
+     "tip": "Muối: salt."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-cho-toi-xin-duong-a",
+      "vi": "Ông cho tôi xin đường.",
+      "en": "May I have sugar?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.31
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p12-ong-cho-toi-xin-nuoc-lanh-a",
+      "vi": "Ông cho tôi xin nước lạnh.",
+      "en": "May I have water?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.32
+     },
+     "answer": "May I have water?",
+     "options": [
+      "May I have water?",
+      "May I have fish sauce?",
+      "May I have tea?"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-thit-do-co-bo-ot-a",
+      "vi": "Thịt đó có bỏ ớt.",
+      "en": "That meat has red pepper in it.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "tip": "Có bỏ: has … in it. Ớt: red pepper, chilli."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-thay-cai-do-co-cay-khong-a",
+      "vi": "Ông thấy cái đó có cay không?",
+      "en": "Do you find that spicy?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.62
+     },
+     "tip": "Thấy: find. Cay: spicy."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-thay-thit-nay-co-man-khong-a",
+      "vi": "Ông thấy thịt nầy có mặn không?",
+      "en": "Do you find this meat salty?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "tip": "Mặn: salty."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-ong-thay-nuoc-mam-nay-co-ngon-khong-a",
+      "vi": "Ông thấy nước mắm nầy có ngon không?",
+      "en": "Do you find this fish sauce tasty?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.8
+     },
+     "tip": "Ngon: tasty, good to eat."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-da-cung-ngon-a",
+      "vi": "Dạ cũng ngon.",
+      "en": "It's pretty good.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.9
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p12-ong-thay-nuoc-mam-nay-co-ngon-khong-a",
+      "vi": "Ông thấy nước mắm nầy có ngon không?",
+      "en": "Do you find this fish sauce tasty?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.8
+     },
+     "answer_clip": {
+      "src": "p12-da-cung-ngon-a",
+      "vi": "Dạ cũng ngon.",
+      "en": "It's pretty good.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.9
+     },
+     "answer": "Dạ cũng ngon.",
+     "options": [
+      {
+       "vi": "Dạ cũng ngon.",
+       "en": "It's pretty good."
+      },
+      {
+       "vi": "Dạ được.",
+       "en": "O.K."
+      },
+      {
+       "vi": "Tôi kêu cơm.",
+       "en": "I'm ordering rice."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-toi-keu-hai-dia-thoi-a",
+      "vi": "Tôi kêu hai dĩa thôi.",
+      "en": "I ordered just two.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.33
+     },
+     "tip": "Thôi at the end: just, only."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p12-toi-khong-muon-keu-canh-a",
+      "vi": "Tôi không muốn kêu canh.",
+      "en": "I don't want to order soup.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.18
+     }
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-chen-com-a",
+      "vi": "Anh đem cho tôi một chén cơm.",
+      "en": "Bring me a small bowl of rice.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.6
+     },
+     "answer": [
+      "anh",
+      "đem",
+      "cho",
+      "tôi",
+      "một",
+      "chén",
+      "cơm"
+     ],
+     "tiles": [
+      "anh",
+      "đem",
+      "cho",
+      "tôi",
+      "một",
+      "chén",
+      "cơm",
+      "tô",
+      "dĩa"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-hai-dia-ca-a",
+      "vi": "Anh đem cho tôi hai dĩa cá.",
+      "en": "Bring me two dishes of fish.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "question": "What is the speaker asking for?",
+     "answer": "Two dishes of fish",
+     "options": [
+      "Two dishes of fish",
+      "A dish of meat",
+      "Two bowls of soup"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "The container does the counting",
+     "body": "Một chén cơm is a small bowl of rice, một tô canh a large bowl of soup, một dĩa thịt a dish of meat, một ly sữa a glass of milk, một tách cà-phê a cup of coffee, hai chai la-ve two bottles of beer. The word for the container sits between the number and the food.",
+     "basis": "FSI Vietnamese Basic Course, lesson 12, drills"
+    }
+   ],
+   "n": 8
+  },
+  {
+   "id": "checkpoint",
+   "title": "Checkpoint",
+   "review": true,
+   "goal": "Review the whole stop: 27 questions on what you have met, and no new words.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r1-01-mo",
+      "text": "mơ",
+      "tone": 1,
+      "curve": [
+       -0.5,
+       -1.1,
+       -0.8,
+       -0.7,
+       -1.1,
+       -0.1,
+       -0.6,
+       -0.7,
+       -0.3,
+       0.0,
+       -0.4,
+       -1.2
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r2-01-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -2.5,
+       -2.8,
+       -3.1,
+       -3.8,
+       -3.7,
+       -3.1,
+       -2.3,
+       -0.7,
+       1.8,
+       3.8,
+       4.3,
+       3.8
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r2-01-mi",
+      "text": "mị",
+      "tone": 5,
+      "curve": [
+       -5.1,
+       -3.4,
+       -4.0,
+       -3.8,
+       -3.5,
+       -3.4,
+       -3.2,
+       -2.7,
+       -2.2,
+       -1.8,
+       -1.4,
+       -1.5
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-xe-hoi-a",
+      "vi": "Ông ấy đi bằng xe hơi.",
+      "en": "He's going by car.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "answer": "Ông ấy đi bằng xe hơi.",
+     "options": [
+      "Ông ấy đi bằng xe hơi.",
+      "Ông ấy đi bằng xe buýt.",
+      "Ông ấy đi bằng xe lửa."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-ong-ay-di-bang-may-bay-a",
+      "vi": "Ông ấy đi bằng máy bay.",
+      "en": "He's going by airplane.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "answer": [
+      "ông",
+      "ấy",
+      "đi",
+      "bằng",
+      "máy",
+      "bay"
+     ],
+     "tiles": [
+      "ông",
+      "ấy",
+      "đi",
+      "bằng",
+      "máy",
+      "bay",
+      "lửa",
+      "nghe"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-toi-muon-di-an-a",
+      "vi": "Tôi muốn đi ăn.",
+      "en": "I want to go and eat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.03
+     },
+     "answer": [
+      "tôi",
+      "muốn",
+      "đi",
+      "ăn"
+     ],
+     "tiles": [
+      "tôi",
+      "muốn",
+      "đi",
+      "ăn",
+      "ngon",
+      "trở"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-anh-dinh-di-an-o-dau-a",
+      "vi": "Anh định đi ăn ở đâu?",
+      "en": "Where do you plan to go and eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.13
+     },
+     "answer": [
+      "anh",
+      "định",
+      "đi",
+      "ăn",
+      "ở",
+      "đâu"
+     ],
+     "tiles": [
+      "anh",
+      "định",
+      "đi",
+      "ăn",
+      "ở",
+      "đâu",
+      "vậy",
+      "thế"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-chung-nam-thang-nua-toi-di-a",
+      "vi": "Chừng năm tháng nữa tôi đi.",
+      "en": "I'm going in about five more months.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "answer": "I'm going in about five more months.",
+     "options": [
+      "I'm going in about five more months.",
+      "I'm going in about five more hours.",
+      "I'm going in about five more weeks."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-toi-muon-tro-lai-viet-nam-a",
+      "vi": "Tôi muốn trở lại Việt Nam.",
+      "en": "I want to return to Vietnam.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     },
+     "answer": "I want to return to Vietnam.",
+     "options": [
+      "I want to return to Vietnam.",
+      "Well then, I'll come back in forty-five more minutes.",
+      "I plan to go to the station."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-toi-chua-an-o-day-a",
+      "vi": "Tôi chưa ăn ở đây.",
+      "en": "I haven't eaten here yet.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.24
+     },
+     "answer": [
+      "tôi",
+      "chưa",
+      "ăn",
+      "ở",
+      "đây"
+     ],
+     "tiles": [
+      "tôi",
+      "chưa",
+      "ăn",
+      "ở",
+      "đây",
+      "băng",
+      "mắm"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p12-toi-keu-thit-a",
+      "vi": "Tôi kêu thịt.",
+      "en": "I'm ordering meat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.73
+     },
+     "answer": "Tôi kêu thịt.",
+     "options": [
+      "Tôi kêu thịt.",
+      "Tôi kêu cơm.",
+      "Tôi kêu cà phê."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-thoi-chung-ta-di-voi-anh-phuong-di-a",
+      "vi": "Thôi, chúng ta đi với anh Phương đi!",
+      "en": "Well, let's go with Phuong.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "question": "What does the speaker suggest?",
+     "answer": "Going with Phuong",
+     "options": [
+      "Going with Phuong",
+      "Waiting for Phuong",
+      "Going by pedicab"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-ong-muon-di-an-voi-toi-khong-muon-cho-a",
+      "vi": "Ông muốn đi ăn với tôi không? Muốn chớ!",
+      "en": "Do you want to go and eat with me? Sure, I want to.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.1
+     },
+     "question": "Does the second speaker want to come?",
+     "answer": "Yes, of course",
+     "options": [
+      "Yes, of course",
+      "No",
+      "Not yet"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p6-di-da-nang-bang-xe-lua-duoc-khong-a",
+      "vi": "Đi Đà Nẵng bằng xe lửa được không?",
+      "en": "Can you go to Da-nang by train?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.9
+     },
+     "answer": "Đi Đà Nẵng bằng xe lửa được không?",
+     "options": [
+      "Đi Đà Nẵng bằng xe lửa được không?",
+      "Đi Đà Lạt bằng xe hơi được không?",
+      "Đi Nha Trang bằng máy bay được không?"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p6-vay-cung-duoc-a",
+      "vi": "Vậy cũng được.",
+      "en": "Then that'll be O.K.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "answer": "Vậy cũng được.",
+     "options": [
+      "Vậy cũng được.",
+      "Dạ chắc được.",
+      "Dạ cũng ngon."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-tach-ca-phe-a",
+      "vi": "Anh đem cho tôi một tách cà phê.",
+      "en": "Bring me a cup of coffee.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "answer": [
+      "anh",
+      "đem",
+      "cho",
+      "tôi",
+      "một",
+      "tách",
+      "cà",
+      "phê"
+     ],
+     "tiles": [
+      "anh",
+      "đem",
+      "cho",
+      "tôi",
+      "một",
+      "tách",
+      "cà",
+      "phê",
+      "thì",
+      "phải"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-tach-nuoc-tra-a",
+      "vi": "Anh đem cho tôi một tách nước trà.",
+      "en": "Bring me a cup of tea.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "answer": "Anh đem cho tôi một tách nước trà.",
+     "options": [
+      "Anh đem cho tôi một tách nước trà.",
+      "Anh đem cho tôi một ly nước lạnh.",
+      "Anh đem cho tôi một tách cà phê."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-sao-vay-a",
+      "vi": "Sao vậy?",
+      "en": "How come?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.56
+     },
+     "answer_clip": {
+      "src": "p6-tai-chung-mot-do-nua-toi-phai-co-mat-o-so-a",
+      "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+      "en": "Because I have to be at the office in about one more hour.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.54
+     },
+     "answer": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+     "options": [
+      {
+       "vi": "Tại chừng một giờ nữa tôi phải có mặt ở sở.",
+       "en": "Because I have to be at the office in about one more hour."
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+       "en": "Well, how about going to the Thanh-The Restaurant?"
+      }
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-di-nha-trang-bang-may-bay-duoc-khong-a",
+      "vi": "Đi Nha Trang bằng máy bay được không?",
+      "en": "Can you go to Nha-Trang by plane?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.99
+     },
+     "answer": "Can you go to Nha-Trang by plane?",
+     "options": [
+      "Can you go to Nha-Trang by plane?",
+      "Can you go to Da-Lat by car?",
+      "Can you go to Da-nang by train?"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-hai-dia-ca-a",
+      "vi": "Anh đem cho tôi hai dĩa cá.",
+      "en": "Bring me two dishes of fish.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "question": "What is the speaker asking for?",
+     "answer": "Two dishes of fish",
+     "options": [
+      "Two dishes of fish",
+      "A dish of meat",
+      "Two bowls of soup"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p12-toi-keu-ca-phe-a",
+      "vi": "Tôi kêu cà phê.",
+      "en": "I'm ordering coffee.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.07
+     },
+     "answer": "I'm ordering coffee.",
+     "options": [
+      "I'm ordering coffee.",
+      "Bring me a cup of coffee.",
+      "I ordered just two."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p6-toi-dinh-di-lai-truong-a",
+      "vi": "Tôi định đi lại trường.",
+      "en": "I plan to go to the school.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.33
+     },
+     "question": "Where does the speaker plan to go?",
+     "answer": "The school",
+     "options": [
+      "The school",
+      "The station",
+      "The bank"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p6-ong-doi-duoc-khong-a",
+      "vi": "Ông đợi được không?",
+      "en": "Can you wait?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer_clip": {
+      "src": "p6-toi-khong-doi-duoc-a",
+      "vi": "Tôi không đợi được.",
+      "en": "I can't wait.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.95
+     },
+     "answer": "Tôi không đợi được.",
+     "options": [
+      {
+       "vi": "Tôi không đợi được.",
+       "en": "I can't wait."
+      },
+      {
+       "vi": "Muốn chớ!",
+       "en": "Sure, I want to."
+      },
+      {
+       "vi": "Ông ấy đi bằng xe hơi.",
+       "en": "He's going by car."
+      }
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p12-anh-dem-cho-toi-mot-dia-thit-a",
+      "vi": "Anh đem cho tôi một dĩa thịt.",
+      "en": "Bring me a dish of meat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.49
+     },
+     "answer": "Bring me a dish of meat.",
+     "options": [
+      "Bring me a dish of meat.",
+      "Bring me a glass of milk.",
+      "Bring me two dishes of fish."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p6-toi-cung-khong-co-xe-hoi-a",
+      "vi": "Tôi cũng không có xe hơi.",
+      "en": "I don't have a car, either.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.35
+     },
+     "answer": "I don't have a car, either.",
+     "options": [
+      "I don't have a car, either.",
+      "Do you have a car? I don't.",
+      "Can you go to Da-Lat by car?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p6-toi-phai-co-mat-o-day-a",
+      "vi": "Tôi phải có mặt ở đây.",
+      "en": "I have to be here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "answer": [
+      "tôi",
+      "phải",
+      "có",
+      "mặt",
+      "ở",
+      "đây"
+     ],
+     "tiles": [
+      "tôi",
+      "phải",
+      "có",
+      "mặt",
+      "ở",
+      "đây",
+      "thịt",
+      "chúng"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p6-toi-con-dinh-di-lai-nha-ga-nua-a",
+      "vi": "Tôi còn định đi lại nhà ga nữa.",
+      "en": "I plan to go to the station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.91
+     },
+     "answer": "Tôi còn định đi lại nhà ga nữa.",
+     "options": [
+      "Tôi còn định đi lại nhà ga nữa.",
+      "Tôi định đi nhà băng.",
+      "Thôi, lại nhà hàng Thanh Thế đi!"
+     ]
+    }
+   ],
+   "n": 9
+  }
+ ]
+}

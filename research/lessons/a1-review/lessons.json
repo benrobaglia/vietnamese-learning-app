@@ -1,0 +1,1033 @@
+{
+ "review_of": [
+  "stop01",
+  "stop02",
+  "stop03",
+  "stop04",
+  "stop05"
+ ],
+ "station": "the A1 level",
+ "title": "A1 review",
+ "built": "2026-12-29",
+ "manifests": [
+  "fsi-lesson01",
+  "fsi-lesson02",
+  "fsi-lesson03",
+  "fsi-lesson14",
+  "fsi-lesson08",
+  "fsi-lesson07",
+  "fsi-lesson04",
+  "fsi-lesson05",
+  "fsi-lesson11",
+  "fsi-lesson13",
+  "fsi-lesson15",
+  "fsi-lesson06",
+  "fsi-lesson12"
+ ],
+ "credits": [
+  "Audio and phrases: FSI Vietnamese Basic Course, volume 1, lessons 1 to 8, volume 2, lessons 11 to 15, and pronunciation tapes (1967, US public domain). Southern Vietnamese.",
+  "Notes on present-day wording: Basic Vietnamese by Tung Hoang, Michigan State University (CC BY-NC), chapters 1 and 2."
+ ],
+ "audio": {
+  "file": "audio.wav",
+  "rate": 16000,
+  "clips": {
+   "s1-t-t2-15-r1-01-gia": [
+    0,
+    10240
+   ],
+   "s3-t-t3-35-r1-06-my": [
+    11040,
+    10080
+   ],
+   "s4-t-t3-45-r1-01-ho": [
+    21920,
+    9920
+   ],
+   "s3-t-t2-24-r1-06-xe": [
+    32640,
+    7840
+   ],
+   "s3-t-t3-35-r2-06-mi": [
+    41280,
+    9920
+   ],
+   "s3-p7-thoi-duoc-toi-mua-cuon-nay-a": [
+    52000,
+    24160
+   ],
+   "s5-p6-ong-den-duoc-khong-a": [
+    76960,
+    17760
+   ],
+   "s3-p7-toi-muon-mua-mot-cuon-tu-dien-a": [
+    95520,
+    28640
+   ],
+   "s2-p14-em-trai-co-ay-ten-hoang-a": [
+    124960,
+    22080
+   ],
+   "s1-p-con-ong-ong-di-dau-do-a": [
+    147840,
+    26240
+   ],
+   "s1-p-cam-on-ong-a": [
+    174880,
+    13600
+   ],
+   "s4-p4-bay-do-may-do-roi-a": [
+    189280,
+    18240
+   ],
+   "s4-p15-ong-ay-lai-day-hom-may-tay-a": [
+    208320,
+    25280
+   ],
+   "s4-p11-hom-nay-la-thu-hai-a": [
+    234400,
+    17920
+   ],
+   "s2-p2-xin-loi-ong-nha-ga-o-dau-a": [
+    253120,
+    23840
+   ],
+   "s2-p2-nha-ga-o-cuoi-duong-nay-a": [
+    277760,
+    23039
+   ],
+   "s5-p6-toi-con-dinh-di-lai-nha-ga-nua-a": [
+    301599,
+    30560
+   ],
+   "s4-p5-bay-do-muoi-do-ba-muoi-lam-a": [
+    332959,
+    24640
+   ],
+   "s5-p6-toi-doi-bung-roi-a": [
+    358399,
+    16160
+   ],
+   "s2-p2-do-la-nha-ga-phai-khong-a": [
+    375359,
+    23520
+   ],
+   "s2-p3-da-phai-a": [
+    399679,
+    13280
+   ],
+   "s3-p7-ong-muon-mua-mot-to-bao-phai-khong-a": [
+    413759,
+    31520
+   ],
+   "s2-p3-toi-la-nguoi-viet-a": [
+    446079,
+    16800
+   ],
+   "s3-p8-toi-co-nam-cai-a": [
+    463679,
+    17440
+   ],
+   "s2-p2-da-khong-nho-lam-a": [
+    481919,
+    18720
+   ],
+   "s5-p6-thoi-vay-thi-di-xe-tac-xi-di-a": [
+    501439,
+    31520
+   ],
+   "s1-p-da-toi-cung-manh-a": [
+    533759,
+    18559
+   ],
+   "s4-p4-bay-do-bon-do-roi-a": [
+    553118,
+    22400
+   ],
+   "s1-p-ong-di-dau-do-a": [
+    576318,
+    14720
+   ],
+   "s1-p-toi-di-lai-nha-ga-a": [
+    591838,
+    20320
+   ],
+   "s5-p6-ong-dinh-di-an-o-dau-a": [
+    612958,
+    20320
+   ],
+   "s5-p6-thoi-lai-nha-hang-thanh-the-di-a": [
+    634078,
+    29760
+   ],
+   "s3-p7-to-nay-da-mot-tram-nam-muoi-dong-a": [
+    664638,
+    32800
+   ],
+   "s1-p-toi-cung-di-lai-nha-ga-a": [
+    698238,
+    20640
+   ]
+  }
+ },
+ "tones": {
+  "1": {
+   "label": "level",
+   "vn": "ngang",
+   "mark": "no mark",
+   "curve": [
+    -0.1,
+    -0.0,
+    0.2,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    -0.1,
+    -0.3
+   ]
+  },
+  "2": {
+   "label": "high-rising",
+   "vn": "sắc",
+   "mark": "acute (á)",
+   "curve": [
+    1.1,
+    1.4,
+    1.9,
+    2.4,
+    2.9,
+    3.4,
+    4.1,
+    4.7,
+    5.2,
+    5.6,
+    5.8,
+    5.1
+   ]
+  },
+  "3": {
+   "label": "mid-rising",
+   "vn": "hỏi · ngã",
+   "mark": "hook or tilde (ả, ã)",
+   "curve": [
+    -3.3,
+    -3.5,
+    -3.6,
+    -3.5,
+    -3.2,
+    -2.4,
+    -1.3,
+    0.2,
+    2.0,
+    3.6,
+    4.7,
+    4.3
+   ]
+  },
+  "4": {
+   "label": "low-falling",
+   "vn": "huyền",
+   "mark": "grave (à)",
+   "curve": [
+    -3.2,
+    -3.2,
+    -3.3,
+    -3.5,
+    -3.5,
+    -3.5,
+    -3.6,
+    -3.7,
+    -3.7,
+    -3.8,
+    -4.0,
+    -4.0
+   ]
+  },
+  "5": {
+   "label": "low-rising",
+   "vn": "nặng",
+   "mark": "dot below (ạ)",
+   "curve": [
+    -4.3,
+    -4.4,
+    -4.6,
+    -4.7,
+    -4.7,
+    -4.4,
+    -4.0,
+    -3.4,
+    -2.8,
+    -2.4,
+    -2.1,
+    -2.5
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "a1-review",
+   "n": 1,
+   "title": "All five stops",
+   "review": true,
+   "goal": "30 questions from Sài Gòn to Nha Trang, mixed, and no new words.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "s1-t-t2-15-r1-01-gia",
+      "text": "gia",
+      "tone": 1,
+      "curve": [
+       -2.1,
+       -1.4,
+       -0.6,
+       0.3,
+       -0.5,
+       -0.5,
+       -0.7,
+       -0.6,
+       -0.5,
+       -0.9,
+       -1.0,
+       -1.4
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "s3-t-t3-35-r1-06-my",
+      "text": "mỹ",
+      "tone": 3,
+      "curve": [
+       -2.5,
+       -4.7,
+       -4.8,
+       -4.4,
+       -4.1,
+       -3.3,
+       -1.0,
+       0.8,
+       2.7,
+       4.7,
+       7.2,
+       7.7
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "s4-t-t3-45-r1-01-ho",
+      "text": "hồ",
+      "tone": 4,
+      "curve": [
+       -3.1,
+       -3.1,
+       -3.5,
+       -3.5,
+       -3.2,
+       -3.5,
+       -3.5,
+       -3.5,
+       -3.7,
+       -3.5,
+       -3.2,
+       -3.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "s3-t-t2-24-r1-06-xe",
+      "text": "xé",
+      "tone": 2,
+      "curve": [
+       -0.1,
+       -0.2,
+       -0.0,
+       0.5,
+       0.9,
+       1.5,
+       2.6,
+       3.4,
+       3.8,
+       4.5,
+       4.3,
+       3.4
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "s3-t-t3-35-r2-06-mi",
+      "text": "mị",
+      "tone": 5,
+      "curve": [
+       -4.7,
+       -5.6,
+       -5.5,
+       -5.4,
+       -5.3,
+       -4.6,
+       -4.4,
+       -3.7,
+       -2.8,
+       -2.4,
+       -2.0,
+       -2.2
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "s3-p7-thoi-duoc-toi-mua-cuon-nay-a",
+      "vi": "Thôi được. Tôi mua cuốn nầy.",
+      "en": "Well, O.K. I'll buy this one.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "answer": [
+      "thôi",
+      "được",
+      "tôi",
+      "mua",
+      "cuốn",
+      "nầy"
+     ],
+     "tiles": [
+      "thôi",
+      "được",
+      "tôi",
+      "mua",
+      "cuốn",
+      "nầy",
+      "cơm",
+      "tám"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "s5-p6-ong-den-duoc-khong-a",
+      "vi": "Ông đến được không?",
+      "en": "Can you come?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.11
+     },
+     "answer": "Can you come?",
+     "options": [
+      "Can you come?",
+      "Can you wait?",
+      "Can you go?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "s3-p7-toi-muon-mua-mot-cuon-tu-dien-a",
+      "vi": "Tôi muốn mua một cuốn tự điển.",
+      "en": "I want to buy a dictionary.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "answer": [
+      "tôi",
+      "muốn",
+      "mua",
+      "một",
+      "cuốn",
+      "tự",
+      "điển"
+     ],
+     "tiles": [
+      "tôi",
+      "muốn",
+      "mua",
+      "một",
+      "cuốn",
+      "tự",
+      "điển",
+      "giêng",
+      "đoàn"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "s2-p14-em-trai-co-ay-ten-hoang-a",
+      "vi": "Em trai cô ấy tên Hoàng.",
+      "en": "Her younger brother's name is Hoang.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.38
+     },
+     "answer": [
+      "em",
+      "trai",
+      "cô",
+      "ấy",
+      "tên",
+      "hoàng"
+     ],
+     "tiles": [
+      "em",
+      "trai",
+      "cô",
+      "ấy",
+      "tên",
+      "hoàng",
+      "ơn",
+      "bộ"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "s1-p-con-ong-ong-di-dau-do-a",
+      "vi": "Còn ông, ông đi đâu đó?",
+      "en": "And you, where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.64
+     },
+     "answer": "Còn ông, ông đi đâu đó?",
+     "options": [
+      "Còn ông, ông đi đâu đó?",
+      "Ông định đi ăn ở đâu?",
+      "Còn ông, ông tên gì?"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "s1-p-cam-on-ong-a",
+      "vi": "Cám ơn ông.",
+      "en": "Thank you (to a man).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     },
+     "answer": "Thank you (to a man).",
+     "options": [
+      "Thank you (to a man).",
+      "Excuse me. (to a man)",
+      "Do you see (it)?"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "s4-p4-bay-do-may-do-roi-a",
+      "vi": "Bây giờ mấy giờ rồi?",
+      "en": "What time is it now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": "What time is it now?",
+     "options": [
+      "What time is it now?",
+      "It's two o'clock.",
+      "It's five o'clock."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "s4-p15-ong-ay-lai-day-hom-may-tay-a",
+      "vi": "Ông ấy lại đây hôm mấy tây?",
+      "en": "On what date did he come here?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.58
+     },
+     "answer": "Ông ấy lại đây hôm mấy tây?",
+     "options": [
+      "Ông ấy lại đây hôm mấy tây?",
+      "Ông ấy lại đây hôm bảy tây.",
+      "Bà ấy trở lại sáng hôm qua rồi."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "s4-p11-hom-nay-la-thu-hai-a",
+      "vi": "Hôm nay là thứ hai.",
+      "en": "Today is Monday.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.12
+     },
+     "answer": "Hôm nay là thứ hai.",
+     "options": [
+      "Hôm nay là thứ hai.",
+      "Hôm nay là thứ mấy?",
+      "Dạ không. Hôm nay là thứ tư."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "s2-p2-xin-loi-ong-nha-ga-o-dau-a",
+      "vi": "Xin lỗi ông. Nhà ga ở đâu?",
+      "en": "I beg your pardon. Where is the railroad station? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.49
+     },
+     "answer_clip": {
+      "src": "s2-p2-nha-ga-o-cuoi-duong-nay-a",
+      "vi": "Nhà ga ở cuối đường nầy.",
+      "en": "The railroad station is at the end of this street.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     },
+     "answer": "Nhà ga ở cuối đường nầy.",
+     "options": [
+      {
+       "vi": "Nhà ga ở cuối đường nầy.",
+       "en": "The railroad station is at the end of this street."
+      },
+      {
+       "vi": "Đó là nhà ga.",
+       "en": "That's the railroad station."
+      },
+      {
+       "vi": "Dạ phải.",
+       "en": "Yes."
+      }
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "s5-p6-toi-con-dinh-di-lai-nha-ga-nua-a",
+      "vi": "Tôi còn định đi lại nhà ga nữa.",
+      "en": "I plan to go to the station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.91
+     },
+     "answer": "I plan to go to the station, too.",
+     "options": [
+      "I plan to go to the station, too.",
+      "I'm going to the railroad station, too.",
+      "Because I have to go shopping too."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "s4-p5-bay-do-muoi-do-ba-muoi-lam-a",
+      "vi": "Bây giờ mười giờ ba mươi lăm.",
+      "en": "It's 10:35.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer": [
+      "bây",
+      "giờ",
+      "mười",
+      "giờ",
+      "ba",
+      "mươi",
+      "lăm"
+     ],
+     "tiles": [
+      "bây",
+      "giờ",
+      "mười",
+      "giờ",
+      "ba",
+      "mươi",
+      "lăm",
+      "cha",
+      "chơi"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "s5-p6-toi-doi-bung-roi-a",
+      "vi": "Tôi đói bụng rồi.",
+      "en": "I'm hungry.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.01
+     },
+     "answer": "Tôi đói bụng rồi.",
+     "options": [
+      "Tôi đói bụng rồi.",
+      "Dạ tôi hiểu rồi.",
+      "Tôi có vợ rồi."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "s2-p2-do-la-nha-ga-phai-khong-a",
+      "vi": "Đó là nhà ga, phải không?",
+      "en": "That's the railroad station, isn't it?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.47
+     },
+     "answer_clip": {
+      "src": "s2-p3-da-phai-a",
+      "vi": "Dạ phải.",
+      "en": "Yes.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.83
+     },
+     "answer": "Dạ phải.",
+     "options": [
+      {
+       "vi": "Dạ phải.",
+       "en": "Yes."
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      },
+      {
+       "vi": "Cám ơn ông.",
+       "en": "Thank you (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "s3-p7-ong-muon-mua-mot-to-bao-phai-khong-a",
+      "vi": "Ông muốn mua một tờ báo, phải không?",
+      "en": "You want to buy one newspaper, don't you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.97
+     },
+     "answer": "Ông muốn mua một tờ báo, phải không?",
+     "options": [
+      "Ông muốn mua một tờ báo, phải không?",
+      "Ông muốn mua một cuốn sách, phải không?",
+      "Ông muốn đi mua với tôi không?"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "s2-p3-toi-la-nguoi-viet-a",
+      "vi": "Tôi là người Việt.",
+      "en": "I'm Vietnamese.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "answer": "I'm Vietnamese.",
+     "options": [
+      "I'm Vietnamese.",
+      "I'm an American.",
+      "You're Vietnamese, aren't you? (to a man)"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "s3-p8-toi-co-nam-cai-a",
+      "vi": "Tôi có năm cái.",
+      "en": "I have five.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.09
+     },
+     "question": "How many does the speaker have?",
+     "answer": "5",
+     "options": [
+      "5",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "s2-p2-da-khong-nho-lam-a",
+      "vi": "Dạ không, nhỏ lắm.",
+      "en": "No, it's small.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.17
+     },
+     "answer": "Dạ không, nhỏ lắm.",
+     "options": [
+      "Dạ không, nhỏ lắm.",
+      "Dạ không, gần lắm.",
+      "Dạ không, cũ lắm."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "s5-p6-thoi-vay-thi-di-xe-tac-xi-di-a",
+      "vi": "Thôi vậy thì đi xe tắc xi đi!",
+      "en": "Well in that case, how about taking a taxi?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.97
+     },
+     "answer": [
+      "thôi",
+      "vậy",
+      "thì",
+      "đi",
+      "xe",
+      "tắc",
+      "xi",
+      "đi"
+     ],
+     "tiles": [
+      "thôi",
+      "vậy",
+      "thì",
+      "đi",
+      "xe",
+      "tắc",
+      "xi",
+      "đi",
+      "cái",
+      "hoàng"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "s1-p-da-toi-cung-manh-a",
+      "vi": "Dạ tôi cũng mạnh.",
+      "en": "I'm fine too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": "I'm fine too.",
+     "options": [
+      "I'm fine too.",
+      "I understand already.",
+      "It's pretty good."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "s4-p4-bay-do-bon-do-roi-a",
+      "vi": "Bây giờ bốn giờ rồi.",
+      "en": "It's four o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "question": "What time is it?",
+     "answer": "4:00",
+     "options": [
+      "4:00",
+      "2:00",
+      "10:00"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "s1-p-ong-di-dau-do-a",
+      "vi": "Ông đi đâu đó?",
+      "en": "Where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "answer_clip": {
+      "src": "s1-p-toi-di-lai-nha-ga-a",
+      "vi": "Tôi đi lại nhà ga.",
+      "en": "I'm going to the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": "Tôi đi lại nhà ga.",
+     "options": [
+      {
+       "vi": "Tôi đi lại nhà ga.",
+       "en": "I'm going to the railroad station."
+      },
+      {
+       "vi": "Dạ mạnh, cám ơn ông.",
+       "en": "Fine, thank you (to a man)."
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "s5-p6-ong-dinh-di-an-o-dau-a",
+      "vi": "Ông định đi ăn ở đâu?",
+      "en": "Where do you plan to go and eat?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer_clip": {
+      "src": "s5-p6-thoi-lai-nha-hang-thanh-the-di-a",
+      "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+      "en": "Well, how about going to the Thanh-The Restaurant?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "answer": "Thôi, lại nhà hàng Thanh Thế đi!",
+     "options": [
+      {
+       "vi": "Thôi, lại nhà hàng Thanh Thế đi!",
+       "en": "Well, how about going to the Thanh-The Restaurant?"
+      },
+      {
+       "vi": "Ông ấy đi bằng xe lửa.",
+       "en": "He's going by train."
+      },
+      {
+       "vi": "Tôi phải có mặt ở đây.",
+       "en": "I have to be here."
+      }
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "s3-p7-to-nay-da-mot-tram-nam-muoi-dong-a",
+      "vi": "Tờ nầy giá một trăm năm mươi đồng.",
+      "en": "This one costs 150 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.05
+     },
+     "answer": "This one costs 150 piasters.",
+     "options": [
+      "This one costs 150 piasters.",
+      "This one costs 260 piasters, doesn't it?",
+      "This one costs twenty piasters."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "s1-p-toi-cung-di-lai-nha-ga-a",
+      "vi": "Tôi cũng đi lại nhà ga.",
+      "en": "I'm going to the railroad station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.29
+     },
+     "answer": [
+      "tôi",
+      "cũng",
+      "đi",
+      "lại",
+      "nhà",
+      "ga"
+     ],
+     "tiles": [
+      "tôi",
+      "cũng",
+      "đi",
+      "lại",
+      "nhà",
+      "ga",
+      "thấy",
+      "và"
+     ]
+    }
+   ]
+  }
+ ]
+}

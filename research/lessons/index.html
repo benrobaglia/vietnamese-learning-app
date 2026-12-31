@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đi lessons</title>
+<meta name="claude:search" content="Short Vietnamese lessons for beginners, grouped into stops of a course laid out as a train line: first the sounds, the five tones, how the letters are read, the final consonants and the vowel combinations, then greetings, places in town, asking the way, names and nationalities. The first screen offers the next lesson, or the one left halfway at the step where it stopped. Each lesson plays recorded Southern Vietnamese phrases and asks you to pick a tone from its pitch curve, choose a meaning in words or from drawn pictures, answer a question or build a sentence from word tiles. Phrases, sounds and tones missed in a lesson return in a daily review. An Explain button asks Claude to break a phrase down word by word. Also a phone-sized language drill or listening practice app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap">
+<style>
+:root{ /* layout: one phone-width column; question on top, answers in the thumb zone, action pinned to the bottom */
+  --bg:#F3F6F4; --surface:#FFFFFF; --ink:#0F2420; --muted:#51645F; --line:#D5DFDB;
+  --jade:#0A7C5C; --jade-ink:#075E46; --jade-tint:#DDF1E9; --on-jade:#FFFFFF;
+  --lantern:#FFC53D; --lantern-tint:#FFF3D1;
+  --bad:#C2410C; --bad-ink:#9A3412; --bad-tint:#FDE9DD;
+  --deep:#0F2420; --on-deep:#FFFFFF; --on-deep-muted:#B9CCC6; --hero:#0F2420; --on-hero-muted:#B9CCC6;
+  --font:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ color-scheme:dark;
+  --bg:#0D1917; --surface:#172823; --ink:#E9F1EE; --muted:#9FB4AD; --line:#2C453F;
+  --jade:#2FA57F; --jade-ink:#8BE3C4; --jade-tint:#143A2F; --on-jade:#06231A;
+  --lantern:#FFC53D; --lantern-tint:#3A2F0E;
+  --bad:#F0703C; --bad-ink:#FFA57D; --bad-tint:#40210F;
+  --deep:#06110F; --on-deep:#FFFFFF; --on-deep-muted:#9FB4AD; --hero:#154536; --on-hero-muted:#BAD6CB; } }
+:root[data-theme="dark"]{ color-scheme:dark;
+  --bg:#0D1917; --surface:#172823; --ink:#E9F1EE; --muted:#9FB4AD; --line:#2C453F;
+  --jade:#2FA57F; --jade-ink:#8BE3C4; --jade-tint:#143A2F; --on-jade:#06231A;
+  --lantern:#FFC53D; --lantern-tint:#3A2F0E;
+  --bad:#F0703C; --bad-ink:#FFA57D; --bad-tint:#40210F;
+  --deep:#06110F; --on-deep:#FFFFFF; --on-deep-muted:#9FB4AD; --hero:#154536; --on-hero-muted:#BAD6CB; }
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid var(--lantern);outline-offset:2px}
+h1,h2,p,ul,ol{margin:0;padding:0}
+a{color:var(--jade-ink)}
+#app{max-width:460px;min-height:100%;margin:0 auto;display:flex;flex-direction:column}
+.pad{padding:24px 20px;display:flex;flex-direction:column;gap:18px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-0.01em;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;font-weight:800;text-wrap:balance}
+.sub{color:var(--muted);font-size:15px}
+.small{color:var(--muted);font-size:13px}
+/* home: what to do next on top, then the train line with one stop open at a time */
+.hero{background:var(--hero);color:var(--on-deep);border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.hero .eyebrow,.hero .sub{color:var(--on-hero-muted)}
+.hero h2{font-size:26px;margin-top:4px}
+.hero .sub{margin-top:4px}
+.hero .prog{flex:none;background:rgba(255,255,255,0.18)}
+.hero .prog i{background:var(--lantern)}
+.hero .main{background:var(--lantern);color:#0F2420}
+.hero .ghost{color:var(--on-deep);height:44px;margin:-6px 0 -8px}
+.vocab{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:20px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.vocab>span:first-child{flex:1;min-width:0}
+.due{width:100%;text-align:left;background:var(--lantern-tint);border:2px solid var(--lantern)}
+.due .small{color:var(--ink)}
+.lt{font-weight:700;font-size:17px;line-height:1.25}
+.go{font-size:13px;font-weight:700;color:var(--jade-ink);white-space:nowrap}
+.linehead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:4px}
+.rail{list-style:none}
+.rail>li{position:relative;padding:5px 0 5px 34px}
+.rail>li::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:4px;background:var(--jade)}
+.rail>li:first-child::before{top:37px}
+.rail>li.end::before{background:var(--line);bottom:auto;height:20px}
+.rail>li::after{content:"";position:absolute;left:3px;top:28px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--jade)}
+.rail>li.now::after{background:var(--lantern)}
+.rail>li.full::after{background:var(--jade)}
+.rail>li.end::after{top:11px;border-color:var(--line)}
+.rail>li.end{padding-top:9px;min-height:40px}
+.stop{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.stop h3{margin:0;font:inherit}
+.head{width:100%;min-height:62px;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto 20px;gap:10px;align-items:center;padding:10px 14px 10px 16px}
+.head:focus-visible,.lesson:focus-visible{outline-offset:-3px;border-radius:20px}
+.head .small,.lesson .small{display:block}
+.pill{font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.full .pill,.now .pill{color:var(--jade-ink)}
+.head[data-start] .pill{grid-column:2/4;color:var(--jade-ink)}
+.chev{color:var(--muted);display:flex;transition:transform 200ms}
+.head[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.lessons{list-style:none}
+.lesson{width:100%;text-align:left;display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 16px;border-top:1px solid var(--line)}
+.lesson .lt{font-size:16px}
+.num{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;border:2.5px solid var(--line)}
+.lesson.next .num{background:var(--lantern-tint);border-color:var(--lantern)}
+.lesson.done .num{background:var(--jade);border-color:var(--jade);color:var(--on-jade)}
+/* lesson chrome */
+.bar{display:flex;align-items:center;gap:12px;padding:14px 16px 0}
+.x{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.prog{flex:1;height:10px;border-radius:999px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;border-radius:999px;background:var(--jade);transition:width 200ms}
+.count{font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+.step{flex:1;padding:14px 20px 20px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--deep);color:var(--on-deep);border-radius:24px;padding:16px;display:flex;align-items:center;gap:14px}
+.play{width:64px;height:64px;border-radius:50%;background:var(--lantern);color:#0F2420;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.play.sm{width:48px;height:48px}
+.cardmid{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--on-deep-muted)}
+.cardmid b{font-size:20px;line-height:1.25;color:var(--on-deep);font-weight:700}
+.slow{min-width:56px;height:44px;border-radius:14px;background:rgba(255,255,255,0.12);color:var(--on-deep);font-size:13px;font-weight:700}
+.slow[aria-pressed="true"]{background:var(--lantern);color:#0F2420}
+.vi{font-size:28px;line-height:1.2;font-weight:800}
+.en{font-size:17px;color:var(--muted)}
+.tip{background:var(--lantern-tint);border-radius:14px;padding:10px 14px;font-size:14px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{width:100%;min-height:56px;text-align:left;padding:12px 16px;border-radius:18px;background:var(--surface);border:2.5px solid var(--line);font-size:17px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+.opt.good{background:var(--jade-tint);border-color:var(--jade)}
+.opt.bad{background:var(--bad-tint);border-color:var(--bad)}
+.opt .small{font-weight:400}
+.pic{display:flex;justify-content:center;border-radius:24px;overflow:hidden}
+.pic svg{display:block;height:clamp(120px,25vh,210px);aspect-ratio:1}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pick{border-radius:20px;border:2.5px solid var(--line);background:var(--surface);overflow:hidden;display:flex;flex-direction:column;align-items:stretch}
+.pick svg{display:block;width:100%}
+.pick span{padding:7px 4px 9px;font-size:13px;line-height:1.25;font-weight:600;text-align:center}
+.pick.good{background:var(--jade-tint);border-color:var(--jade)}
+.pick.bad{background:var(--bad-tint);border-color:var(--bad)}
+.pick:not(.good):not(.bad)[disabled] svg{opacity:0.45}
+@media (min-height:780px){ .picks{display:flex;flex-wrap:wrap;justify-content:center} .pick{width:calc(42% - 5px)} }
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.two .opt{text-align:center;align-items:center;justify-content:center}
+.tones{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.tone{width:calc((100% - 20px)/3);min-width:96px;min-height:116px;padding:8px 6px 10px;border-radius:20px;background:var(--surface);border:2.5px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:2px}
+.tone.good{background:var(--jade-tint);border-color:var(--jade)}
+.tone.bad{background:var(--bad-tint);border-color:var(--bad)}
+.tone b{font-size:16px;font-weight:800}
+.tone span{font-size:12px;color:var(--muted)}
+svg .mid{stroke:var(--line);stroke-width:1.5;stroke-dasharray:3 4;stroke-linecap:round;fill:none}
+svg .cv{stroke:var(--ink);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+svg .cvy{stroke:var(--lantern);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.card svg .mid{stroke:#51645F}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.icard{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:12px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.icard b{font-size:17px}
+.ex{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700}
+.ex .play{background:var(--deep);color:var(--lantern)}
+/* A0: a letter with its examples, written syllables as answers, recordings as answers */
+.letter{font-size:76px;line-height:1.1;font-weight:800;text-align:center;padding:14px 8px 18px;border-radius:24px;background:var(--surface);border:1px solid var(--line)}
+.letter.long{font-size:34px;padding:30px 8px 32px;text-wrap:balance}
+.exs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.exb{min-height:60px;padding:6px 14px 6px 6px;border-radius:18px;background:var(--surface);border:1px solid var(--line);display:flex;align-items:center;gap:12px;font-size:22px;font-weight:700;text-align:left}
+.exb .play{pointer-events:none;background:var(--deep);color:var(--lantern)}
+.syls{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.syls .opt{min-height:68px;text-align:center;align-items:center;justify-content:center;font-size:26px;font-weight:700}
+.asked{font-size:44px;line-height:1.15;font-weight:800;text-align:center}
+.hears{display:flex;flex-direction:column;gap:10px}
+.hear{display:grid;grid-template-columns:60px minmax(0,1fr);gap:10px;align-items:stretch}
+.hear .play{width:60px;height:60px;background:var(--deep);color:var(--lantern)}
+.hear .opt{min-height:60px;justify-content:center}
+.slot{min-height:64px;padding:8px;border-radius:18px;border:2px dashed var(--line);display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.tile{min-height:46px;min-width:46px;padding:8px 14px;border-radius:14px;background:var(--surface);border:2px solid var(--line);font-size:18px;font-weight:700;box-shadow:0 2px 0 var(--line)}
+.tile[disabled]{opacity:0.25;box-shadow:none}
+.foot{position:sticky;bottom:0;padding:14px 20px 22px;background:var(--bg);display:flex;flex-direction:column;gap:12px}
+.foot.good{background:var(--jade-tint);border-radius:26px 26px 0 0}
+.foot.bad{background:var(--bad-tint);border-radius:26px 26px 0 0}
+.fb b{display:block;font-size:19px;font-weight:800}
+.foot.good .fb b{color:var(--jade-ink)}
+.foot.bad .fb b{color:var(--bad-ink)}
+.fb p{font-size:15px}
+.fb .pairs{display:flex;gap:16px;margin-top:6px}
+.fb .pairs div{display:flex;flex-direction:column;align-items:center;font-size:13px}
+.main{width:100%;height:54px;border-radius:18px;background:var(--jade);color:var(--on-jade);font-size:17px;font-weight:700}
+.main[disabled]{background:var(--line);color:var(--muted);cursor:default}
+.foot.bad .main{background:var(--bad);color:#FFFFFF}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px}
+.stat b{display:block;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.words{display:flex;flex-direction:column;gap:6px;list-style:none;font-size:15px}
+.words li{display:flex;gap:10px;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)}
+.words li span:last-child{color:var(--muted);text-align:right}
+.ghost{height:48px;border-radius:16px;font-weight:700;color:var(--jade-ink);width:100%}
+.ask{align-self:flex-start;min-height:44px;padding:0 16px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--jade-ink);font-size:15px;font-weight:700}
+.explain{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:10px;font-size:15px;scroll-margin-bottom:230px}
+.explain .ghost{height:44px;margin:-4px 0 -6px}
+.gloss{list-style:none}
+.gloss li{display:grid;grid-template-columns:minmax(84px,max-content) 1fr;gap:0 14px;padding:8px 0;border-top:1px solid var(--line)}
+.gloss li:first-child{border-top:0;padding-top:0}
+.gloss b{font-size:17px}
+.gloss small{display:block;color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion: reduce){ .prog i,.chev{transition:none} }
+</style>
+</head>
+<body>
+<div id="app"><div class="pad"><p class="sub">Loading the lessons…</p></div></div>
+<script src="pictures.js"></script>
+<script>
+const app = document.getElementById('app');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const QUESTION = new Set(['pair', 'tone', 'choose_en', 'choose_vi', 'build', 'reply', 'ask', 'spell', 'which']);
+const ICON = {
+  play: '<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>',
+  x: '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  check: '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  down: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5l6 6 6-6"/></svg>'
+};
+const PICS = window.PIX || { meet: () => null, options: () => null }; /* without the drawings the lessons fall back to words */
+let STOPS = [], D = null, SI = 0, S = { view: 'home' }, slow = false, OPEN = null; /* OPEN: the stop unfolded by hand; null follows the next lesson */
+
+/* ---- saved progress: DONE[stop] = ids of the finished lessons, kept in this browser and in the viewer's own private
+        document. Lessons are only ever added, so two devices merge by joining their lists. Stops and ids this page
+        does not know are kept, so an older open copy of the page cannot drop them. ---- */
+const DONE = {}, keyOf = dir => 'di.' + dir + '.done', doneOf = dir => DONE[dir] || (DONE[dir] = new Set());
+let cloud = null, cloudReady = false, pushFailed = false, busy = Promise.resolve(), saved = 'Progress is saved in this browser only.';
+function join(dir, ids) { let ch = false; if (Array.isArray(ids)) for (const id of ids) if (typeof id === 'string' && !doneOf(dir).has(id)) { DONE[dir].add(id); ch = true; } return ch; }
+function readLocal(dir) { try { join(dir, JSON.parse(localStorage.getItem(keyOf(dir)) || '[]')); } catch (e) {} }
+function saveLocal() { for (const dir in DONE) try { localStorage.setItem(keyOf(dir), JSON.stringify([...DONE[dir]])); } catch (e) {} }
+function saveDone() { saveLocal(); if (cloudReady) push(); }
+
+/* PLACE['stop01/places'] = where that lesson was left. For each lesson the newest entry wins, on every device. A lesson
+   that was finished or started over keeps a bare {at}, so an older place on another device cannot bring it back. */
+const PLACE = Object.create(null), whole = v => Number.isInteger(v) && v >= 0;
+let timer = 0;
+function joinPlaces(from) {
+  let ch = false;
+  if (from && typeof from === 'object') for (const k of Object.keys(from)) {
+    const p = from[k]; if (!p || !whole(p.at) || (PLACE[k] && PLACE[k].at >= p.at)) continue;
+    PLACE[k] = { ...p }; ch = true;
+  }
+  return ch;
+}
+function readPlaces() { try { joinPlaces(JSON.parse(localStorage.getItem('di.places') || '{}')); } catch (e) {} }
+function savePlaces() { try { localStorage.setItem('di.places', JSON.stringify(PLACE)); } catch (e) {} }
+/* MISS['Chào ông.'] = a phrase answered wrong in a lesson; MISS['tone 1-2'] = two tones mixed up, whatever the syllable was;
+   MISS['sound tôm'] = a syllable whose spelling or recording was not recognised (letters, endings, tone marks).
+   due is the day it comes back, stage how often it was right in the daily review since (3 = learned, not asked again),
+   q the kind of question missed, l the lesson it was missed in. As with places, the newest entry wins. */
+const MISS = Object.create(null), WAITS = [3, 7, 0], ROUND = 10, TONES = 3, SOUNDS = 4, isTone = key => /^tone \d-\d$/.test(key), isSound = key => key.startsWith('sound '), PHRASE = new Set(['choose_en', 'choose_vi', 'reply', 'build', 'ask']);
+const today = () => { const d = new Date(); return Math.floor((d - d.getTimezoneOffset() * 6e4) / 864e5); };
+function joinMissed(list) {
+  let ch = false;
+  if (Array.isArray(list)) for (const m of list) {
+    if (!m || typeof m.vi !== 'string' || ![m.at, m.due, m.stage].every(whole) || (MISS[m.vi] && MISS[m.vi].at >= m.at)) continue;
+    MISS[m.vi] = { at: m.at, due: m.due, stage: m.stage, q: String(m.q), l: String(m.l || '') }; ch = true;
+  }
+  return ch;
+}
+const missedList = () => Object.keys(MISS).map(vi => ({ vi, ...MISS[vi] }));
+function readMissed() { try { joinMissed(JSON.parse(localStorage.getItem('di.missed') || '[]')); } catch (e) {} }
+function saveMissed() { try { localStorage.setItem('di.missed', JSON.stringify(missedList())); } catch (e) {} }
+function missKey(s, picked) {
+  if (PHRASE.has(s.type)) return s.clip.vi;
+  if (s.type === 'spell') return 'sound ' + s.answer;
+  if (s.type === 'which') return 'sound ' + s.text;
+  if (s.type !== 'tone' && s.type !== 'pair') return null;
+  return 'tone ' + (s.type === 'tone' ? [s.answer, picked] : [s.a.tone, s.b.tone]).sort().join('-');
+}
+function note(key, ok, kind, lesson) { // wrong: back tomorrow; right in the review: back after 3 days, then 7, then learned
+  const m = MISS[key], stage = ok ? Math.min(3, m.stage + 1) : 0;
+  MISS[key] = { at: Date.now(), due: today() + (ok ? WAITS[stage - 1] : 1), stage, q: ok ? m.q : kind, l: ok ? m.l : lesson };
+  saveMissed(); later();
+}
+/* does this step ask that phrase or that syllable, or tell these two tones apart? 'tone 2-2': two equal tones were heard as different */
+function asks(x, key) {
+  if (isSound(key)) return (x.type === 'spell' && x.answer === key.slice(6)) || (x.type === 'which' && x.text === key.slice(6));
+  if (!isTone(key)) return PHRASE.has(x.type) && x.clip.vi === key;
+  const a = +key[5], b = +key[7];
+  if (x.type === 'tone') return (x.answer === a || x.answer === b) && x.options.includes(a) && x.options.includes(b);
+  return x.type === 'pair' && (a === b ? x.a.tone === a || x.b.tone === a : [x.a.tone, x.b.tone].every(t => t === a || t === b));
+}
+/* a question for it from the lessons already opened: first the kind that was missed, then a different one each time. For tones
+   any fitting syllable will do, so the recording is not learned by heart; used keeps one round from asking a step twice */
+function questionFor(key, used = new Set()) {
+  const all = [], m = MISS[key];
+  STOPS.forEach((st, si) => st.data.lessons.forEach((l, li) => l.steps.forEach((x, i) => { if (asks(x, key)) all.push({ key, si, li, i, q: x.type, seen: st.done.has(l.id) || !!PLACE[keyFor(si, li)] }); })));
+  const some = (list, ok) => { const k = list.filter(ok); return k.length ? k : list; };
+  let from = some(all, x => x.seen).sort((a, b) => (b.q === m.q) - (a.q === m.q)), at = m.stage;
+  if (isTone(key)) { from = some(from, x => !used.has([x.si, x.li, x.i].join())); if (!m.stage) from = some(from, x => x.q === m.q); at = Math.floor(Math.random() * from.length); }
+  const x = from[at % from.length] || null; if (x) used.add([x.si, x.li, x.i].join()); return x;
+}
+/* what is still to learn, the longest waiting first; a phrase that no lesson asks any more is left out */
+const waiting = () => missedList().filter(m => m.stage < 3 && questionFor(m.vi)).sort((a, b) => a.due - b.due || a.at - b.at);
+/* ---- Explain: on a tap, Claude is asked for a word-by-word breakdown of the phrase on screen. Nothing checks that answer and
+   the panel says so. A good answer is kept in this browser, so the same phrase is asked only once. ---- */
+let ASK = null, asking = null;
+const EXPL = Object.create(null), GONE = new Set(['not_granted', 'sampling_disabled', 'not_declared', 'capability_disabled', 'capability_removed']);
+function readExplained() { try { const o = JSON.parse(localStorage.getItem('di.explained') || '{}'); for (const k of Object.keys(o)) if (o[k] && Array.isArray(o[k].words)) EXPL[k] = o[k]; } catch (e) {} }
+function saveExplained() {
+  Object.keys(EXPL).sort((a, b) => EXPL[b].at - EXPL[a].at).slice(200).forEach(k => delete EXPL[k]);
+  try { localStorage.setItem('di.explained', JSON.stringify(EXPL)); } catch (e) {}
+}
+/* the phrase a step shows in full: a new phrase at once, a question only after it was answered */
+function phraseOf(s, st) {
+  if (s.type === 'meet') return s.clip;
+  if (!PHRASE.has(s.type) || !st || !st.result) return null;
+  return s.type === 'reply' ? s.answer_clip : s.clip;
+}
+const askFor = c => `You are helping a complete beginner, an English speaker, who is learning Southern Vietnamese as spoken in Sài Gòn from the 1967 FSI Vietnamese Basic Course. They have just met this ${c.kind === 'word' ? 'word' : 'phrase'} in a lesson and want it broken down.
+
+Vietnamese: ${c.vi}
+The lesson's translation: ${c.en}
+
+Reply with only one JSON object and no other text, in this form:
+{"words":[{"vi":"chào","en":"hello","note":""}],"build":"...","use":"..."}
+
+- "words": every word of the Vietnamese in order, spelled exactly as given, with its marks. Keep the syllables of one word together (cám ơn, khách sạn). "en" is what the word means here, in at most 5 words. "note" is optional, at most 14 words: the literal meaning, who a form of address is for, or what a particle does. If you are not sure about a word, write "not sure" in its note instead of guessing.
+- "build": one or two short sentences on how the words fit together, for example the word order compared with English. For a single word, how it is used in a sentence.
+- "use": one short sentence on when or to whom you say it. If the wording is old-fashioned or typical of the South, say so here.
+- Explain the phrase so that it agrees with the lesson's translation. Only if you are confident that the translation is wrong, say so plainly in "use".
+- Plain English. No pronunciation respelling, no phonetic symbols and no tone descriptions: the recordings teach those. No Markdown.`;
+/* only words that really stand in the phrase are shown; anything else in the answer is dropped */
+function tidy(v, vi) {
+  const text = x => typeof x === 'string' ? x.trim().slice(0, 260) : '', toks = t => ' ' + (t.normalize('NFC').toLowerCase().match(/\p{L}+/gu) || []).join(' ') + ' ', all = toks(vi);
+  const words = (v && Array.isArray(v.words) ? v.words : []).map(w => ({ vi: text(w && w.vi), en: text(w && w.en), note: text(w && w.note) }))
+    .filter(w => w.vi && w.en && toks(w.vi).length > 2 && all.includes(toks(w.vi)));
+  return words.length ? { words: words.slice(0, 24), build: text(v.build), use: text(v.use), at: Date.now() } : null;
+}
+function hush() { const a = asking; asking = null; if (a) a.abort(); }
+function showExplained() { const e = app.querySelector('.explain'); if (e) e.scrollIntoView({ block: 'nearest' }); }
+function explain() {
+  if (asking) return hush(); // the button reads Stop while Claude is asked
+  const st = S.st, c = phraseOf(cur(), st); if (!c) return;
+  if (EXPL[c.vi]) { st.explain = { open: true }; render(); return showExplained(); }
+  if (!ASK) return;
+  const ctl = asking = new AbortController();
+  st.explain = { open: true, wait: true }; render(); showExplained();
+  ASK.json(askFor(c), { signal: ctl.signal, cache: false }).then(v => {
+    const t = tidy(v, c.vi); if (!t) return 'Claude’s answer could not be read. You can try again.';
+    EXPL[c.vi] = t; saveExplained(); return '';
+  }, e => {
+    const code = e && e.code;
+    if (code === 'cancelled') return null;
+    if (GONE.has(code)) { ASK = null; return null; }
+    return code === 'rate_limited' ? 'Claude cannot answer right now: too many questions, or your usage limit is reached. Try again later.'
+      : code === 'session_expired' ? 'You are signed out of Claude. Sign in again, then try once more.' : 'No explanation came back. You can try again.';
+  }).then(msg => {
+    if (asking === ctl) asking = null;
+    if (S.st !== st) return;
+    st.explain = msg === null ? null : { open: true, msg }; render(); showExplained();
+  });
+}
+function explained(s, st) {
+  const c = phraseOf(s, st); if (!c || (!ASK && !EXPL[c.vi])) return '';
+  const x = st.explain, e = EXPL[c.vi];
+  if (!x || !x.open) return `<button class="ask" data-explain>Explain this ${c.kind === 'word' ? 'word' : 'phrase'}</button>`;
+  if (x.wait) return `<div class="explain" role="status"><p class="eyebrow">Word by word</p><p>Asking Claude… This can take up to a minute.</p><button class="ghost" data-explain>Stop</button></div>`;
+  if (!e) return `<div class="explain" role="status"><p>${esc(x.msg)}</p><button class="ghost" data-explain>Try again</button></div>`;
+  return `<div class="explain"><p class="eyebrow">Word by word</p>
+    <ul class="gloss">${e.words.map(w => `<li><b lang="vi">${esc(w.vi)}</b><span>${esc(w.en)}${w.note ? `<small>${esc(w.note)}</small>` : ''}</span></li>`).join('')}</ul>
+    ${e.build ? `<p>${esc(e.build)}</p>` : ''}${e.use ? `<p>${esc(e.use)}</p>` : ''}
+    <p class="small">Written by Claude when you asked. Nobody has checked it.</p></div>`;
+}
+async function askReady() {
+  try {
+    if (!(window.claude && window.claude.use)) return;
+    const f = await window.claude.use('sample'); if (typeof f !== 'function' || typeof f.json !== 'function') return;
+    ASK = f; if (S.view === 'lesson' && !S.loading && phraseOf(cur(), S.st)) render();
+  } catch (e) {}
+}
+/* every step is kept in this browser at once; the account gets it a few seconds later, or when the page is left */
+function later() { if (!cloudReady) return; clearTimeout(timer); timer = setTimeout(flush, 4000); }
+function flush() { if (!timer) return; clearTimeout(timer); timer = 0; if (cloudReady) push(); }
+const keyFor = (si, li) => STOPS[si].dir + '/' + STOPS[si].data.lessons[li].id;
+/* a place counts only if the lesson still has the same number of steps */
+function placeOf(si, li) {
+  const p = PLACE[keyFor(si, li)], n = STOPS[si].data.lessons[li].steps.length;
+  return p && p.n === n && whole(p.pos) && p.pos > 0 && Array.isArray(p.again) && p.again.every(i => whole(i) && i < n) && p.pos <= n + p.again.length ? p : null;
+}
+function keep(pos) {
+  if (!pos || S.items) return;
+  const n = D.lessons[S.li].steps.length;
+  PLACE[keyFor(S.si, S.li)] = { at: Date.now(), n, pos, again: S.queue.slice(n), first: S.first, asked: S.asked, ms: Math.max(0, Date.now() - S.t0) };
+  savePlaces(); later();
+}
+function forget(si, li) { PLACE[keyFor(si, li)] = { at: Date.now() }; savePlaces(); later(); }
+function push() {
+  status('Saving to your account…');
+  busy = busy.then(() => cloud.set({ done: Object.fromEntries(Object.entries(DONE).map(([dir, ids]) => [dir, [...ids]])), places: { ...PLACE }, missed: missedList() }))
+    .then(() => { pushFailed = false; status('Progress is saved to your account.'); }, () => { pushFailed = true; status('Not saved to your account yet, only in this browser.'); });
+}
+function status(t) { saved = t; const e = document.getElementById('saved'); if (e) e.textContent = t; }
+async function connect() {
+  try {
+    const use = window.claude && window.claude.use; if (!use) return;
+    const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]); if (!db || !user) return;
+    const id = await user.id(); if (!id) return;
+    cloud = db.doc('data/users/' + id + '/lessons');
+    cloud.onSnapshot(snap => {
+      const data = (snap.exists && snap.data()) || {}, there = data.done || {}, places = data.places || {}, missed = Array.isArray(data.missed) ? data.missed : [], meta = snap.metadata || {};
+      let ch = false; for (const dir in there) ch = join(dir, there[dir]) || ch;
+      if (joinPlaces(places)) { savePlaces(); ch = true; }
+      if (joinMissed(missed)) { saveMissed(); ch = true; }
+      if (ch) { saveLocal(); if (S.view === 'home') render(); }
+      if (meta.fromCache || meta.hasPendingWrites) return;
+      if (!cloudReady) { cloudReady = true; status('Progress is saved to your account.'); }
+      /* this browser knows lessons the account does not: send them, but do not retry a refused save in a loop */
+      if (!pushFailed && Object.keys(DONE).some(dir => [...DONE[dir]].some(id => !(there[dir] || []).includes(id)))) push();
+      else if (!pushFailed && (Object.keys(PLACE).some(k => !places[k] || places[k].at < PLACE[k].at)
+        || missedList().some(m => !missed.some(x => x && x.vi === m.vi && x.at >= m.at)))) later();
+    }, () => { cloudReady = false; status('Progress is saved in this browser only.'); });
+    window.addEventListener('online', () => { if (cloudReady && pushFailed) push(); });
+  } catch (e) {}
+}
+
+/* ---- sound: clips are fetched once per lesson so every tap plays at once ---- */
+const player = new Audio(), blobs = new Map();
+const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+function unlock() { try { player.src = SILENT; const p = player.play(); if (p) p.catch(() => {}); } catch (e) {} }
+/* every clip lives in one WAV file; lessons.json gives each clip's first sample and length */
+function preload() {
+  const st = STOPS[SI];
+  return st.loading || (st.loading = fetch(st.dir + '/' + D.audio.file).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); })
+    .then(b => { st.pcm = new Uint8Array(b, 44); }).catch(() => { st.loading = null; }));
+}
+function url(id) {
+  const key = SI + ':' + id, pcm = STOPS[SI].pcm;
+  if (blobs.has(key)) return blobs.get(key);
+  const at = D.audio.clips[id]; if (!pcm || !at) return '';
+  return wav(key, pcm.subarray(at[0] * 2, (at[0] + at[1]) * 2), D.audio.rate);
+}
+function wav(key, body, rate) {
+  const head = new DataView(new ArrayBuffer(44));
+  const tag = (o, t) => [...t].forEach((c, i) => head.setUint8(o + i, c.charCodeAt(0)));
+  tag(0, 'RIFF'); head.setUint32(4, 36 + body.length, true); tag(8, 'WAVEfmt '); head.setUint32(16, 16, true);
+  head.setUint16(20, 1, true); head.setUint16(22, 1, true); head.setUint32(24, rate, true); head.setUint32(28, rate * 2, true);
+  head.setUint16(32, 2, true); head.setUint16(34, 16, true); tag(36, 'data'); head.setUint32(40, body.length, true);
+  const u = URL.createObjectURL(new Blob([head, body], { type: 'audio/wav' }));
+  blobs.set(key, u); return u;
+}
+/* the review needs a few clips from many stops: ask for those bytes only, and take the whole file if the server sends it anyway */
+async function fetchClips(si, ids) {
+  const st = STOPS[si], A = st.data.audio;
+  for (const id of ids) {
+    if (st.pcm || blobs.has(si + ':' + id)) continue;
+    const from = 44 + A.clips[id][0] * 2, size = A.clips[id][1] * 2, r = await fetch(st.dir + '/' + A.file, { headers: { Range: `bytes=${from}-${from + size - 1}` } });
+    if (!r.ok) throw 0;
+    const b = await r.arrayBuffer();
+    if (r.status !== 206) st.pcm = new Uint8Array(b, 44);
+    else if (b.byteLength === size) wav(si + ':' + id, new Uint8Array(b), A.rate);
+    else throw 0;
+  }
+}
+function play(src, then) {
+  try {
+    player.pause(); player.onended = then || null;
+    const u = url(src); if (!u) return;
+    player.src = u;
+    player.defaultPlaybackRate = player.playbackRate = slow ? 0.75 : 1;
+    const p = player.play(); if (p) p.catch(() => {});
+  } catch (e) {}
+}
+function playPair(a, b) { play(a, () => setTimeout(() => play(b), 350)); }
+/* several recordings one after the other; each() is told which one is sounding, and -1 at the end */
+function playRow(list, each, i = 0) { const st = S.st; each(i < list.length ? i : -1); if (i < list.length) play(list[i], () => setTimeout(() => { if (S.st === st) playRow(list, each, i + 1); }, 450)); }
+function clipsOf(step) {
+  const out = [];
+  for (const k of ['clip', 'answer_clip', 'a', 'b']) if (step[k]) out.push(step[k].src);
+  for (const c of step.examples || []) out.push(c.src);
+  for (const c of step.options || []) if (c && c.src) out.push(c.src);
+  return out;
+}
+
+/* ---- tone curves: semitones from the speaker's level tone, all on one scale ---- */
+const LO = -5.5, HI = 6.5;
+function curve(st, w, h, cls) {
+  const y = v => (h - 3 - (Math.max(LO, Math.min(HI, v)) - LO) / (HI - LO) * (h - 6)).toFixed(1);
+  const d = st.map((v, i) => (i ? 'L' : 'M') + (6 + i * (w - 12) / (st.length - 1)).toFixed(1) + ' ' + y(v)).join(' ');
+  return `<svg aria-hidden="true" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><path class="mid" d="M4 ${y(0)}H${w - 4}"/><path class="${cls || 'cv'}" d="${d}"/></svg>`;
+}
+const T = k => D.tones[k];
+const toneName = k => `${T(k).label} (${T(k).vn})`;
+
+/* ---- lesson flow ---- */
+function shuffle(n) { const a = [...Array(n).keys()]; for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+/* a lesson that was left halfway goes on where it stopped, wrong answers still waiting at the end; pos forces a step */
+function start(si, li, pos) {
+  SI = si; D = STOPS[si].data;
+  const L = D.lessons[li], steps = L.steps.map((_, i) => i), p = pos === undefined ? placeOf(si, li) : null, count = v => whole(v) ? v : 0;
+  S = p ? { queue: steps.concat(p.again), pos: p.pos, first: count(p.first), asked: count(p.asked), t0: Date.now() - count(p.ms) }
+    : { queue: steps, pos: pos || 0, first: 0, asked: 0, t0: Date.now() };
+  Object.assign(S, { view: 'lesson', si, li, loading: true, st: null });
+  const ready = preload();
+  render();
+  ready.then(() => { if (S.view !== 'lesson' || S.li !== li || S.si !== si) return; if (!STOPS[si].pcm) return render(); S.loading = false; if (S.pos >= S.queue.length) finish(); else enter(false); });
+}
+/* the daily review runs through the same screens as a lesson, but its steps (S.items) come from many lessons. Nothing about it
+   is kept apart from MISS: a phrase answered is no longer due, so leaving halfway only leaves the rest for later. */
+function review() {
+  const due = waiting().filter(m => m.due <= today()); if (!due.length) return leave();
+  /* tones first, as in every lesson, then sounds, then phrases; only a few tones and sounds while other things are waiting too */
+  const mix = l => shuffle(l.length).map(i => l[i]), all = due.filter(m => isTone(m.vi)), sd = due.filter(m => isSound(m.vi)), ph = due.filter(m => !isTone(m.vi) && !isSound(m.vi));
+  const tones = all.slice(0, Math.max(TONES, ROUND - sd.length - ph.length)), sounds = sd.slice(0, Math.max(SOUNDS, ROUND - tones.length - ph.length));
+  const used = new Set(), items = [...mix(tones), ...mix(sounds), ...mix(ph.slice(0, ROUND - tones.length - sounds.length))].map(m => questionFor(m.vi, used)), clips = new Map();
+  for (const x of items) clips.set(x.si, [...(clips.get(x.si) || []), ...clipsOf(STOPS[x.si].data.lessons[x.li].steps[x.i])]);
+  const s = S = { view: 'lesson', items, queue: items.map((_, i) => i), pos: 0, first: 0, asked: 0, t0: Date.now(), loading: true, st: null };
+  render(); window.scrollTo(0, 0);
+  Promise.all([...clips].map(([si, ids]) => fetchClips(si, ids))).then(() => { if (S !== s) return; s.t0 = Date.now(); s.loading = false; enter(false); }, () => { if (S === s) { s.failed = true; render(); } });
+}
+const steps = () => S.items || D.lessons[S.li].steps;
+const cur = () => { const x = S.queue[S.pos]; return S.items ? STOPS[S.items[x].si].data.lessons[S.items[x].li].steps[S.items[x].i] : D.lessons[S.li].steps[x]; };
+function enter(auto) {
+  hush();
+  if (S.items) { SI = S.items[S.queue[S.pos]].si; D = STOPS[SI].data; }
+  const s = cur();
+  const n = s.type === 'build' ? s.tiles.length : (s.options || []).length;
+  S.st = { result: null, picked: null, built: [], order: shuffle(n) };
+  keep(S.pos);
+  render(); window.scrollTo(0, 0);
+  if (auto !== false) autoplay();
+}
+/* 'which': the recordings play in the order they are listed, the one sounding marked */
+function playAll() {
+  const s = cur(), st = S.st;
+  playRow(st.order.map(i => s.options[i].src), k => app.querySelectorAll('.hear .play').forEach((b, j) => { b.style.background = j === k ? 'var(--lantern)' : ''; b.style.color = j === k ? '#0F2420' : ''; }));
+}
+function autoplay() {
+  const s = cur();
+  if (s.type === 'pair') playPair(s.a.src, s.b.src);
+  else if (s.type === 'which') playAll();
+  else if (s.type === 'sound') play(s.examples[0].src);
+  else if (s.clip && s.type !== 'build') play(s.clip.src);
+}
+function correctOf(s) {
+  if (s.type === 'pair') return s.same ? 'same' : 'different';
+  if (s.type === 'build') return s.answer.join(' ');
+  return s.answer;
+}
+function answer(value) {
+  const s = cur(), st = S.st;
+  if (st.result) return;
+  const ok = value === correctOf(s);
+  st.picked = value; st.result = ok ? 'good' : 'bad';
+  const firstPass = S.pos < steps().length;
+  if (firstPass) { S.asked++; if (ok) S.first++; if (S.items) note(S.items[S.queue[S.pos]].key, ok, s.type, ''); else if (!ok && missKey(s, value)) note(missKey(s, value), false, s.type, keyFor(S.si, S.li)); }
+  if (!ok && firstPass) S.queue.push(S.queue[S.pos]);
+  keep(S.pos + 1);
+  render();
+  if (s.type === 'reply') play(s.answer_clip.src);
+  else if (s.type === 'build') play(s.clip.src);
+}
+function finish() {
+  hush();
+  if (S.items) {
+    flush();
+    S = { view: 'reviewed', keys: S.items.map(x => x.key), first: S.first, asked: S.asked };
+    render(); return window.scrollTo(0, 0);
+  }
+  STOPS[SI].done.add(D.lessons[S.li].id); forget(SI, S.li); clearTimeout(timer); timer = 0; saveDone();
+  S = { view: 'done', si: SI, li: S.li, first: S.first, asked: S.asked, secs: Math.round((Date.now() - S.t0) / 1000) };
+  render(); window.scrollTo(0, 0);
+}
+function next() { if (S.pos + 1 >= S.queue.length) finish(); else { S.pos++; enter(); } }
+/* time with the page out of sight does not count as lesson time */
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { S.hid = Date.now(); flush(); }
+  else if (S.view === 'home' && S.day && S.day !== today()) render(); // left open overnight: the review of the new day is due
+  if (!document.hidden && S.hid) { if (S.t0) S.t0 += Date.now() - S.hid; S.hid = 0; }
+});
+
+/* ---- views ---- */
+const plural = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
+const listed = a => a.length > 2 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a.join(' and ');
+function amount(list, round) { // '3 phrases, 2 sounds and 1 tone'; for a round that cannot hold them all '10 of 24 phrases, sounds and tones'
+  const k = list.filter(m => isTone(m.vi)).length, d = list.filter(m => isSound(m.vi)).length, p = list.length - k - d;
+  if (round && list.length > ROUND) return `${ROUND} of ${list.length} ${listed([p && 'phrases', d && 'sounds', k && 'tones'].filter(Boolean))}`;
+  return listed([p && plural(p, 'phrase'), d && plural(d, 'sound'), k && plural(k, 'tone')].filter(Boolean));
+}
+const nameOf = key => isTone(key) ? `<span>Tone: <b>${[...new Set([key[5], key[7]])].map(k => esc(STOPS[0].data.tones[k].label)).join(' or ')}</b></span>` : isSound(key) ? `<span>Sound: <b lang="vi">${esc(key.slice(6))}</b></span>` : `<span lang="vi"><b>${esc(key)}</b></span>`;
+const when = due => { const n = due - today(); return n <= 1 ? 'tomorrow' : `in ${n} days`; };
+function reviewCard() {
+  const all = waiting(), due = all.filter(m => m.due <= today()), soon = all.filter(m => m.due === all[0].due);
+  if (due.length) return `<button class="vocab due" data-review><span><span class="lt">Daily review</span><br><span class="small">${amount(due, true)} you missed in lessons</span></span><span class="go">Start</span></button>`;
+  return `<div class="vocab"><span><span class="lt">Daily review</span><br><span class="small">${soon.length ? `Nothing today. ${amount(soon)} ${soon.length === 1 ? 'comes' : 'come'} back ${when(all[0].due)}.` : 'Phrases, sounds and tones you get wrong in a lesson come back here the next day.'}</span></span></div>`;
+}
+function reviewed() {
+  const more = waiting().filter(m => m.due <= today()).length, up = upNext();
+  return `<div class="pad">
+    <div><p class="eyebrow">Daily review</p><h1>${more ? 'Round done' : 'Done for today'}</h1></div>
+    <div class="stats"><div class="stat"><b>${S.first} / ${S.asked}</b><span class="small">right first time</span></div><div class="stat"><b>${waiting().length}</b><span class="small">still to learn</span></div></div>
+    <div><p class="eyebrow">When they come back</p><ul class="words">${S.keys.map(k => `<li>${nameOf(k)}<span>${MISS[k].stage > 2 ? 'learned' : when(MISS[k].due)}</span></li>`).join('')}</ul></div>
+    ${more ? `<button class="main" data-review>Review ${Math.min(more, ROUND)} more</button>` : up ? `<button class="main" data-start="${up.si}:${up.li}">${up.place ? 'Continue' : 'Next'}: ${esc(up.l.title)}</button>` : ''}
+    <button class="ghost" data-home>Back to the lessons</button></div>`;
+}
+/* what to offer first: the lesson touched last if it is unfinished, otherwise the next one along the line */
+function upNext() {
+  const all = STOPS.flatMap((st, si) => st.data.lessons.map((l, li) => ({ si, li, l, st, done: st.done.has(l.id), place: placeOf(si, li), at: (PLACE[keyFor(si, li)] || { at: 0 }).at })));
+  const last = all.reduce((a, b) => b.at > a.at ? b : a), from = last.at ? all.indexOf(last) : 0;
+  if (last.place) return last;
+  return all.slice(from).find(x => !x.done) || all.find(x => !x.done) || all.find(x => x.place) || null;
+}
+const stopName = st => st.review ? 'End of the level' : st.n ? `Stop ${st.n}, ${st.data.station}` : `Before stop 1, ${st.data.station}`;
+function hero(up, finished) {
+  if (!up) {
+    const si = STOPS.length - 1;
+    return `<section class="hero" aria-label="Next"><div><p class="eyebrow">Every lesson done</p><h2>You have finished ${esc(STOPS[si].level)}</h2><p class="sub">The next stops are not built yet. Any lesson can be repeated.</p></div>
+      <button class="main" data-start="${si}:0">Repeat: ${esc(STOPS[si].data.lessons[0].title)}</button></section>`;
+  }
+  const at = `${up.si}:${up.li}`, total = up.l.steps.length + (up.place ? up.place.again.length : 0);
+  return `<section class="hero" aria-label="Next"><div><p class="eyebrow">${up.place ? `Step ${Math.min(up.place.pos + 1, total)} of ${total}` : finished ? 'Up next' : 'Start here'}</p>
+      <h2>${esc(up.l.title)}</h2><p class="sub">${up.place ? esc(stopName(up.st)) : esc(up.l.goal)}</p></div>
+    ${up.place ? `<div class="prog"><i style="width:${Math.round(100 * up.place.pos / total)}%"></i></div>` : ''}
+    <button class="main" data-start="${at}">${up.place ? 'Continue' : 'Start the lesson'}</button>
+    ${up.place ? `<button class="ghost" data-fresh="${at}">Start over</button>` : ''}</section>`;
+}
+function home() {
+  S.day = today();
+  const total = STOPS.reduce((n, st) => n + st.data.lessons.length, 0), finished = STOPS.reduce((n, st) => n + st.data.lessons.filter(l => st.done.has(l.id)).length, 0);
+  const up = upNext(), open = OPEN === null ? (up ? up.si : -1) : OPEN;
+  const stops = STOPS.map((st, si) => {
+    const L = st.data.lessons, k = L.filter(l => st.done.has(l.id)).length, full = k === L.length, on = si === open;
+    const cls = full ? 'full' : up && up.si === si ? 'now' : '', name = `<span><span class="lt">${esc(st.data.title)}</span><span class="small">${esc(st.level)} · ${st.review ? 'End of the level' : esc(st.data.station)}</span></span>`;
+    if (L.length === 1) return `<li class="${cls}"><section class="stop"><h3><button class="head" data-start="${si}:0">${name}<span class="pill">${full ? 'Again' : placeOf(si, 0) ? 'Continue' : 'Start'}</span></button></h3></section></li>`;
+    return `<li class="${cls}"><section class="stop"><h3><button class="head" data-stop="${si}" aria-expanded="${on}">${name}<span class="pill">${full ? 'All done' : `${k} of ${L.length}`}</span><span class="chev">${ICON.down}</span></button></h3>
+      ${on ? `<ol class="lessons">${L.map((l, i) => {
+        const done = st.done.has(l.id), p = placeOf(si, i), nxt = up && up.si === si && up.li === i;
+        return `<li><button class="lesson ${done ? 'done' : ''} ${nxt ? 'next' : ''}" data-start="${si}:${i}"><span class="num">${done ? ICON.check : l.n}</span>
+          <span><span class="lt">${esc(l.title)}</span>${done && !p ? '' : `<span class="small">${esc(l.goal)}</span>`}</span>
+          <span class="go">${p ? 'Continue' : done ? 'Again' : 'Start'}</span></button></li>`; }).join('')}</ol>` : ''}</section></li>`;
+  }).join('');
+  const more = 19 - Math.max(...STOPS.map(st => st.n)), credits = STOPS[STOPS.length - 1].data.credits;
+  return `<div class="pad">
+    <div><p class="eyebrow">Sài Gòn to Hà Nội</p><h1>Your lessons</h1></div>
+    ${finished || (up && up.place) ? '' : '<p class="sub">Every sound and phrase is a real recording of a Southern speaker. The line starts with the sounds, tones and letters, then moves on to phrases. Headphones help.</p>'}
+    ${hero(up, finished)}
+    ${finished || (up && up.place) || waiting().length ? reviewCard() : ''}
+    <a class="vocab" href="https://claude.ai/artifact/DaWhGSTgjy5rHaq11ZBjwV"><span><span class="lt">Vocabulary</span><br><span class="small">Word pages and a quiz on the words you choose</span></span><span class="go">Open</span></a>
+    <div class="linehead"><h2>Your line</h2><span class="pill">${finished} of ${total} lessons</span></div>
+    <ol class="rail">${stops}${more > 0 ? `<li class="end"><p class="small">${more} more stops to Hà Nội, not built yet</p></li>` : ''}</ol>
+    <p class="small" id="saved" role="status">${esc(saved)}</p>
+    <p class="small">${credits.map(esc).join(' ')} Nobody who speaks Vietnamese has checked these lessons yet.</p>
+  </div>`;
+}
+/* unfolding one stop folds the other: keep the tapped row still under the finger */
+function toggle(si, on) {
+  const row = () => app.querySelector(`[data-stop="${si}"]`), y = row().getBoundingClientRect().top;
+  OPEN = on ? -1 : si; render();
+  window.scrollBy(0, row().getBoundingClientRect().top - y); row().focus({ preventScroll: true });
+}
+function playCard(s, label) {
+  return `<div class="card"><button class="play" data-play aria-label="Play the recording">${ICON.play}</button>
+    <div class="cardmid">${label}</div>
+    <button class="slow" data-slow aria-pressed="${slow}" aria-label="Slow playback">0.75×</button></div>`;
+}
+function body(s, st) {
+  const r = st.result, opt = (text, value, sub) => {
+    const cls = !r ? '' : value === correctOf(s) ? 'good' : value === st.picked ? 'bad' : '';
+    return `<button class="opt ${cls}" data-answer="${esc(value)}" ${r ? 'disabled' : ''}>${esc(text)}${sub && r ? `<span class="small">${esc(sub)}</span>` : ''}</button>`;
+  };
+  /* when every answer can be drawn, the answers are pictures and the words appear only after the choice */
+  const pics = s.type === 'choose_en' || s.type === 'ask' ? PICS.options(s.question, s.options) : null;
+  const answers = () => !pics ? `<div class="opts">${st.order.map(i => opt(s.options[i], s.options[i])).join('')}</div>`
+    : `<div class="picks">${st.order.map(i => { const v = s.options[i], cls = !r ? '' : v === correctOf(s) ? 'good' : v === st.picked ? 'bad' : '';
+      return `<button class="pick ${cls}" data-answer="${esc(v)}" aria-label="${esc(v)}" ${r ? 'disabled' : ''}><div style="background:${pics[i].ground}">${pics[i].svg}</div>${r ? `<span>${esc(pics[i].label)}</span>` : ''}</button>`; }).join('')}</div>`;
+  switch (s.type) {
+    case 'intro_tones':
+      return `<h2>Listen: two tones</h2><p class="sub">${esc(s.text)}</p><div class="intro">${s.tones.map((k, i) => `<div class="icard">
+        ${curve(T(k).curve, 130, 70)}<b>${esc(T(k).label)}</b><span class="small">${esc(T(k).vn)} · ${esc(T(k).mark)}</span>
+        <div class="ex"><button class="play sm" data-src="${esc(s.examples[i].src)}" aria-label="Play ${esc(s.examples[i].text)}">${ICON.play}</button>${esc(s.examples[i].text)}</div></div>`).join('')}</div>
+        <p class="small">The dashed line is the speaker's middle pitch. Each curve is the average of about 36 recorded syllables.</p>`;
+    case 'pair':
+      return `<h2>Same tone or different?</h2><p class="sub">Two syllables, same letters. Listen to the pitch only.</p>
+        <div class="card"><button class="play" data-play aria-label="Play both">${ICON.play}</button>
+        <div class="cardmid">${r ? `<b>${esc(s.a.text)} · ${esc(s.b.text)}</b>` : 'Plays the first, then the second'}</div>
+        <button class="slow" data-slow aria-pressed="${slow}" aria-label="Slow playback">0.75×</button></div>
+        <div class="two">${opt('Same', 'same')}${opt('Different', 'different')}</div>`;
+    case 'tone':
+      return `<h2>Which tone do you hear?</h2>
+        ${playCard(s, r ? `<b>${esc(s.clip.text)}</b>${curve(s.clip.curve, 150, 44, 'cvy')}<span>The pitch of this recording</span>` : 'One syllable')}
+        <div class="tones">${s.options.map(k => { const cls = !r ? '' : k === s.answer ? 'good' : k === st.picked ? 'bad' : ''; return `<button class="tone ${cls}" data-answer-num="${k}" ${r ? 'disabled' : ''}>${curve(T(k).curve, 90, 56)}<b>${esc(T(k).label)}</b><span>${esc(T(k).vn)}</span></button>`; }).join('')}</div>`;
+    case 'meet': {
+      const pic = PICS.meet(s.clip.en);
+      return `<p class="eyebrow">New</p>${pic ? `<div class="pic" style="background:${pic.ground}">${pic.svg}</div>` : ''}${playCard(s, s.clip.kind === 'word' ? 'A word' : 'A phrase')}
+        <div><p class="vi" lang="vi">${esc(s.clip.vi)}</p><p class="en">${esc(s.clip.en)}</p></div>
+        ${s.tip ? `<p class="tip">${esc(s.tip)}</p>` : ''}<p class="small">Say it aloud after the recording.</p>`;
+    }
+    case 'choose_en':
+      return `<h2>${pics ? 'Which picture matches?' : 'What does it mean?'}</h2>${playCard(s, r ? `<b lang="vi">${esc(s.clip.vi)}</b>` : 'Listen')}
+        ${answers()}`;
+    case 'choose_vi':
+      return `<h2>What did you hear?</h2>${playCard(s, r ? esc(s.clip.en) : 'Listen')}
+        <div class="opts" lang="vi">${st.order.map(i => opt(s.options[i], s.options[i])).join('')}</div>`;
+    case 'reply':
+      return `<h2>How do you answer?</h2>${playCard(s, `<b lang="vi">${esc(s.clip.vi)}</b>${r ? esc(s.clip.en) : ''}`)}
+        <div class="opts" lang="vi">${st.order.map(i => opt(s.options[i].vi, s.options[i].vi, s.options[i].en)).join('')}</div>`;
+    case 'ask':
+      return `<h2>${esc(s.question)}</h2>${playCard(s, r ? `<b lang="vi">${esc(s.clip.vi)}</b>` : 'Listen')}
+        ${answers()}`;
+    case 'build': {
+      const used = new Set(st.built);
+      return `<h2>Build the sentence</h2><p class="en">${esc(s.clip.en)}</p>
+        <div class="slot" lang="vi" aria-label="Your sentence">${st.built.map((ti, k) => `<button class="tile" data-unpick="${k}" ${r ? 'disabled style="opacity:1"' : ''}>${esc(s.tiles[ti])}</button>`).join('')}</div>
+        <div class="tiles" lang="vi">${st.order.map(ti => `<button class="tile" data-pick="${ti}" ${used.has(ti) || r ? 'disabled' : ''}>${esc(s.tiles[ti])}</button>`).join('')}</div>`;
+    }
+    case 'sound':
+      return `<p class="eyebrow">${esc(s.heading || 'New letter')}</p><div class="letter${s.letter.length > 7 ? ' long' : ''}" lang="vi">${esc(s.letter).replace(/-/g, '\u2011')}</div>
+        ${s.hint ? `<p>Sounds somewhat like <b>${esc(s.hint)}</b>.</p>` : ''}${s.note ? `<p class="tip">${esc(s.note)}</p>` : ''}
+        <div class="exs" lang="vi">${s.examples.map(c => `<button class="exb" data-src="${esc(c.src)}" aria-label="Play ${esc(c.text)}"><span class="play sm">${ICON.play}</span>${esc(c.text)}</button>`).join('')}</div>
+        <p class="small">Tap each one, listen, and say it aloud.</p>`;
+    case 'spell':
+      return `<h2>${s.focus === 'tone' ? 'Which tone mark do you hear?' : 'Which one do you hear?'}</h2>${playCard(s, r ? `<b lang="vi">${esc(s.clip.text)}</b>` : 'One syllable')}
+        <div class="syls" lang="vi">${st.order.map(i => opt(s.options[i], s.options[i])).join('')}</div>`;
+    case 'which':
+      return `<h2>Which recording says this?</h2><p class="asked" lang="vi">${esc(s.text)}</p>
+        <div class="hears">${st.order.map((i, k) => { const c = s.options[i], cls = !r ? '' : c.src === s.answer ? 'good' : c.src === st.picked ? 'bad' : '';
+          return `<div class="hear"><button class="play" data-src="${esc(c.src)}" aria-label="Play recording ${k + 1}">${ICON.play}</button>
+            <button class="opt ${cls}" data-answer="${esc(c.src)}" ${r ? 'disabled' : ''}>${r ? `<span lang="vi">${esc(c.text)}</span>` : `Recording ${k + 1}`}</button></div>`; }).join('')}</div>
+        ${r ? '' : '<p class="small">They play in this order. Tap a play button to hear one again, then choose.</p>'}`;
+    case 'note':
+      return `<p class="eyebrow">Note</p><h2>${esc(s.title)}</h2><p>${esc(s.body)}</p><p class="small">Source: ${esc(s.basis)}.</p>`;
+  }
+  return '';
+}
+function feedback(s, st) {
+  const ok = st.result === 'good';
+  let detail = '';
+  if (s.type === 'pair') detail = `<div class="pairs">${[s.a, s.b].map(c => `<div>${curve(c.curve, 100, 48)}<span lang="vi"><b style="display:inline;font-size:15px;color:inherit">${esc(c.text)}</b> · ${esc(T(c.tone).label)}</span></div>`).join('')}</div>`;
+  else if (s.type === 'tone') detail = `<p><span lang="vi">${esc(s.clip.text)}</span> is ${esc(toneName(s.answer))}.</p>`;
+  else if (s.type === 'reply') detail = `<p lang="vi">${esc(s.answer)}</p><p class="small">${esc(s.answer_clip.en)}</p>`;
+  else if (s.type === 'spell') detail = s.focus === 'tone' ? `<p><span lang="vi">${esc(s.clip.text)}</span> is ${esc(toneName(s.clip.tone))}: ${esc(T(s.clip.tone).mark)}.</p>` : `<p>It was <b style="display:inline;font-size:inherit;color:inherit" lang="vi">${esc(s.clip.text)}</b>.</p>`;
+  else if (s.type === 'which') detail = '';
+  else detail = `<p lang="vi">${esc(s.clip.vi)}</p><p class="small">${esc(s.clip.en)}</p>`;
+  const head = ok ? 'Đúng rồi! Correct' : s.type === 'pair' ? (s.same ? 'They were the same' : 'They were different') : 'Not quite';
+  const first = S.pos < steps().length, kept = S.items || missKey(s, st.picked) !== null;
+  const again = [first && 'at the end', kept && (S.items ? 'again tomorrow' : 'in tomorrow’s review')].filter(Boolean).join(', and ');
+  return `<div class="fb" role="status"><b>${head}</b>${detail}${ok || !again ? '' : `<p class="small">This one comes back ${again}.</p>`}</div>`;
+}
+function lesson() {
+  if (S.failed || (S.loading && !S.items && !STOPS[SI].loading)) return `<div class="pad"><p class="sub">The sounds could not be loaded. Check your connection.</p><button class="main" ${S.items ? 'data-review' : `data-start="${SI}:${S.li}"`}>Try again</button><button class="ghost" data-home>Back to the lessons</button></div>`;
+  if (S.loading) return `<div class="bar"><button class="x" data-home aria-label="${S.items ? 'Close the review' : 'Close the lesson'}">${ICON.x}</button><div class="prog"><i style="width:0"></i></div><span class="count"></span></div><div class="step"><p class="sub">Loading the sounds…</p></div>`;
+  const s = cur(), st = S.st, q = QUESTION.has(s.type);
+  let action;
+  if (st.result || !q) action = `<button class="main" data-next>${S.pos + 1 >= S.queue.length ? 'Finish' : 'Continue'}</button>`;
+  else if (s.type === 'build') action = `<button class="main" data-check ${st.built.length ? '' : 'disabled'}>Check</button>`;
+  else action = '';
+  return `<div class="bar"><button class="x" data-home aria-label="${S.items ? 'Close the review' : 'Close the lesson'}">${ICON.x}</button>
+    <div class="prog" role="img" aria-label="Step ${S.pos + 1} of ${S.queue.length}"><i style="width:${Math.round(100 * S.pos / S.queue.length)}%"></i></div>
+    <span class="count">${S.pos + 1} / ${S.queue.length}</span></div>
+    <div class="step">${body(s, st)}${explained(s, st)}</div>
+    <div class="foot ${st.result || ''}">${st.result ? feedback(s, st) : ''}${action}</div>`;
+}
+function finished() {
+  const L = D.lessons[S.li], nextL = D.lessons[S.li + 1], nextStop = STOPS[S.si + 1];
+  const seen = new Map();
+  for (const s of L.steps) if (s.type === 'meet') seen.set(s.clip.vi, s.clip.en); else if (s.type === 'sound') seen.set(s.letter, s.hint ? 'like ' + s.hint : s.examples.slice(0, 3).map(c => c.text).join(', '));
+  const back = missedList().filter(m => m.l === keyFor(S.si, S.li) && m.stage === 0 && m.due === today() + 1);
+  const m = Math.floor(S.secs / 60), sec = String(S.secs % 60).padStart(2, '0');
+  return `<div class="pad">
+    <div><p class="eyebrow">Lesson ${L.n} of ${D.lessons.length} complete</p><h1>${esc(L.title)}</h1></div>
+    <div class="stats"><div class="stat"><b>${S.first} / ${S.asked}</b><span class="small">right first time</span></div><div class="stat"><b>${m}:${sec}</b><span class="small">minutes</span></div></div>
+    ${back.length ? `<p class="tip">${amount(back)} you missed ${back.length === 1 ? 'is' : 'are'} in tomorrow’s review.</p>` : ''}
+    ${seen.size ? `<div><p class="eyebrow">You met</p><ul class="words">${[...seen].map(([vi, en]) => `<li><span lang="vi"><b>${esc(vi)}</b></span><span>${esc(en)}</span></li>`).join('')}</ul></div>` : ''}
+    ${nextL ? `<button class="main" data-start="${S.si}:${S.li + 1}">Next: ${esc(nextL.title)}</button>`
+      : nextStop ? `<p class="sub">You have finished ${esc(D.station)}.</p><button class="main" data-start="${S.si + 1}:0">${nextStop.review ? `Next: ${esc(nextStop.data.title)}` : `Next stop: ${esc(nextStop.data.station)}`}</button>`
+      : `<p class="sub">You have finished ${esc(D.station)}. The next stop is not built yet.</p>`}
+    <button class="ghost" data-home>Back to the lessons</button></div>`;
+}
+function render() { app.innerHTML = S.view === 'home' ? home() : S.view === 'lesson' ? lesson() : S.view === 'reviewed' ? reviewed() : finished(); }
+
+function leave() { hush(); player.pause(); flush(); OPEN = null; S = { view: 'home' }; render(); window.scrollTo(0, 0); }
+
+app.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset;
+  if ('start' in d) { unlock(); start(...d.start.split(':').map(Number)); }
+  else if ('fresh' in d) { unlock(); const [si, li] = d.fresh.split(':').map(Number); forget(si, li); start(si, li, 0); }
+  else if ('stop' in d) toggle(+d.stop, b.getAttribute('aria-expanded') === 'true');
+  else if ('review' in d) { unlock(); review(); }
+  else if ('home' in d) leave();
+  else if ('play' in d) autoplayAny();
+  else if ('src' in d) { app.querySelectorAll('.hear .play').forEach(x => { x.style.background = ''; x.style.color = ''; }); play(d.src); }
+  else if ('slow' in d) { slow = !slow; render(); autoplayAny(); }
+  else if ('answer' in d) answer(d.answer);
+  else if ('answerNum' in d) answer(+d.answerNum);
+  else if ('pick' in d) { S.st.built.push(+d.pick); render(); }
+  else if ('unpick' in d) { S.st.built.splice(+d.unpick, 1); render(); }
+  else if ('check' in d) answer(S.st.built.map(i => cur().tiles[i]).join(' '));
+  else if ('next' in d) next();
+  else if ('explain' in d) explain();
+});
+function autoplayAny() { const s = cur(); if (s.type === 'pair') playPair(s.a.src, s.b.src); else if (s.type === 'which') playAll(); else if (s.clip) play(s.clip.src); }
+
+/* a new version of the page reloads it: carry the place in the lesson across */
+window.claude?.hot?.snapshot(() => S.view === 'lesson' && !S.items ? { at: keyFor(S.si, S.li) } : {});
+function boot(saved) {
+  fetch('stops.json').then(r => r.json())
+    .then(list => Promise.all(list.map(st => fetch(st.dir + '/lessons.json').then(r => r.json()).then(data => ({ ...st, data, pcm: null, loading: null })))))
+    .then(stops => {
+      STOPS = stops; STOPS.forEach(st => { st.done = doneOf(st.dir); readLocal(st.dir); }); readPlaces(); readMissed(); readExplained();
+      const st = saved && STOPS[saved.si]; let was = null;
+      if (saved && saved.at) STOPS.forEach((x, si) => x.data.lessons.forEach((l, li) => { if (keyFor(si, li) === saved.at) was = [si, li]; }));
+      else if (st && st.data.lessons[saved.li]) was = [saved.si, saved.li, saved.pos | 0]; /* a page from before places were kept */
+      if (was) start(...was); else render();
+      connect(); askReady();
+    }).catch(() => { app.innerHTML = '<div class="pad"><p class="sub">The lessons could not be loaded. Reload the page to try again.</p></div>'; });
+}
+if (window.claude?.hot?.ready) window.claude.hot.ready(boot); else boot(window.claude?.hot?.data ?? {});
+window.__di = { PLACE, MISS, today, waiting, questionFor, review, player, state: () => S, data: () => D, stops: () => STOPS, start, answer, next, correctOf, cur, url, clipsOf, EXPL, explain, askFor, tidy, setAsk: f => { ASK = f; } };
+</script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+every drill found
+
+tape 6: 196 clips, level tone 137 Hz
+
+tape 7: 222 clips, level tone 143 Hz
+tone check (rows = printed tone, columns = closest curve):
+      (1)  (2)  (3)  (4)  (5)
+  (1)  99    1    0    0    4
+  (2)   0  138    1    0    2
+  (3)   0    1   31    2    0
+  (4)   0    0    0   56    0
+  (5)   0    0    0    0   79
+pitch agrees: 403 / 418 | page read the same by machine: 364 / 418 | recogniser wrote the same word: 240 or the same sound: 276 / 418
+   usable     s6-27a-06-hom              'hôm' printed (1) pitch (1) ocr True heard hôn
+   usable     s6-27m-06-hom              'hôm' printed (1) pitch (1) ocr True heard hôn
+   usable     s6-28a-04-anh              'anh' printed (1) pitch (1) ocr True heard ăn
+   usable     s6-28a-06-ranh             'rãnh' printed (3) pitch (3) ocr True heard rắn
+   usable     s6-28a-09-chin             'chín' printed (2) pitch (2) ocr True heard CIN
+   usable     s6-28a-10-den              'đến' printed (2) pitch (2) ocr True heard DAN
+   usable     s6-28a-11-ben              'bến' printed (2) pitch (2) ocr True heard BAN
+   usable     s6-28m-04-anh              'anh' printed (1) pitch (1) ocr True heard Âm
+   usable     s6-28m-06-ranh             'rãnh' printed (3) pitch (3) ocr True heard Ránh
+   usable     s6-28m-09-chin             'chín' printed (2) pitch (2) ocr True heard CIN
+   usable     s6-28m-10-den              'đến' printed (2) pitch (2) ocr True heard DAN
+   usable     s6-28m-11-ben              'bến' printed (2) pitch (2) ocr True heard BAN
+   usable     s6-29a-08-on               'ơn' printed (1) pitch (1) ocr True heard ân
+   usable     s6-29a-09-lon              'lớn' printed (2) pitch (2) ocr True heard Lâng
+   usable     s6-29a-10-son              'sơn' printed (1) pitch (1) ocr True heard sáng
+   usable     s6-29m-08-on               'ơn' printed (1) pitch (1) ocr True heard ân
+   usable     s6-29m-09-lon              'lớn' printed (2) pitch (2) ocr True heard Lâng
+   usable     s6-29m-10-son              'sơn' printed (1) pitch (1) ocr True heard Sáng
+   NOT usable s6-30a-08-lan              'lằn' printed (4) pitch (4) ocr False heard lặng
+   usable     s6-30a-09-ban              'bắn' printed (2) pitch (2) ocr True heard Bang
+   usable     s6-30a-10-can              'cắn' printed (2) pitch (2) ocr True heard Găng
+   NOT usable s6-30m-08-lan              'lằn' printed (4) pitch (4) ocr False heard lăng
+   usable     s6-30m-09-ban              'bắn' printed (2) pitch (2) ocr True heard Bang
+   usable     s6-30m-10-can              'cắn' printed (2) pitch (2) ocr True heard Gang
+   usable     s6-31a-01-dang             'đấng' printed (2) pitch (2) ocr True heard Đắng
+   usable     s6-31a-04-han              'hân' printed (1) pitch (1) ocr True heard Hăng
+   usable     s6-31a-06-ngan             'ngấn' printed (2) pitch (2) ocr True heard Ngân
+   NOT usable s6-31a-07-lan              'lấn' printed (2) pitch (2) ocr False heard Lân
+   usable     s6-31m-01-dang             'đấng' printed (2) pitch (2) ocr True heard Đắng
+   usable     s6-31m-04-han              'hân' printed (1) pitch (1) ocr True heard Hăng
+   usable     s6-31m-06-ngan             'ngấn' printed (2) pitch (2) ocr True heard Ngân
+   NOT usable s6-31m-07-lan              'lấn' printed (2) pitch (2) ocr False heard Lắng
+   usable     s6-32a-09-lop              'lớp' printed (2) pitch (2) ocr True heard Love
+   usable     s6-32m-09-lop              'lớp' printed (2) pitch (2) ocr True heard Love
+   usable     s6-33a-01-ech              'ếch' printed (2) pitch (2) ocr True heard Et
+   usable     s6-33a-02-ach              'ách' printed (2) pitch (2) ocr True heard at
+   usable     s6-33a-03-cach             'cách' printed (2) pitch (2) ocr True heard kat
+   usable     s6-33a-04-mach             'mạch' printed (5) pitch (5) ocr True heard mat
+   NOT usable s6-33a-05-it               'ít' printed (2) pitch (2) ocr False heard Et
+   usable     s6-33a-06-met              'mệt' printed (5) pitch (5) ocr True heard mat
+   usable     s6-33a-07-chet             'chết' printed (2) pitch (2) ocr True heard chat
+   usable     s6-33a-08-tet              'tết' printed (2) pitch (2) ocr True heard tat
+   usable     s6-33m-01-ech              'ếch' printed (2) pitch (2) ocr True heard At
+   usable     s6-33m-02-ach              'ách' printed (2) pitch (2) ocr True heard at
+   usable     s6-33m-03-cach             'cách' printed (2) pitch (2) ocr True heard kat
+   usable     s6-33m-04-mach             'mạch' printed (5) pitch (5) ocr True heard mat
+   NOT usable s6-33m-05-it               'ít' printed (2) pitch (2) ocr False heard at
+   usable     s6-33m-06-met              'mệt' printed (5) pitch (5) ocr True heard mat
+   usable     s6-33m-07-chet             'chết' printed (2) pitch (2) ocr True heard cat
+   usable     s6-33m-08-tet              'tết' printed (2) pitch (2) ocr True heard tat
+   NOT usable s6-34a-03-bac              'bác' printed (2) pitch (2) ocr False heard bắt
+   NOT usable s6-34a-08-vat              'vặt' printed (5) pitch (5) ocr True heard dạch
+   usable     s6-34a-09-tat              'tất' printed (2) pitch (2) ocr True heard Tạc
+   NOT usable s6-34a-10-trot             'trợt' printed (5) pitch (5) ocr False heard đạc
+   NOT usable s6-34m-03-bac              'bác' printed (2) pitch (2) ocr False heard bắt
+   NOT usable s6-34m-08-vat              'vặt' printed (5) pitch (5) ocr True heard dạch
+   usable     s6-34m-09-tat              'tất' printed (2) pitch (2) ocr True heard Tạc
+   NOT usable s6-34m-10-trot             'trợt' printed (5) pitch (5) ocr False heard đạc
+   usable     s6-35a-01-long             'long' printed (1) pitch (1) ocr True heard Lâm
+   usable     s6-35a-12-hon              'hôn' printed (1) pitch (1) ocr True heard hồng
+   usable     s6-35a-14-thun             'thun' printed (1) pitch (1) ocr True heard thùng
+   usable     s6-35m-01-long             'long' printed (1) pitch (1) ocr True heard Lâm
+   NOT usable s6-35m-07-cung             'cũng' printed (3) pitch (2) ocr True heard củng
+   NOT usable s6-35m-11-lon              'lộn' printed (5) pitch (None) ocr True heard Lộn
+   NOT usable s6-35m-12-hon              'hôn' printed (1) pitch (None) ocr True heard None
+   NOT usable s6-35m-13-khon             'khốn' printed (2) pitch (5) ocr True heard None
+   NOT usable s6-35m-14-thun             'thun' printed (1) pitch (None) ocr True heard None
+   NOT usable s6-35m-15-bun              'bún' printed (2) pitch (None) ocr True heard None
+   usable     s6-36a-04-mot              'mốt' printed (2) pitch (2) ocr True heard một
+   usable     s6-36a-09-chuc             'chúc' printed (2) pitch (2) ocr True heard Chào
+   usable     s6-36m-04-mot              'mốt' printed (2) pitch (2) ocr True heard một
+   usable     s6-36m-09-chuc             'chúc' printed (2) pitch (2) ocr True heard Chào
+   usable     s7-g1a-06-ngay             'ngày' printed (4) pitch (4) ocr True heard ngài
+   usable     s7-g1a-18-tui              'túi' printed (2) pitch (2) ocr True heard tuổi
+   usable     s7-g1m-06-ngay             'ngày' printed (4) pitch (4) ocr True heard ngài
+   usable     s7-g1m-18-tui              'túi' printed (2) pitch (2) ocr True heard tối
+   NOT usable s7-g2a-02-tia              'tia' printed (1) pitch (2) ocr True heard tía
+   NOT usable s7-g2a-05-lia              'lia' printed (1) pitch (1) ocr False heard liê
+   NOT usable s7-g2a-08-rua              'rủa' printed (3) pitch (3) ocr True heard rúa
+   NOT usable s7-g2a-10-lua              'lụa' printed (5) pitch (5) ocr False heard lúa
+   usable     s7-g2a-12-lua              'lứa' printed (2) pitch (2) ocr True heard lửa
+   NOT usable s7-g2a-14-lua              'lửa' printed (3) pitch (4) ocr True heard lửa
+   usable     s7-g2a-15-lua              'lựa' printed (5) pitch (5) ocr True heard lửa
+   NOT usable s7-g2a-16-uong             'uống' printed (2) pitch (5) ocr True heard uống
+   NOT usable s7-g2a-22-uong             'ương' printed (1) pitch (5) ocr True heard ương
+   NOT usable s7-g2m-05-lia              'lia' printed (1) pitch (1) ocr False heard lía
+   NOT usable s7-g2m-08-rua              'rủa' printed (3) pitch (3) ocr True heard rúa
+   NOT usable s7-g2m-10-lua              'lụa' printed (5) pitch (5) ocr False heard lúa
+   usable     s7-g2m-12-lua              'lứa' printed (2) pitch (2) ocr True heard lửa
+   NOT usable s7-g2m-14-lua              'lửa' printed (3) pitch (4) ocr True heard lửa
+   usable     s7-g2m-15-lua              'lựa' printed (5) pitch (5) ocr True heard lửa
+   NOT usable s7-g2m-22-uong             'ương' printed (1) pitch (5) ocr True heard ương
+   usable     s7-g3a-01-nhieu            'nhiêu' printed (1) pitch (1) ocr True heard Nhiều
+   NOT usable s7-g3a-13-deu              'dểu' printed (3) pitch (3) ocr False heard dịu
+   usable     s7-g3a-15-reu              'rệu' printed (5) pitch (5) ocr True heard rượu
+   usable     s7-g3a-26-huu              'hưu' printed (1) pitch (1) ocr True heard Hâu
+   usable     s7-g3a-28-cuu              'cừu' printed (4) pitch (4) ocr True heard Cừ
+   NOT usable s7-g3a-29-cuu              'cựu' printed (5) pitch (5) ocr False heard Cứu
+   usable     s7-g3m-01-nhieu            'nhiêu' printed (1) pitch (1) ocr True heard Nhiều
+   NOT usable s7-g3m-13-deu              'dểu' printed (3) pitch (3) ocr False heard dễ
+   usable     s7-g3m-15-reu              'rệu' printed (5) pitch (5) ocr True heard rượu
+   NOT usable s7-g3m-17-bao              'báo' printed (2) pitch (3) ocr True heard Báo
+   usable     s7-g3m-26-huu              'hưu' printed (1) pitch (1) ocr True heard Hâu
+   usable     s7-g3m-28-cuu              'cừu' printed (4) pitch (4) ocr True heard Cựu
+   NOT usable s7-g3m-29-cuu              'cựu' printed (5) pitch (5) ocr False heard Cứu
+   usable     s7-g4a-02-suy              'súy' printed (2) pitch (2) ocr True heard suy
+   NOT usable s7-g4a-04-huy              'huy' printed (1) pitch (5) ocr True heard nhuy
+   usable     s7-g4a-06-huynh            'huỳnh' printed (4) pitch (4) ocr True heard quỳnh
+   usable     s7-g4a-07-xoe              'xoe' printed (1) pitch (1) ocr True heard xua
+   usable     s7-g4a-09-khoe             'khỏe' printed (3) pitch (3) ocr True heard Huế
+   usable     s7-g4a-11-toa              'tòa' printed (4) pitch (4) ocr True heard duà
+   usable     s7-g4a-12-hoa              'hòa' printed (4) pitch (4) ocr True heard huà
+   usable     s7-g4a-22-chuyen           'chuyện' printed (5) pitch (5) ocr True heard chuyển
+   usable     s7-g4m-02-suy              'súy' printed (2) pitch (2) ocr True heard suy
+   NOT usable s7-g4m-04-huy              'huy' printed (1) pitch (5) ocr True heard nhụy
+   usable     s7-g4m-06-huynh            'huỳnh' printed (4) pitch (4) ocr True heard quỳnh
+   usable     s7-g4m-07-xoe              'xoe' printed (1) pitch (1) ocr True heard xoa
+   usable     s7-g4m-09-khoe             'khỏe' printed (3) pitch (3) ocr True heard Huế
+   usable     s7-g4m-11-toa              'tòa' printed (4) pitch (4) ocr True heard duà
+   usable     s7-g4m-12-hoa              'hòa' printed (4) pitch (4) ocr True heard huà
+   usable     s7-g4m-22-chuyen           'chuyện' printed (5) pitch (5) ocr True heard chuyển
+   usable     s7-g4qa-04-quay            'quay' printed (1) pitch (1) ocr True heard quai
+   usable     s7-g4qm-04-quay            'quay' printed (1) pitch (1) ocr True heard quai
+
+row check by speech recognition:
+  27A familiarization 1-8                     6 written the same,  7 the same sound, of  8 | tim em kém tám giùm hôm tôm cơm | Tim em kém tám dùm hôn tôm cơm
+  27 mimicry 1-8                              6 written the same,  7 the same sound, of  8 | tim em kém tám giùm hôm tôm cơm | Tim em kém tám dùm hôn tôm cơm
+  28A familiarization 1-8                     5 written the same,  6 the same sound, of  8 | kinh đình tính anh hạnh rãnh in xin | Kinh đình tính ăn hạnh rắn in sinh
+  28A familiarization 9-11                    0 written the same,  0 the same sound, of  3 | chín đến bến | CIN DAN BAN / CIN DAN BAN
+  28 mimicry 1-8                              4 written the same,  5 the same sound, of  8 | kinh đình tính anh hạnh rãnh in xin | Kinh Đình Tính Âm Hạnh Ránh Ânh Sinh
+  28 mimicry 9-11                             0 written the same,  0 the same sound, of  3 | chín đến bến | CIN DAN BAN / CIN DAN BAN
+  29A familiarization 1-8                     7 written the same,  7 the same sound, of  8 | hàng đang tháng kén ngàn còn đón ơn | Hàng đang tháng kén ngàn còn đón ân
+  29A familiarization 9-10                    0 written the same,  0 the same sound, of  2 | lớn sơn | Lâng sáng / Lâng Sáng
+  29 mimicry 1-8                              7 written the same,  7 the same sound, of  8 | hàng đang tháng kén ngàn còn đón ơn | Hàng đang tháng kén ngàn còn đón ân
+  29 mimicry 9-10                             0 written the same,  0 the same sound, of  2 | lớn sơn | Lâng Sáng / Lâng Sáng
+  30A familiarization 1-8                     5 written the same,  5 the same sound, of  8 | lắm năm măng thắng trắng đằng ăn lằn | Lắm năm mang thắng tăng đằng ăn lặng
+  30A familiarization 9-10                    0 written the same,  0 the same sound, of  2 | bắn cắn | Bang Găng / Bang Gang
+  30 mimicry 1-8                              6 written the same,  6 the same sound, of  8 | lắm năm măng thắng trắng đằng ăn lằn | Lâm năm măng thắng trắng đằng ăn lăng
+  30 mimicry 9-10                             0 written the same,  0 the same sound, of  2 | bắn cắn | Bang Gang / Bang Gang
+  31A familiarization 1-8                     2 written the same,  3 the same sound, of  8 | đấng cần bận hân vân ngấn lấn tân | Đắng Cần Bẳng Hăng Dân Ngân Lân Tân / Đắng Cằng Bằng Hằng / Yang ngang lang tang
+  31 mimicry 1-8                              2 written the same,  3 the same sound, of  8 | đấng cần bận hân vân ngấn lấn tân | Đắng Cần Bận Hăng Dân Ngân Lắng Tăng / Đắng Cằng Bằng Hăng / Yâng ngâng lăng tăng
+  32A familiarization 1-8                     7 written the same,  8 the same sound, of  8 | kịp bếp đẹp gặp ấp chạp đạp giúp | Kịp bếp đẹp gập ấp chạp đạp giúp
+  32A familiarization 9-9                     0 written the same,  0 the same sound, of  1 | lớp | Love / Love
+  32 mimicry 1-8                              6 written the same,  7 the same sound, of  8 | kịp bếp đẹp gặp ấp chạp đạp giúp | Kiếp bếp đẹp gập ấp chạp đạp giúp
+  32 mimicry 9-9                              0 written the same,  0 the same sound, of  1 | lớp | Love / Lập
+  33A familiarization 1-8                     0 written the same,  0 the same sound, of  8 | ếch ách cách mạch ít mệt chết tết | Et at kat mat Et mat chat tat / ści、 ồi EX ồn kát mát / Mạc Cát Tát
+  33 mimicry 1-8                              0 written the same,  0 the same sound, of  8 | ếch ách cách mạch ít mệt chết tết | At at kat mat at mat cat tat / Ad Ad Kat Mat / Et Mat Cat Tat
+  34A familiarization 1-8                     3 written the same,  6 the same sound, of  8 | các nhạc bác chực Đức mét mặt vặt | Cát nhạc bắt trực đứt mét mặt dạch
+  34A familiarization 9-10                    0 written the same,  0 the same sound, of  2 | tất trợt | Tạc đạc / Tạc Đặc
+  34 mimicry 1-8                              2 written the same,  6 the same sound, of  8 | các nhạc bác chực Đức mét mặt vặt | Cát nhạt bắt trực đứt mét mặt dạch
+  34 mimicry 9-10                             0 written the same,  0 the same sound, of  2 | tất trợt | Tạc đạc / Tắc Đặc
+  35A familiarization 1-8                     4 written the same,  6 the same sound, of  8 | long xong chồng ông không hổng cũng đúng | Lâm xong chồng âm không hỏng củng đúng
+  35A familiarization 9-15                    3 written the same,  4 the same sound, of  7 | trung bốn lộn hôn khốn thun bún | Trùng bốn lộn hồng khốn thùng búng
+  35 mimicry 1-8                              4 written the same,  7 the same sound, of  8 | long xong chồng ông không hổng cũng đúng | Lâm song chồng ông không hỏng củng đúng
+  35 mimicry 9-15                             3 written the same,  3 the same sound, of  7 | trung bốn lộn hôn khốn thun bún | Trung Bốn Lộn / Trung Bốn / LỘNG
+  36A familiarization 1-8                     7 written the same,  7 the same sound, of  8 | tốt lột một mốt phút chút đọc học | Tốt lột một một phút chút đọc học
+  36A familiarization 9-9                     0 written the same,  0 the same sound, of  1 | chúc | Chào / Chào
+  36 mimicry 1-8                              7 written the same,  7 the same sound, of  8 | tốt lột một mốt phút chút đọc học | Tốt lột một một phút chút đọc học
+  36 mimicry 9-9                              0 written the same,  0 the same sound, of  1 | chúc | Chào / Chào
+  group 1 A familiarization 1-8               7 written the same,  7 the same sound, of  8 | hai bài cái tại phải ngày ấy thấy | Hai bài cái tại phải ngài ấy thấy
+  group 1 A familiarization 9-16              7 written the same,  7 the same sound, of  8 | đây thôi tôi nói coi giỏi mới tới | Đây thôi tôi nói quay giỏi mới tới
+  group 1 A familiarization 17-22             4 written the same,  4 the same sound, of  6 | vui túi tuổi cuối rưỡi người | Vui tuổi tuổi cuối rưỡi ngời
+  group 1 D1 mimicry 1-8                      7 written the same,  7 the same sound, of  8 | hai bài cái tại phải ngày ấy thấy | Hai bài cái tại phải ngài ấy thấy
+  group 1 D1 mimicry 9-16                     8 written the same,  8 the same sound, of  8 | đây thôi tôi nói coi giỏi mới tới | Đây thôi tôi nói coi giỏi mới tới
+  group 1 D1 mimicry 17-22                    4 written the same,  4 the same sound, of  6 | vui túi tuổi cuối rưỡi người | Vui tối tối cuối rưỡi người
+  group 2 A familiarization 1-8               3 written the same,  4 the same sound, of  8 | kia tia nghĩa thia lia mua lúa rủa | Kia tía nghỉa thiê liê mua lúa rúa
+  group 2 A familiarization 9-16              4 written the same,  5 the same sound, of  8 | bùa lụa mưa lứa nữa lửa lựa uống | Bùa lúa mưa lửa nửa lửa lửa uống
+  group 2 A familiarization 17-24             7 written the same,  8 the same sound, of  8 | muốn cuốn xuống cuộc buộc ương thường đường | Muốn cuốn xuống cuột buộc ương thường đường
+  group 2 A familiarization 25-32             5 written the same,  7 the same sound, of  8 | trường được lượt biết Việt chiếc việc miệng | Trường được lực biết diệt chiếc diệt miệng
+  group 2 D1 mimicry 1-8                      4 written the same,  5 the same sound, of  8 | kia tia nghĩa thia lia mua lúa rủa | Kia tía nghỉa thía lía mùa lúa rúa / Kia tia nghe thia / Lê Mô Lô Rô
+  group 2 D1 mimicry 9-16                     4 written the same,  5 the same sound, of  8 | bùa lụa mưa lứa nữa lửa lựa uống | Bùa lúa mưa lửa nửa lửa lửa uống
+  group 2 D1 mimicry 17-24                    7 written the same,  8 the same sound, of  8 | muốn cuốn xuống cuộc buộc ương thường đường | Muốn cuốn xuống cuột buộc ương thường đường
+  group 2 D1 mimicry 25-32                    7 written the same,  8 the same sound, of  8 | trường được lượt biết Việt chiếc việc miệng | Trường được lượt biết việc chiếc việc miệng
+  group 3 A familiarization 1-8               7 written the same,  7 the same sound, of  8 | nhiêu thiếu hiểu nhiều liệu theo méo hẻo | Nhiều thiếu hiểu nhiều liệu theo méo hẻo
+  group 3 A familiarization 9-16              5 written the same,  5 the same sound, of  8 | mèo mẹo kêu nếu dểu lều rệu lau | Mèo mẹo kêu nếu dịu liều rượu lau
+  group 3 A familiarization 17-24             5 written the same,  6 the same sound, of  8 | báo bảo chào đạo lâu sấu mẫu chầu | Báo bão chào đạo lâu sâu máu chầu
+  group 3 A familiarization 25-30             3 written the same,  3 the same sound, of  6 | đậu hưu cứu cừu cựu rượu | Đậu Hâu Cứu Cừ Cứu Rượu
+  group 3 D1 mimicry 1-8                      7 written the same,  7 the same sound, of  8 | nhiêu thiếu hiểu nhiều liệu theo méo hẻo | Nhiều thiếu hiểu nhiều liệu theo méo hẻo
+  group 3 D1 mimicry 9-16                     6 written the same,  6 the same sound, of  8 | mèo mẹo kêu nếu dểu lều rệu lau | Mèo mẹo kêu nếu dễ lều rượu lau
+  group 3 D1 mimicry 17-24                    6 written the same,  8 the same sound, of  8 | báo bảo chào đạo lâu sấu mẫu chầu | Báo bão chào đạo lâu xấu mẫu chầu
+  group 3 D1 mimicry 25-30                    2 written the same,  2 the same sound, of  6 | đậu hưu cứu cừu cựu rượu | Đậu Hâu Cứu Cựu Cứu Râu / Đậu Hư Cứu Cựu / Go Row
+  group 4 A familiarization 1-8               2 written the same,  2 the same sound, of  8 | truy súy lụy huy nguy huỳnh xoe nhoe | Tuy suy luy nhuy nguy quỳnh xua nhòe / Tui suy luy nui / Nguy Quỳnh Xue Nhoe
+  group 4 A familiarization 9-16              3 written the same,  5 the same sound, of  8 | khỏe Huế tòa hòa hoàn toàn thoáng oánh | Huế huế duà huà wán duang tuán wán / Huế huế đỏ quá / Hoàng toàng thoáng oánh
+  group 4 A familiarization 17-23             5 written the same,  5 the same sound, of  7 | soát thuật ngoài khuya nguyên chuyện tuyết | Choác thuật ngoài khuya nguyên chuyển tuyết
+  group 4 D1 mimicry 1-8                      3 written the same,  3 the same sound, of  8 | truy súy lụy huy nguy huỳnh xoe nhoe | Truy suy lụy nhụy nguy quỳnh xoa nhoa / Tuy suy luy nyu / Nguy Quỳnh Thoa Nhoa
+  group 4 D1 mimicry 9-16                     1 written the same,  1 the same sound, of  8 | khỏe Huế tòa hòa hoàn toàn thoáng oánh | Huế huế duà huà huáng duang tuang huán / quay huay tuà huá / 草 草 草 草 草
+  group 4 D1 mimicry 17-23                    5 written the same,  6 the same sound, of  7 | soát thuật ngoài khuya nguyên chuyện tuyết | Xoát thuật ngoài khuya nguyên chuyển tuyết
+  group 4 A2 familiarization, speaker 1 1-4   3 written the same,  3 the same sound, of  4 | qua quẹo quấy quay | Qua quẹo quấy quai
+  group 4 D2 mimicry, speaker 1 1-4           3 written the same,  3 the same sound, of  4 | qua quẹo quấy quay | Qua quẹo quấy quai
+usable clips: 381 of 418 | heard as printed: 295
+words with a usable clip: 195 of 209 | with a clip heard as printed: 151
+words with none usable: lằn lấn ít bác vặt trợt lia rủa lụa lửa ương dểu cựu huy

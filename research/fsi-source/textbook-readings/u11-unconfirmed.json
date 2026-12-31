@@ -1,0 +1,290 @@
+[
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn uống gì chơi không?",
+  "machine": "ông muốn uống Bì chơi không?",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "uống"
+  ]
+ },
+ {
+  "page": 23,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Buổi chiều tôi phải (đi) ra sân máy bay.",
+  "machine": "Buổi chiều tôi phải (d1) xa sân máy bay.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 23,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Buổi tối tôi phải (đi) ra sân báy bay.",
+  "machine": "Buổi tối tôi phải (d1) ra sân báy bay.",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "báy"
+  ]
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy ra sân máy bay (để) làm gì?",
+  "machine": "Student 1: Ông ấy ra sân máy bay (đổ) làm g}?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ba-Tây",
+  "machine": "4. Ba-Tâz",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Miến-Điện",
+  "machine": "5. Miốn-Điện",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "miến",
+   "điện"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Hy-Lạp",
+  "machine": "14. Hy-Lap",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "hy",
+   "iạp"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Hạ-Uy-Di",
+  "machine": "15. Ha-Uy-Di",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "hạ",
+   "uy",
+   "di"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ý",
+  "machine": null,
+  "letters_match": false,
+  "words_not_confirmed": [
+   "ý"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Ý-Đại-Lợi",
+  "machine": "I-Đại-Lợi",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "ý"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Nhựt-Bổn",
+  "machine": "Nhựt-Bôn",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "bổn"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Triều-Tiên",
+  "machine": "Triồu-Tiôn",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "triều",
+   "tiên"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Mễ-Tây-Cơ",
+  "machine": "Mỗ-Tây-Cơ",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "mễ"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Na-Uy",
+  "machine": "Na-UT",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "na",
+   "uy"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Thụy-Điển",
+  "machine": "Thụy-Điổn",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "thụy"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Thụy-Sĩ",
+  "machine": "Thuy-SI",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "thụy"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Thổ-Nhĩ-Kỳ",
+  "machine": "40. ThỖ-NnI-Kỳ",
+  "letters_match": false,
+  "words_not_confirmed": [
+   "thổ",
+   "nhĩ"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Liên-Hiệp-Quốc",
+  "machine": "41. L1ôn-HLộp-Quốc \"UN\"",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "hiệp"
+  ]
+ },
+ {
+  "page": 34,
+  "section": "Drill T",
+  "kind": "word",
+  "vi": "Huê-Kỳ",
+  "machine": "Huô-Kỳ",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "huê"
+  ]
+ },
+ {
+  "page": 40,
+  "section": "Drill Y",
+  "kind": "word",
+  "vi": "đại-diện Du-Xom",
+  "machine": "đạ1-diộn Du-Xom",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "diện",
+   "du",
+   "xom"
+  ]
+ },
+ {
+  "page": 45,
+  "section": "Drill DD",
+  "kind": "sentence",
+  "vi": "Tôi biết một người thông-ngôn ở Cơ-Quan Viện-Trợ Mỹ.",
+  "machine": "Tôi biết một người thông-ngôn ở cơ-Quan",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông ra sân máy bay để làm gì?",
+  "machine": "Ông ra ôn máy bay đô nàm gử qua.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 48,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ để đón một người bạn ở Mỹ qua.",
+  "machine": "lạ đề đón một người bạn ở Mỹ qua",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Được, ba giờ cũng được. Tôi gặp ông ở đâu?",
+  "machine": "Tôi gặp ông ở đâu?",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 49,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Thôi, ba giờ ông đợi tôi ở trước mặt nhà hàng Thanh-Thế đi.",
+  "machine": "mốt, ba gìở ông đợi tôi ở trước mệt nhà hàng Thanh-thế đ1.",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông định đi bằng gì?",
+  "machine": "ng định đi bằng gỉ",
+  "letters_match": false,
+  "words_not_confirmed": []
+ },
+ {
+  "page": 50,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi không có xe hơi. Tôi đi với một người bạn mới mua xe. Ông ấy muốn lái thử đi Biên-Hòa chơi.",
+  "machine": "Tôi đi với một người bạn mới mua xe. Ông ấy muốn lái",
+  "letters_match": true,
+  "words_not_confirmed": [
+   "iái"
+  ]
+ }
+]

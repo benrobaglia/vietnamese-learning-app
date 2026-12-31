@@ -1,0 +1,14 @@
+# Computer-voice audio (macOS voice "Linh"): the macOS licence does not allow publishing it.
+# Rebuild on a Mac with: python3 -I research/tools/vocab_build.py research
+research/vocab/*.wav
+research/vocab/cache/
+
+# Original FSI tapes and scanned books: large, and available from the FSI archives.
+research/fsi-source/tapes/
+research/fsi-source/*.pdf
+
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+.claude/settings.local.json

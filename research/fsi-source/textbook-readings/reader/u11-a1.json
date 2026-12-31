@@ -1,0 +1,3955 @@
+[
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "thứ bảy",
+  "en": "Saturday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "thứ bảy nầy",
+  "en": "this Saturday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "đi chơi",
+  "en": "go for amusement or without special purpose",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "đi đâu chơi không",
+  "en": "are [you] going anywhere for a good time?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Thứ bảy nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Saturday?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "buổi sáng",
+  "en": "morning",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "(đi) ra",
+  "en": "go out",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "sân máy bay",
+  "en": "airport",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "(đi) ra sân máy bay",
+  "en": "go out to the airport",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ không, tại buổi sáng tôi phải (đi) ra sân máy bay.",
+  "en": "No, because in the morning I have to go out to the airport.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "để làm gì",
+  "en": "in order to do what?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông ra sân máy bay (để) làm gì?",
+  "en": "What are you going out to the airport for?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "đón",
+  "en": "meet",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "để đón",
+  "en": "in order to meet",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 7,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "bạn",
+  "en": "friend/s/",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "một người bạn",
+  "en": "one friend",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "qua",
+  "en": "cross over",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "ở Mỹ qua",
+  "en": "cross over from America",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "một người bạn ở Mỹ qua",
+  "en": "a friend who is coming over from America",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ (để) đón một người bạn ở Mỹ qua.",
+  "en": "To meet a friend who's coming over from America.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "việc",
+  "en": "job or matter or work",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "làm việc",
+  "en": "perform work",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "sẽ làm việc",
+  "en": "will perform work",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "Tòa Đại-Sứ",
+  "en": "Embassy",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông ấy sẽ làm việc ở Tòa Đại-Sứ.",
+  "en": "He will (perform) work at the Embassy.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "việc gì",
+  "en": "what kind of work?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "lo về việc gì",
+  "en": "be concerned with what kind of work?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "sẽ lo về việc gì",
+  "en": "will be concerned with what kind of work?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Vậy à? Ông ấy sẽ lo về việc gì?",
+  "en": "Really? What will he do? (Lit. What kind of work will he be concerned with?)",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "lãnh-sự",
+  "en": "consul",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "word",
+  "vi": "làm lãnh-sự",
+  "en": "serve as a consul",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 8,
+  "section": "Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Dạ ông ấy làm lãnh-sự.",
+  "en": "He'll be a consul.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Ra",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "ra tiệm ăn",
+  "en": "'go -' or 'come - out to the restaurant'",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "đi ra",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "(đi) ra",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "(đi) lại",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "lại tiệm ăn nầy",
+  "en": "come to this restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "đi lại tiệm ăn nầy",
+  "en": "come to this restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "ra tiệm ăn nầy",
+  "en": "come out to this restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "đi ra tiệm ăn nầy",
+  "en": "come out to this restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "lại tiệm ăn đó",
+  "en": "go to that restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "đi lại tiệm ăn đó",
+  "en": "go to that restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "ra tiệm ăn đó",
+  "en": "go out to that restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "đi ra tiệm ăn đó",
+  "en": "go out to that restaurant",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Đón",
+  "en": "'meet' i.e. 'greet' or 'welcome'",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "gặp",
+  "en": "'meet' or 'make the acquaintance of' or 'encounter', or 'meet with'",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Qua",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "(đi) qua tiệm ăn nầy",
+  "en": "come over to this restaurant",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "(đi) qua tiệm ăn đó",
+  "en": "go over to that restaurant",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "làm",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "việc",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Tòa Đại-Sứ",
+  "en": "embassy",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "Sứ-Quán",
+  "en": "embassy",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "word",
+  "vi": "lãnh-sự",
+  "en": "consul",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông ấy làm lãnh-sự.",
+  "en": "He is (i.e. serves as) a consul.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 9,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông ấy là lãnh-sự.",
+  "en": "He is a consul.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Notes on the Basic Dialogue",
+  "kind": "sentence",
+  "vi": "Ông ấy làm lãnh-sự ở Huế.",
+  "en": "He is (i.e. serves as) a consul in Hue.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "chủ-nhựt",
+  "en": "Sunday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ hai",
+  "en": "Monday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ ba",
+  "en": "Tuesday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ tư",
+  "en": "Wednesday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ năm",
+  "en": "Thursday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ sáu",
+  "en": "Friday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ bảy",
+  "en": "Saturday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "thứ mấy?",
+  "en": "what day?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ hai",
+  "en": "second [day of the week]",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Thứ tư",
+  "en": "Wednesday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Thứ bảy ông ấy đi.",
+  "en": "He's going Saturday (i.e. this coming Saturday). or: He goes Saturdays (i.e. in general).",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ngày",
+  "en": "day",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ngày chủ-nhựt",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 10,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ngày thứ hai",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "(tuần) nầy",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ bảy nầy",
+  "en": "this (next) Saturday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ bảy tuần nầy",
+  "en": "Saturday of this week",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "(tuần) tới",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ bảy tới",
+  "en": "next Saturday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "thứ bảy tuần tới",
+  "en": "Saturday of next week",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Hôm",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hôm thứ bảy",
+  "en": "this past Saturday",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "tuần trước",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "(hôm) thứ bảy tuần trước",
+  "en": "Saturday of last week",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "nào",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "cũng",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Thứ bảy nào ông ấy cũng đi phố.",
+  "en": "He goes to town every Saturday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "buổi sáng",
+  "en": "morning (i.e. from sunrise until about 10 o'clock)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "buổi trưa",
+  "en": "noontime (i.e. from about 10 o'clock until about 2 o'clock)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "buổi chiều",
+  "en": "afternoon (i.e. from about 2 o'clock until sunset)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "buổi tối",
+  "en": "evening (i.e. from sunset until about midnight)",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "buổi",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "sáng (hôm) nay",
+  "en": "this morning",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "trưa mai",
+  "en": "tomorrow noon",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "tối (hôm) qua",
+  "en": "yesterday evening",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 11,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "sáng thứ ba",
+  "en": "Tuesday morning",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "chơi",
+  "en": "'do — for fun', 'do — for pleasure', 'do — without a serious purpose'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "sao",
+  "en": "how come?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "chưa",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "phải không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đi chơi.",
+  "en": "I'm going for fun.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đi Huế chơi.",
+  "en": "I'm going to Hue for fun.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Bây giờ tôi không đi đâu chơi được.",
+  "en": "I can't go anywhere for fun now.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Sao ông không lại chơi?",
+  "en": "How come you don't go for the fun of it? or: How come you don't drop in for a visit?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông đi đâu chơi không?",
+  "en": "Are you going anywhere for fun?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "để",
+  "en": "'for the purpose of —', 'in order to —'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đi Sài-gòn (để) làm việc.",
+  "en": "I'm going to Saigon (in order) to work.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông đến đây (để) làm gì?",
+  "en": "What did you come here to do?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi mua (để) gởi cho cô Liên.",
+  "en": "I bought [it] to send to Miss Lien.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "người",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "một người",
+  "en": "one person",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "một người bạn",
+  "en": "one friend",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai người thông-ngôn",
+  "en": "two interpreters",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 12,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ba người thơ-ký",
+  "en": "three secretaries",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ông",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bà",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "cô",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "một ông",
+  "en": "one gentleman",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "một ông lãnh-sự",
+  "en": "one consul",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "bốn cô thơ-ký",
+  "en": "four (young lady) secretaries",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "năm anh thông-ngôn",
+  "en": "five (young fellow) interpreters",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "mấy người?",
+  "en": "how many people?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "hai ông đó",
+  "en": "those two gentlemen there",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ba cô nầy",
+  "en": "these three young ladies",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "ông nào?",
+  "en": "which gentleman?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "hai bà nào?",
+  "en": "which two ladies?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Mỹ.",
+  "en": "He is in America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy qua.",
+  "en": "He is crossing over.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy ở Mỹ qua.",
+  "en": "He is in America and crossing over. or: He is crossing over, having been in America. or: He is crossing over from America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ở",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ở Sài-gòn",
+  "en": "be in Saigon",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "đi Sài-gòn",
+  "en": "go to Saigon",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ở Sài-gòn đi",
+  "en": "'go from Saigon' (i.e. 'be in Saigon and go')",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 13,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "ở Sài-gòn đi Huế",
+  "en": "'go to Hue from Saigon' (i.e. 'be in Saigon and go to Hue')",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy ra sân máy bay.",
+  "en": "He went out to the airport.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy chưa trở lại.",
+  "en": "He hasn't come back yet.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy ra sân máy bay chưa trở lại.",
+  "en": "'He went out to the airport and hasn't come back yet' or 'He hasn't come back yet from (i.e. having gone out to) the airport.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi ăn.",
+  "en": "He went to eat.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy sắp trở lại.",
+  "en": "He will return soon.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông ấy đi ăn sắp trở lại.",
+  "en": "'He went to eat and will be back soon' or 'He will return from eating soon.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "sẽ",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi đi Sài-gòn.",
+  "en": "'I went to Saigon' or 'I'm going to Saigon' or 'I will go to Saigon.'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi sẽ đi Sài-gòn.",
+  "en": "I will go to Saigon.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "Sẽ",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Brown sẽ học ở Việt-Nam.",
+  "en": "Mr. Brown will study in Vietnam.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi chưa làm cái đó, nhưng tôi sẽ làm.",
+  "en": "I haven't done that yet, but I will do it.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "không",
+  "en": null,
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 14,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi sẽ không đi.",
+  "en": "I will not go.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn ghé lại đó chơi không?",
+  "en": "Do you want to stop there (for the fun of it)?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn nghe cái nầy chơi không?",
+  "en": "Do you want to listen to this (for the fun of it)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn đi phố chơi không?",
+  "en": "Do you want to go to town (for a good time)?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn đọc báo chơi không?",
+  "en": "Do you want to read a newspaper (for enjoyment)?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn ghé lại thư-viện chơi không?",
+  "en": "Do you want to drop by the library?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn đi Chợ-Lớn chơi không?",
+  "en": "Do you want to go to Cho-Lon (for a good time)?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn đi đâu chơi không?",
+  "en": "Do you want to go anywhere (for a good time)?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Ông muốn uống gì chơi không?",
+  "en": "Do you want to have something to drink (lit. drink anything for fun)?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông muốn lại không?",
+  "en": "Do you want to go?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông muốn lại chơi không?",
+  "en": "Do you want to go (for the fun of it)?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Thứ bảy nầy ông đi đâu không?",
+  "en": "Are you going anywhere this Saturday?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Thứ bảy nầy ông đi đâu chơi không?",
+  "en": "Are you going anywhere (for a good time) this Saturday?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Sao ông không đến?",
+  "en": "How come you're not coming?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 15,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Sao ông không đến chơi?",
+  "en": "How come you're not coming (for fun)?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Chúng ta lại Thư-viện Lincoln đi.",
+  "en": "Let's go to the Lincoln Library.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Chúng ta lại Thư-viện Lincoln chơi đi.",
+  "en": "Let's go to the Lincoln Library (for the fun of it).",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông định ghé lại Nha-Trang không?",
+  "en": "Do you plan to stop in Nha-Trang?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông định ghé lại Nha-Trang chơi không?",
+  "en": "Do you plan to stop in Nha-Trang (for a good time)?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn mua một cái.",
+  "en": "I want to buy one (thing).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Tôi muốn mua một cái chơi.",
+  "en": "I want to buy one (thing) (for the fun of it).",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông muốn ăn gì không?",
+  "en": "Do you want to eat anything?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông muốn ăn gì chơi không?",
+  "en": "Do you want to eat anything (for the fun of it)?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Mai ông ấy lại.",
+  "en": "He is coming tomorrow.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Mai ông ấy lại chơi.",
+  "en": "He's coming tomorrow (for a visit).",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông muốn đi thử xe xích-lô không?",
+  "en": "Do you want to try going by pedicab?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông muốn đi thử xe xích-lô chơi không?",
+  "en": "Do you want to try going by pedicab (for the fun of it)?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Thứ bảy nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Saturday?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Sunday?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Thứ hai nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Monday?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 16,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Thứ ba nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Tuesday?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Thứ tư nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Wednesday?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Thứ năm nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Thursday?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Thứ sáu nầy ông định đi đâu chơi không?",
+  "en": "Are you planning to go anywhere for a good time this Friday?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ năm, phải không?",
+  "en": "Today's Thursday, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là thứ sáu.",
+  "en": "No. Today's Friday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ hai, phải không?",
+  "en": "Today's Monday, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là thứ ba.",
+  "en": "No. Today's Tuesday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ bảy, phải không?",
+  "en": "Today's Saturday, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là chủ-nhựt.",
+  "en": "No. Today's Sunday.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ tư, phải không?",
+  "en": "Today's Wednesday, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là thứ năm.",
+  "en": "No. Today's Thursday.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ ba, phải không?",
+  "en": "Today's Tuesday, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là thứ tư.",
+  "en": "No. Today's Wednesday.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ sáu, phải không?",
+  "en": "Today's Friday, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là thứ bảy.",
+  "en": "No. Today's Saturday.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là chủ-nhựt, phải không?",
+  "en": "Today's Sunday, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 17,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là thứ hai.",
+  "en": "No. Today's Monday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ năm, phải không?",
+  "en": "Today's Thursday, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Dạ không. Hôm nay là thứ sáu.",
+  "en": "No. Today's Friday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ tư ông ấy đi, phải không?",
+  "en": "He's going on Wednesday, isn't he?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ năm ông ấy mới đi.",
+  "en": "No. He's not going until Thursday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ sáu ông ấy đến, phải không?",
+  "en": "He's arriving on Friday, isn't he?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ bảy ông ấy mới đến.",
+  "en": "No. He's not arriving until Saturday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ ba bà ấy trả, phải không?",
+  "en": "She's returning [it] on Tuesday, isn't she?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ tư bà ấy mới trả.",
+  "en": "No. She's not returning [it] until Wednesday.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ bảy ông ấy biết, phải không?",
+  "en": "He'll know on Saturday, won't he?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Chủ-nhựt ông ấy mới biết.",
+  "en": "No. He won't know until Sunday.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ hai cô ấy trở lại, phải không?",
+  "en": "She'll return on Monday, won't she?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ ba cô ấy mới trở lại.",
+  "en": "No. She won't return until Tuesday.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ năm ông ấy có, phải không?",
+  "en": "He'll have it on Thursday, won't he?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ sáu ông ấy mới có.",
+  "en": "No. He won't have it until Friday.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ tư cô ấy đi gởi, phải không?",
+  "en": "She's going to go and send [it] on Wednesday, isn't she?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ năm cô ấy mới đi gởi.",
+  "en": "No. She's not going to go and send [it] until Thursday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt ông ấy đi coi, phải không?",
+  "en": "He's going to go and see [it] on Sunday, isn't he?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 18,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ hai ông ấy mới đi coi.",
+  "en": "No. He's not going to go and see [it] until Monday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Thứ ba ông ấy đi mua, phải không?",
+  "en": "He's going to go and buy [it] on Tuesday, isn't he?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ tư ông ấy mới đi mua.",
+  "en": "No. He's not going to go and buy [it] until Wednesday.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Thứ năm tuần tới ông ấy mới đi, phải không?",
+  "en": "He's not going to go until Thursday of next week, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ năm tuần nầy ông ấy đi.",
+  "en": "No. He's going to go Thursday of this week.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Thứ ba tuần tới bà ấy mới biết, phải không?",
+  "en": "She won't know until Tuesday of next week, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ ba tuần nầy bà ấy biết.",
+  "en": "No. She'll know Tuesday of this week.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Thứ bảy tuần tới cô ấy mới có, phải không?",
+  "en": "She won't have [it] until Saturday of next week, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ bảy tuần nầy cô ấy có.",
+  "en": "No. She'll have [it] Saturday of this week.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt tuần tới các ông ấy mới ghé lại, phải không?",
+  "en": "They won't stop in until Sunday of next week, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Chủ-nhựt tuần nầy các ông ấy ghé lại.",
+  "en": "No. They'll stop in Sunday of this week.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Thứ tư tuần tới anh ấy mới đi gởi, phải không?",
+  "en": "He's not going to go and send [it] until Wednesday of next week, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ tư tuần nầy anh ấy đi gởi.",
+  "en": "No. He's going to go and send [it] Wednesday of this week.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Thứ năm tuần tới chị ấy mới đi mua, phải không?",
+  "en": "She's not going to go and buy [it] until Thursday of next week, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 19,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ năm tuần nầy chị ấy đi mua.",
+  "en": "No. She's going to go and buy [it] Thursday of this week.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Thứ sáu tuần tới ông Phương mới trả, phải không?",
+  "en": "Mr. Phuong isn't going to return [it] until Friday of next week, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ sáu tuần nầy ông Phương trả.",
+  "en": "No. Mr. Phuong is going to return [it] Friday of this week.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Thứ hai tuần tới các ông ấy mới qua, phải không?",
+  "en": "They aren't going to go over until Monday of next week, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Thứ hai tuần nầy các ông ấy qua.",
+  "en": "No. They're going to go over Monday of this week.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt tuần tới ông ấy mới nói, phải không?",
+  "en": "He isn't going to tell until Sunday of next week, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Dạ không. Chủ-nhựt tuần nầy ông ấy nói.",
+  "en": "No. He's going to tell Sunday of this week.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ hai tuần tới ông ấy đi Đà-Nẵng.",
+  "en": "He's going to Da-Nang Monday of next week.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông ấy đi Đà-Nẵng thứ hai tuần trước.",
+  "en": "He went to Da-Nang Monday of last week.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ tư tuần tới bà ấy ghé lại đây.",
+  "en": "She's stopping by here Wednesday of next week.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Bà ấy ghé lại đây thứ tư tuần trước.",
+  "en": "She stopped by here Wednesday of last week.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ sáu tuần tới cô ấy đến Sài-gòn.",
+  "en": "She's arriving in Saigon Friday of next week.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Cô ấy đến Sài-gòn thứ sáu tuần trước.",
+  "en": "She arrived in Saigon Friday of last week.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ ba tuần tới ông ấy trả cái đó.",
+  "en": "He's returning that thing Tuesday of next week.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông ấy trả cái đó thứ ba tuần trước.",
+  "en": "He returned that thing Tuesday of last week.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ năm tuần tới tôi đi gởi cái đó.",
+  "en": "I'm going to go and send that thing Thursday of next week.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 20,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Tôi đi gởi cái đó thứ năm tuần trước.",
+  "en": "I went and sent that thing Thursday of last week.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ bảy tuần tới ông làm cái đó, phải không?",
+  "en": "You're going to do that Saturday of next week, aren't you?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông làm cái đó thứ bảy tuần trước, phải không?",
+  "en": "You did that Saturday of last week, didn't you?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt tuần tới tôi gặp ông Hải.",
+  "en": "I'm going to meet Mr. Hai Sunday of next week.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Tôi gặp ông Hải chủ-nhựt tuần trước.",
+  "en": "I met Mr. Hai Sunday of last week.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ hai tuần tới ông ấy mượn cái đó.",
+  "en": "He's going to borrow that Monday of next week.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông ấy mượn cái đó thứ hai tuần trước.",
+  "en": "He borrowed that Monday of last week.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Thứ năm tuần tới ông Phương lại đây.",
+  "en": "Mr. Phuong is coming here Thursday of next week.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Ông Phương lại đây thứ năm tuần trước.",
+  "en": "Mr. Phuong came here Thursday of last week.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thứ năm tôi lại.",
+  "en": "I'm going on Thursday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi lại hôm thứ năm.",
+  "en": "I went this past Thursday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thứ tư ông ấy trả.",
+  "en": "He'll return [it] (or pay) on Wednesday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông ấy trả hôm thứ tư.",
+  "en": "He returned [it] (or paid) this past Wednesday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thứ bảy cô ấy đi mua.",
+  "en": "She'll go and buy [it] on Saturday.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Cô ấy đi mua hôm thứ bảy.",
+  "en": "She went and bought [it] this past Saturday.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt tôi biết.",
+  "en": "I'll know on Sunday.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 21,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi biết hôm chủ-nhựt.",
+  "en": "I found out this past Sunday.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thứ sáu bà ấy đến.",
+  "en": "She'll arrive on Friday.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Bà ấy đến hôm thứ sáu.",
+  "en": "She arrived this past Friday.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thứ hai ông ấy làm.",
+  "en": "He'll do [it] (or work) on Monday.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông ấy làm hôm thứ hai.",
+  "en": "He did [it] (or worked) this past Monday.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thứ năm bà ấy lại trả tiền.",
+  "en": "She'll go and pay on Thursday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Bà ấy lại trả tiền hôm thứ năm.",
+  "en": "She went and paid this past Thursday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Thứ ba ông ấy có mặt ở đây.",
+  "en": "He'll be here on Tuesday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Ông ấy có mặt ở đây hôm thứ ba.",
+  "en": "He was here this past Tuesday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thứ bảy ông ấy đến.",
+  "en": "He'll arrive Saturday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thứ mấy ông ấy đến?",
+  "en": "What day will he arrive?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ thứ bảy.",
+  "en": "Saturday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông ấy ghé lại hôm thứ sáu.",
+  "en": "He stopped in this past Friday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông ấy ghé lại hôm thứ mấy?",
+  "en": "What day of this past week did he stop in?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ hôm thứ sáu.",
+  "en": "This past Friday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ hai.",
+  "en": "Today is Monday.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Hôm nay là thứ mấy?",
+  "en": "What day is today?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 22,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ thứ hai.",
+  "en": "Monday.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thứ năm tuần tới mới có.",
+  "en": "There won't be [any] until Thursday of next week.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thứ mấy tuần tới mới có?",
+  "en": "There won't be [any] until what day of next week?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ thứ năm tuần tới.",
+  "en": "Thursday of next week.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông Long gặp cô ấy hôm thứ ba.",
+  "en": "Mr. Long met her this past Tuesday.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông Long gặp cô ấy hôm thứ mấy?",
+  "en": "What day of this past week did Mr. Long meet her?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ hôm thứ ba.",
+  "en": "This past Tuesday.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thứ bảy tuần tới bà ấy đi.",
+  "en": "She is going Saturday of next week.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thứ mấy tuần tới bà ấy đi?",
+  "en": "What day of next week is she going?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ thứ bảy tuần tới.",
+  "en": "Saturday of next week.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt mới biết.",
+  "en": "It won't be known until Sunday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Thứ mấy mới biết?",
+  "en": "It won't be known until what day?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ chủ-nhựt.",
+  "en": "Sunday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Cô ấy ghé lại đây hôm thứ tư.",
+  "en": "She stopped in here this past Wednesday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Cô ấy ghé lại đây hôm thứ mấy?",
+  "en": "What day of this past week did she stop in here?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ hôm thứ tư.",
+  "en": "This past Wednesday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Bà ấy mượn hôm thứ tư tuần trước.",
+  "en": "She borrowed [it] Wednesday of last week.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Bà ấy mượn hôm thứ mấy tuần trước?",
+  "en": "What day of last week did she borrow [it]?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ hôm thứ tư tuần trước.",
+  "en": "Wednesday of last week.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Buổi sáng tôi phải (đi) ra sân máy bay.",
+  "en": "In the morning I have to go out to the airport.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Buổi trưa tôi phải (đi) ra sân máy bay.",
+  "en": "At noon I have to go out to the airport.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Buổi chiều tôi phải (đi) ra sân máy bay.",
+  "en": "In the afternoon I have to go out to the airport.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 23,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Buổi tối tôi phải (đi) ra sân báy bay.",
+  "en": "In the evening I have to go out to the airport.",
+  "pair": 4,
+  "unclear": [
+   "báy"
+  ]
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi sáng ông ấy không ăn.",
+  "en": "He doesn't eat in the morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Sáng nay ông ấy không ăn.",
+  "en": "He isn't eating this morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi sáng tôi ăn ở tiệm ăn đó.",
+  "en": "I eat at that restaurant in the morning.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Sáng nay tôi ăn ở tiệm ăn đó.",
+  "en": "I'm eating at that restaurant this morning.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi trưa tôi không ăn.",
+  "en": "I don't eat at noon time.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Trưa nay tôi không ăn.",
+  "en": "I'm not eating this noon time.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi chiều cô ấy có mặt ở đó.",
+  "en": "She is there in the afternoon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Chiều nay cô ấy có mặt ở đó.",
+  "en": "She'll be there this afternoon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi tối tôi phải học.",
+  "en": "I have to study at night.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tối nay tôi phải học.",
+  "en": "I have to study tonight.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi trưa tôi đợi xe buýt ở đó.",
+  "en": "I wait for the bus there at noon.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Trưa nay tôi đợi xe buýt ở đó.",
+  "en": "I'm waiting for the bus there this noon.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi sáng bà ấy đến bằng xe xích-lô.",
+  "en": "She comes by pedicab in the morning.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Sáng nay bà ấy đến bằng xe xích-lô.",
+  "en": "She's coming by pedicab this morning.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi tối tôi không muốn đi chơi.",
+  "en": "I don't want to go out (for fun) at night.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tối nay tôi không muốn đi chơi.",
+  "en": "I don't want to go out (for fun) tonight.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Buổi chiều ông ấy không có mặt ở sở.",
+  "en": "He's not at the office in the afternoon.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 24,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Chiều nay ông ấy không có mặt ở sở.",
+  "en": "He won't be at the office this afternoon.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Sáng mai ông ấy mới đến, phải không?",
+  "en": "He's not arriving until tomorrow morning, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Ông ấy đến sáng hôm qua rồi.",
+  "en": "No. He arrived yesterday morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Trưa mai cô ấy mới đi, phải không?",
+  "en": "She's not going until tomorrow noon, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Cô ấy đi trưa hôm qua rồi.",
+  "en": "No. She went yesterday noon.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Chiều mai bà ấy mới đi coi, phải không?",
+  "en": "She's not going to go and watch [it] until tomorrow afternoon, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Bà ấy đi coi chiều hôm qua rồi.",
+  "en": "No. She went and watched [it] yesterday afternoon.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Tối mai ông ấy mới ghé lại, phải không?",
+  "en": "He's not stopping by until tomorrow night, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Ông ấy ghé lại tối hôm qua rồi.",
+  "en": "No. He stopped by last night.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Sáng mai anh ấy mới trả, phải không?",
+  "en": "He's not returning [it] until tomorrow morning, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Anh ấy trả sáng hôm qua rồi.",
+  "en": "No. He returned [it] yesterday morning.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Chiều mai ông ấy mới đi gởi, phải không?",
+  "en": "He's not going to go and send [it] until tomorrow afternoon, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Ông ấy đi gởi chiều hôm qua rồi.",
+  "en": "No. He went and sent [it] yesterday afternoon.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Tối mai chị ấy mới đến, phải không?",
+  "en": "She's not arriving until tomorrow night, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Chị ấy đến tối hôm qua rồi.",
+  "en": "No. She arrived last night.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Trưa mai cô ấy mới đi mua, phải không?",
+  "en": "She's not going to go and buy [it] until tomorrow noon, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Cô ấy đi mua trưa hôm qua rồi.",
+  "en": "No. She went and bought [it] yesterday noon.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Sáng mai bà ấy mới trở lại, phải không?",
+  "en": "She's not coming back until tomorrow morning, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 25,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Dạ không. Bà ấy trở lại sáng hôm qua rồi.",
+  "en": "No. She came back yesterday morning.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ấy đến sáng hôm qua, phải không?",
+  "en": "He arrived yesterday morning, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Sáng mai ông ấy mới đến.",
+  "en": "No. He's not arriving until tomorrow morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cô ấy đi trưa hôm qua, phải không?",
+  "en": "She went yesterday noon, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Trưa mai cô ấy mới đi.",
+  "en": "No. She's not going until tomorrow noon.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Bà ấy đi coi chiều hôm qua, phải không?",
+  "en": "She went and watched [it] yesterday afternoon, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Chiều mai bà ấy mới đi coi.",
+  "en": "No. She's not going to go and watch [it] until tomorrow afternoon.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ấy ghé lại tối hôm qua, phải không?",
+  "en": "He stopped by last night, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Tối mai ông ấy mới ghé lại.",
+  "en": "No. He's not stopping by until tomorrow night.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Anh ấy trả sáng hôm qua, phải không?",
+  "en": "He gave [it] back yesterday morning, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Sáng mai anh ấy mới trả.",
+  "en": "No. He's not giving [it] back until tomorrow morning.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Ông ấy đi gởi chiều hôm qua, phải không?",
+  "en": "He went and sent [it] yesterday afternoon, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Chiều mai ông ấy mới đi gởi.",
+  "en": "No. He's not going to go and send [it] until tomorrow afternoon.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Chị ấy đến tối hôm qua, phải không?",
+  "en": "She arrived last night, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Tối mai chị ấy mới đến.",
+  "en": "No. She's not arriving until tomorrow night.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Cô ấy đi mua trưa hôm qua, phải không?",
+  "en": "She went and bought [it] yesterday noon, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Trưa mai cô ấy mới đi mua.",
+  "en": "No. She's not going to go and buy [it] until tomorrow noon.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Bà ấy trở lại sáng hôm qua, phải không?",
+  "en": "She came back yesterday morning, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 26,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Dạ không. Sáng mai bà ấy mới trở lại.",
+  "en": "No. She's not coming back until tomorrow morning.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Sáng thứ hai ông ấy đến, phải không?",
+  "en": "He's arriving Monday morning, right?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Sáng thứ ba ông ấy mới đến.",
+  "en": "No. He's not arriving until Tuesday morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Trưa thứ bảy ông Long đi, phải không?",
+  "en": "Mr. Long's going Saturday noon, right?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Trưa chủ-nhựt ông Long mới đi.",
+  "en": "No. Mr. Long's not going until Sunday noon.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Chiều thứ ba cô Liên trở lại, phải không?",
+  "en": "Miss Lien's coming back Tuesday afternoon, right?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Chiều thứ tư cô Liên mới trở lại.",
+  "en": "No. Miss Lien's not coming back until Wednesday afternoon.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tối thứ tư các ông ấy ghé lại đây, phải không?",
+  "en": "They're stopping by here Wednesday night, right?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Tối thứ năm các ông ấy mới ghé lại đây.",
+  "en": "No. They're not stopping by here until Thursday night.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Sáng thứ sáu bà ấy biết, phải không?",
+  "en": "She'll know Friday morning, right?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Sáng thứ bảy bà ấy mới biết.",
+  "en": "No. She won't know until Saturday morning.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Chiều chủ-nhựt anh ấy có, phải không?",
+  "en": "He'll have [it] Sunday afternoon, right?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Chiều thứ hai anh ấy mới có.",
+  "en": "No. He won't have [it] until Monday afternoon.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tối thứ hai ông ấy đi coi, phải không?",
+  "en": "He's going to go and see [it] Monday night, right?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Tối thứ ba ông ấy mới đi coi.",
+  "en": "No. He's not going to go and see [it] until Tuesday night.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Trưa thứ năm các ông ấy qua, phải không?",
+  "en": "They're coming over Thursday noon, right?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Trưa thứ sáu các ông ấy mới qua.",
+  "en": "No. They're not coming over until Friday noon.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Sáng thứ sáu chị ấy đi mua, phải không?",
+  "en": "She's going to go and buy [it] Friday morning, right?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 27,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Dạ không. Sáng thứ bảy chị ấy mới đi mua.",
+  "en": "No. She's not going to go and buy [it] until Saturday morning.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Sáng thứ bảy cô ấy đi phố.",
+  "en": "She's going to town Saturday morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Sáng thứ bảy nào cô ấy cũng đi phố.",
+  "en": "She goes to town every Saturday morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Thứ hai chị ấy phải đi chợ.",
+  "en": "She has to go to market on Monday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Thứ hai nào chị ấy cũng phải đi chợ.",
+  "en": "She has to go to market every Monday.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chiều thứ sáu bà ấy ghé lại đây.",
+  "en": "She's stopping in here Friday afternoon.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chiều thứ sáu nào bà ấy cũng ghé lại đây.",
+  "en": "She stops in here every Friday afternoon.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Trưa thứ tư tôi ăn ở đây.",
+  "en": "I'm eating here Wednesday noon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Trưa thứ tư nào tôi cũng ăn ở đây.",
+  "en": "I eat here every Wednesday noon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tối thứ bảy ông ấy đi chơi.",
+  "en": "He's going out (lit. going for fun) Saturday evening.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tối thứ bảy nào ông ấy cũng đi chơi.",
+  "en": "He goes out (lit. goes for fun) every Saturday evening.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Sáng thứ hai ông ấy đến trễ.",
+  "en": "He'll be (lit. he's coming) late on Monday morning.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Sáng thứ hai nào ông ấy cũng đến trễ.",
+  "en": "He is (lit. comes) late every Monday morning.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Thứ năm cô ấy đi thư-viện.",
+  "en": "She's going to the library on Thursday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Thứ năm nào cô ấy cũng đi thư-viện.",
+  "en": "She goes to the library every Thursday.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt ông ấy có mặt ở sở.",
+  "en": "He'll be at the office on Sunday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chủ-nhựt nào ông ấy cũng có mặt ở sở.",
+  "en": "He's at the office every Sunday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chiều thứ tư ông ấy lại đây đợi cô Liên.",
+  "en": "He's coming here Wednesday afternoon to wait for Miss Lien.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 28,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Chiều thứ tư nào ông ấy cũng lại đây đợi cô Liên.",
+  "en": "He comes here every Wednesday afternoon to wait for Miss Lien.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Buổi sáng tôi phải đi ra sân máy bay.",
+  "en": "I have to go out to the airport in the morning.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi ra sân máy bay (để) làm gì?",
+  "en": "What are you going out to the airport for?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Trưa mai tôi phải lại gặp ông ấy.",
+  "en": "I have to go and see him tomorrow at noon.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông lại gặp ông ấy (để) làm gì?",
+  "en": "What are you going to go and see him for?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sáng thứ tư nầy tôi phải đến sớm.",
+  "en": "I have to come early this Wednesday morning.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đến sớm (để) làm gì?",
+  "en": "What are you coming early for?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Chiều mai tôi phải đi mua thêm một cái nữa.",
+  "en": "I have to go and buy another one tomorrow afternoon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi mua thêm một cái nữa (để) làm gì?",
+  "en": "What are you going to go and buy another one for?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tối thứ bảy tôi phải đi Chợ-Lớn.",
+  "en": "I have to go to Cho-Lon Saturday night.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi Chợ-Lớn (để) làm gì?",
+  "en": "What are you going to Cho-Lon for?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tuần tới tôi phải ghé lại đó.",
+  "en": "I have to stop by there next week.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông ghé lại đó (để) làm gì?",
+  "en": "What are you stopping by there for?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Chiều nay tôi phải đi mượn cuốn đó.",
+  "en": "I have to go and borrow that (volume) this afternoon.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi mượn cuốn đó (để) làm gì?",
+  "en": "What are you going to go and borrow that (volume) for?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Trưa thứ sáu tôi phải đi lại nhà thương.",
+  "en": "I have to go to the hospital at noon on Friday.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi lại nhà thương (để) làm gì?",
+  "en": "What are you going to the hospital for?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Sáng mai tôi phải đi kêu ông Đoàn.",
+  "en": "I have to go and call Mr. Doan tomorrow morning.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 29,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi kêu ông Đoàn (để) làm gì?",
+  "en": "What are you going to go and call Mr. Doan for?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy ra sân máy bay (để) đón một người bạn.",
+  "en": "He's going out to the airport to meet a friend.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy ra sân máy bay (để) làm gì?",
+  "en": "What's he going out to the airport for?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) đón một người bạn.",
+  "en": "To meet a friend.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy lại Sở Thông-Tin Hoa-Kỳ (để) gặp ông Jones.",
+  "en": "He's going to USIS to see Mr. Jones.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy lại Sở Thông-Tin Hoa-Kỳ (để) làm gì?",
+  "en": "What's he going to USIS for?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) gặp ông Jones.",
+  "en": "To see Mr. Jones.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Cô ấy đi lại Thư-Viện Lincoln (để) đọc báo.",
+  "en": "She's going to the Lincoln Library to read the newspapers.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Cô ấy đi lại Thư-Viện Lincoln (để) làm gì?",
+  "en": "What's she going to the Lincoln Library for?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) đọc báo.",
+  "en": "To read the newspapers.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bà ấy kêu xe tắc-xi (để) đi Chợ-Lớn.",
+  "en": "She's calling a taxi to go to Cho-Lon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bà ấy kêu xe tắc-xi (để) làm gì?",
+  "en": "What's she calling a taxi for?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) đi Chợ-Lớn.",
+  "en": "To go to Cho-Lon.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy mua cuốn đó (để) học tiếng Việt.",
+  "en": "He's buying that (volume) to study Vietnamese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy mua cuốn đó (để) làm gì?",
+  "en": "What's he buying that (volume) for?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 30,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) học tiếng Việt.",
+  "en": "To study Vietnamese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông Hải đi lại nhà ga (để) đón một người bạn.",
+  "en": "Mr. Hai is going to the railroad station to meet a friend.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông Hải đi lại nhà ga (để) làm gì?",
+  "en": "What's Mr. Hai going to the railroad station for?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) đón một người bạn.",
+  "en": "To meet a friend.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy mua cái đó (để) gởi cho cô Liên.",
+  "en": "He's buying that to send to Miss Lien.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy mua cái đó (để) làm gì?",
+  "en": "What's he buying that for?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) gởi cho cô Liên.",
+  "en": "To send to Miss Lien.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bà ấy đến đây (để) kiếm ông Đoàn.",
+  "en": "She's coming here to look for Mr. Doan.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Bà ấy đến đây (để) làm gì?",
+  "en": "What's she coming here for?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) kiếm ông Đoàn.",
+  "en": "To look for Mr. Doan.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy mượn tiền (để) mua xe hơi.",
+  "en": "He's borrowing money to buy a car.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Ông ấy mượn tiền (để) làm gì?",
+  "en": "What's he borrowing money for?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ (để) mua xe hơi.",
+  "en": "To buy a car.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy qua Việt-Nam.",
+  "en": "He is going (or coming) over to Vietnam.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy đi Việt-Nam.",
+  "en": "He is going to Vietnam.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy đến Việt-Nam.",
+  "en": "He is coming to (or arriving in) Vietnam.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy tới Việt-Nam.",
+  "en": "He is arriving in Vietnam.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy trở lại Việt-Nam.",
+  "en": "He is going (or coming) back to Vietnam.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 31,
+  "section": "Drill R",
+  "kind": "sentence",
+  "vi": "Ông ấy về Việt-Nam.",
+  "en": "He is returning to Vietnam.",
+  "pair": 6,
+  "unclear": []
+ }
+]

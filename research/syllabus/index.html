@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đi syllabus map</title>
+<meta name="claude:search" content="A syllabus map for a Vietnamese course laid out as a train line from Sài Gòn to Hà Nội. Twenty-one stops in five levels, A0 to B2, each listing the textbook chapters, tapes and phrasebook sections it draws on and how far each has been checked. A reading page with a vertical rail of numbered stops, side tracks for tones and stories, and a list of gaps. Also a course outline or curriculum plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap">
+<style>
+:root{ /* layout: one reading column; the rail runs down the left of each level, south first */
+  --bg:#F3F6F4; --surface:#FFFFFF; --ink:#0F2420; --muted:#51645F; --line:#CFDAD6;
+  --jade:#0A7C5C; --jade-ink:#075E46; --jade-tint:#DDF1E9;
+  --lantern:#FFC53D; --lantern-ink:#6B4A00; --lantern-tint:#FFF3D1;
+  --warn-ink:#9A3412; --warn-tint:#FDE9DD;
+  --font:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ color-scheme:dark;
+  --bg:#0D1917; --surface:#152521; --ink:#E9F1EE; --muted:#9FB4AD; --line:#2A423C;
+  --jade:#4CC9A0; --jade-ink:#8BE3C4; --jade-tint:#143A2F;
+  --lantern:#FFC53D; --lantern-ink:#FFDB85; --lantern-tint:#3A2F0E;
+  --warn-ink:#FFA57D; --warn-tint:#40210F; } }
+:root[data-theme="dark"]{ color-scheme:dark;
+  --bg:#0D1917; --surface:#152521; --ink:#E9F1EE; --muted:#9FB4AD; --line:#2A423C;
+  --jade:#4CC9A0; --jade-ink:#8BE3C4; --jade-tint:#143A2F;
+  --lantern:#FFC53D; --lantern-ink:#FFDB85; --lantern-tint:#3A2F0E;
+  --warn-ink:#FFA57D; --warn-tint:#40210F; }
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5}
+main{max-width:860px;margin:0 auto;padding:40px 20px 72px;display:flex;flex-direction:column;gap:40px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+h1{font-size:34px;line-height:1.15;font-weight:800;letter-spacing:-0.01em;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;font-weight:800;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;font-weight:800}
+a{color:var(--jade-ink)}
+a:focus-visible{outline:3px solid var(--lantern);outline-offset:2px;border-radius:6px}
+.lede{max-width:65ch;color:var(--muted);font-size:17px}
+.top{display:flex;flex-direction:column;gap:16px}
+.overview{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ov{display:flex;flex-direction:column;gap:2px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink)}
+.ovname{font-weight:800;font-size:17px;margin-top:6px}
+.ovline{font-size:14px;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;justify-content:center;width:44px;height:28px;border-radius:999px;background:var(--lantern);color:#0F2420;font-weight:800;font-size:14px;flex-shrink:0}
+.ready{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted)}
+.ready b{color:var(--ink);font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;font-size:12px;font-weight:600;line-height:1.3;padding:2px 9px;border-radius:999px;white-space:nowrap;border:1px solid transparent;vertical-align:1px}
+.chip.cut{background:var(--jade-tint);color:var(--jade-ink)}
+.chip.tape{background:var(--lantern-tint);color:var(--lantern-ink)}
+.chip.titles,.chip.recalled,.chip.read{background:transparent;color:var(--muted);border-color:var(--line)}
+.chip.unread{background:var(--warn-tint);color:var(--warn-ink)}
+.level{display:flex;flex-direction:column;gap:18px}
+.lvhead{display:flex;gap:14px;align-items:flex-start;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:20px}
+.lvhead>div:last-child{display:flex;flex-direction:column;gap:6px;min-width:0}
+.stretch{font-size:14px;font-weight:600;color:var(--jade-ink)}
+.goal{max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 20px;margin-top:6px}
+.facts dt{font-size:12px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted)}
+.facts dd{font-size:14px}
+.line{list-style:none;display:flex;flex-direction:column;position:relative;padding-left:2px}
+.line::before{content:"";position:absolute;left:15px;top:6px;bottom:6px;width:4px;border-radius:2px;background:var(--line)}
+.stop{display:grid;grid-template-columns:30px minmax(0,1fr);gap:16px;padding:12px 0;position:relative}
+.dot{width:30px;height:30px;border-radius:50%;background:var(--jade);color:var(--bg);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;box-shadow:0 0 0 4px var(--bg)}
+.stop.open .dot{background:var(--bg);color:var(--warn-ink);border:3px dashed var(--warn-ink)}
+.body{display:flex;flex-direction:column;gap:6px;min-width:0}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.unit{font-size:15px;font-weight:600;color:var(--jade-ink)}
+.cando{max-width:62ch}
+.built{font-size:14px;font-weight:700}
+.refs{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;margin-top:2px}
+.refs li{display:block;padding-left:12px;border-left:2px solid var(--line)}
+.src{font-weight:700}
+.part{color:var(--muted)}
+.gram,.note{display:block;color:var(--muted);font-size:13px}
+.gram{font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.track,.source{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;font-size:15px;min-width:0}
+.source .facts{grid-template-columns:1fr}
+.runs{font-size:13px;font-weight:600;color:var(--muted)}
+.sec{display:flex;flex-direction:column;gap:14px}
+.sec>p{max-width:65ch;color:var(--muted)}
+.gaps{list-style:none;display:flex;flex-direction:column;gap:10px}
+.gaps li{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:4px 16px;padding:12px 0;border-top:1px solid var(--line)}
+.gaps .where{font-weight:700;font-size:14px;color:var(--warn-ink)}
+.small{font-size:13px;color:var(--muted);max-width:70ch}
+@media (max-width:520px){ h1{font-size:28px} .gaps li{grid-template-columns:1fr} .lvhead{flex-direction:column} }
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <h1>Sài Gòn to Hà Nội in 21 stops</h1>
+  <p class="lede">The course follows the railway north. Each stop is one unit of 6 lessons or a few more, 157 lessons in all, and each level ends at a big station. Under every stop is the free material it draws on and how far that material has been checked.</p>
+  <nav class="overview" aria-label="Levels"><a class="ov" href="#level-a0"><span class="tag">A0</span><span class="ovname">Sounds and letters</span><span class="ovline">Bến Thành to Chợ Lớn</span><span class="ovline">2 stops</span></a><a class="ov" href="#level-a1"><span class="tag">A1</span><span class="ovname">Survival</span><span class="ovline">Sài Gòn to Nha Trang</span><span class="ovline">5 stops</span></a><a class="ov" href="#level-a2"><span class="tag">A2</span><span class="ovname">Everyday life</span><span class="ovline">Tuy Hòa to Đà Nẵng</span><span class="ovline">5 stops</span></a><a class="ov" href="#level-b1"><span class="tag">B1</span><span class="ovname">Independent</span><span class="ovline">Huế to Vinh</span><span class="ovline">4 stops</span></a><a class="ov" href="#level-b2"><span class="tag">B2</span><span class="ovname">Fluent on real topics</span><span class="ovline">Thanh Hóa to Hà Nội</span><span class="ovline">5 stops</span></a></nav>
+  <p class="ready"><span><b>8</b> stops with Southern audio cut</span><span><b>2</b> with audio on tape, not downloaded</span><span><b>11</b> with no Southern course audio</span><span><b>2</b> without a theme yet</span></p>
+  <div class="legend" aria-label="Status labels"><span class="chip cut">Audio clips cut and labelled</span><span class="chip tape">On tape, not downloaded yet</span><span class="chip titles">Chapter title read, contents not yet</span><span class="chip unread">Contents not read yet</span><span class="chip recalled">Section names not re-read today</span><span class="chip read">Vocabulary and conversations read</span></div>
+</header>
+<section class="level" id="level-a0" aria-labelledby="h-A0">
+  <header class="lvhead">
+    <div class="tag">A0</div>
+    <div>
+      <h2 id="h-A0">Sounds and letters</h2>
+      <p class="stretch">Bến Thành to Chợ Lớn · 2 stops · 29 lessons</p>
+      <p class="goal">Before the first phrase: hear the five Southern tones, read their marks, and sound out any written syllable, with its ending and its vowel pairs.</p>
+      <dl class="facts"><div><dt>Built on</dt><dd>FSI Guide to Pronunciation: tone drills, vowel charts 2 to 10, consonant charts 12 to 25, final-consonant charts 27 to 36 and the four groups of vowel combinations</dd></div><div><dt>Southern audio</dt><dd>FSI pronunciation tapes 1 to 4, 6 and 7, cut into single syllables and words and checked by measurement.</dd></div></dl>
+    </div>
+  </header>
+  <ol class="line"><li class="stop" id="stop-0">
+  <div class="dot" aria-hidden="true">0</div>
+  <div class="body">
+    <div class="head"><h3>Bến Thành</h3><span class="unit">Sounds, tones and letters</span></div>
+    <p class="cando">Tell the five tones apart, read the tone marks, sound out any open syllable, and read eleven real words.</p>
+    <p class="built"><a href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">15 lessons built, the last a checkpoint: open them</a></p>
+    <ul class="refs"><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Guide to Pronunciation, tones (tapes 2 and 3)</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">five Southern tones · tone marks</span><span class="note">179 single syllables, each checked by its pitch curve. The clips used here are not used in stops 1 and 2.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Guide to Pronunciation, vowels (tape 1, charts 2 to 10)</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">i ê e a o ô ơ u ư · m ph x n l d gi h</span><span class="note">174 clips, 169 of them confirmed by the vowel&#x27;s measured resonances</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Guide to Pronunciation, initial consonants (tape 4, charts 12 to 25)</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">b v t th đ ch tr nh s r c k kh g gh ng ngh</span><span class="note">214 clips, 194 confirmed by pitch and by a second reading of the spelling</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lessons 1, 2, 4, 6, 11, 12 and 14: eleven short words</span> <span class="chip cut">Audio clips cut and labelled</span><span class="note">Only words made of open syllables: cô, bà, chị, xa, chợ, phố, đi chợ, cà phê, nhà ga, xe đò, kỹ sư</span></li><li><span class="src">Basic Vietnamese</span> <span class="part">Getting Started, sections 1 to 9</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Alphabet, tone marks, vowels, consonants. Not used: titles only.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-0b">
+  <div class="dot" aria-hidden="true">0b</div>
+  <div class="body">
+    <div class="head"><h3>Chợ Lớn</h3><span class="unit">Endings and vowel pairs</span></div>
+    <p class="cando">Read a syllable that ends in a consonant, tell the short vowels ă and â, read vowels written together, and read twelve more real words.</p>
+    <p class="built"><a href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">14 lessons built, the last a checkpoint: open them</a></p>
+    <ul class="refs"><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Guide to Pronunciation, final consonants and short vowels (tape 6, charts 27 to 36)</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">-m -nh -ng -p -ch -c · ă â · -n that sounds like -ng, -t that sounds like -c</span><span class="note">196 clips of 98 printed words. Pitch fits the printed tone on all but a few; 92 words have a usable clip.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Guide to Pronunciation, vowel combinations (tape 7, diphthong groups 1 to 4)</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">ai ay ây oi ôi ơi ui · ia ua ưa, uô ươ iê · ao au âu eo êu iêu ưu · oa oe uy uê, qu</span><span class="note">222 clips of 111 printed words; 103 words have a usable clip. The second speaker of the qu- drill is left out.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lessons 2 to 15: twelve short words</span> <span class="chip cut">Audio clips cut and labelled</span><span class="note">người, bạn, tên, nói, biết, mua, đến, hai, năm, tám, khách sạn, xe hơi</span></li></ul>
+  </div>
+</li></ol>
+</section><section class="level" id="level-a1" aria-labelledby="h-A1">
+  <header class="lvhead">
+    <div class="tag">A1</div>
+    <div>
+      <h2 id="h-A1">Survival</h2>
+      <p class="stretch">Sài Gòn to Nha Trang · 5 stops · 44 lessons</p>
+      <p class="goal">Get through a day in Vietnam with set phrases: greet, count, pay, tell the time, order.</p>
+      <dl class="facts"><div><dt>Built on</dt><dd>Basic Vietnamese chapters 1 to 6 and 12, with FSI lessons 1 to 8 for Southern audio</dd></div><div><dt>Southern audio</dt><dd>FSI tapes cover every stop. Lessons 1 to 8 are all cut.</dd></div></dl>
+    </div>
+  </header>
+  <ol class="line"><li class="stop" id="stop-1">
+  <div class="dot" aria-hidden="true">1</div>
+  <div class="body">
+    <div class="head"><h3>Sài Gòn</h3><span class="unit">Survival basics</span></div>
+    <p class="cando">Greet someone, ask how they are, say where you are going.</p>
+    <p class="built"><a href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">7 lessons built, the last a checkpoint: open them</a></p>
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 1: Greetings and Introduction</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 1</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">đi and lại · cũng (too)</span><span class="note">75 clips</span></li><li><span class="src">Wikivoyage Vietnamese phrasebook</span> <span class="part">Basics</span> <span class="chip recalled">Section names not re-read today</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-2">
+  <div class="dot" aria-hidden="true">2</div>
+  <div class="body">
+    <div class="head"><h3>Biên Hòa</h3><span class="unit">Finding places, meeting people</span></div>
+    <p class="cando">Ask what and where something is, say your name and nationality, say when you arrived, and name your family.</p>
+    <p class="built"><a href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">8 lessons built, the last a checkpoint: open them</a></p>
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 2: Countries and Languages</span> <span class="chip read">Vocabulary and conversations read</span></li><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 6: Family</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">This chapter&#x27;s own recordings are not used. The family lesson is built from FSI lesson 14.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 2</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">là (to be) · describing words as verbs · có … không questions · phải không questions</span><span class="note">231 clips</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 3</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">nationalities and languages · verb with a time word · mới (just)</span><span class="note">199 clips</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 14 (volume 2), family words only</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">family terms</span><span class="note">539 clips. One lesson, My family, uses them.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-3">
+  <div class="dot" aria-hidden="true">3</div>
+  <div class="body">
+    <div class="head"><h3>Bình Thuận</h3><span class="unit">Numbers and money</span></div>
+    <p class="cando">Count, say what you want to buy, ask a price, compare, find out where to pay, and ask someone&#x27;s age.</p>
+    <p class="built"><a href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">9 lessons built, the last a checkpoint: open them</a></p>
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 3: Numbers and Counting</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 7</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">counters · trăm and chục · gì and nào · comparing two things</span><span class="note">302 clips</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 8</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">cho (give) · ngàn and short numbers · cũng and nữa</span><span class="note">277 clips.</span></li><li><span class="src">Wikivoyage Vietnamese phrasebook</span> <span class="part">Numbers, Money</span> <span class="chip recalled">Section names not re-read today</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 4, the hours one to twelve</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">numbers one to twelve</span><span class="note">Used for a lesson that plays every number clearly.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 14 (volume 2), ages</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">counting ages</span><span class="note">Used for the lesson How old?</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-4">
+  <div class="dot" aria-hidden="true">4</div>
+  <div class="body">
+    <div class="head"><h3>Tháp Chàm</h3><span class="unit">Clock and calendar</span></div>
+    <p class="cando">Ask and tell the time, say whether something has happened yet, name the days, parts of the day, months and dates, and excuse yourself for being late.</p>
+    <p class="built"><a href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">11 lessons built, the last a checkpoint: open them</a></p>
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 4: Telling the Time</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 5: Days and Dates</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">This chapter&#x27;s own recordings are not used. Days, months and dates are built from FSI lessons 11, 13 and 15.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 4</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">chưa and rồi · telling time · mới (not until) · chừng (about) · sao … vậy · còn … nữa · hôm qua and mai</span><span class="note">452 clips</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 5</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">minutes and thiếu (to the hour) · sắp (about to) · chắc (probably) · nên (so) · kìa · anh ấy, chị ấy, các ông</span><span class="note">439 clips</span></li><li><span class="src">Wikivoyage Vietnamese phrasebook</span> <span class="part">Time</span> <span class="chip recalled">Section names not re-read today</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 11 (volume 2)</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">days of the week · parts of the day · this, next and last week</span><span class="note">495 clips</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 13 (volume 2), months only</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">month names · hồi (a past time)</span><span class="note">577 clips. No clip of September could be cut.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 15 (volume 2), dates only</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">dates with tây · this month and next month</span><span class="note">622 clips. Dates use the 1967 word tây.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-5">
+  <div class="dot" aria-hidden="true">5</div>
+  <div class="body">
+    <div class="head"><h3>Nha Trang</h3><span class="unit">Going out to eat</span></div>
+    <p class="cando">Say you are hungry, agree where to eat and how to get there, order drinks and food, ask for what is missing, and say how it tastes.</p>
+    <p class="built"><a href="https://claude.ai/artifact/CahfVLizjxwna8S3z1dqMo">9 lessons built, the last a checkpoint: open them</a></p>
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 12: Food and Drinks</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Moved forward from late in the book. Its own recordings are not used: ordering is built from FSI lesson 12.</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 6</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">muốn (want) · định (intend) · với and bằng · chớ and đi · được · một giờ nữa</span><span class="note">334 clips</span></li><li><span class="src">Wikivoyage Vietnamese phrasebook</span> <span class="part">Eating, Bars</span> <span class="chip recalled">Section names not re-read today</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 12 (volume 2)</span> <span class="chip cut">Audio clips cut and labelled</span><span class="gram">thôi (just) · và (and) · đừng (don&#x27;t) · nghe · containers as counting words · có … không</span><span class="note">442 clips</span></li></ul>
+  </div>
+</li></ol>
+</section><section class="level" id="level-a2" aria-labelledby="h-A2">
+  <header class="lvhead">
+    <div class="tag">A2</div>
+    <div>
+      <h2 id="h-A2">Everyday life</h2>
+      <p class="stretch">Tuy Hòa to Đà Nẵng · 5 stops · 30 lessons</p>
+      <p class="goal">Handle routine situations in full sentences: travel, shop, rent a room, talk about work.</p>
+      <dl class="facts"><div><dt>Built on</dt><dd>Basic Vietnamese chapters 7 to 11 and 13 to 15, with FSI lessons 9 to 15</dd></div><div><dt>Southern audio</dt><dd>FSI tapes for lessons 9 and 10. Lessons 11 to 15 are in volume 2, which is unread.</dd></div></dl>
+    </div>
+  </header>
+  <ol class="line"><li class="stop" id="stop-6">
+  <div class="dot" aria-hidden="true">6</div>
+  <div class="body">
+    <div class="head"><h3>Tuy Hòa</h3><span class="unit">Getting around</span></div>
+    <p class="cando">Ask the way, buy a ticket, tell a driver where to go.</p>
+    
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 14: Traffic and Transport</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 10</span> <span class="chip tape">On tape, not downloaded yet</span><span class="gram">giùm · được không? · thêm or lại · approximate numbers</span></li><li><span class="src">Wikivoyage Vietnamese phrasebook</span> <span class="part">Transportation, Directions, Taxi</span> <span class="chip recalled">Section names not re-read today</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-7">
+  <div class="dot" aria-hidden="true">7</div>
+  <div class="body">
+    <div class="head"><h3>Diêu Trì</h3><span class="unit">Shopping and describing</span></div>
+    <p class="cando">Describe what you want, compare items and bargain.</p>
+    
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 13: Shopping</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 11: Colors and Descriptions</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lesson 9</span> <span class="chip tape">On tape, not downloaded yet</span><span class="gram">đó and này · have you ever · verb + thử (try) · superlatives · thì</span></li><li><span class="src">Wikivoyage Vietnamese phrasebook</span> <span class="part">Shopping, Colors</span> <span class="chip recalled">Section names not re-read today</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-8">
+  <div class="dot" aria-hidden="true">8</div>
+  <div class="body">
+    <div class="head"><h3>Quảng Ngãi</h3><span class="unit">A place to stay</span></div>
+    <p class="cando">Book a room, describe a home, report a problem.</p>
+    
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 7: Accommodation</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">Wikivoyage Vietnamese phrasebook</span> <span class="part">Lodging</span> <span class="chip recalled">Section names not re-read today</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-9">
+  <div class="dot" aria-hidden="true">9</div>
+  <div class="body">
+    <div class="head"><h3>Tam Kỳ</h3><span class="unit">Work and study</span></div>
+    <p class="cando">Talk about your job, your studies and your daily routine.</p>
+    
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 9: School and Study</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 10: Occupations</span> <span class="chip titles">Chapter title read, contents not yet</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-10">
+  <div class="dot" aria-hidden="true">10</div>
+  <div class="body">
+    <div class="head"><h3>Đà Nẵng</h3><span class="unit">Weather, plans and the news</span></div>
+    <p class="cando">Talk about the weather and your plans, and follow a simple news item.</p>
+    
+    <ul class="refs"><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 8: Weather</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">Basic Vietnamese</span> <span class="part">Chapter 15: News and the Media</span> <span class="chip titles">Chapter title read, contents not yet</span></li><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Lessons 11 to 15 (volume 2), the rest</span> <span class="chip cut">Audio clips cut and labelled</span><span class="note">Read and cut: 2,675 clips in all. Days, ordering, months, family and dates are already used in stops 2 to 5; the remaining material (visits, trips, hotel rooms) is not yet assigned to a stop.</span></li></ul>
+  </div>
+</li></ol>
+</section><section class="level" id="level-b1" aria-labelledby="h-B1">
+  <header class="lvhead">
+    <div class="tag">B1</div>
+    <div>
+      <h2 id="h-B1">Independent</h2>
+      <p class="stretch">Huế to Vinh · 4 stops · 24 lessons</p>
+      <p class="goal">Follow and tell longer accounts on familiar topics, and complete real tasks in Vietnamese.</p>
+      <dl class="facts"><div><dt>Built on</dt><dd>Intermediate Vietnamese task sets, then the two most concrete chapters of Advanced Vietnamese</dd></div><div><dt>Southern audio</dt><dd>No Southern course audio found for this level.</dd></div></dl>
+    </div>
+  </header>
+  <ol class="line"><li class="stop open" id="stop-11">
+  <div class="dot" aria-hidden="true">11</div>
+  <div class="body">
+    <div class="head"><h3>Huế</h3><span class="unit">Real-life tasks, part 1</span></div>
+    <p class="cando">To be written once the task list is read.</p>
+    
+    <ul class="refs"><li><span class="src">Intermediate Vietnamese: A Task-based Journey</span> <span class="part">First half of the task sets</span> <span class="chip unread">Contents not read yet</span></li></ul>
+  </div>
+</li><li class="stop open" id="stop-12">
+  <div class="dot" aria-hidden="true">12</div>
+  <div class="body">
+    <div class="head"><h3>Đông Hà</h3><span class="unit">Real-life tasks, part 2</span></div>
+    <p class="cando">To be written once the task list is read.</p>
+    
+    <ul class="refs"><li><span class="src">Intermediate Vietnamese: A Task-based Journey</span> <span class="part">Second half of the task sets</span> <span class="chip unread">Contents not read yet</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-13">
+  <div class="dot" aria-hidden="true">13</div>
+  <div class="body">
+    <div class="head"><h3>Đồng Hới</h3><span class="unit">Trips and the coast</span></div>
+    <p class="cando">Read about a destination, follow a travel report, write an itinerary.</p>
+    
+    <ul class="refs"><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapter 3: The Country by the Sea</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Reading: Những vùng biển đẹp nhất Việt Nam. Listening: Du lịch Cát Bà.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-14">
+  <div class="dot" aria-hidden="true">14</div>
+  <div class="body">
+    <div class="head"><h3>Vinh</h3><span class="unit">Health and habits</span></div>
+    <p class="cando">Discuss health, diet and habits, and describe a treatment.</p>
+    
+    <ul class="refs"><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapter 4: Health and Well-being</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Reading: Sức khoẻ tinh thần. Listening: Chế độ ăn chay.</span></li></ul>
+  </div>
+</li></ol>
+</section><section class="level" id="level-b2" aria-labelledby="h-B2">
+  <header class="lvhead">
+    <div class="tag">B2</div>
+    <div>
+      <h2 id="h-B2">Fluent on real topics</h2>
+      <p class="stretch">Thanh Hóa to Hà Nội · 5 stops · 30 lessons</p>
+      <p class="goal">Read, hear and discuss work, the economy, education, society and culture in both accents.</p>
+      <dl class="facts"><div><dt>Built on</dt><dd>Advanced Vietnamese chapters 1, 2 and 5 to 7</dd></div><div><dt>Southern audio</dt><dd>The book&#x27;s own listening sections, in Northern and Southern voices. Not checked.</dd></div></dl>
+    </div>
+  </header>
+  <ol class="line"><li class="stop" id="stop-15">
+  <div class="dot" aria-hidden="true">15</div>
+  <div class="body">
+    <div class="head"><h3>Thanh Hóa</h3><span class="unit">Jobs and the workplace</span></div>
+    <p class="cando">Discuss ways of working and write a job application letter.</p>
+    
+    <ul class="refs"><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapter 1: In the Workplace</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Reading: Chế độ làm việc linh hoạt. Writing: Thư xin việc.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-16">
+  <div class="dot" aria-hidden="true">16</div>
+  <div class="body">
+    <div class="head"><h3>Ninh Bình</h3><span class="unit">School and education</span></div>
+    <p class="cando">Follow a report on schooling and argue which subjects matter.</p>
+    
+    <ul class="refs"><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapter 5: For a Better Education</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Reading: Để trẻ vùng cao được tới trường. Listening: Trường học hạnh phúc.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-17">
+  <div class="dot" aria-hidden="true">17</div>
+  <div class="body">
+    <div class="head"><h3>Nam Định</h3><span class="unit">Money and the economy</span></div>
+    <p class="cando">Read economic news and describe a chart.</p>
+    
+    <ul class="refs"><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapter 2: The Rising Economy</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Reading: Kinh tế Việt Nam sau Covid. Writing: Mô tả biểu đồ.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-18">
+  <div class="dot" aria-hidden="true">18</div>
+  <div class="body">
+    <div class="head"><h3>Phủ Lý</h3><span class="unit">Women in society</span></div>
+    <p class="cando">Discuss equality and stereotypes, and write a short biography.</p>
+    
+    <ul class="refs"><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapter 6: Women in Society</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Listening: Bình đẳng giới từ những điều nhỏ nhất. Writing: Giới thiệu tiểu sử.</span></li></ul>
+  </div>
+</li><li class="stop" id="stop-19">
+  <div class="dot" aria-hidden="true">19</div>
+  <div class="body">
+    <div class="head"><h3>Hà Nội</h3><span class="unit">Culture and heritage</span></div>
+    <p class="cando">Present a folk art or a heritage site and describe a work of art.</p>
+    
+    <ul class="refs"><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapter 7: Culture and Heritages</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Reading: Nghệ thuật biểu diễn dân gian Việt Nam. Listening: Tranh dân gian Đông Hồ.</span></li><li><span class="src">Advanced Vietnamese</span> <span class="part">Chapters 8 and 9</span> <span class="chip unread">Contents not read yet</span><span class="note">Named only in the book&#x27;s appendices</span></li></ul>
+  </div>
+</li></ol>
+</section>
+<section class="sec" aria-labelledby="h-tracks">
+  <h2 id="h-tracks">Running alongside the line</h2>
+  <p>These are not stops. They run in parallel and fill the rest of each ride.</p>
+  <div class="grid"><article class="track"><h3>Tone gym</h3><p class="runs">A0 and A1, with tone pairs continuing into A2</p><p>Five Southern tones, then two-tone words, then the full sound system.</p><ul class="refs"><li><span class="src">FSI Vietnamese Basic Course</span> <span class="part">Pronunciation tapes 1 to 8</span> <span class="chip cut">Audio clips cut and labelled</span><span class="note">Tapes 2, 3 and 5: 333 clips (179 single syllables and 154 two-word phrases). Tapes 1 and 4: 388 vowel and consonant syllables. Tapes 6 and 7: 418 words with endings and vowel combinations. Tape 8 (longer tone sequences) is not cut.</span></li><li><span class="src">Basic Vietnamese</span> <span class="part">Getting Started, sections 1 to 9</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">Alphabet, tone marks, vowels, consonants</span></li></ul></article><article class="track"><h3>Stories</h3><p class="runs">A1 to B1</p><p>A story at the end of every ride, chosen so you already know most of the words.</p><ul class="refs"><li><span class="src">Storybooks Canada, Vietnamese</span> <span class="part">Level 1, 15 stories</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">A1</span></li><li><span class="src">Storybooks Canada, Vietnamese</span> <span class="part">Level 2, 11 stories</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">A2</span></li><li><span class="src">Storybooks Canada, Vietnamese</span> <span class="part">Level 3, 8 stories</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">A2 to B1</span></li><li><span class="src">Storybooks Canada, Vietnamese</span> <span class="part">Levels 4 and 5, 6 stories</span> <span class="chip titles">Chapter title read, contents not yet</span><span class="note">B1</span></li></ul></article><article class="track"><h3>Watch shelf</h3><p class="runs">All levels</p><p>Chosen YouTube videos in the official player, counted toward your input hours.</p></article><article class="track"><h3>Look-up and review</h3><p class="runs">All levels</p><p>Tap-to-translate and extra example sentences, from the Kaikki dictionary and Tatoeba.</p></article></div>
+</section>
+<section class="sec" aria-labelledby="h-gaps">
+  <h2 id="h-gaps">Gaps and unchecked parts</h2>
+  <ul class="gaps"><li><span class="where">A0</span><span>Both stops are built: 29 lessons on tones, tone marks, every letter, the final consonants, the short vowels and the vowel combinations. Left out: 14 printed words whose recording did not pass a check (among them ít, bác and lụa), the drills that exist only on tape, the second speaker of the qu- drill, and two-syllable tone practice (tape 5, cut but unused here). No Vietnamese speaker has checked the clips by ear.</span></li><li><span class="where">A1</span><span>All five stops are built: 44 lessons, the last of each stop a checkpoint, followed by one A1 review of 30 questions that mixes all five stops. Still missing: a recording of September, any present-day wording for dates (the tapes say mười lăm tây), and review by a Vietnamese speaker.</span></li><li><span class="where">A2, stops 8 to 10</span><span>FSI volume 2 is now read and cut, but only its A1 topics are used. The rest is not yet assigned to stops.</span></li><li><span class="where">B1, stops 11 and 12</span><span>The intermediate book&#x27;s task list is unread, so these two stops have no themes yet. Reading it means downloading its files.</span></li><li><span class="where">B2</span><span>One book carries the whole level, and no graded stories exist past B1. Extra input here has to come from YouTube and from stories written for the app.</span></li><li><span class="where">B1 and B2</span><span>No Southern course audio. FSI stops at about A2; Advanced Vietnamese says it mixes Northern and Southern voices.</span></li><li><span class="where">All stops</span><span>Only chapter titles have been read for the two Michigan State books. Whether a chapter fits its stop is unconfirmed until it is converted.</span></li><li><span class="where">A1 and A2</span><span>Basic Vietnamese&#x27;s accent is unchecked, and FSI&#x27;s vocabulary dates from 1967. Both need Southern, present-day wording checked by a Vietnamese speaker.</span></li><li><span class="where">Stories</span><span>The stories are translated children&#x27;s tales, so their words overlap only partly with the lessons.</span></li></ul>
+</section>
+<section class="sec" aria-labelledby="h-sources">
+  <h2 id="h-sources">Sources</h2>
+  <div class="grid"><article class="source"><h3><a href="https://openbooks.lib.msu.edu/vietnamese/">Basic Vietnamese</a></h3><p class="runs">Tung Hoang, Michigan State University</p>
+<dl class="facts"><div><dt>Level, in its own words</dt><dd>True novice to Novice High or Intermediate Low (ACTFL), by its own description</dd></div><div><dt>Contents</dt><dd>9 pronunciation sections and 15 chapters, each with conversation, vocabulary, grammar and practice</dd></div><div><dt>Accent</dt><dd>Not checked</dd></div><div><dt>Audio</dt><dd>The book says it has multimedia made with native speakers. Not checked.</dd></div><div><dt>Licence</dt><dd>CC BY-NC</dd></div><div><dt>What was checked</dt><dd>Contents list read on 2026-12-28</dd></div></dl></article><article class="source"><h3><a href="https://fsi-languages.yojik.eu/languages/FSI/fsi-vietnamese">FSI Vietnamese Basic Course</a></h3><p class="runs">Foreign Service Institute, 1967</p>
+<dl class="facts"><div><dt>Level, in its own words</dt><dd>None stated</dd></div><div><dt>Contents</dt><dd>Pronunciation guide with 8 tapes; volume 1 has lessons 1 to 10; volume 2 has lessons 11 to 15</dd></div><div><dt>Accent</dt><dd>Southern (Sài Gòn), stated in the pronunciation guide</dd></div><div><dt>Audio</dt><dd>Native-speaker tapes for every lesson. Lessons 1 to 8 and 11 to 15 and the tone drills are cut; lessons 9 and 10 are not downloaded.</dd></div><div><dt>Licence</dt><dd>Public domain (US government)</dd></div><div><dt>What was checked</dt><dd>Volume 1 contents pages read from the scan. Volume 2, lessons 11 to 15: every page read once and compared with the Mac&#x27;s text recognition.</dd></div></dl></article><article class="source"><h3><a href="https://en.wikivoyage.org/wiki/Vietnamese_phrasebook">Wikivoyage Vietnamese phrasebook</a></h3><p class="runs">Wikivoyage contributors</p>
+<dl class="facts"><div><dt>Level, in its own words</dt><dd>None stated</dd></div><div><dt>Contents</dt><dd>Travel phrases by situation</dd></div><div><dt>Accent</dt><dd>Southern pronunciation, by its own statement</dd></div><div><dt>Audio</dt><dd>None</dd></div><div><dt>Licence</dt><dd>CC BY-SA</dd></div><div><dt>What was checked</dt><dd>Read earlier in this project. The site refused automated reading on 2026-12-28, so section names follow the standard phrasebook layout.</dd></div></dl></article><article class="source"><h3><a href="https://sites.google.com/view/vietoer/the-book">Intermediate Vietnamese: A Task-based Journey</a></h3><p class="runs">Viet-OER (Sakach, Nguyen, Phung, Nguyen)</p>
+<dl class="facts"><div><dt>Level, in its own words</dt><dd>Intermediate</dd></div><div><dt>Contents</dt><dd>Task sets in modules, latest version dated 10 January 2025. Module list not read.</dd></div><div><dt>Accent</dt><dd>Not checked</dd></div><div><dt>Audio</dt><dd>Not checked</dd></div><div><dt>Licence</dt><dd>CC BY-NC-SA 4.0</dd></div><div><dt>What was checked</dt><dd>Book page read on 2026-12-28. The file store refused automated reading, so the task list is unread.</dd></div></dl></article><article class="source"><h3><a href="https://openbooks.lib.msu.edu/advancedvietnamese/">Advanced Vietnamese</a></h3><p class="runs">Tung Hoang, Michigan State University</p>
+<dl class="facts"><div><dt>Level, in its own words</dt><dd>Intermediate Mid to High (ACTFL), by its own description</dd></div><div><dt>Contents</dt><dd>7 chapters listed, each with reading, listening, speaking and writing. Its appendices refer to chapters 8 and 9.</dd></div><div><dt>Accent</dt><dd>Northern and Southern, by its own description</dd></div><div><dt>Audio</dt><dd>Listening sections with transcripts. Not checked.</dd></div><div><dt>Licence</dt><dd>CC BY-NC</dd></div><div><dt>What was checked</dt><dd>Contents list read on 2026-12-28</dd></div></dl></article><article class="source"><h3><a href="https://storybookscanada.ca/stories/vi/">Storybooks Canada, Vietnamese</a></h3><p class="runs">Storybooks Canada, from the African Storybook collection</p>
+<dl class="facts"><div><dt>Level, in its own words</dt><dd>Its own levels 1 to 5, by story length</dd></div><div><dt>Contents</dt><dd>40 stories: 15 at level 1, 11 at level 2, 8 at level 3, 4 at level 4, 2 at level 5</dd></div><div><dt>Accent</dt><dd>Not checked</dd></div><div><dt>Audio</dt><dd>Not checked</dd></div><div><dt>Licence</dt><dd>Creative Commons, set per story</dd></div><div><dt>What was checked</dt><dd>Story list read and counted on 2026-12-28</dd></div></dl></article></div>
+</section>
+<footer class="small">Level bands (A0 to B2) are an estimate made for this app. None of the sources labels itself with these levels. Stations are real stops on the North–South railway, listed south to north from general knowledge of the line. The two A0 stops, Bến Thành and Chợ Lớn, are not on the railway: they are the market district and the old Chinese quarter of Sài Gòn, used here as the places you set out from. Unit themes and can-do lines are written for this app. The A0 stops and stops 1 to 5 are built from the FSI recordings; for the other stops only chapter titles have been read. Updated 2026-12-30.</footer>
+</main>
+</body>
+</html>

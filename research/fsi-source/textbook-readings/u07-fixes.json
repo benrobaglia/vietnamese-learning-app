@@ -1,0 +1,56 @@
+{
+ "use": {
+  "Cuôn đó hay hơn.": "Cuốn đó hay hơn.",
+  "Cơ-Quan Viện-Trợ Mỹ lớn hơn Sở Thong-tin Hoa-Kỳ.": "Cơ-Quan Viện-Trợ Mỹ lớn hơn Sở Thông-tin Hoa-Kỳ."
+ },
+ "drop": [
+  "một trăm hai mươi (or chục)",
+  "...",
+  "Dạ có. ... Dạ đây. Cái nầy một trăm tám chục đồng. Cái nầy một trăm rưỡi.",
+  "Dạ (tôi ở) khách-sạn Caravelle.",
+  "Dạ (tôi muốn kiếm) đường Gia-Long.",
+  "Dạ (tôi định mượn ở) thư-viện Lincoln.",
+  "Dạ (tôi định đi ăn ở) nhà hàng Thanh-Thế.",
+  "Dạ (tôi muốn kiếm) nhà thương Grall.",
+  "Dạ (tôi ở) đường Lê-Lợi.",
+  "Dạ (tôi muốn đi lại) Sứ-Quán Mỹ.",
+  "Dạ (tôi muốn ăn ở) tiệm ăn Ngọc-Lan-Đình.",
+  "Dạ (tôi thấy cái đó ở) đường Tự-Do."
+ ],
+ "respell": {
+  "cảm": "cám",
+  "này": "nầy",
+  "từ": "tự",
+  "lẻ": "lẽ",
+  "gửi": "gởi"
+ },
+ "aliases": {
+  "quay": "coi",
+  "diem": "dien",
+  "tri": "chi",
+  "gui": "goi",
+  "tim": "tiem",
+  "go": "goi",
+  "ral": "grall"
+ },
+ "en": {
+  "Cây nầy giá sáu chục đồng.": "This one costs sixty piasters.",
+  "Cái nầy giá bốn chục đồng.": "This one costs forty piasters.",
+  "Tờ nầy giá hai chục đồng.": "This one costs twenty piasters.",
+  "Chiếc nầy giá chín chục đồng.": "This one costs ninety piasters.",
+  "Cuốn nầy giá năm chục đồng.": "This one costs fifty piasters.",
+  "Cái nầy giá tám chục đồng.": "This one costs eighty piasters.",
+  "Cây nầy giá bảy chục đồng.": "This one costs seventy piasters.",
+  "Tờ nầy giá ba chục đồng.": "This one costs thirty piasters.",
+  "Cuốn đó giá ba trăm rưỡi.": "That one costs 350.",
+  "Cái nầy giá bảy trăm rưỡi.": "This one costs 750.",
+  "Cây đó giá hai trăm rưỡi.": "That one costs 250.",
+  "Cái đó giá chín trăm rưỡi.": "That one costs 950.",
+  "Tờ nầy giá một trăm rưỡi.": "This one costs 150.",
+  "Cái đó giá tám trăm rưỡi.": "That one costs 850.",
+  "Cuốn nầy giá bốn trăm rưỡi.": "This one costs 450.",
+  "Cây nầy giá năm trăm rưỡi.": "This one costs 550.",
+  "sáu mươi": "60",
+  "ba khách-sạn": "three hotels"
+ }
+}

@@ -1,0 +1,2633 @@
+[
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "đến hồi nào",
+  "en": "'arrived when?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "đi hồi nào",
+  "en": "'went when?'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "đến hôm qua",
+  "en": "'arrived yesterday'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "word",
+  "vi": "mới",
+  "en": "'just'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "mới đến hôm qua",
+  "en": "'just arrived yesterday'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "mới đi hôm qua",
+  "en": "'just went yesterday'",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Tôi mới đến.",
+  "en": "'I just arrived'.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Grammar Notes",
+  "kind": "sentence",
+  "vi": "Ông Hải mới đi.",
+  "en": "'Mr. Hai just went'. or 'Mr. Hai just left'.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông tên gì?",
+  "en": "Excuse me. What's yourᵐ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xin lỗi bà. Bà tên gì?",
+  "en": "Excuse me. What's yourʷ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 42,
+  "section": "Drill A",
+  "kind": "sentence",
+  "vi": "Xin lỗi cô. Cô tên gì?",
+  "en": "Excuse me. What's yourᵍ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông tên gì?",
+  "en": "What's yourᵐ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông nói gì?",
+  "en": "What are youᵐ saying?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Bà nói gì?",
+  "en": "What are youʷ saying?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Bà học gì?",
+  "en": "What are youʷ studying?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Cô học gì?",
+  "en": "What are youᵍ studying?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Cô nói gì?",
+  "en": "What are youᵍ saying?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông nói gì?",
+  "en": "What are youᵐ saying?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill B",
+  "kind": "sentence",
+  "vi": "Ông học gì?",
+  "en": "What are youᵐ studying?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi tên là Hải. Còn ông, ông tên gì?",
+  "en": "My name's Hai. What's yourᵐ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi tên là Đoàn. Còn bà, bà tên gì?",
+  "en": "My name's Doan. What's yourʷ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi tên là Phương. Còn cô, cô tên gì?",
+  "en": "My name's Phương. What's yourᵍ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi tên là Liên. Còn ông, ông tên gì?",
+  "en": "My name's Lien. What's yourᵐ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi tên là Đoàn. Còn cô, cô tên gì?",
+  "en": "My name's Doan. What's yourᵍ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 43,
+  "section": "Drill C",
+  "kind": "sentence",
+  "vi": "Tôi tên là Phương. Còn ông, ông tên gì?",
+  "en": "My name's Phuong. What's yourᵐ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Mỹ, phải không?",
+  "en": "You'reᵐ an American, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Anh, phải không?",
+  "en": "You'reᵐ English, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Việt, phải không?",
+  "en": "You'reᵐ Vietnamese, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Pháp, phải không?",
+  "en": "You'reᵐ French, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Tàu, phải không?",
+  "en": "You'reᵐ Chinese, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Bắc, phải không?",
+  "en": "You'reᵐ a Northern [Vietnamese], aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Trung, phải không?",
+  "en": "You'reᵐ a Central [Vietnamese], aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Nam, phải không?",
+  "en": "You'reᵐ a Southern [Vietnamese], aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Sài-gòn, phải không?",
+  "en": "You'reᵐ from Saigon, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Huế, phải không?",
+  "en": "You'reᵐ from Hue, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill D",
+  "kind": "sentence",
+  "vi": "Ông là người Hà-nội, phải không?",
+  "en": "You'reᵐ from Hanoi, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Việt-Nam hồi nào?",
+  "en": "When did youᵐ arrive in Vietnam?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Mỹ hồi nào?",
+  "en": "When did youᵐ arrive in America?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Sài-gòn hồi nào?",
+  "en": "When did youᵐ arrive in Saigon?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Huế hồi nào?",
+  "en": "When did youᵐ arrive in Hue?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Đà-Nẵng hồi nào?",
+  "en": "When did youᵐ arrive in Da-Nang?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 44,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Đà-Lạt hồi nào?",
+  "en": "When did youᵐ arrive in Da-Lat?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Nha-Trang hồi nào?",
+  "en": "When did youᵐ arrive in Nha-Trang?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Biên-Hòa hồi nào?",
+  "en": "When did youᵐ arrive in Bien-Hoa?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Hoa-Thịnh-Đốn hồi nào?",
+  "en": "When did youᵐ arrive in Washington?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Nữu-Ước hồi nào?",
+  "en": "When did youᵐ arrive in New York?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill E",
+  "kind": "sentence",
+  "vi": "Ông đến Cựu-Kim-Sơn hồi nào?",
+  "en": "When did youᵐ arrive in San Francisco?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Trung.",
+  "en": "I'm a Central Vietnamese.",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Huế",
+  "en": null,
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Huế, phải không?",
+  "en": "You'reᵐ from Huế, aren't you?",
+  "pair": 1,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Nam.",
+  "en": "I'm a Southern Vietnamese.",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Sài-gòn",
+  "en": null,
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Sài-gòn, phải không?",
+  "en": "You'reᵐ from Saigon, aren't you?",
+  "pair": 2,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Bắc.",
+  "en": "I'm a Northern Vietnamese.",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Hà-nội",
+  "en": null,
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Hà-nội, phải không?",
+  "en": "You'reᵐ from Hanoi, aren't you?",
+  "pair": 3,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Việt.",
+  "en": "I'm Vietnamese.",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Trung",
+  "en": null,
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Trung, phải không?",
+  "en": "You'reᵐ a Central Vietnamese, aren't you?",
+  "pair": 4,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Nam.",
+  "en": "I'm a Southern Vietnamese.",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Biên-Hòa",
+  "en": null,
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Biên-Hòa, phải không?",
+  "en": "You'reᵐ from Bien-Hoa, aren't you?",
+  "pair": 5,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Việt.",
+  "en": "I'm Vietnamese.",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Nam",
+  "en": null,
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 45,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Nam, phải không?",
+  "en": "You'reᵐ a Southern Vietnamese, aren't you?",
+  "pair": 6,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Trung.",
+  "en": "I'm a Central Vietnamese.",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Đà-Nẵng",
+  "en": null,
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Đà-Nẵng, phải không?",
+  "en": "You'reᵐ from Da-Nang, aren't you?",
+  "pair": 7,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Việt.",
+  "en": "I'm Vietnamese.",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Bắc",
+  "en": null,
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Bắc, phải không?",
+  "en": "You'reᵐ a Northern Vietnamese, aren't you?",
+  "pair": 8,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Tôi là người Trung.",
+  "en": "I'm a Central Vietnamese.",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "cue",
+  "vi": "Nha-Trang",
+  "en": null,
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill F",
+  "kind": "sentence",
+  "vi": "Ông là người Nha-Trang, phải không?",
+  "en": "You'reᵐ from Nha-Trang, aren't you?",
+  "pair": 9,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Tôi mới đến hôm qua.",
+  "en": "I just arrived yesterday.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Tôi mới đến tuần trước.",
+  "en": "I just arrived last week.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Tôi mới đến tháng trước.",
+  "en": "I just arrived last month.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Tôi mới đến năm ngoái.",
+  "en": "I just arrived last year.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 46,
+  "section": "Drill G",
+  "kind": "sentence",
+  "vi": "Tôi mới đến hôm nay.",
+  "en": "I just arrived today.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà băng hôm qua.",
+  "en": "I went to the bank yesterday.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đi lại nhà băng hôm qua.",
+  "en": "I just went to the bank yesterday.",
+  "pair": 10,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đến Việt-Nam hôm qua.",
+  "en": "I arrived in Vietnam yesterday.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đến Việt-Nam hôm qua.",
+  "en": "I just arrived in Viet-Nam yesterday.",
+  "pair": 11,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đi lại trường hôm nay.",
+  "en": "I went to the school today.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đi lại trường hôm nay.",
+  "en": "I just went to the school today.",
+  "pair": 12,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đến Sài-gòn tháng trước.",
+  "en": "I arrived in Saigon last month.",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đến Sài-gòn tháng trước.",
+  "en": "I just arrived in Saigon last month.",
+  "pair": 13,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đi lại khách-sạn Majestic tuần trước.",
+  "en": "I went to the Majestic Hotel last week.",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đi lại khách-sạn Majestic tuần trước.",
+  "en": "I just went to the Majestic Hotel last week.",
+  "pair": 14,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đến Mỹ năm ngoái.",
+  "en": "I arrived in America last year.",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đến Mỹ năm ngoái.",
+  "en": "I just arrived in America last year.",
+  "pair": 15,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà giây thép hôm qua.",
+  "en": "I went to the post office yesterday.",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đi lại nhà giây thép hôm qua.",
+  "en": "I just went to the post office yesterday.",
+  "pair": 16,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đến Đà-Nẵng tháng trước.",
+  "en": "I arrived in Da-Nang last month.",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đến Đà-Nẵng tháng trước.",
+  "en": "I just arrived in Da-Nang last month.",
+  "pair": 17,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà băng tuần trước.",
+  "en": "I went to the bank last week.",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 47,
+  "section": "Drill H",
+  "kind": "sentence",
+  "vi": "Tôi mới đi lại nhà băng tuần trước.",
+  "en": "I just went to the bank last week.",
+  "pair": 18,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến tuần trước, phải không?",
+  "en": "Youᵐ arrived last week, didn't you?",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hôm qua",
+  "en": "yesterday",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến hôm qua.",
+  "en": "No. I just arrived yesterday.",
+  "pair": 19,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến năm ngoái, phải không?",
+  "en": "Youᵐ arrived last year, didn't you?",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "tháng trước",
+  "en": null,
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến tháng trước.",
+  "en": "No. I just arrived last month.",
+  "pair": 20,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến tuần trước, phải không?",
+  "en": "Youᵐ arrived last week, didn't you?",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hôm qua",
+  "en": null,
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến hôm qua.",
+  "en": "No. I just arrived yesterday.",
+  "pair": 21,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến hôm qua, phải không?",
+  "en": "Youᵐ arrived yesterday, didn't you?",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hôm nay",
+  "en": null,
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến hôm nay.",
+  "en": "No. I just arrived today.",
+  "pair": 22,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến tháng trước, phải không?",
+  "en": "Youᵐ arrived last month, didn't you?",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "tuần trước",
+  "en": null,
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến tuần trước.",
+  "en": "No. I just arrived last week.",
+  "pair": 23,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến tháng trước, phải không?",
+  "en": "Youᵐ arrived last month, didn't you?",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hôm qua",
+  "en": null,
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến hôm qua.",
+  "en": "No. I just arrived yesterday.",
+  "pair": 24,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến tuần trước, phải không?",
+  "en": "Youᵐ arrived last week, didn't you?",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hôm nay",
+  "en": null,
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến hôm nay.",
+  "en": "No. I just arrived today.",
+  "pair": 25,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến năm ngoái, phải không?",
+  "en": "Youᵐ arrived last year, didn't you?",
+  "pair": 26,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "tháng trước",
+  "en": null,
+  "pair": 26,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến tháng trước.",
+  "en": "No. I just arrived last month.",
+  "pair": 26,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Ông đến tháng trước, phải không?",
+  "en": "Youᵐ arrived last month, didn't you?",
+  "pair": 27,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "cue",
+  "vi": "hôm nay",
+  "en": null,
+  "pair": 27,
+  "unclear": []
+ },
+ {
+  "page": 48,
+  "section": "Drill I",
+  "kind": "sentence",
+  "vi": "Dạ không phải. Tôi mới đến hôm nay.",
+  "en": "No. I just arrived today.",
+  "pair": 27,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông Hải nói tiếng Anh giỏi lắm!",
+  "en": "Mr. Hai speaks English very well!",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cô Liên nói tiếng Anh giỏi lắm!",
+  "en": "Miss Lien speaks English very well!",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cô Liên nói tiếng Tàu giỏi lắm!",
+  "en": "Miss Lien speaks Chinese very well!",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Bà Phương nói tiếng Tàu giỏi lắm!",
+  "en": "Mrs. Phuong speaks Chinese very well!",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Bà Phương nói tiếng Pháp giỏi lắm!",
+  "en": "Mrs. Phuong speaks French very well!",
+  "pair": null,
+  "unclear": [
+   "lắm"
+  ]
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cô Johnson nói tiếng Pháp giỏi lắm!",
+  "en": "Miss Johnson speaks French very well!",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Cô Johnson nói tiếng Việt giỏi lắm!",
+  "en": "Miss Johnson speaks Vietnamese very well!",
+  "pair": null,
+  "unclear": [
+   "giỏi"
+  ]
+ },
+ {
+  "page": 49,
+  "section": "Drill J",
+  "kind": "sentence",
+  "vi": "Ông Smith nói tiếng Việt giỏi lắm!",
+  "en": "Mr. Smith speaks Vietnamese very well!",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi nói tiếng Việt.",
+  "en": "I speak Vietnamese.",
+  "pair": 28,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng nói tiếng Việt.",
+  "en": "I speak Vietnamese, too.",
+  "pair": 28,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Pháp.",
+  "en": "I study French.",
+  "pair": 29,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng học tiếng Pháp.",
+  "en": "I study French, too.",
+  "pair": 29,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà giây thép.",
+  "en": "I am going to the post office.",
+  "pair": 30,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng đi lại nhà giây thép.",
+  "en": "I'm going to the post office, too.",
+  "pair": 30,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi nói tiếng Anh.",
+  "en": "I speak English.",
+  "pair": 31,
+  "unclear": []
+ },
+ {
+  "page": 49,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng nói tiếng Anh.",
+  "en": "I speak English, too.",
+  "pair": 31,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi là người Mỹ.",
+  "en": "I'm an American.",
+  "pair": 32,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng là người Mỹ.",
+  "en": "I'm an American, too.",
+  "pair": 32,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi tên là Phương.",
+  "en": "My name is Phương.",
+  "pair": 33,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng tên là Phương.",
+  "en": "My name is Phuong, too.",
+  "pair": 33,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi nói tiếng Tàu.",
+  "en": "I speak Chinese.",
+  "pair": 34,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng nói tiếng Tàu.",
+  "en": "I speak Chinese, too.",
+  "pair": 34,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi lại tiệm ăn Ngọc-Lan-Đình.",
+  "en": "I'm going to the Ngoc-Lan-Dinh Restaurant.",
+  "pair": 35,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng lại tiệm ăn Ngọc-Lan-Đình.",
+  "en": "I'm going to the Ngoc-Lan-Din Restaurant, too.",
+  "pair": 35,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Việt ở Mỹ.",
+  "en": "I studied Vietnamese in America.",
+  "pair": 36,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill K",
+  "kind": "sentence",
+  "vi": "Tôi cũng học tiếng Việt ở Mỹ.",
+  "en": "I studied Vietnamese in America, too.",
+  "pair": 36,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở đâu?",
+  "en": "Where did youᵐ study Vietnamese?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Bà học tiếng Anh ở đâu?",
+  "en": "Where did youʷ study English?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Đoàn học tiếng Pháp ở đâu?",
+  "en": "Where did Mr. Doan study French?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Bà Liên học tiếng Tàu ở đâu?",
+  "en": "Where did Mrs. Lien study Chinese?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô Phương học tiếng Anh ở đâu?",
+  "en": "Where did Miss Phuong study English?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Ông Johnson học tiếng Việt ở đâu?",
+  "en": "Where did Mr. Johnson study Vietnamese?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Bà Hải học tiếng Pháp ở đâu?",
+  "en": "Where did Mrs. Hai study French?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 50,
+  "section": "Drill L",
+  "kind": "sentence",
+  "vi": "Cô Đoàn học tiếng Tàu ở đâu?",
+  "en": "Where did Miss Doan study Chinese?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Anh ở Việt-Nam.",
+  "en": "I studied English in Vietnam.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Pháp ở Mỹ.",
+  "en": "I studied French in America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiêng Tàu ở Anh.",
+  "en": "I studied Chinese in England.",
+  "pair": null,
+  "unclear": [
+   "tiêng"
+  ]
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Việt ở Mỹ.",
+  "en": "I studied Vietnamese in America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Anh ở Pháp.",
+  "en": "I studied English in France.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Bắc ở Nửu-Ước.",
+  "en": "I studied Northern Vietnamese in New York.",
+  "pair": null,
+  "unclear": [
+   "Nửu"
+  ]
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Pháp ở Anh.",
+  "en": "I studied French in England.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill M",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Nam ở Sài-gòn.",
+  "en": "I studied Southern Vietnamese in Saigon.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở đâu?",
+  "en": "Where did youᵐ study Vietnamese?",
+  "pair": 37,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Mỹ",
+  "en": null,
+  "pair": 37,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Việt) ở Mỹ.",
+  "en": "I studied (Vietnamese) in America.",
+  "pair": 37,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Anh ở đâu?",
+  "en": "Where did youᵐ study English?",
+  "pair": 38,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Pháp",
+  "en": null,
+  "pair": 38,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Anh) ở Pháp.",
+  "en": "I studied (English) in France.",
+  "pair": 38,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Pháp ở đâu?",
+  "en": "Where did youᵐ study French?",
+  "pair": 39,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Việt-Nam",
+  "en": null,
+  "pair": 39,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Pháp) ở Việt-Nam.",
+  "en": "I studied (French) in Vietnam.",
+  "pair": 39,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Tàu ở đâu?",
+  "en": "Where did youᵐ study Chinese?",
+  "pair": 40,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Mỹ",
+  "en": null,
+  "pair": 40,
+  "unclear": []
+ },
+ {
+  "page": 51,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Tàu) ở Mỹ.",
+  "en": "I studied (Chinese) in America.",
+  "pair": 40,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở đâu?",
+  "en": "Where did youᵐ study Vietnamese?",
+  "pair": 41,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Anh",
+  "en": null,
+  "pair": 41,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Việt) ở Anh.",
+  "en": "I studied (Vietnamese) in England.",
+  "pair": 41,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Pháp ở đâu?",
+  "en": "Where did youᵐ study French?",
+  "pair": 42,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Mỹ",
+  "en": null,
+  "pair": 42,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Pháp) ở Mỹ.",
+  "en": "I studied (French) in America.",
+  "pair": 42,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Tàu ở đâu?",
+  "en": "Where did youᵐ study Chinese?",
+  "pair": 43,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Pháp",
+  "en": null,
+  "pair": 43,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Tàu) ở Pháp.",
+  "en": "I studied (Chinese) in France.",
+  "pair": 43,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Anh ở đâu?",
+  "en": "Where did youᵐ study English?",
+  "pair": 44,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Việt-Nam",
+  "en": null,
+  "pair": 44,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Anh) ở Việt-Nam.",
+  "en": "I studied (English) in Vietnam.",
+  "pair": 44,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Anh ở đâu?",
+  "en": "Where did youᵐ study English?",
+  "pair": 45,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "cue",
+  "vi": "Mỹ",
+  "en": null,
+  "pair": 45,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill N",
+  "kind": "sentence",
+  "vi": "Tôi học (tiếng Anh) ở Mỹ.",
+  "en": "I studied (English) in America.",
+  "pair": 45,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi học ở Mỹ.",
+  "en": "I studied in America.",
+  "pair": 46,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi học ở Mỹ. Còn ông, ông học ở đâu?",
+  "en": "I studied in America. And where did youᵐ study?",
+  "pair": 46,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi tên là Đoàn.",
+  "en": "My name is Doan.",
+  "pair": 47,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi tên là Đoàn. Còn ông, ông tên gì?",
+  "en": "My name is Doan. And what's yourᵐ name?",
+  "pair": 47,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà băng.",
+  "en": "I'm going to the bank.",
+  "pair": 48,
+  "unclear": []
+ },
+ {
+  "page": 52,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà băng. Còn ông, ông đi đâu?",
+  "en": "I'm going to the bank. And where are youᵐ going?",
+  "pair": 48,
+  "unclear": [
+   "băng"
+  ]
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi học ở Huế.",
+  "en": "I'm studying in Hue.",
+  "pair": 49,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi học ở Huế. Còn ông, ông học ở đâu?",
+  "en": "I'm studying in Hue. And where are youᵐ studying?",
+  "pair": 49,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi mới đến Việt-Nam hôm qua.",
+  "en": "I just arrived in Vietnam yesterday.",
+  "pair": 50,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi mới đến Việt-Nam hôm qua. Còn ông, ông đến Việt-Nam hồi nào?",
+  "en": "I just arrived in Viet-Nam yesterday. And when did youᵐ arrive in Viet-Nam?",
+  "pair": 50,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Việt.",
+  "en": "I'm studying Vietnamese.",
+  "pair": 51,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Việt. Còn ông, ông học gì?",
+  "en": "I'm studying Vietnamese. And what are youᵐ studying?",
+  "pair": 51,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đến Sài-gòn tháng trước.",
+  "en": "I arrived in Saigon last month.",
+  "pair": 52,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đến Sài-gòn tháng trước. Còn ông, ông đến Sài-gòn hồi nào?",
+  "en": "I arrived in Saigon last month. And when did youᵐ arrive in Saigon?",
+  "pair": 52,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà ga.",
+  "en": "I'm going to the railroad station.",
+  "pair": 53,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà ga. Còn ông, ông đi đâu?",
+  "en": "I'm going to the railroad station. And where are youᵐ going?",
+  "pair": 53,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đi Huế.",
+  "en": "I'm going to Hue.",
+  "pair": 54,
+  "unclear": []
+ },
+ {
+  "page": 53,
+  "section": "Drill O",
+  "kind": "sentence",
+  "vi": "Tôi đi Huế. Còn ông, ông đi đâu?",
+  "en": "I'm going to Hue. And where are youᵐ going?",
+  "pair": 54,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi học ở Pháp.",
+  "en": "I studied in France.",
+  "pair": 55,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông học ở đâu?",
+  "en": "Where did youᵐ study?",
+  "pair": 55,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi học ở Pháp.",
+  "en": "I studied in France.",
+  "pair": 55,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi tên Hải.",
+  "en": "My name is Hai.",
+  "pair": 56,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông tên gì?",
+  "en": "What's yourᵐ name?",
+  "pair": 56,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi mới đến hôm qua.",
+  "en": "I just arrived yesterday.",
+  "pair": 57,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đến hồi nào?",
+  "en": "When did youᵐ arrive?",
+  "pair": 57,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi lại tuần trước.",
+  "en": "I went last week.",
+  "pair": 58,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông lại hồi nào?",
+  "en": "When did youᵐ go?",
+  "pair": 58,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi học ở Mỹ.",
+  "en": "I studied in America.",
+  "pair": 59,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông học ở đâu?",
+  "en": "Where did youᵐ study?",
+  "pair": 59,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi đến năm ngoái.",
+  "en": "I arrived last year.",
+  "pair": 60,
+  "unclear": [
+   "năm"
+  ]
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đến hồi nào?",
+  "en": "When did youᵐ arrive?",
+  "pair": 60,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà ga.",
+  "en": "I'm going to the railroad station.",
+  "pair": 61,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi đâu đó?",
+  "en": "Where are youᵐ going?",
+  "pair": 61,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi tên (là) Đoàn.",
+  "en": "My name is Đoan.",
+  "pair": 62,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông tên gì?",
+  "en": "What's yourᵐ name?",
+  "pair": 62,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà thương Grall.",
+  "en": "I'm going to Grall Hospital.",
+  "pair": 63,
+  "unclear": []
+ },
+ {
+  "page": 54,
+  "section": "Drill P",
+  "kind": "sentence",
+  "vi": "Ông đi đâu đó?",
+  "en": "Where are youᵐ going?",
+  "pair": 63,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi tên Hải.",
+  "en": "My name is Hai.",
+  "pair": 64,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông tên gì?",
+  "en": "Excuse me. What is yourᵐ name?",
+  "pair": 64,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi tên Hải.",
+  "en": "My name is Hai.",
+  "pair": 64,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi học tiếng Anh.",
+  "en": "I'm studying English.",
+  "pair": 65,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông học gì?",
+  "en": "Excuse me. What are youᵐ studying?",
+  "pair": 65,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi học tiếng Anh.",
+  "en": "I'm studying English.",
+  "pair": 65,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà ga.",
+  "en": "I'm going to the station.",
+  "pair": 66,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông đi đâu?",
+  "en": "Excuse me. Where are youᵐ going?",
+  "pair": 66,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi đi lại nhà ga.",
+  "en": "I'm going to the station.",
+  "pair": 66,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi học ở Mỹ.",
+  "en": "I studied in America.",
+  "pair": 67,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông học ở đâu?",
+  "en": "Excuse me. Where did youᵐ study?",
+  "pair": 67,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi học ở Mỹ.",
+  "en": "I studied in America.",
+  "pair": 67,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi đến hôm qua.",
+  "en": "I arrived yesterday.",
+  "pair": 68,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông đến hồi nào?",
+  "en": "Excuse me. When did youᵐ arrive?",
+  "pair": 68,
+  "unclear": []
+ },
+ {
+  "page": 55,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi đến hôm qua.",
+  "en": "I arrived yesterday.",
+  "pair": 68,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi tên Phương.",
+  "en": "My name is Phuong.",
+  "pair": 69,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông tên gì?",
+  "en": "Excuse me. What is yourᵐ name?",
+  "pair": 69,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi tên Phương.",
+  "en": "My name is Phuong.",
+  "pair": 69,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi đi lại nhà giây thép.",
+  "en": "I'm going to the post office.",
+  "pair": 70,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông đi đâu?",
+  "en": "Excuse me. Where are youᵐ going?",
+  "pair": 70,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi đi lại nhà giây thép.",
+  "en": "I'm going to the post office.",
+  "pair": 70,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi đến tuần trước.",
+  "en": "I arrived last week.",
+  "pair": 71,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông đến hồi nào?",
+  "en": "Excuse me. When did youᵐ arrive?",
+  "pair": 71,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi đến tuần trước.",
+  "en": "I arrived last week.",
+  "pair": 71,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Tôi học ở Việt-Nam.",
+  "en": "I studied in Viet-Nam.",
+  "pair": 72,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Xin lỗi ông. Ông học ở đâu?",
+  "en": "Excuse me. Where did youᵐ study?",
+  "pair": 72,
+  "unclear": []
+ },
+ {
+  "page": 56,
+  "section": "Drill Q",
+  "kind": "sentence",
+  "vi": "Dạ tôi học ở Việt-Nam.",
+  "en": "I studied in Vietnam.",
+  "pair": 72,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào cô.",
+  "en": "Hello [youᵍ].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông.",
+  "en": "Hello [youᵐ].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cô mới đến, phải không?",
+  "en": "Youᵍ just arrived, didn't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Còn ông, ông đến hồi nào?",
+  "en": "Yes. And when did youᵐ arrive?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi cũng mới đến.",
+  "en": "I just arrived, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Đó là cô Smith, phải không?",
+  "en": "That's Miss Smith, isn't it?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. Ồ, dạ không! Đó không phải là cô Smith. Đó là bà Johnson.",
+  "en": "Yes. Oh, no! That isn't Miss Smith. That's Mrs. Johnson.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bà Johnson đến hồi nào?",
+  "en": "When did Mrs. Johnson arrive?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ bà Johnson cũng mới đến.",
+  "en": "Mrs. Johnson just arrived, too.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bà Johnson đến Việt-Nam hồi nào?",
+  "en": "When did Mrs. Johnson arrive in Vietnam?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ năm ngoái.",
+  "en": "Last year.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bà Johnson nói tiếng Việt giỏi lắm, phải không?",
+  "en": "Mrs. Johnson speaks Vietnamese very well, doesn't she?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải.",
+  "en": "Yes.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Bà Johnson học ở đâu?",
+  "en": "Where did Mrs. Johnson study?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ ở Sài-gòn.",
+  "en": "In Saigon.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông cũng nói tiếng Việt giỏi lắm! Ông học ở đâu?",
+  "en": "Youᵐ speak Vietnamese very well, too! Where did youᵐ study?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi học ở Mỹ.",
+  "en": "I studied in America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông.",
+  "en": "Hello [youᵐ].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào ông.",
+  "en": "Hello [youᵐ].",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông là người Pháp, phải không?",
+  "en": "You'reᵐ French, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không, tôi là người Mỹ. Còn ông, ông là người Việt, phải không?",
+  "en": "No, I'm American. And youᵐ, youᵐ are Vietnamese, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. -- Ông nói tiếng Việt giỏi lắm.",
+  "en": "Yes. -- Youᵐ speak Vietnamese very well.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cám ơn ông.",
+  "en": "Thank youᵐ.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở đâu vậy?",
+  "en": "Where did youᵐ study Vietnamese (like that)?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 57,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi học ở Mỹ.",
+  "en": "I studied in America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Chào cô. Cô là cô Phương, phải không?",
+  "en": "Hello [youᵍ]. Youᵍ are Miss Phuong, aren't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ phải. -- Xin lỗi ông, ông tên gì?",
+  "en": "Yes. -- Excuse me, what's yourᵐ name?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Tôi tên là Johnson.",
+  "en": "My name is Johnson.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông đến Việt-Nam hồi nào?",
+  "en": "When did youᵐ arrive in Vietnam?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ tôi mới đến năm ngoái.",
+  "en": "I just arrived last year.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông học tiếng Việt ở Sài-gòn, phải không?",
+  "en": "Youᵐ studied Vietnamese in Saigon, didn't you?",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Dạ không, tôi học ở Mỹ.",
+  "en": "No, I studied in America.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Ông nói giỏi lắm.",
+  "en": "Youᵐ speak very well.",
+  "pair": null,
+  "unclear": []
+ },
+ {
+  "page": 58,
+  "section": "Supplement",
+  "kind": "sentence",
+  "vi": "Cám ơn cô.",
+  "en": "Thank youᵍ.",
+  "pair": null,
+  "unclear": []
+ }
+]

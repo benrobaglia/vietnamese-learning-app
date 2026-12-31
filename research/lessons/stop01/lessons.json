@@ -1,0 +1,3659 @@
+{
+ "stop": 1,
+ "station": "Sài Gòn",
+ "title": "Survival basics",
+ "built": "2026-12-28",
+ "credits": [
+  "Audio and phrases: FSI Vietnamese Basic Course, volume 1, lesson 1 and pronunciation tapes (1967, US public domain). Southern Vietnamese.",
+  "Notes on present-day wording: Basic Vietnamese by Tung Hoang, Michigan State University (CC BY-NC), chapter 1."
+ ],
+ "audio": {
+  "file": "audio.wav",
+  "rate": 16000,
+  "clips": {
+   "p-ba-di-dau-do-a": [
+    0,
+    19360
+   ],
+   "p-ba-manh-doi-khong-a": [
+    20160,
+    20320
+   ],
+   "p-ben-xe-do-a": [
+    41280,
+    15200
+   ],
+   "p-cam-on-ba-a": [
+    57280,
+    15680
+   ],
+   "p-cam-on-co-a": [
+    73760,
+    16320
+   ],
+   "p-cam-on-ong-a": [
+    90880,
+    13600
+   ],
+   "p-chao-ba-a": [
+    105280,
+    12800
+   ],
+   "p-chao-ba-b": [
+    118880,
+    11360
+   ],
+   "p-chao-co-a": [
+    131040,
+    10720
+   ],
+   "p-chao-co-co-di-dau-do-da-toi-di-lai-nha-thuong-a": [
+    142560,
+    49600
+   ],
+   "p-chao-ong-a": [
+    192960,
+    11521
+   ],
+   "p-chao-ong-ong-manh-doi-khong-a": [
+    205281,
+    24000
+   ],
+   "p-co-di-dau-do-a": [
+    230081,
+    12960
+   ],
+   "p-co-manh-doi-khong-a": [
+    243841,
+    19680
+   ],
+   "p-con-ba-ba-di-dau-do-a": [
+    264321,
+    24480
+   ],
+   "p-con-ong-a": [
+    289601,
+    11519
+   ],
+   "p-con-ong-da-toi-cung-manh-a": [
+    301920,
+    28800
+   ],
+   "p-con-ong-ong-di-dau-do-a": [
+    331520,
+    26240
+   ],
+   "p-con-toi-toi-di-lai-khach-san-a": [
+    358560,
+    29920
+   ],
+   "p-con-toi-toi-di-lai-tiem-an-a": [
+    389280,
+    32320
+   ],
+   "p-con-toi-toi-di-lai-truong-a": [
+    422400,
+    28479
+   ],
+   "p-da-manh-cam-on-ong-a": [
+    451679,
+    23680
+   ],
+   "p-da-manh-cam-on-ong-con-ong-a": [
+    476159,
+    33440
+   ],
+   "p-da-toi-cung-manh-a": [
+    510399,
+    18559
+   ],
+   "p-da-toi-di-lai-ben-xe-do-con-ong-ong-di-dau-do-a": [
+    529758,
+    51040
+   ],
+   "p-da-toi-di-lai-tiem-an-a": [
+    581598,
+    25920
+   ],
+   "p-khach-san-a": [
+    608318,
+    11520
+   ],
+   "p-nha-bang-a": [
+    620638,
+    12000
+   ],
+   "p-nha-day-thep-a": [
+    633438,
+    13600
+   ],
+   "p-nha-ga-a": [
+    647838,
+    13600
+   ],
+   "p-nha-thuong-a": [
+    662238,
+    12800
+   ],
+   "p-ong-di-dau-do-a": [
+    675838,
+    14720
+   ],
+   "p-ong-manh-doi-khong-a": [
+    691358,
+    13760
+   ],
+   "p-tiem-an-a": [
+    705918,
+    12320
+   ],
+   "p-toi-cung-di-lai-ben-xe-do-a": [
+    719038,
+    26240
+   ],
+   "p-toi-cung-di-lai-khach-san-a": [
+    746078,
+    21920
+   ],
+   "p-toi-cung-di-lai-nha-bang-a": [
+    768798,
+    22240
+   ],
+   "p-toi-cung-di-lai-nha-ga-a": [
+    791838,
+    20640
+   ],
+   "p-toi-cung-di-lai-tiem-an-a": [
+    813278,
+    25600
+   ],
+   "p-toi-cung-di-lai-truong-a": [
+    839678,
+    20480
+   ],
+   "p-toi-di-lai-ben-xe-do-a": [
+    860958,
+    27680
+   ],
+   "p-toi-di-lai-khach-san-a": [
+    889438,
+    23040
+   ],
+   "p-toi-di-lai-khach-san-con-ong-a": [
+    913278,
+    31680
+   ],
+   "p-toi-di-lai-nha-bang-a": [
+    945758,
+    21920
+   ],
+   "p-toi-di-lai-nha-bang-con-ong-a": [
+    968478,
+    31040
+   ],
+   "p-toi-di-lai-nha-day-thep-a": [
+    1000318,
+    24000
+   ],
+   "p-toi-di-lai-nha-ga-a": [
+    1025118,
+    20320
+   ],
+   "p-toi-di-lai-nha-thuong-a": [
+    1046238,
+    23360
+   ],
+   "p-toi-di-lai-tiem-an-a": [
+    1070398,
+    22560
+   ],
+   "p-toi-di-lai-truong-a": [
+    1093758,
+    20160
+   ],
+   "p-toi-di-lai-truong-b": [
+    1114718,
+    18080
+   ],
+   "p-toi-manh-cam-on-co-con-co-a": [
+    1133598,
+    37440
+   ],
+   "p-truong-a": [
+    1171838,
+    8320
+   ],
+   "p-vay-thi-hay-lam-a": [
+    1180958,
+    16800
+   ],
+   "p-vay-thi-hay-lam-toi-cung-di-lai-nha-ga-a": [
+    1198558,
+    41760
+   ],
+   "t-t2-12-r1-01-pho": [
+    1241118,
+    7680
+   ],
+   "t-t2-12-r1-02-xe": [
+    1249598,
+    8000
+   ],
+   "t-t2-12-r1-03-mo": [
+    1258398,
+    8960
+   ],
+   "t-t2-12-r1-09-phu": [
+    1268158,
+    6560
+   ],
+   "t-t2-12-r2-01-pho": [
+    1275518,
+    7200
+   ],
+   "t-t2-12-r2-02-xe": [
+    1283518,
+    8160
+   ],
+   "t-t2-12-r2-03-mo": [
+    1292478,
+    8320
+   ],
+   "t-t2-12-r2-09-phu": [
+    1301598,
+    6400
+   ],
+   "t-t2-13-r1-06-phu": [
+    1308798,
+    8000
+   ],
+   "t-t2-13-r2-01-mo": [
+    1317598,
+    9120
+   ],
+   "t-t2-13-r2-06-phu": [
+    1327518,
+    8480
+   ],
+   "t-t2-14-r1-01-la": [
+    1336798,
+    9280
+   ],
+   "t-t2-14-r1-02-ho": [
+    1346878,
+    8001
+   ],
+   "t-t2-14-r1-03-ne": [
+    1355679,
+    8960
+   ],
+   "t-t2-14-r2-01-la": [
+    1365439,
+    9760
+   ],
+   "t-t2-14-r2-02-ho": [
+    1375999,
+    9440
+   ],
+   "t-t2-14-r2-03-ne": [
+    1386239,
+    10080
+   ],
+   "t-t2-14-r2-09-lo": [
+    1397119,
+    9440
+   ],
+   "t-t2-15-r1-01-gia": [
+    1407359,
+    10240
+   ],
+   "t-t2-15-r2-01-da": [
+    1418399,
+    9760
+   ],
+   "t-t2-15-r2-02-lo": [
+    1428959,
+    10240
+   ],
+   "t-t2-23-r1-01-mi": [
+    1439999,
+    8960
+   ],
+   "t-t2-23-r1-02-phu": [
+    1449759,
+    7520
+   ],
+   "t-t2-23-r1-03-gia": [
+    1458079,
+    9600
+   ],
+   "t-t2-23-r1-07-mo": [
+    1468479,
+    8960
+   ],
+   "t-t2-23-r2-01-my": [
+    1478239,
+    8800
+   ],
+   "t-t2-23-r2-02-phu": [
+    1487839,
+    8160
+   ],
+   "t-t2-23-r2-03-da": [
+    1496799,
+    9920
+   ],
+   "t-t2-23-r2-07-mo": [
+    1507519,
+    9600
+   ],
+   "t-t2-24-r1-01-mo": [
+    1517919,
+    9600
+   ],
+   "t-t2-24-r1-02-gia": [
+    1528319,
+    10880
+   ],
+   "t-t2-24-r2-01-mo": [
+    1539999,
+    9600
+   ],
+   "t-t2-24-r2-03-lo": [
+    1550399,
+    10240
+   ],
+   "t-t2-34-r1-02-le": [
+    1561439,
+    9280
+   ],
+   "t-t2-34-r2-01-mi": [
+    1571519,
+    9280
+   ],
+   "t-t2-34-r2-02-le": [
+    1581599,
+    8960
+   ],
+   "t-t3-25-r1-01-mi": [
+    1591359,
+    8960
+   ],
+   "t-t3-25-r2-03-da": [
+    1601119,
+    9600
+   ],
+   "t-t3-35-r1-01-mo": [
+    1611519,
+    10560
+   ],
+   "t-t3-35-r1-02-la": [
+    1622879,
+    10560
+   ],
+   "t-t3-35-r1-03-he": [
+    1634239,
+    9440
+   ],
+   "t-t3-35-r2-01-mo": [
+    1644479,
+    9920
+   ],
+   "t-t3-35-r2-02-la": [
+    1655199,
+    10240
+   ],
+   "t-t3-35-r2-03-he": [
+    1666239,
+    8640
+   ],
+   "t-t3-45-r1-01-ho": [
+    1675679,
+    9920
+   ],
+   "t-t3-45-r1-02-xa": [
+    1686399,
+    9440
+   ],
+   "t-t3-45-r1-03-he": [
+    1696639,
+    9120
+   ],
+   "t-t3-45-r2-01-ho": [
+    1706559,
+    9600
+   ],
+   "t-t3-45-r2-02-xa": [
+    1716959,
+    8480
+   ],
+   "t-t3-45-r2-03-he": [
+    1726239,
+    8320
+   ]
+  }
+ },
+ "tones": {
+  "1": {
+   "label": "level",
+   "vn": "ngang",
+   "mark": "no mark",
+   "curve": [
+    -0.1,
+    -0.0,
+    0.2,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    -0.1,
+    -0.3
+   ]
+  },
+  "2": {
+   "label": "high-rising",
+   "vn": "sắc",
+   "mark": "acute (á)",
+   "curve": [
+    1.1,
+    1.4,
+    1.9,
+    2.4,
+    2.9,
+    3.4,
+    4.1,
+    4.7,
+    5.2,
+    5.6,
+    5.8,
+    5.1
+   ]
+  },
+  "3": {
+   "label": "mid-rising",
+   "vn": "hỏi · ngã",
+   "mark": "hook or tilde (ả, ã)",
+   "curve": [
+    -3.3,
+    -3.5,
+    -3.6,
+    -3.5,
+    -3.2,
+    -2.4,
+    -1.3,
+    0.2,
+    2.0,
+    3.6,
+    4.7,
+    4.3
+   ]
+  },
+  "4": {
+   "label": "low-falling",
+   "vn": "huyền",
+   "mark": "grave (à)",
+   "curve": [
+    -3.2,
+    -3.2,
+    -3.3,
+    -3.5,
+    -3.5,
+    -3.5,
+    -3.6,
+    -3.7,
+    -3.7,
+    -3.8,
+    -4.0,
+    -4.0
+   ]
+  },
+  "5": {
+   "label": "low-rising",
+   "vn": "nặng",
+   "mark": "dot below (ạ)",
+   "curve": [
+    -4.3,
+    -4.4,
+    -4.6,
+    -4.7,
+    -4.7,
+    -4.4,
+    -4.0,
+    -3.4,
+    -2.8,
+    -2.4,
+    -2.1,
+    -2.5
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "hello",
+   "title": "Hello",
+   "goal": "Greet a man, an older woman and a young woman, and say thank you.",
+   "steps": [
+    {
+     "type": "intro_tones",
+     "tones": [
+      1,
+      2
+     ],
+     "text": "Vietnamese has tones: the pitch of a syllable is part of the word. Start with two. Level stays flat. High-rising starts high and climbs.",
+     "examples": [
+      {
+       "src": "t-t2-12-r1-01-pho",
+       "text": "phô",
+       "tone": 1,
+       "curve": [
+        3.3,
+        2.9,
+        2.0,
+        0.8,
+        1.2,
+        1.1,
+        1.0,
+        1.3,
+        1.5,
+        1.1,
+        1.1,
+        1.0
+       ]
+      },
+      {
+       "src": "t-t2-12-r2-01-pho",
+       "text": "phố",
+       "tone": 2,
+       "curve": [
+        2.1,
+        2.8,
+        3.1,
+        3.9,
+        4.4,
+        5.0,
+        5.4,
+        6.0,
+        6.2,
+        6.5,
+        5.9,
+        5.0
+       ]
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-12-r1-02-xe",
+      "text": "xe",
+      "tone": 1,
+      "curve": [
+       0.4,
+       0.8,
+       1.1,
+       0.6,
+       1.2,
+       1.4,
+       1.5,
+       1.7,
+       1.6,
+       1.9,
+       2.0,
+       1.3
+      ]
+     },
+     "b": {
+      "src": "t-t2-12-r2-02-xe",
+      "text": "xé",
+      "tone": 2,
+      "curve": [
+       1.1,
+       1.9,
+       3.2,
+       3.7,
+       4.1,
+       4.5,
+       5.3,
+       5.5,
+       5.8,
+       6.7,
+       6.4,
+       5.3
+      ]
+     }
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-12-r2-09-phu",
+      "text": "phú",
+      "tone": 2,
+      "curve": [
+       3.9,
+       4.3,
+       5.0,
+       5.4,
+       6.1,
+       6.8,
+       7.3,
+       7.8,
+       8.1,
+       8.2,
+       8.1,
+       7.2
+      ]
+     },
+     "b": {
+      "src": "t-t2-23-r1-02-phu",
+      "text": "phú",
+      "tone": 2,
+      "curve": [
+       1.9,
+       1.8,
+       1.9,
+       2.1,
+       2.7,
+       3.4,
+       4.5,
+       5.1,
+       4.8,
+       3.8,
+       3.9,
+       4.8
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-12-r2-03-mo",
+      "text": "mớ",
+      "tone": 2,
+      "curve": [
+       -0.6,
+       1.0,
+       2.7,
+       3.0,
+       4.2,
+       4.4,
+       5.3,
+       6.2,
+       6.8,
+       6.8,
+       6.6,
+       6.0
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-12-r1-03-mo",
+      "text": "mơ",
+      "tone": 1,
+      "curve": [
+       1.8,
+       1.6,
+       2.1,
+       2.1,
+       1.8,
+       1.4,
+       1.7,
+       0.7,
+       0.6,
+       0.7,
+       1.2,
+       0.6
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-chao-ong-a",
+      "vi": "Chào ông.",
+      "en": "Hello (to a man).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.72
+     },
+     "tip": "Chào is hello. Ông is how you address a man."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-chao-ba-a",
+      "vi": "Chào bà.",
+      "en": "Hello (to an older or married woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.8
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-chao-co-a",
+      "vi": "Chào cô.",
+      "en": "Hello (to a young woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.67
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-chao-ba-a",
+      "vi": "Chào bà.",
+      "en": "Hello (to an older or married woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.8
+     },
+     "answer": "Hello (to an older or married woman).",
+     "options": [
+      "Hello (to an older or married woman).",
+      "Hello (to a man).",
+      "Hello (to a young woman)."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-chao-co-a",
+      "vi": "Chào cô.",
+      "en": "Hello (to a young woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.67
+     },
+     "answer": "Chào cô.",
+     "options": [
+      "Chào cô.",
+      "Chào ông.",
+      "Chào bà."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-cam-on-ong-a",
+      "vi": "Cám ơn ông.",
+      "en": "Thank you (to a man).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     },
+     "tip": "Cám ơn is thank you."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-cam-on-co-a",
+      "vi": "Cám ơn cô.",
+      "en": "Thank you (to a young woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.02
+     },
+     "answer": "Thank you (to a young woman).",
+     "options": [
+      "Thank you (to a young woman).",
+      "Hello (to a young woman).",
+      "Thank you (to a man)."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-cam-on-ba-a",
+      "vi": "Cám ơn bà.",
+      "en": "Thank you (to an older or married woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.98
+     },
+     "answer": [
+      "cám",
+      "ơn",
+      "bà"
+     ],
+     "tiles": [
+      "cám",
+      "ơn",
+      "bà",
+      "ông",
+      "chào"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-chao-ba-b",
+      "vi": "Chào bà.",
+      "en": "Hello (to an older or married woman).",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.71
+     },
+     "answer": "Chào bà.",
+     "options": [
+      "Chào bà.",
+      "Cám ơn bà.",
+      "Chào cô."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Then and now",
+     "body": "These recordings are from 1967 and use polite forms of address. A present-day textbook also teaches Xin chào for hello and bạn for you between equals. There is no recording of those yet.",
+     "basis": "Basic Vietnamese (Michigan State University), chapter 1 vocabulary"
+    }
+   ],
+   "n": 1
+  },
+  {
+   "id": "how-are-you",
+   "title": "How are you?",
+   "goal": "Ask how someone is, answer, and ask back.",
+   "steps": [
+    {
+     "type": "intro_tones",
+     "tones": [
+      1,
+      4
+     ],
+     "text": "A new tone: low-falling. It starts well below the level tone and sinks a little.",
+     "examples": [
+      {
+       "src": "t-t2-14-r1-01-la",
+       "text": "la",
+       "tone": 1,
+       "curve": [
+        -1.7,
+        -1.5,
+        -0.7,
+        -1.0,
+        -1.1,
+        -1.0,
+        -0.9,
+        -0.3,
+        0.4,
+        0.5,
+        0.3,
+        -0.5
+       ]
+      },
+      {
+       "src": "t-t2-14-r2-01-la",
+       "text": "là",
+       "tone": 4,
+       "curve": [
+        -1.6,
+        -2.8,
+        -3.1,
+        -3.0,
+        -3.1,
+        -2.8,
+        -2.9,
+        -3.0,
+        -3.1,
+        -3.1,
+        -3.2,
+        -3.5
+       ]
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-14-r1-02-ho",
+      "text": "hô",
+      "tone": 1,
+      "curve": [
+       1.0,
+       0.4,
+       0.2,
+       0.1,
+       0.1,
+       -0.0,
+       -0.2,
+       -0.3,
+       -0.2,
+       -0.2,
+       -0.3,
+       -0.4
+      ]
+     },
+     "b": {
+      "src": "t-t2-14-r2-02-ho",
+      "text": "hồ",
+      "tone": 4,
+      "curve": [
+       -0.9,
+       -1.6,
+       -2.1,
+       -2.7,
+       -2.4,
+       -2.7,
+       -2.9,
+       -3.0,
+       -3.2,
+       -3.5,
+       -3.4,
+       -3.5
+      ]
+     }
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-14-r2-09-lo",
+      "text": "lò",
+      "tone": 4,
+      "curve": [
+       -2.4,
+       -3.6,
+       -3.4,
+       -3.6,
+       -3.4,
+       -3.3,
+       -3.3,
+       -3.1,
+       -3.0,
+       -3.1,
+       -4.4,
+       -4.3
+      ]
+     },
+     "b": {
+      "src": "t-t2-24-r2-03-lo",
+      "text": "lò",
+      "tone": 4,
+      "curve": [
+       -2.7,
+       -3.5,
+       -3.2,
+       -3.7,
+       -3.8,
+       -3.7,
+       -4.0,
+       -4.0,
+       -3.8,
+       -4.0,
+       -4.5,
+       -4.2
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-14-r2-03-ne",
+      "text": "nề",
+      "tone": 4,
+      "curve": [
+       -3.5,
+       -2.9,
+       -2.9,
+       -3.0,
+       -2.8,
+       -2.9,
+       -2.5,
+       -2.7,
+       -3.1,
+       -3.2,
+       -3.3,
+       -3.2
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-14-r1-03-ne",
+      "text": "nê",
+      "tone": 1,
+      "curve": [
+       1.3,
+       0.6,
+       0.7,
+       -0.1,
+       -0.1,
+       0.3,
+       0.5,
+       0.6,
+       1.0,
+       0.3,
+       0.1,
+       -0.7
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      4
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r1-01-mo",
+      "text": "mớ",
+      "tone": 2,
+      "curve": [
+       -0.7,
+       0.1,
+       0.6,
+       0.6,
+       1.4,
+       2.3,
+       3.5,
+       4.1,
+       4.7,
+       4.8,
+       5.1,
+       4.5
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-ong-manh-doi-khong-a",
+      "vi": "Ông mạnh giỏi không?",
+      "en": "How are you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.86
+     },
+     "tip": "Mạnh giỏi is well. Không at the end turns it into a question."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-da-manh-cam-on-ong-a",
+      "vi": "Dạ mạnh, cám ơn ông.",
+      "en": "Fine, thank you (to a man).",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.48
+     },
+     "tip": "Dạ is a polite way to begin an answer."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-ba-manh-doi-khong-a",
+      "vi": "Bà mạnh giỏi không?",
+      "en": "How are you? (to an older or married woman)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": "How are you? (to an older or married woman)",
+     "options": [
+      "How are you? (to an older or married woman)",
+      "Hello (to an older or married woman).",
+      "Thank you (to an older or married woman)."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-ong-manh-doi-khong-a",
+      "vi": "Ông mạnh giỏi không?",
+      "en": "How are you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.86
+     },
+     "answer_clip": {
+      "src": "p-da-manh-cam-on-ong-a",
+      "vi": "Dạ mạnh, cám ơn ông.",
+      "en": "Fine, thank you (to a man).",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.48
+     },
+     "answer": "Dạ mạnh, cám ơn ông.",
+     "options": [
+      {
+       "vi": "Dạ mạnh, cám ơn ông.",
+       "en": "Fine, thank you (to a man)."
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      },
+      {
+       "vi": "Cám ơn ông.",
+       "en": "Thank you (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-con-ong-a",
+      "vi": "Còn ông?",
+      "en": "And you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.72
+     },
+     "tip": "Còn turns the question back."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-da-toi-cung-manh-a",
+      "vi": "Dạ tôi cũng mạnh.",
+      "en": "I'm fine too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "tip": "Tôi is I. Cũng is too."
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-co-manh-doi-khong-a",
+      "vi": "Cô mạnh giỏi không?",
+      "en": "How are you? (to a young woman)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "answer": "Cô mạnh giỏi không?",
+     "options": [
+      "Cô mạnh giỏi không?",
+      "Ông mạnh giỏi không?",
+      "Bà mạnh giỏi không?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-ba-manh-doi-khong-a",
+      "vi": "Bà mạnh giỏi không?",
+      "en": "How are you? (to an older or married woman)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": [
+      "bà",
+      "mạnh",
+      "giỏi",
+      "không"
+     ],
+     "tiles": [
+      "bà",
+      "mạnh",
+      "giỏi",
+      "không",
+      "ông",
+      "chào"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-con-ong-a",
+      "vi": "Còn ông?",
+      "en": "And you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.72
+     },
+     "answer_clip": {
+      "src": "p-da-toi-cung-manh-a",
+      "vi": "Dạ tôi cũng mạnh.",
+      "en": "I'm fine too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": "Dạ tôi cũng mạnh.",
+     "options": [
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Ông mạnh giỏi không?",
+       "en": "How are you? (to a man)"
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-da-toi-cung-manh-a",
+      "vi": "Dạ tôi cũng mạnh.",
+      "en": "I'm fine too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": [
+      "dạ",
+      "tôi",
+      "cũng",
+      "mạnh"
+     ],
+     "tiles": [
+      "dạ",
+      "tôi",
+      "cũng",
+      "mạnh",
+      "ông",
+      "không"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-da-manh-cam-on-ong-con-ong-a",
+      "vi": "Dạ mạnh, cám ơn ông. Còn ông?",
+      "en": "Fine, thank you (to a man). And you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.09
+     },
+     "answer": "Fine, thank you (to a man). And you? (to a man)",
+     "options": [
+      "Fine, thank you (to a man). And you? (to a man)",
+      "Hello (to a man). How are you? (to a man)",
+      "And you? (to a man) I'm fine too."
+     ]
+    }
+   ],
+   "n": 2
+  },
+  {
+   "id": "where-to",
+   "title": "Where are you going?",
+   "goal": "Ask where someone is going and say where you are going.",
+   "steps": [
+    {
+     "type": "intro_tones",
+     "tones": [
+      2,
+      3
+     ],
+     "text": "Two rising tones. High-rising starts high. The other starts low, dips, then climbs. In the South the marks ả and ã both sound like this.",
+     "examples": [
+      {
+       "src": "t-t2-23-r1-01-mi",
+       "text": "mí",
+       "tone": 2,
+       "curve": [
+        3.0,
+        0.8,
+        1.4,
+        2.2,
+        2.5,
+        3.7,
+        3.9,
+        4.2,
+        4.6,
+        4.8,
+        4.9,
+        3.5
+       ]
+      },
+      {
+       "src": "t-t2-23-r2-01-my",
+       "text": "mỹ",
+       "tone": 3,
+       "curve": [
+        -4.6,
+        -3.3,
+        -3.0,
+        -2.7,
+        -2.4,
+        -1.3,
+        -0.0,
+        1.9,
+        4.0,
+        5.4,
+        6.1,
+        4.6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-23-r1-07-mo",
+      "text": "mớ",
+      "tone": 2,
+      "curve": [
+       -0.5,
+       0.5,
+       1.6,
+       1.6,
+       1.5,
+       1.9,
+       2.7,
+       3.4,
+       4.1,
+       4.3,
+       4.5,
+       4.6
+      ]
+     },
+     "b": {
+      "src": "t-t2-23-r2-07-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -3.4,
+       -3.2,
+       -3.5,
+       -3.8,
+       -3.7,
+       -3.1,
+       -2.1,
+       -0.1,
+       1.8,
+       3.5,
+       4.3,
+       4.2
+      ]
+     }
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-13-r2-06-phu",
+      "text": "phủ",
+      "tone": 3,
+      "curve": [
+       -2.9,
+       -3.0,
+       -3.0,
+       -3.0,
+       -2.2,
+       -0.7,
+       0.7,
+       1.7,
+       3.6,
+       4.9,
+       5.3,
+       4.0
+      ]
+     },
+     "b": {
+      "src": "t-t2-23-r2-02-phu",
+      "text": "phủ",
+      "tone": 3,
+      "curve": [
+       -3.4,
+       -4.0,
+       -4.0,
+       -3.4,
+       -2.1,
+       -0.9,
+       0.6,
+       2.2,
+       3.9,
+       5.3,
+       6.1,
+       5.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-23-r2-03-da",
+      "text": "dã",
+      "tone": 3,
+      "curve": [
+       -2.0,
+       -2.3,
+       -2.6,
+       -2.5,
+       -3.3,
+       -2.9,
+       -2.0,
+       -0.9,
+       1.4,
+       2.9,
+       4.1,
+       3.5
+      ]
+     },
+     "answer": 3,
+     "options": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-23-r1-03-gia",
+      "text": "giá",
+      "tone": 2,
+      "curve": [
+       -0.6,
+       -0.7,
+       0.5,
+       0.8,
+       0.9,
+       1.4,
+       2.0,
+       2.6,
+       3.5,
+       3.9,
+       3.8,
+       3.4
+      ]
+     },
+     "answer": 2,
+     "options": [
+      2,
+      3
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r2-01-mi",
+      "text": "mì",
+      "tone": 4,
+      "curve": [
+       -2.9,
+       -2.7,
+       -2.5,
+       -3.3,
+       -3.7,
+       -3.9,
+       -3.8,
+       -3.7,
+       -4.1,
+       -4.3,
+       -4.1,
+       -4.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-ong-di-dau-do-a",
+      "vi": "Ông đi đâu đó?",
+      "en": "Where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "tip": "Đi is go. Đâu is where."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-nha-ga-a",
+      "vi": "nhà ga",
+      "en": "the railroad station",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.85
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-toi-di-lai-nha-ga-a",
+      "vi": "Tôi đi lại nhà ga.",
+      "en": "I'm going to the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "tip": "Đi lại means go over to."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-ba-di-dau-do-a",
+      "vi": "Bà đi đâu đó?",
+      "en": "Where are you going? (to an older or married woman)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.21
+     },
+     "answer": "Where are you going? (to an older or married woman)",
+     "options": [
+      "Where are you going? (to an older or married woman)",
+      "How are you? (to an older or married woman)",
+      "Hello (to an older or married woman)."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-khach-san-a",
+      "vi": "khách sạn",
+      "en": "the hotel",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.72
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-tiem-an-a",
+      "vi": "tiệm ăn",
+      "en": "the restaurant",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.77
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-tiem-an-a",
+      "vi": "tiệm ăn",
+      "en": "the restaurant",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.77
+     },
+     "answer": "the restaurant",
+     "options": [
+      "the restaurant",
+      "the railroad station",
+      "the hotel"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-toi-di-lai-khach-san-a",
+      "vi": "Tôi đi lại khách sạn.",
+      "en": "I'm going to the hotel.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     },
+     "answer": "Tôi đi lại khách sạn.",
+     "options": [
+      "Tôi đi lại khách sạn.",
+      "Tôi đi lại nhà ga.",
+      "Tôi đi lại tiệm ăn."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-ong-di-dau-do-a",
+      "vi": "Ông đi đâu đó?",
+      "en": "Where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "answer_clip": {
+      "src": "p-toi-di-lai-nha-ga-a",
+      "vi": "Tôi đi lại nhà ga.",
+      "en": "I'm going to the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": "Tôi đi lại nhà ga.",
+     "options": [
+      {
+       "vi": "Tôi đi lại nhà ga.",
+       "en": "I'm going to the railroad station."
+      },
+      {
+       "vi": "Dạ mạnh, cám ơn ông.",
+       "en": "Fine, thank you (to a man)."
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-toi-di-lai-tiem-an-a",
+      "vi": "Tôi đi lại tiệm ăn.",
+      "en": "I'm going to the restaurant.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.41
+     },
+     "answer": [
+      "tôi",
+      "đi",
+      "lại",
+      "tiệm",
+      "ăn"
+     ],
+     "tiles": [
+      "tôi",
+      "đi",
+      "lại",
+      "tiệm",
+      "ăn",
+      "đâu",
+      "ông"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-co-di-dau-do-a",
+      "vi": "Cô đi đâu đó?",
+      "en": "Where are you going? (to a young woman)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.81
+     },
+     "answer": [
+      "cô",
+      "đi",
+      "đâu",
+      "đó"
+     ],
+     "tiles": [
+      "cô",
+      "đi",
+      "đâu",
+      "đó",
+      "lại",
+      "không"
+     ]
+    }
+   ],
+   "n": 3
+  },
+  {
+   "id": "places",
+   "title": "Places in town",
+   "goal": "Name eight places and say you are going to each.",
+   "steps": [
+    {
+     "type": "intro_tones",
+     "tones": [
+      4,
+      5
+     ],
+     "text": "Two low tones. Low-falling sinks. Low-rising starts lowest of all and lifts a little at the end.",
+     "examples": [
+      {
+       "src": "t-t3-45-r1-01-ho",
+       "text": "hồ",
+       "tone": 4,
+       "curve": [
+        -3.1,
+        -3.1,
+        -3.5,
+        -3.5,
+        -3.2,
+        -3.5,
+        -3.5,
+        -3.5,
+        -3.7,
+        -3.5,
+        -3.2,
+        -3.1
+       ]
+      },
+      {
+       "src": "t-t3-45-r2-01-ho",
+       "text": "hộ",
+       "tone": 5,
+       "curve": [
+        -4.7,
+        -4.3,
+        -4.8,
+        -4.7,
+        -4.7,
+        -4.1,
+        -3.4,
+        -3.0,
+        -2.6,
+        -2.2,
+        -2.1,
+        -2.5
+       ]
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-45-r1-02-xa",
+      "text": "xà",
+      "tone": 4,
+      "curve": [
+       -3.7,
+       -3.7,
+       -3.4,
+       -3.1,
+       -3.1,
+       -3.2,
+       -3.1,
+       -3.5,
+       -3.3,
+       -3.3,
+       -3.5,
+       -3.4
+      ]
+     },
+     "b": {
+      "src": "t-t3-45-r2-02-xa",
+      "text": "xạ",
+      "tone": 5,
+      "curve": [
+       -4.4,
+       -4.8,
+       -5.4,
+       -5.2,
+       -4.8,
+       -4.7,
+       -4.1,
+       -3.7,
+       -3.1,
+       -2.9,
+       -2.8,
+       -3.7
+      ]
+     }
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-15-r2-01-da",
+      "text": "dạ",
+      "tone": 5,
+      "curve": [
+       -3.4,
+       -2.9,
+       -3.0,
+       -3.8,
+       -4.2,
+       -4.0,
+       -3.7,
+       -3.0,
+       -2.5,
+       -2.0,
+       -1.5,
+       -1.9
+      ]
+     },
+     "b": {
+      "src": "t-t3-25-r2-03-da",
+      "text": "dạ",
+      "tone": 5,
+      "curve": [
+       -5.0,
+       -4.5,
+       -3.9,
+       -3.8,
+       -4.8,
+       -4.5,
+       -4.1,
+       -3.8,
+       -3.1,
+       -2.4,
+       -2.0,
+       -2.5
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r2-03-he",
+      "text": "hệ",
+      "tone": 5,
+      "curve": [
+       -3.4,
+       -4.8,
+       -4.9,
+       -5.0,
+       -4.6,
+       -4.1,
+       -3.7,
+       -3.1,
+       -2.9,
+       -2.9,
+       -3.3,
+       -4.2
+      ]
+     },
+     "answer": 5,
+     "options": [
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r1-03-he",
+      "text": "hè",
+      "tone": 4,
+      "curve": [
+       -1.5,
+       -2.9,
+       -3.1,
+       -3.2,
+       -3.3,
+       -3.2,
+       -3.2,
+       -3.3,
+       -3.5,
+       -3.1,
+       -3.3,
+       -3.2
+      ]
+     },
+     "answer": 4,
+     "options": [
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r1-01-gia",
+      "text": "gia",
+      "tone": 1,
+      "curve": [
+       -2.1,
+       -1.4,
+       -0.6,
+       0.3,
+       -0.5,
+       -0.5,
+       -0.7,
+       -0.6,
+       -0.5,
+       -0.9,
+       -1.0,
+       -1.4
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-ben-xe-do-a",
+      "vi": "bến xe đò",
+      "en": "the bus station",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.95
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-truong-a",
+      "vi": "trường",
+      "en": "the school",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.52
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-nha-bang-a",
+      "vi": "nhà băng",
+      "en": "the bank",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.75
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-nha-thuong-a",
+      "vi": "nhà thương",
+      "en": "the hospital",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.8
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-nha-day-thep-a",
+      "vi": "nhà giây thép",
+      "en": "the post office",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-nha-thuong-a",
+      "vi": "nhà thương",
+      "en": "the hospital",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.8
+     },
+     "answer": "the hospital",
+     "options": [
+      "the hospital",
+      "the bank",
+      "the railroad station"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-ben-xe-do-a",
+      "vi": "bến xe đò",
+      "en": "the bus station",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.95
+     },
+     "answer": "the bus station",
+     "options": [
+      "the bus station",
+      "the school",
+      "the hotel"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-nha-day-thep-a",
+      "vi": "nhà giây thép",
+      "en": "the post office",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     },
+     "answer": "nhà giây thép",
+     "options": [
+      "nhà giây thép",
+      "nhà thương",
+      "nhà băng"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-toi-di-lai-truong-a",
+      "vi": "Tôi đi lại trường.",
+      "en": "I'm going to the school.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.26
+     },
+     "answer": "Tôi đi lại trường.",
+     "options": [
+      "Tôi đi lại trường.",
+      "Tôi đi lại nhà thương.",
+      "Tôi đi lại bến xe đò."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-da-toi-di-lai-tiem-an-a",
+      "vi": "Dạ tôi đi lại tiệm ăn.",
+      "en": "I'm going to the restaurant. (polite)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.62
+     },
+     "tip": "Dạ in front makes the answer polite."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-toi-di-lai-nha-bang-a",
+      "vi": "Tôi đi lại nhà băng.",
+      "en": "I'm going to the bank.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     },
+     "answer": [
+      "tôi",
+      "đi",
+      "lại",
+      "nhà",
+      "băng"
+     ],
+     "tiles": [
+      "tôi",
+      "đi",
+      "lại",
+      "nhà",
+      "băng",
+      "thương",
+      "ga"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-toi-di-lai-ben-xe-do-a",
+      "vi": "Tôi đi lại bến xe đò.",
+      "en": "I'm going to the bus station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.73
+     },
+     "answer": [
+      "tôi",
+      "đi",
+      "lại",
+      "bến",
+      "xe",
+      "đò"
+     ],
+     "tiles": [
+      "tôi",
+      "đi",
+      "lại",
+      "bến",
+      "xe",
+      "đò",
+      "nhà",
+      "đâu"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-toi-di-lai-nha-day-thep-a",
+      "vi": "Tôi đi lại nhà giây thép.",
+      "en": "I'm going to the post office.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.5
+     },
+     "answer": "I'm going to the post office.",
+     "options": [
+      "I'm going to the post office.",
+      "I'm going to the hospital.",
+      "I'm going to the school."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Then and now",
+     "body": "Three of these words are old-fashioned. Today the bank is ngân hàng, the hospital is bệnh viện and the post office is bưu điện. There is no recording of the new words yet.",
+     "basis": "Claude's own knowledge, not checked by a Vietnamese speaker"
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "me-too",
+   "title": "Me too. And you?",
+   "goal": "Say you are going there too, and turn the question back.",
+   "steps": [
+    {
+     "type": "intro_tones",
+     "tones": [
+      3,
+      5
+     ],
+     "text": "The two tones that start low and rise. Mid-rising climbs well above the level tone. Low-rising stays below it.",
+     "examples": [
+      {
+       "src": "t-t3-35-r1-01-mo",
+       "text": "mở",
+       "tone": 3,
+       "curve": [
+        -5.9,
+        -4.7,
+        -4.4,
+        -4.1,
+        -3.6,
+        -2.7,
+        -1.2,
+        1.6,
+        4.3,
+        5.8,
+        7.2,
+        7.0
+       ]
+      },
+      {
+       "src": "t-t3-35-r2-01-mo",
+       "text": "mợ",
+       "tone": 5,
+       "curve": [
+        -4.7,
+        -4.7,
+        -4.6,
+        -5.0,
+        -4.9,
+        -4.6,
+        -4.3,
+        -3.8,
+        -3.4,
+        -3.1,
+        -2.7,
+        -2.2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-35-r1-02-la",
+      "text": "lã",
+      "tone": 3,
+      "curve": [
+       -4.1,
+       -3.9,
+       -4.3,
+       -4.3,
+       -3.9,
+       -3.1,
+       -1.9,
+       0.2,
+       2.1,
+       4.3,
+       5.7,
+       5.7
+      ]
+     },
+     "b": {
+      "src": "t-t3-35-r2-02-la",
+      "text": "lạ",
+      "tone": 5,
+      "curve": [
+       -5.4,
+       -5.2,
+       -5.0,
+       -5.1,
+       -5.5,
+       -5.2,
+       -4.7,
+       -3.8,
+       -3.2,
+       -2.3,
+       -1.6,
+       -1.6
+      ]
+     }
+    },
+    {
+     "type": "pair",
+     "same": true,
+     "a": {
+      "src": "t-t2-12-r1-09-phu",
+      "text": "phu",
+      "tone": 1,
+      "curve": [
+       2.5,
+       1.9,
+       1.9,
+       1.6,
+       1.4,
+       1.2,
+       1.2,
+       1.0,
+       0.6,
+       0.5,
+       0.5,
+       0.2
+      ]
+     },
+     "b": {
+      "src": "t-t2-13-r1-06-phu",
+      "text": "phu",
+      "tone": 1,
+      "curve": [
+       0.5,
+       0.7,
+       0.9,
+       1.0,
+       0.9,
+       0.8,
+       0.6,
+       0.2,
+       -0.2,
+       -0.3,
+       -0.8,
+       -0.5
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r2-03-he",
+      "text": "hệ",
+      "tone": 5,
+      "curve": [
+       -4.3,
+       -4.9,
+       -5.2,
+       -5.1,
+       -4.7,
+       -4.1,
+       -3.4,
+       -2.8,
+       -2.7,
+       -2.5,
+       -1.7,
+       -3.1
+      ]
+     },
+     "answer": 5,
+     "options": [
+      3,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-03-he",
+      "text": "hễ",
+      "tone": 3,
+      "curve": [
+       -2.6,
+       -3.6,
+       -3.8,
+       -3.7,
+       -3.4,
+       -2.4,
+       -1.3,
+       0.6,
+       2.7,
+       4.8,
+       5.7,
+       5.0
+      ]
+     },
+     "answer": 3,
+     "options": [
+      3,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-25-r1-01-mi",
+      "text": "mí",
+      "tone": 2,
+      "curve": [
+       1.6,
+       1.1,
+       2.3,
+       3.0,
+       3.7,
+       4.5,
+       5.2,
+       5.1,
+       5.8,
+       6.2,
+       6.2,
+       5.9
+      ]
+     },
+     "answer": 2,
+     "options": [
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-toi-cung-di-lai-nha-ga-a",
+      "vi": "Tôi cũng đi lại nhà ga.",
+      "en": "I'm going to the railroad station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.29
+     },
+     "tip": "Cũng goes before the verb."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-toi-cung-di-lai-khach-san-a",
+      "vi": "Tôi cũng đi lại khách sạn.",
+      "en": "I'm going to the hotel, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     },
+     "answer": "I'm going to the hotel, too.",
+     "options": [
+      "I'm going to the hotel, too.",
+      "I'm going to the hotel.",
+      "I'm going to the bank, too."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-toi-cung-di-lai-truong-a",
+      "vi": "Tôi cũng đi lại trường.",
+      "en": "I'm going to the school, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.28
+     },
+     "answer": [
+      "tôi",
+      "cũng",
+      "đi",
+      "lại",
+      "trường"
+     ],
+     "tiles": [
+      "tôi",
+      "cũng",
+      "đi",
+      "lại",
+      "trường",
+      "còn",
+      "đâu"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-con-ong-ong-di-dau-do-a",
+      "vi": "Còn ông, ông đi đâu đó?",
+      "en": "And you, where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.64
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-con-toi-toi-di-lai-khach-san-a",
+      "vi": "Còn tôi, tôi đi lại khách sạn.",
+      "en": "And I'm going to the hotel.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.87
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-con-toi-toi-di-lai-tiem-an-a",
+      "vi": "Còn tôi, tôi đi lại tiệm ăn.",
+      "en": "And I'm going to the restaurant.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 2.02
+     },
+     "answer": "Còn tôi, tôi đi lại tiệm ăn.",
+     "options": [
+      "Còn tôi, tôi đi lại tiệm ăn.",
+      "Tôi cũng đi lại tiệm ăn.",
+      "Tôi đi lại tiệm ăn."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p-vay-thi-hay-lam-a",
+      "vi": "Vậy thì hay lắm.",
+      "en": "Oh, that's great!",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-toi-di-lai-nha-bang-con-ong-a",
+      "vi": "Tôi đi lại nhà băng. Còn ông?",
+      "en": "I'm going to the bank. And you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.94
+     },
+     "answer_clip": {
+      "src": "p-toi-cung-di-lai-nha-bang-a",
+      "vi": "Tôi cũng đi lại nhà băng.",
+      "en": "I'm going to the bank, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "Tôi cũng đi lại nhà băng.",
+     "options": [
+      {
+       "vi": "Tôi cũng đi lại nhà băng.",
+       "en": "I'm going to the bank, too."
+      },
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Ông đi đâu đó?",
+       "en": "Where are you going? (to a man)"
+      }
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-con-ba-ba-di-dau-do-a",
+      "vi": "Còn bà, bà đi đâu đó?",
+      "en": "And you, where are you going? (to an older or married woman)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.53
+     },
+     "answer": "And you, where are you going? (to an older or married woman)",
+     "options": [
+      "And you, where are you going? (to an older or married woman)",
+      "Where are you going? (to an older or married woman)",
+      "How are you? (to an older or married woman)"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-con-ong-ong-di-dau-do-a",
+      "vi": "Còn ông, ông đi đâu đó?",
+      "en": "And you, where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.64
+     },
+     "answer": [
+      "còn",
+      "ông",
+      "ông",
+      "đi",
+      "đâu",
+      "đó"
+     ],
+     "tiles": [
+      "còn",
+      "ông",
+      "ông",
+      "đi",
+      "đâu",
+      "đó",
+      "tôi",
+      "lại"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-vay-thi-hay-lam-toi-cung-di-lai-nha-ga-a",
+      "vi": "Vậy thì hay lắm. Tôi cũng đi lại nhà ga.",
+      "en": "Oh, that's great! I'm going to the railroad station, too.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.61
+     },
+     "answer": "Oh, that's great! I'm going to the railroad station, too.",
+     "options": [
+      "Oh, that's great! I'm going to the railroad station, too.",
+      "I'm going to the railroad station.",
+      "I'm going to the railroad station, too."
+     ]
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "conversation",
+   "title": "The whole conversation",
+   "goal": "Follow and take part in the full exchange, with all five tones.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r2-01-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -2.5,
+       -2.8,
+       -3.1,
+       -3.8,
+       -3.7,
+       -3.1,
+       -2.3,
+       -0.7,
+       1.8,
+       3.8,
+       4.3,
+       3.8
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r2-02-lo",
+      "text": "lộ",
+      "tone": 5,
+      "curve": [
+       -2.9,
+       -3.6,
+       -4.0,
+       -4.6,
+       -4.8,
+       -4.2,
+       -3.9,
+       -3.1,
+       -2.5,
+       -1.8,
+       -1.4,
+       -2.7
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r1-02-gia",
+      "text": "giá",
+      "tone": 2,
+      "curve": [
+       0.1,
+       -1.0,
+       -0.9,
+       0.7,
+       0.5,
+       0.6,
+       1.7,
+       2.5,
+       3.5,
+       4.8,
+       4.8,
+       3.7
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r2-01-mo",
+      "text": "mờ",
+      "tone": 4,
+      "curve": [
+       -3.0,
+       -4.0,
+       -3.3,
+       -3.5,
+       -3.6,
+       -3.8,
+       -3.8,
+       -3.9,
+       -4.2,
+       -4.3,
+       -4.2,
+       -4.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-34-r1-02-le",
+      "text": "lễ",
+      "tone": 3,
+      "curve": [
+       -4.4,
+       -3.8,
+       -2.4,
+       -2.9,
+       -2.4,
+       -1.6,
+       -0.6,
+       0.1,
+       1.6,
+       2.9,
+       3.6,
+       2.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-34-r2-02-le",
+      "text": "lề",
+      "tone": 4,
+      "curve": [
+       -4.2,
+       -3.1,
+       -3.5,
+       -3.3,
+       -3.5,
+       -3.6,
+       -3.6,
+       -3.5,
+       -3.5,
+       -3.5,
+       -3.8,
+       -3.9
+      ]
+     }
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-chao-ong-ong-manh-doi-khong-a",
+      "vi": "Chào ông. Ông mạnh giỏi không?",
+      "en": "Hello (to a man). How are you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.5
+     },
+     "answer_clip": {
+      "src": "p-da-manh-cam-on-ong-con-ong-a",
+      "vi": "Dạ mạnh, cám ơn ông. Còn ông?",
+      "en": "Fine, thank you (to a man). And you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.09
+     },
+     "answer": "Dạ mạnh, cám ơn ông. Còn ông?",
+     "options": [
+      {
+       "vi": "Dạ mạnh, cám ơn ông. Còn ông?",
+       "en": "Fine, thank you (to a man). And you? (to a man)"
+      },
+      {
+       "vi": "Tôi đi lại nhà ga.",
+       "en": "I'm going to the railroad station."
+      },
+      {
+       "vi": "Vậy thì hay lắm.",
+       "en": "Oh, that's great!"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-da-manh-cam-on-ong-con-ong-a",
+      "vi": "Dạ mạnh, cám ơn ông. Còn ông?",
+      "en": "Fine, thank you (to a man). And you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.09
+     },
+     "answer_clip": {
+      "src": "p-da-toi-cung-manh-a",
+      "vi": "Dạ tôi cũng mạnh.",
+      "en": "I'm fine too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": "Dạ tôi cũng mạnh.",
+     "options": [
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Tôi cũng đi lại nhà ga.",
+       "en": "I'm going to the railroad station, too."
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-ong-di-dau-do-a",
+      "vi": "Ông đi đâu đó?",
+      "en": "Where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "answer_clip": {
+      "src": "p-da-toi-di-lai-ben-xe-do-con-ong-ong-di-dau-do-a",
+      "vi": "Dạ tôi đi lại bến xe đò. Còn ông, ông đi đâu đó?",
+      "en": "I'm going to the bus station. (polite) And you, where are you going? (to a man)",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 3.19
+     },
+     "answer": "Dạ tôi đi lại bến xe đò. Còn ông, ông đi đâu đó?",
+     "options": [
+      {
+       "vi": "Dạ tôi đi lại bến xe đò. Còn ông, ông đi đâu đó?",
+       "en": "I'm going to the bus station. (polite) And you, where are you going? (to a man)"
+      },
+      {
+       "vi": "Dạ mạnh, cám ơn ông. Còn ông?",
+       "en": "Fine, thank you (to a man). And you? (to a man)"
+      },
+      {
+       "vi": "Chào ông. Ông mạnh giỏi không?",
+       "en": "Hello (to a man). How are you? (to a man)"
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-da-toi-di-lai-ben-xe-do-con-ong-ong-di-dau-do-a",
+      "vi": "Dạ tôi đi lại bến xe đò. Còn ông, ông đi đâu đó?",
+      "en": "I'm going to the bus station. (polite) And you, where are you going? (to a man)",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 3.19
+     },
+     "answer_clip": {
+      "src": "p-toi-cung-di-lai-ben-xe-do-a",
+      "vi": "Tôi cũng đi lại bến xe đò.",
+      "en": "I'm going to the bus station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.64
+     },
+     "answer": "Tôi cũng đi lại bến xe đò.",
+     "options": [
+      {
+       "vi": "Tôi cũng đi lại bến xe đò.",
+       "en": "I'm going to the bus station, too."
+      },
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Cám ơn ông.",
+       "en": "Thank you (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p-chao-co-co-di-dau-do-da-toi-di-lai-nha-thuong-a",
+      "vi": "Chào cô. Cô đi đâu đó? Dạ tôi đi lại nhà thương.",
+      "en": "Hello (to a young woman). Where are you going? (to a young woman) I'm going to the hospital. (polite)",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 3.1
+     },
+     "question": "Where is she going?",
+     "answer": "the hospital",
+     "options": [
+      "the hospital",
+      "the bank",
+      "the school"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p-toi-manh-cam-on-co-con-co-a",
+      "vi": "Tôi mạnh, cám ơn cô. Còn cô?",
+      "en": "I'm fine, thank you (to a young woman). And you? (to a young woman)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.34
+     },
+     "question": "Who is the speaker talking to?",
+     "answer": "a young woman",
+     "options": [
+      "a young woman",
+      "a man",
+      "an older or married woman"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-ong-manh-doi-khong-a",
+      "vi": "Ông mạnh giỏi không?",
+      "en": "How are you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.86
+     },
+     "answer": [
+      "ông",
+      "mạnh",
+      "giỏi",
+      "không"
+     ],
+     "tiles": [
+      "ông",
+      "mạnh",
+      "giỏi",
+      "không",
+      "đâu",
+      "tôi"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-da-manh-cam-on-ong-a",
+      "vi": "Dạ mạnh, cám ơn ông.",
+      "en": "Fine, thank you (to a man).",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.48
+     },
+     "answer": [
+      "dạ",
+      "mạnh",
+      "cám",
+      "ơn",
+      "ông"
+     ],
+     "tiles": [
+      "dạ",
+      "mạnh",
+      "cám",
+      "ơn",
+      "ông",
+      "tôi",
+      "không"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-toi-cung-di-lai-nha-ga-a",
+      "vi": "Tôi cũng đi lại nhà ga.",
+      "en": "I'm going to the railroad station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.29
+     },
+     "answer": [
+      "tôi",
+      "cũng",
+      "đi",
+      "lại",
+      "nhà",
+      "ga"
+     ],
+     "tiles": [
+      "tôi",
+      "cũng",
+      "đi",
+      "lại",
+      "nhà",
+      "ga",
+      "còn",
+      "đó"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-toi-di-lai-truong-b",
+      "vi": "Tôi đi lại trường.",
+      "en": "I'm going to the school.",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.13
+     },
+     "answer": "Tôi đi lại trường.",
+     "options": [
+      "Tôi đi lại trường.",
+      "Tôi cũng đi lại trường.",
+      "Còn tôi, tôi đi lại trường."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p-toi-di-lai-khach-san-con-ong-a",
+      "vi": "Tôi đi lại khách sạn. Còn ông?",
+      "en": "I'm going to the hotel. And you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.98
+     },
+     "question": "Where is the speaker going?",
+     "answer": "the hotel",
+     "options": [
+      "the hotel",
+      "the restaurant",
+      "the railroad station"
+     ]
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "checkpoint",
+   "title": "Checkpoint",
+   "review": true,
+   "goal": "Review the whole stop: 24 questions on what you have met, and no new words.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r2-01-mi",
+      "text": "mì",
+      "tone": 4,
+      "curve": [
+       -2.9,
+       -2.7,
+       -2.5,
+       -3.3,
+       -3.7,
+       -3.9,
+       -3.8,
+       -3.7,
+       -4.1,
+       -4.3,
+       -4.1,
+       -4.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r2-02-lo",
+      "text": "lộ",
+      "tone": 5,
+      "curve": [
+       -2.9,
+       -3.6,
+       -4.0,
+       -4.6,
+       -4.8,
+       -4.2,
+       -3.9,
+       -3.1,
+       -2.5,
+       -1.8,
+       -1.4,
+       -2.7
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-03-he",
+      "text": "hễ",
+      "tone": 3,
+      "curve": [
+       -2.6,
+       -3.6,
+       -3.8,
+       -3.7,
+       -3.4,
+       -2.4,
+       -1.3,
+       0.6,
+       2.7,
+       4.8,
+       5.7,
+       5.0
+      ]
+     },
+     "answer": 3,
+     "options": [
+      3,
+      5
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-da-toi-cung-manh-a",
+      "vi": "Dạ tôi cũng mạnh.",
+      "en": "I'm fine too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": [
+      "dạ",
+      "tôi",
+      "cũng",
+      "mạnh"
+     ],
+     "tiles": [
+      "dạ",
+      "tôi",
+      "cũng",
+      "mạnh",
+      "hay",
+      "sạn"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-chao-ba-a",
+      "vi": "Chào bà.",
+      "en": "Hello (to an older or married woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.8
+     },
+     "answer": "Hello (to an older or married woman).",
+     "options": [
+      "Hello (to an older or married woman).",
+      "Hello (to a young woman).",
+      "Hello (to a man)."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-vay-thi-hay-lam-a",
+      "vi": "Vậy thì hay lắm.",
+      "en": "Oh, that's great!",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "answer": "Oh, that's great!",
+     "options": [
+      "Oh, that's great!",
+      "I'm fine too.",
+      "How are you? (to a man)"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-tiem-an-a",
+      "vi": "tiệm ăn",
+      "en": "the restaurant",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.77
+     },
+     "answer": "the restaurant",
+     "options": [
+      "the restaurant",
+      "And you? (to a man)",
+      "the hotel"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-cam-on-ong-a",
+      "vi": "Cám ơn ông.",
+      "en": "Thank you (to a man).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     },
+     "answer": "Thank you (to a man).",
+     "options": [
+      "Thank you (to a man).",
+      "Where are you going? (to a man)",
+      "Hello (to a man)."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-toi-di-lai-nha-ga-a",
+      "vi": "Tôi đi lại nhà ga.",
+      "en": "I'm going to the railroad station.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.27
+     },
+     "answer": "Tôi đi lại nhà ga.",
+     "options": [
+      "Tôi đi lại nhà ga.",
+      "Dạ tôi đi lại tiệm ăn.",
+      "Còn tôi, tôi đi lại khách sạn."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-khach-san-a",
+      "vi": "khách sạn",
+      "en": "the hotel",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.72
+     },
+     "answer": "the hotel",
+     "options": [
+      "the hotel",
+      "Hello (to a man).",
+      "the railroad station"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-da-toi-di-lai-tiem-an-a",
+      "vi": "Dạ tôi đi lại tiệm ăn.",
+      "en": "I'm going to the restaurant. (polite)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.62
+     },
+     "answer": "Dạ tôi đi lại tiệm ăn.",
+     "options": [
+      "Dạ tôi đi lại tiệm ăn.",
+      "Tôi cũng đi lại nhà ga.",
+      "Còn tôi, tôi đi lại khách sạn."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-chao-co-a",
+      "vi": "Chào cô.",
+      "en": "Hello (to a young woman).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.67
+     },
+     "answer": "Chào cô.",
+     "options": [
+      "Chào cô.",
+      "Chào bà.",
+      "Chào ông."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-con-ong-a",
+      "vi": "Còn ông?",
+      "en": "And you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.72
+     },
+     "answer_clip": {
+      "src": "p-da-toi-cung-manh-a",
+      "vi": "Dạ tôi cũng mạnh.",
+      "en": "I'm fine too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": "Dạ tôi cũng mạnh.",
+     "options": [
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Ông mạnh giỏi không?",
+       "en": "How are you? (to a man)"
+      },
+      {
+       "vi": "Chào ông.",
+       "en": "Hello (to a man)."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-con-ong-ong-di-dau-do-a",
+      "vi": "Còn ông, ông đi đâu đó?",
+      "en": "And you, where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.64
+     },
+     "answer": [
+      "còn",
+      "ông",
+      "ông",
+      "đi",
+      "đâu",
+      "đó"
+     ],
+     "tiles": [
+      "còn",
+      "ông",
+      "ông",
+      "đi",
+      "đâu",
+      "đó",
+      "giây",
+      "đò"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p-ong-di-dau-do-a",
+      "vi": "Ông đi đâu đó?",
+      "en": "Where are you going? (to a man)",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 0.92
+     },
+     "answer": [
+      "ông",
+      "đi",
+      "đâu",
+      "đó"
+     ],
+     "tiles": [
+      "ông",
+      "đi",
+      "đâu",
+      "đó",
+      "không",
+      "cũng"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-ben-xe-do-a",
+      "vi": "bến xe đò",
+      "en": "the bus station",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.95
+     },
+     "answer": "the bus station",
+     "options": [
+      "the bus station",
+      "the post office",
+      "Thank you (to a man)."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-toi-cung-di-lai-nha-ga-a",
+      "vi": "Tôi cũng đi lại nhà ga.",
+      "en": "I'm going to the railroad station, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.29
+     },
+     "answer": "Tôi cũng đi lại nhà ga.",
+     "options": [
+      "Tôi cũng đi lại nhà ga.",
+      "Dạ tôi đi lại tiệm ăn.",
+      "Còn tôi, tôi đi lại khách sạn."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p-da-manh-cam-on-ong-a",
+      "vi": "Dạ mạnh, cám ơn ông.",
+      "en": "Fine, thank you (to a man).",
+      "kind": "phrase",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 1.48
+     },
+     "answer": "Dạ mạnh, cám ơn ông.",
+     "options": [
+      "Dạ mạnh, cám ơn ông.",
+      "Dạ tôi cũng mạnh.",
+      "Ông mạnh giỏi không?"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p-toi-di-lai-khach-san-con-ong-a",
+      "vi": "Tôi đi lại khách sạn. Còn ông?",
+      "en": "I'm going to the hotel. And you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.98
+     },
+     "question": "Where is the speaker going?",
+     "answer": "the hotel",
+     "options": [
+      "the hotel",
+      "the restaurant",
+      "the railroad station"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-chao-ong-a",
+      "vi": "Chào ông.",
+      "en": "Hello (to a man).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.72
+     },
+     "answer": "Hello (to a man).",
+     "options": [
+      "Hello (to a man).",
+      "Hello (to an older or married woman).",
+      "And you? (to a man)"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-nha-day-thep-a",
+      "vi": "nhà giây thép",
+      "en": "the post office",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.85
+     },
+     "answer": "the post office",
+     "options": [
+      "the post office",
+      "the railroad station",
+      "the hospital"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-truong-a",
+      "vi": "trường",
+      "en": "the school",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.52
+     },
+     "answer": "the school",
+     "options": [
+      "the school",
+      "the hotel",
+      "Hello (to a young woman)."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p-ong-manh-doi-khong-a",
+      "vi": "Ông mạnh giỏi không?",
+      "en": "How are you? (to a man)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.86
+     },
+     "answer": "How are you? (to a man)",
+     "options": [
+      "How are you? (to a man)",
+      "Fine, thank you (to a man).",
+      "I'm fine too."
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p-toi-di-lai-nha-bang-con-ong-a",
+      "vi": "Tôi đi lại nhà băng. Còn ông?",
+      "en": "I'm going to the bank. And you? (to a man)",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.94
+     },
+     "answer_clip": {
+      "src": "p-toi-cung-di-lai-nha-bang-a",
+      "vi": "Tôi cũng đi lại nhà băng.",
+      "en": "I'm going to the bank, too.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "Tôi cũng đi lại nhà băng.",
+     "options": [
+      {
+       "vi": "Tôi cũng đi lại nhà băng.",
+       "en": "I'm going to the bank, too."
+      },
+      {
+       "vi": "Dạ tôi cũng mạnh.",
+       "en": "I'm fine too."
+      },
+      {
+       "vi": "Ông đi đâu đó?",
+       "en": "Where are you going? (to a man)"
+      }
+     ]
+    }
+   ],
+   "n": 7
+  }
+ ]
+}

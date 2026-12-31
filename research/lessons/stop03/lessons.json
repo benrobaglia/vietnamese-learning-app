@@ -1,0 +1,4461 @@
+{
+ "stop": 3,
+ "station": "Bình Thuận",
+ "title": "Numbers and money",
+ "built": "2026-12-29",
+ "credits": [
+  "Audio and phrases: FSI Vietnamese Basic Course, volume 1, lessons 1 to 4, 7 and 8, volume 2, lesson 14, and pronunciation tapes (1967, US public domain). Southern Vietnamese."
+ ],
+ "manifests": [
+  "fsi-lesson08",
+  "fsi-lesson07",
+  "fsi-lesson02",
+  "fsi-lesson03",
+  "fsi-lesson01",
+  "fsi-lesson04",
+  "fsi-lesson14"
+ ],
+ "audio": {
+  "file": "audio.wav",
+  "rate": 16000,
+  "clips": {
+   "p14-anh-doan-nho-hon-anh-chau-bon-tuoi-a": [
+    0,
+    29760
+   ],
+   "p14-con-gai-ong-ay-may-tuoi-a": [
+    30560,
+    20160
+   ],
+   "p14-da-bon-tuoi-a": [
+    51520,
+    15679
+   ],
+   "p14-da-hai-tuoi-a": [
+    67999,
+    15680
+   ],
+   "p14-da-no-nam-nay-muoi-sau-tuoi-roi-a": [
+    84479,
+    23680
+   ],
+   "p14-da-toi-bon-muoi-hai-tuoi-a": [
+    108959,
+    24640
+   ],
+   "p14-da-xin-loi-ong-bao-nhieu-tuoi-a": [
+    134399,
+    25280
+   ],
+   "p14-dua-con-trai-thi-sau-tuoi-a": [
+    160479,
+    24320
+   ],
+   "p14-em-may-tuoi-roi-a": [
+    185599,
+    15040
+   ],
+   "p14-may-tuoi-a": [
+    201439,
+    12320
+   ],
+   "p14-me-ong-ay-bay-do-bao-nhieu-tuoi-a": [
+    214559,
+    25440
+   ],
+   "p14-me-ong-ay-bay-do-bay-muoi-ba-tuoi-a": [
+    240799,
+    27360
+   ],
+   "p3-toi-ten-hai-a": [
+    268959,
+    13920
+   ],
+   "p4-bay-do-ba-do-roi-a": [
+    283679,
+    23040
+   ],
+   "p4-bay-do-bay-do-roi-a": [
+    307519,
+    22720
+   ],
+   "p4-bay-do-bon-do-roi-a": [
+    331039,
+    22400
+   ],
+   "p4-bay-do-chin-do-roi-a": [
+    354239,
+    22560
+   ],
+   "p4-bay-do-hai-do-roi-a": [
+    377599,
+    22720
+   ],
+   "p4-bay-do-mot-do-roi-a": [
+    401119,
+    22560
+   ],
+   "p4-bay-do-muoi-do-roi-a": [
+    424479,
+    23200
+   ],
+   "p4-bay-do-muoi-hai-do-roi-a": [
+    448479,
+    26400
+   ],
+   "p4-bay-do-muoi-mot-do-roi-a": [
+    475679,
+    25120
+   ],
+   "p4-bay-do-nam-do-roi-a": [
+    501599,
+    25440
+   ],
+   "p4-bay-do-sau-do-roi-a": [
+    527839,
+    22240
+   ],
+   "p4-bay-do-tam-do-roi-a": [
+    550879,
+    21920
+   ],
+   "p4-muoi-a": [
+    573599,
+    9760
+   ],
+   "p4-tam-a": [
+    584159,
+    8320
+   ],
+   "p7-ba-co-cuon-nao-re-hon-khong-da-co-cuon-nay-re-hon-a": [
+    593279,
+    47840
+   ],
+   "p7-bay-do-may-do-roi-a": [
+    641919,
+    16160
+   ],
+   "p7-bon-a": [
+    658879,
+    9120
+   ],
+   "p7-cai-do-da-tam-tram-nam-chuc-dong-a": [
+    668799,
+    32800
+   ],
+   "p7-cai-do-tot-hon-a": [
+    702399,
+    16480
+   ],
+   "p7-cai-nay-da-bon-chuc-dong-a": [
+    719679,
+    22400
+   ],
+   "p7-cay-nay-da-bay-chuc-dong-a": [
+    742879,
+    21920
+   ],
+   "p7-cay-nay-da-sau-chuc-dong-a": [
+    765599,
+    22880
+   ],
+   "p7-cay-viet-nay-da-hai-tram-dong-a": [
+    789279,
+    29120
+   ],
+   "p7-chao-ong-ong-muon-mua-gi-a": [
+    819199,
+    24000
+   ],
+   "p7-chiec-do-cu-hon-a": [
+    843999,
+    17120
+   ],
+   "p7-chiec-xe-hoi-do-mac-hon-chiec-nay-a": [
+    861919,
+    30560
+   ],
+   "p7-con-cuon-do-da-bao-nhieu-a": [
+    893279,
+    22880
+   ],
+   "p7-cuon-nay-da-bao-nhieu-a": [
+    916959,
+    19680
+   ],
+   "p7-cuon-nay-da-bao-nhieu-da-ba-tram-ruoi-a": [
+    937439,
+    33440
+   ],
+   "p7-da-khong-toi-muon-mua-hai-cai-a": [
+    971679,
+    27680
+   ],
+   "p7-da-o-day-xin-ong-cu-coi-a": [
+    1000159,
+    29760
+   ],
+   "p7-da-sau-tram-nam-chuc-dong-a": [
+    1030719,
+    23200
+   ],
+   "p7-da-sau-tram-nam-chuc-dong-sao-mac-vay-ong-co-cuon-nao-re-hon-khong-a": [
+    1054719,
+    63200
+   ],
+   "p7-hai-a": [
+    1118719,
+    8960
+   ],
+   "p7-ong-co-cuon-nao-re-hon-khong-a": [
+    1128479,
+    24960
+   ],
+   "p7-ong-muon-mua-gi-a": [
+    1154239,
+    17120
+   ],
+   "p7-ong-muon-mua-mot-cuon-sach-phai-khong-a": [
+    1172159,
+    31840
+   ],
+   "p7-ong-muon-mua-mot-to-bao-phai-khong-a": [
+    1204799,
+    31520
+   ],
+   "p7-thoi-duoc-toi-mua-cuon-nay-a": [
+    1237119,
+    24160
+   ],
+   "p7-to-bao-nay-da-hai-dong-a": [
+    1262079,
+    25760
+   ],
+   "p7-to-do-re-hon-a": [
+    1288639,
+    16000
+   ],
+   "p7-to-nay-da-ba-chuc-dong-a": [
+    1305439,
+    22880
+   ],
+   "p7-to-nay-da-hai-chuc-dong-a": [
+    1329119,
+    22721
+   ],
+   "p7-to-nay-da-hai-muoi-dong-a": [
+    1352640,
+    24960
+   ],
+   "p7-to-nay-da-mot-tram-nam-muoi-dong-a": [
+    1378400,
+    32800
+   ],
+   "p7-to-nay-da-mot-tram-ruoi-a": [
+    1412000,
+    24641
+   ],
+   "p7-toi-muon-mua-bon-to-a": [
+    1437441,
+    19680
+   ],
+   "p7-toi-muon-mua-hai-cai-a": [
+    1457921,
+    19200
+   ],
+   "p7-toi-muon-mua-mot-cai-ao-mua-a": [
+    1477921,
+    27520
+   ],
+   "p7-toi-muon-mua-mot-cuon-tu-dien-a": [
+    1506241,
+    28640
+   ],
+   "p7-toi-muon-mua-muoi-cay-a": [
+    1535681,
+    20640
+   ],
+   "p7-toi-muon-mua-nam-cuon-a": [
+    1557121,
+    23360
+   ],
+   "p7-toi-muon-mua-sau-cay-a": [
+    1581281,
+    18879
+   ],
+   "p7-vay-thi-toi-mua-cai-nay-a": [
+    1600960,
+    18240
+   ],
+   "p7-xin-loi-co-cai-nay-da-bao-nhieu-da-hai-tram-muoi-dong-a": [
+    1620000,
+    48639
+   ],
+   "p8-ba-a": [
+    1669439,
+    8800
+   ],
+   "p8-bay-a": [
+    1679039,
+    8640
+   ],
+   "p8-ca-hai-cuon-bao-nhieu-a": [
+    1688479,
+    19680
+   ],
+   "p8-ca-hai-cuon-bao-nhieu-da-tat-ca-mot-ngan-hai-a": [
+    1708959,
+    42240
+   ],
+   "p8-cai-nay-ba-ngan-a": [
+    1751999,
+    16800
+   ],
+   "p8-cai-nay-bon-chuc-cai-do-ba-chuc-a": [
+    1769599,
+    33120
+   ],
+   "p8-cai-nay-da-bao-nhieu-a": [
+    1803519,
+    16960
+   ],
+   "p8-cai-nay-da-hai-tram-sau-muoi-dong-phai-khong-a": [
+    1821279,
+    39520
+   ],
+   "p8-cai-nay-da-hai-tram-sau-phai-khong-a": [
+    1861599,
+    28480
+   ],
+   "p8-cai-nay-hai-tram-cai-do-mot-tram-a": [
+    1890879,
+    37120
+   ],
+   "p8-cai-nay-sau-tram-cai-do-ba-tram-a": [
+    1928799,
+    36640
+   ],
+   "p8-chiec-do-da-mot-ngan-nam-tram-dong-a": [
+    1966239,
+    34560
+   ],
+   "p8-da-cai-do-bay-ngan-ruoi-a": [
+    2001599,
+    23520
+   ],
+   "p8-da-cai-nay-tam-ngan-a": [
+    2025919,
+    21920
+   ],
+   "p8-da-day-a": [
+    2048639,
+    15520
+   ],
+   "p8-da-khong-a": [
+    2064959,
+    12000
+   ],
+   "p8-da-khong-toi-tra-tien-o-dau-a": [
+    2077759,
+    29600
+   ],
+   "p8-da-o-dang-kia-a": [
+    2108159,
+    17280
+   ],
+   "p8-da-tai-cay-do-tot-hon-a": [
+    2126239,
+    21120
+   ],
+   "p8-da-tat-ca-mot-ngan-hai-a": [
+    2148159,
+    23360
+   ],
+   "p8-hai-muoi-bon-a": [
+    2172319,
+    13920
+   ],
+   "p8-mot-a": [
+    2187039,
+    7680
+   ],
+   "p8-mot-ngan-hai-a": [
+    2195519,
+    14560
+   ],
+   "p8-nam-a": [
+    2210879,
+    9440
+   ],
+   "p8-ong-cho-toi-coi-a": [
+    2221119,
+    13440
+   ],
+   "p8-ong-con-mua-gi-nua-khong-a": [
+    2235359,
+    19200
+   ],
+   "p8-ong-con-mua-gi-nua-khong-da-khong-toi-tra-tien-o-dau-a": [
+    2255359,
+    47680
+   ],
+   "p8-ong-hai-muon-muon-bon-ngan-tam-a": [
+    2303839,
+    29120
+   ],
+   "p8-ong-hai-muon-muon-bon-ngan-tam-tram-dong-a": [
+    2333759,
+    39360
+   ],
+   "p8-sao-mac-vay-a": [
+    2373919,
+    13920
+   ],
+   "p8-tat-ca-ba-ngan-bon-tram-a": [
+    2388639,
+    26560
+   ],
+   "p8-tat-ca-ba-tram-a": [
+    2415999,
+    16640
+   ],
+   "p8-tat-ca-ba-tram-ruoi-vay-thi-re-lam-a": [
+    2433439,
+    37600
+   ],
+   "p8-tat-ca-chin-tram-a": [
+    2471839,
+    16960
+   ],
+   "p8-thoi-duoc-ong-ban-cho-toi-tam-cai-di-a": [
+    2489599,
+    32640
+   ],
+   "p8-toi-co-hai-cai-a": [
+    2523039,
+    18400
+   ],
+   "p8-toi-co-hai-chuc-cai-a": [
+    2542239,
+    22400
+   ],
+   "p8-toi-co-hai-muoi-bon-cai-a": [
+    2565439,
+    22880
+   ],
+   "p8-toi-co-muoi-cai-a": [
+    2589119,
+    18560
+   ],
+   "p8-toi-co-muoi-hai-cai-a": [
+    2608479,
+    22080
+   ],
+   "p8-toi-co-nam-cai-a": [
+    2631359,
+    17440
+   ],
+   "p8-toi-co-sau-cai-a": [
+    2649599,
+    19680
+   ],
+   "p8-toi-co-sau-tram-chin-a": [
+    2670079,
+    19680
+   ],
+   "p8-toi-muon-mua-mot-cai-dong-ho-a": [
+    2690559,
+    22400
+   ],
+   "p8-toi-muon-mua-mot-cay-viet-a": [
+    2713759,
+    17599
+   ],
+   "p8-toi-tra-tien-o-dau-a": [
+    2732158,
+    16800
+   ],
+   "p8-vay-thi-ong-co-cai-nao-re-hon-khong-a": [
+    2749758,
+    27519
+   ],
+   "t-t2-12-r2-05-xu": [
+    2778077,
+    7200
+   ],
+   "t-t2-13-r1-03-gio": [
+    2786077,
+    9120
+   ],
+   "t-t2-13-r1-05-no": [
+    2795997,
+    8480
+   ],
+   "t-t2-13-r2-05-no": [
+    2805277,
+    9600
+   ],
+   "t-t2-14-r1-05-phi": [
+    2815677,
+    7840
+   ],
+   "t-t2-14-r2-04-mu": [
+    2824317,
+    9120
+   ],
+   "t-t2-14-r2-05-phi": [
+    2834237,
+    8001
+   ],
+   "t-t2-15-r1-04-mo": [
+    2843038,
+    8480
+   ],
+   "t-t2-15-r2-05-le": [
+    2852318,
+    9280
+   ],
+   "t-t2-23-r1-08-he": [
+    2862398,
+    7840
+   ],
+   "t-t2-23-r2-06-xe": [
+    2871038,
+    8000
+   ],
+   "t-t2-23-r2-08-he": [
+    2879838,
+    8320
+   ],
+   "t-t2-24-r1-06-xe": [
+    2888958,
+    7840
+   ],
+   "t-t2-34-r1-04-mo": [
+    2897598,
+    9440
+   ],
+   "t-t3-25-r1-06-lo": [
+    2907838,
+    9280
+   ],
+   "t-t3-25-r2-06-lo": [
+    2917918,
+    9280
+   ],
+   "t-t3-35-r1-05-no": [
+    2927998,
+    10880
+   ],
+   "t-t3-35-r1-06-my": [
+    2939678,
+    10080
+   ],
+   "t-t3-35-r2-05-no": [
+    2950558,
+    10560
+   ],
+   "t-t3-35-r2-06-mi": [
+    2961918,
+    9920
+   ],
+   "t-t3-45-r1-06-le": [
+    2972638,
+    9920
+   ],
+   "t-t3-45-r1-07-lo": [
+    2983358,
+    10080
+   ],
+   "t-t3-45-r2-06-le": [
+    2994238,
+    9760
+   ],
+   "t-t3-45-r2-07-lo": [
+    3004798,
+    9920
+   ]
+  }
+ },
+ "tones": {
+  "1": {
+   "label": "level",
+   "vn": "ngang",
+   "mark": "no mark",
+   "curve": [
+    -0.1,
+    -0.0,
+    0.2,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    -0.1,
+    -0.3
+   ]
+  },
+  "2": {
+   "label": "high-rising",
+   "vn": "sắc",
+   "mark": "acute (á)",
+   "curve": [
+    1.1,
+    1.4,
+    1.9,
+    2.4,
+    2.9,
+    3.4,
+    4.1,
+    4.7,
+    5.2,
+    5.6,
+    5.8,
+    5.1
+   ]
+  },
+  "3": {
+   "label": "mid-rising",
+   "vn": "hỏi · ngã",
+   "mark": "hook or tilde (ả, ã)",
+   "curve": [
+    -3.3,
+    -3.5,
+    -3.6,
+    -3.5,
+    -3.2,
+    -2.4,
+    -1.3,
+    0.2,
+    2.0,
+    3.6,
+    4.7,
+    4.3
+   ]
+  },
+  "4": {
+   "label": "low-falling",
+   "vn": "huyền",
+   "mark": "grave (à)",
+   "curve": [
+    -3.2,
+    -3.2,
+    -3.3,
+    -3.5,
+    -3.5,
+    -3.5,
+    -3.6,
+    -3.7,
+    -3.7,
+    -3.8,
+    -4.0,
+    -4.0
+   ]
+  },
+  "5": {
+   "label": "low-rising",
+   "vn": "nặng",
+   "mark": "dot below (ạ)",
+   "curve": [
+    -4.3,
+    -4.4,
+    -4.6,
+    -4.7,
+    -4.7,
+    -4.4,
+    -4.0,
+    -3.4,
+    -2.8,
+    -2.4,
+    -2.1,
+    -2.5
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "id": "one-to-ten",
+   "title": "One to ten",
+   "goal": "Count from one to ten, and on to twelve, twenty and twenty-four.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-13-r1-05-no",
+      "text": "nô",
+      "tone": 1,
+      "curve": [
+       -1.4,
+       -0.3,
+       1.1,
+       -0.9,
+       -0.5,
+       -0.3,
+       0.0,
+       -0.1,
+       0.1,
+       0.3,
+       0.0,
+       -0.0
+      ]
+     },
+     "b": {
+      "src": "t-t2-13-r2-05-no",
+      "text": "nổ",
+      "tone": 3,
+      "curve": [
+       -2.1,
+       -3.9,
+       -4.0,
+       -4.4,
+       -4.1,
+       -3.6,
+       -2.7,
+       -1.5,
+       -0.2,
+       2.2,
+       3.1,
+       3.2
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-12-r2-05-xu",
+      "text": "xứ",
+      "tone": 2,
+      "curve": [
+       4.2,
+       4.6,
+       4.4,
+       4.4,
+       4.7,
+       5.2,
+       5.8,
+       6.3,
+       6.2,
+       5.7,
+       5.3,
+       4.2
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-14-r2-04-mu",
+      "text": "mù",
+      "tone": 4,
+      "curve": [
+       -1.7,
+       -2.5,
+       -2.0,
+       -3.0,
+       -3.1,
+       -2.8,
+       -3.0,
+       -3.0,
+       -3.0,
+       -3.4,
+       -3.9,
+       -4.9
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-mot-a",
+      "vi": "một",
+      "en": "one",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.48
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-hai-a",
+      "vi": "hai",
+      "en": "two",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.56
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-ba-a",
+      "vi": "ba",
+      "en": "three",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.55
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p7-hai-a",
+      "vi": "hai",
+      "en": "two",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.56
+     },
+     "answer": "two",
+     "options": [
+      "two",
+      "one",
+      "three"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-bon-a",
+      "vi": "bốn",
+      "en": "four",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.57
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-nam-a",
+      "vi": "năm",
+      "en": "five",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.59
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p7-bon-a",
+      "vi": "bốn",
+      "en": "four",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.57
+     },
+     "answer": "bốn",
+     "options": [
+      "bốn",
+      "ba",
+      "năm"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-toi-co-hai-cai-a",
+      "vi": "Tôi có hai cái.",
+      "en": "I have two.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.15
+     },
+     "tip": "Có is have. Cái is a counting word for things: two of them."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-toi-co-sau-cai-a",
+      "vi": "Tôi có sáu cái.",
+      "en": "I have six.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.23
+     },
+     "tip": "Sáu is six."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-bay-a",
+      "vi": "bảy",
+      "en": "seven",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "in-context only (too short to recheck)",
+      "seconds": 0.54
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-tam-a",
+      "vi": "tám",
+      "en": "eight",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.52
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-muoi-a",
+      "vi": "mười",
+      "en": "ten",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.61
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-tam-a",
+      "vi": "tám",
+      "en": "eight",
+      "kind": "word",
+      "voice": "higher voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.52
+     },
+     "answer": "eight",
+     "options": [
+      "eight",
+      "seven",
+      "ten"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-toi-co-nam-cai-a",
+      "vi": "Tôi có năm cái.",
+      "en": "I have five.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.09
+     },
+     "question": "How many does the speaker have?",
+     "answer": "5",
+     "options": [
+      "5",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-toi-co-muoi-hai-cai-a",
+      "vi": "Tôi có mười hai cái.",
+      "en": "I have twelve.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.38
+     },
+     "tip": "Ten two: twelve."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-hai-muoi-bon-a",
+      "vi": "hai mươi bốn",
+      "en": "twenty-four",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.87
+     },
+     "tip": "Two tens four: twenty-four. Ten on its own is mười; after another number it is mươi, with a level tone."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p8-toi-co-muoi-cai-a",
+      "vi": "Tôi có mười cái.",
+      "en": "I have ten.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.16
+     },
+     "answer": [
+      "tôi",
+      "có",
+      "mười",
+      "cái"
+     ],
+     "tiles": [
+      "tôi",
+      "có",
+      "mười",
+      "cái",
+      "ba",
+      "hai"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-toi-co-hai-muoi-bon-cai-a",
+      "vi": "Tôi có hai mươi bốn cái.",
+      "en": "I have twenty-four.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.43
+     },
+     "question": "How many does the speaker have?",
+     "answer": "24",
+     "options": [
+      "24",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-toi-co-hai-chuc-cai-a",
+      "vi": "Tôi có hai chục cái.",
+      "en": "I have twenty.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "tip": "Chục is a ten. Hai chục is another way to say twenty."
+    }
+   ],
+   "n": 1
+  },
+  {
+   "id": "want-to-buy",
+   "title": "I want to buy…",
+   "goal": "Say what you want to buy and how many, using the counting words.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-35-r1-05-no",
+      "text": "nỗ",
+      "tone": 3,
+      "curve": [
+       -2.4,
+       -3.8,
+       -3.7,
+       -4.6,
+       -4.7,
+       -3.9,
+       -2.7,
+       -1.2,
+       1.1,
+       3.6,
+       5.5,
+       6.8
+      ]
+     },
+     "b": {
+      "src": "t-t3-35-r2-05-no",
+      "text": "nộ",
+      "tone": 5,
+      "curve": [
+       -4.2,
+       -4.5,
+       -4.8,
+       -5.3,
+       -5.3,
+       -5.0,
+       -4.4,
+       -3.8,
+       -3.1,
+       -2.8,
+       -2.2,
+       -3.0
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r2-06-mi",
+      "text": "mị",
+      "tone": 5,
+      "curve": [
+       -4.7,
+       -5.6,
+       -5.5,
+       -5.4,
+       -5.3,
+       -4.6,
+       -4.4,
+       -3.7,
+       -2.8,
+       -2.4,
+       -2.0,
+       -2.2
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-06-my",
+      "text": "mỹ",
+      "tone": 3,
+      "curve": [
+       -2.5,
+       -4.7,
+       -4.8,
+       -4.4,
+       -4.1,
+       -3.3,
+       -1.0,
+       0.8,
+       2.7,
+       4.7,
+       7.2,
+       7.7
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-ong-muon-mua-gi-a",
+      "vi": "Ông muốn mua gì?",
+      "en": "What do you want to buy?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.07
+     },
+     "tip": "Muốn is want. Mua is buy."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-toi-muon-mua-mot-cuon-tu-dien-a",
+      "vi": "Tôi muốn mua một cuốn tự điển.",
+      "en": "I want to buy a dictionary.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "tip": "Tự điển is dictionary. Between the number and the thing goes a counting word: cuốn for books."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-toi-muon-mua-mot-cai-dong-ho-a",
+      "vi": "Tôi muốn mua một cái đồng hồ.",
+      "en": "I want to buy a watch.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "tip": "Đồng hồ is watch. Cái counts things with no class of their own."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-toi-muon-mua-mot-cay-viet-a",
+      "vi": "Tôi muốn mua một cây viết.",
+      "en": "I want to buy a pen.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.1
+     },
+     "tip": "Viết is pen. Cây counts long thin things: pens, umbrellas."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p8-toi-muon-mua-mot-cai-dong-ho-a",
+      "vi": "Tôi muốn mua một cái đồng hồ.",
+      "en": "I want to buy a watch.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "answer": "I want to buy a watch.",
+     "options": [
+      "I want to buy a watch.",
+      "I want to buy a pen.",
+      "I want to buy a dictionary."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-toi-muon-mua-mot-cai-ao-mua-a",
+      "vi": "Tôi muốn mua một cái áo mưa.",
+      "en": "I want to buy a rain coat.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.72
+     },
+     "tip": "Áo mưa is raincoat."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p7-ong-muon-mua-gi-a",
+      "vi": "Ông muốn mua gì?",
+      "en": "What do you want to buy?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.07
+     },
+     "answer_clip": {
+      "src": "p8-toi-muon-mua-mot-cay-viet-a",
+      "vi": "Tôi muốn mua một cây viết.",
+      "en": "I want to buy a pen.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.1
+     },
+     "answer": "Tôi muốn mua một cây viết.",
+     "options": [
+      {
+       "vi": "Tôi muốn mua một cây viết.",
+       "en": "I want to buy a pen."
+      },
+      {
+       "vi": "Tôi có hai cái.",
+       "en": "I have two."
+      },
+      {
+       "vi": "Tôi tên Hải.",
+       "en": "My name is Hai."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-ong-muon-mua-mot-cuon-sach-phai-khong-a",
+      "vi": "Ông muốn mua một cuốn sách, phải không?",
+      "en": "You want to buy one book, don't you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.99
+     },
+     "tip": "Sách is book."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-da-khong-toi-muon-mua-hai-cai-a",
+      "vi": "Dạ không. Tôi muốn mua hai cái.",
+      "en": "No. I want to buy two.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.73
+     },
+     "tip": "When it is clear what you mean, the counting word stands alone: two of them."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-toi-muon-mua-nam-cuon-a",
+      "vi": "Tôi muốn mua năm cuốn.",
+      "en": "I want to buy five.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p7-toi-muon-mua-sau-cay-a",
+      "vi": "Tôi muốn mua sáu cây.",
+      "en": "I want to buy six.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.18
+     },
+     "answer": "Tôi muốn mua sáu cây.",
+     "options": [
+      "Tôi muốn mua sáu cây.",
+      "Tôi muốn mua năm cuốn.",
+      "Tôi muốn mua mười cây."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-toi-muon-mua-muoi-cay-a",
+      "vi": "Tôi muốn mua mười cây.",
+      "en": "I want to buy ten.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.29
+     },
+     "question": "How many does the speaker want?",
+     "answer": "10",
+     "options": [
+      "10",
+      "4",
+      "2"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-ong-muon-mua-mot-to-bao-phai-khong-a",
+      "vi": "Ông muốn mua một tờ báo, phải không?",
+      "en": "You want to buy one newspaper, don't you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.97
+     },
+     "tip": "Báo is newspaper. Tờ counts sheets of paper."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p8-toi-muon-mua-mot-cay-viet-a",
+      "vi": "Tôi muốn mua một cây viết.",
+      "en": "I want to buy a pen.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.1
+     },
+     "answer": [
+      "tôi",
+      "muốn",
+      "mua",
+      "một",
+      "cây",
+      "viết"
+     ],
+     "tiles": [
+      "tôi",
+      "muốn",
+      "mua",
+      "một",
+      "cây",
+      "viết",
+      "cuốn",
+      "hai"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p7-toi-muon-mua-bon-to-a",
+      "vi": "Tôi muốn mua bốn tờ.",
+      "en": "I want to buy four.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "answer": "I want to buy four.",
+     "options": [
+      "I want to buy four.",
+      "I want to buy six.",
+      "I want to buy two."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Five counting words",
+     "body": "Cuốn counts bound volumes such as books. Chiếc counts vehicles. Cây counts plants, pens and umbrellas. Tờ counts sheets of paper. Cái counts things that belong to no other class, such as watches and raincoats.",
+     "basis": "FSI Vietnamese Basic Course, lesson 7, grammar notes"
+    }
+   ],
+   "n": 2
+  },
+  {
+   "id": "how-much",
+   "title": "How much is it?",
+   "goal": "Ask a price and understand answers in tens and hundreds.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-23-r1-08-he",
+      "text": "hế",
+      "tone": 2,
+      "curve": [
+       0.9,
+       2.5,
+       2.2,
+       2.3,
+       2.8,
+       3.2,
+       3.7,
+       4.2,
+       4.9,
+       5.2,
+       5.5,
+       4.7
+      ]
+     },
+     "b": {
+      "src": "t-t2-23-r2-08-he",
+      "text": "hễ",
+      "tone": 3,
+      "curve": [
+       -1.8,
+       -3.6,
+       -3.9,
+       -3.5,
+       -3.1,
+       -1.9,
+       -0.6,
+       1.4,
+       2.9,
+       4.1,
+       4.4,
+       3.6
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-23-r2-06-xe",
+      "text": "xẻ",
+      "tone": 3,
+      "curve": [
+       -3.5,
+       -3.9,
+       -4.2,
+       -3.2,
+       -2.5,
+       -1.5,
+       -0.0,
+       1.4,
+       2.7,
+       3.8,
+       4.0,
+       3.2
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-13-r1-03-gio",
+      "text": "gio",
+      "tone": 1,
+      "curve": [
+       -1.0,
+       0.3,
+       0.0,
+       -0.1,
+       -0.3,
+       -0.2,
+       0.2,
+       0.2,
+       -0.2,
+       -0.3,
+       -1.1,
+       -0.9
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-cuon-nay-da-bao-nhieu-a",
+      "vi": "Cuốn nầy giá bao nhiêu?",
+      "en": "How much does this one cost?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "tip": "Giá is cost. Bao nhiêu is how much. Cuốn nầy: this one, of books."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-to-bao-nay-da-hai-dong-a",
+      "vi": "Tờ báo nầy giá hai đồng.",
+      "en": "This newspaper costs two piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.61
+     },
+     "tip": "Đồng is the unit of money."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-to-nay-da-hai-chuc-dong-a",
+      "vi": "Tờ nầy giá hai chục đồng.",
+      "en": "This one costs twenty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "tip": "Two tens: twenty."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-to-nay-da-hai-muoi-dong-a",
+      "vi": "Tờ nầy giá hai mươi đồng.",
+      "en": "This one costs twenty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "tip": "Hai mươi and hai chục both mean twenty."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-cai-nay-da-bon-chuc-dong-a",
+      "vi": "Cái nầy giá bốn chục đồng.",
+      "en": "This one costs forty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     },
+     "question": "What is the price?",
+     "answer": "40",
+     "options": [
+      "40",
+      "14",
+      "400"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-cay-nay-da-bay-chuc-dong-a",
+      "vi": "Cây nầy giá bảy chục đồng.",
+      "en": "This one costs seventy piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-cay-nay-da-sau-chuc-dong-a",
+      "vi": "Cây nầy giá sáu chục đồng.",
+      "en": "This one costs sixty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.43
+     },
+     "question": "What is the price?",
+     "answer": "60",
+     "options": [
+      "60",
+      "70",
+      "16"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-cay-viet-nay-da-hai-tram-dong-a",
+      "vi": "Cây viết nầy giá hai trăm đồng.",
+      "en": "This pen costs two hundred piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.82
+     },
+     "tip": "Trăm is hundred."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-cai-nay-da-bao-nhieu-a",
+      "vi": "Cái nầy giá bao nhiêu?",
+      "en": "How much does this one cost?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-da-sau-tram-nam-chuc-dong-a",
+      "vi": "Dạ sáu trăm năm chục đồng.",
+      "en": "Six hundred and fifty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.45
+     },
+     "tip": "Six hundreds, five tens: 650."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-cai-do-da-tam-tram-nam-chuc-dong-a",
+      "vi": "Cái đó giá tám trăm năm chục đồng.",
+      "en": "That one costs 850 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.05
+     },
+     "question": "What is the price?",
+     "answer": "850",
+     "options": [
+      "850",
+      "805",
+      "580"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p7-cuon-nay-da-bao-nhieu-a",
+      "vi": "Cuốn nầy giá bao nhiêu?",
+      "en": "How much does this one cost?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "answer_clip": {
+      "src": "p7-da-sau-tram-nam-chuc-dong-a",
+      "vi": "Dạ sáu trăm năm chục đồng.",
+      "en": "Six hundred and fifty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.45
+     },
+     "answer": "Dạ sáu trăm năm chục đồng.",
+     "options": [
+      {
+       "vi": "Dạ sáu trăm năm chục đồng.",
+       "en": "Six hundred and fifty piasters."
+      },
+      {
+       "vi": "Tôi muốn mua năm cuốn.",
+       "en": "I want to buy five."
+      },
+      {
+       "vi": "Dạ không. Tôi muốn mua hai cái.",
+       "en": "No. I want to buy two."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-con-cuon-do-da-bao-nhieu-a",
+      "vi": "Còn cuốn đó giá bao nhiêu?",
+      "en": "And how much does that one cost?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.43
+     },
+     "tip": "Còn: and. Đó: that."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p8-cai-nay-da-bao-nhieu-a",
+      "vi": "Cái nầy giá bao nhiêu?",
+      "en": "How much does this one cost?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     },
+     "answer": [
+      "cái",
+      "nầy",
+      "giá",
+      "bao",
+      "nhiêu"
+     ],
+     "tiles": [
+      "cái",
+      "nầy",
+      "giá",
+      "bao",
+      "nhiêu",
+      "đó",
+      "mua"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p7-to-nay-da-ba-chuc-dong-a",
+      "vi": "Tờ nầy giá ba chục đồng.",
+      "en": "This one costs thirty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.43
+     },
+     "answer": "This one costs thirty piasters.",
+     "options": [
+      "This one costs thirty piasters.",
+      "This one costs seventy piasters.",
+      "This pen costs two hundred piasters."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-xin-loi-co-cai-nay-da-bao-nhieu-da-hai-tram-muoi-dong-a",
+      "vi": "Xin lỗi cô. Cái nầy giá bao nhiêu? Dạ hai trăm mười đồng.",
+      "en": "Excuse me. How much does this cost? Two hundred ten piasters.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 3.04
+     },
+     "question": "What is the price?",
+     "answer": "210",
+     "options": [
+      "210",
+      "200",
+      "120"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Đồng and piasters",
+     "body": "The textbook translates đồng as piaster, the English name used for South Vietnam's money in 1967. Prices in these lessons are 1967 prices.",
+     "basis": "FSI Vietnamese Basic Course, lesson 7, notes on the basic dialogue"
+    }
+   ],
+   "n": 3
+  },
+  {
+   "id": "adding-up-cheaper",
+   "title": "Adding up, and cheaper",
+   "goal": "Add two prices up, say a price is too high, and ask for something cheaper.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t2-14-r1-05-phi",
+      "text": "phi",
+      "tone": 1,
+      "curve": [
+       1.6,
+       1.6,
+       1.4,
+       0.9,
+       0.5,
+       0.6,
+       0.2,
+       0.5,
+       0.9,
+       0.5,
+       0.2,
+       -0.5
+      ]
+     },
+     "b": {
+      "src": "t-t2-14-r2-05-phi",
+      "text": "phì",
+      "tone": 4,
+      "curve": [
+       -2.6,
+       -2.8,
+       -2.9,
+       -2.9,
+       -3.1,
+       -3.1,
+       -3.3,
+       -3.2,
+       -3.4,
+       -3.8,
+       -4.0,
+       -3.6
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r1-04-mo",
+      "text": "mơ",
+      "tone": 1,
+      "curve": [
+       0.2,
+       -0.3,
+       -0.2,
+       -0.4,
+       -0.2,
+       -0.5,
+       -0.9,
+       -1.3,
+       -1.4,
+       -1.2,
+       -1.2,
+       -1.2
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-24-r1-06-xe",
+      "text": "xé",
+      "tone": 2,
+      "curve": [
+       -0.1,
+       -0.2,
+       -0.0,
+       0.5,
+       0.9,
+       1.5,
+       2.6,
+       3.4,
+       3.8,
+       4.5,
+       4.3,
+       3.4
+      ]
+     },
+     "answer": 2,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-cai-nay-hai-tram-cai-do-mot-tram-a",
+      "vi": "Cái nầy hai trăm. Cái đó một trăm.",
+      "en": "This one's two hundred. That one's one hundred.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.32
+     },
+     "tip": "Cái nầy: this one. Cái đó: that one. In quick speech giá is left out."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-tat-ca-ba-tram-a",
+      "vi": "Tất cả ba trăm.",
+      "en": "Altogether three hundred.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.04
+     },
+     "tip": "Tất cả: all together."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-cai-nay-sau-tram-cai-do-ba-tram-a",
+      "vi": "Cái nầy sáu trăm. Cái đó ba trăm.",
+      "en": "This one's six hundred. That one's three hundred.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.29
+     },
+     "question": "What do the two cost together?",
+     "answer": "900",
+     "options": [
+      "900",
+      "630",
+      "600"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-tat-ca-chin-tram-a",
+      "vi": "Tất cả chín trăm.",
+      "en": "Altogether nine hundred.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     },
+     "tip": "Chín is nine."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-cai-nay-bon-chuc-cai-do-ba-chuc-a",
+      "vi": "Cái nầy bốn chục. Cái đó ba chục.",
+      "en": "This one's forty. That one's thirty.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.07
+     },
+     "question": "What do the two cost together?",
+     "answer": "70",
+     "options": [
+      "70",
+      "43",
+      "34"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-sao-mac-vay-a",
+      "vi": "Sao mắc vậy?",
+      "en": "How come so expensive?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "tip": "Mắc is expensive, from stop 2. Sao … vậy: how come it is so …?"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-ong-co-cuon-nao-re-hon-khong-a",
+      "vi": "Ông có cuốn nào rẻ hơn không?",
+      "en": "Do you have any cheaper ones?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "tip": "Hơn is more: rẻ hơn, cheaper. Cuốn nào: any one, of books."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-to-do-re-hon-a",
+      "vi": "Tờ đó rẻ hơn.",
+      "en": "That one is cheaper.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.0
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-cai-do-tot-hon-a",
+      "vi": "Cái đó tốt hơn.",
+      "en": "That one is better.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.03
+     },
+     "tip": "Tốt is good."
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p7-to-do-re-hon-a",
+      "vi": "Tờ đó rẻ hơn.",
+      "en": "That one is cheaper.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.0
+     },
+     "answer": "That one is cheaper.",
+     "options": [
+      "That one is cheaper.",
+      "That one is better.",
+      "That one is older."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-chiec-xe-hoi-do-mac-hon-chiec-nay-a",
+      "vi": "Chiếc xe hơi đó mắc hơn chiếc nầy.",
+      "en": "That car is more expensive than this one.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.91
+     },
+     "tip": "Xe hơi is car; chiếc counts vehicles. Hơn followed by a thing: than."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-ba-co-cuon-nao-re-hon-khong-da-co-cuon-nay-re-hon-a",
+      "vi": "Bà có cuốn nào rẻ hơn không? Dạ có. Cuốn nầy rẻ hơn.",
+      "en": "Do you have any cheaper ones? Yes. This one is cheaper.",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 2.99
+     },
+     "question": "Is there a cheaper one?",
+     "answer": "Yes",
+     "options": [
+      "Yes",
+      "No",
+      "The answer is a price"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-vay-thi-ong-co-cai-nao-re-hon-khong-a",
+      "vi": "Vậy thì ông có cái nào rẻ hơn không?",
+      "en": "In that case, do you have any cheaper ones?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.72
+     },
+     "tip": "Vậy thì: in that case."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-da-tai-cay-do-tot-hon-a",
+      "vi": "Dạ tại cây đó tốt hơn.",
+      "en": "Because that one is better.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.32
+     },
+     "tip": "Tại: because."
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p7-ong-co-cuon-nao-re-hon-khong-a",
+      "vi": "Ông có cuốn nào rẻ hơn không?",
+      "en": "Do you have any cheaper ones?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "answer": [
+      "ông",
+      "có",
+      "cuốn",
+      "nào",
+      "rẻ",
+      "hơn",
+      "không"
+     ],
+     "tiles": [
+      "ông",
+      "có",
+      "cuốn",
+      "nào",
+      "rẻ",
+      "hơn",
+      "không",
+      "mắc",
+      "giá"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-vay-thi-toi-mua-cai-nay-a",
+      "vi": "Vậy thì tôi mua cái nầy.",
+      "en": "In that case, I'll take this one.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p7-vay-thi-toi-mua-cai-nay-a",
+      "vi": "Vậy thì tôi mua cái nầy.",
+      "en": "In that case, I'll take this one.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.14
+     },
+     "answer": "Vậy thì tôi mua cái nầy.",
+     "options": [
+      "Vậy thì tôi mua cái nầy.",
+      "Vậy thì ông có cái nào rẻ hơn không?",
+      "Tôi muốn mua hai cái."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-da-sau-tram-nam-chuc-dong-sao-mac-vay-ong-co-cuon-nao-re-hon-khong-a",
+      "vi": "Dạ sáu trăm năm chục đồng. Sao mắc vậy? Ông có cuốn nào rẻ hơn không?",
+      "en": "Six hundred and fifty piasters. Why so expensive? Do you have any that are cheaper?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 3.95
+     },
+     "question": "What does the customer think of the price?",
+     "answer": "Too high",
+     "options": [
+      "Too high",
+      "Very cheap",
+      "About right"
+     ]
+    }
+   ],
+   "n": 4
+  },
+  {
+   "id": "half-and-thousands",
+   "title": "Halves and thousands",
+   "goal": "Understand prices with a half, thousands, and the short forms people use.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-45-r1-06-le",
+      "text": "lè",
+      "tone": 4,
+      "curve": [
+       -3.9,
+       -4.2,
+       -3.7,
+       -4.2,
+       -4.0,
+       -3.5,
+       -3.8,
+       -3.5,
+       -3.5,
+       -3.7,
+       -4.2,
+       -3.6
+      ]
+     },
+     "b": {
+      "src": "t-t3-45-r2-06-le",
+      "text": "lẹ",
+      "tone": 5,
+      "curve": [
+       -4.7,
+       -5.6,
+       -5.1,
+       -5.7,
+       -5.9,
+       -6.0,
+       -5.9,
+       -4.8,
+       -4.0,
+       -3.4,
+       -3.2,
+       -3.6
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r1-07-lo",
+      "text": "lò",
+      "tone": 4,
+      "curve": [
+       -5.4,
+       -3.8,
+       -4.1,
+       -4.1,
+       -4.2,
+       -4.0,
+       -4.2,
+       -4.0,
+       -3.9,
+       -4.0,
+       -4.2,
+       -5.1
+      ]
+     },
+     "answer": 4,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-45-r2-07-lo",
+      "text": "lọ",
+      "tone": 5,
+      "curve": [
+       -3.1,
+       -4.9,
+       -4.7,
+       -5.3,
+       -5.4,
+       -5.2,
+       -4.7,
+       -4.0,
+       -3.6,
+       -3.3,
+       -3.1,
+       -3.2
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-to-nay-da-mot-tram-nam-muoi-dong-a",
+      "vi": "Tờ nầy giá một trăm năm mươi đồng.",
+      "en": "This one costs 150 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.05
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-to-nay-da-mot-tram-ruoi-a",
+      "vi": "Tờ nầy giá một trăm rưỡi.",
+      "en": "This one costs 150.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "tip": "Rưỡi is and a half. A hundred and a half: 150."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-cuon-nay-da-bao-nhieu-da-ba-tram-ruoi-a",
+      "vi": "Cuốn nầy giá bao nhiêu? Dạ ba trăm rưỡi.",
+      "en": "How much does this one cost? 350.",
+      "kind": "line",
+      "voice": "higher voice",
+      "check": "confirmed",
+      "seconds": 2.09
+     },
+     "question": "What is the price?",
+     "answer": "350",
+     "options": [
+      "350",
+      "300",
+      "305"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-cai-nay-ba-ngan-a",
+      "vi": "Cái nầy ba ngàn.",
+      "en": "This one's three thousand.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "tip": "Ngàn is thousand."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-da-cai-nay-tam-ngan-a",
+      "vi": "Dạ cái nầy tám ngàn.",
+      "en": "This one is eight thousand.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-da-cai-do-bay-ngan-ruoi-a",
+      "vi": "Dạ cái đó bảy ngàn rưỡi.",
+      "en": "That one is 7500 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.47
+     },
+     "tip": "Seven thousand and a half: 7500."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-chiec-do-da-mot-ngan-nam-tram-dong-a",
+      "vi": "Chiếc đó giá một ngàn năm trăm đồng.",
+      "en": "That one costs 1500 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.16
+     },
+     "question": "What is the price?",
+     "answer": "1500",
+     "options": [
+      "1500",
+      "1050",
+      "5100"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-tat-ca-ba-ngan-bon-tram-a",
+      "vi": "Tất cả ba ngàn bốn trăm.",
+      "en": "Altogether three thousand four hundred.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.66
+     },
+     "question": "What is the total?",
+     "answer": "3400",
+     "options": [
+      "3400",
+      "3004",
+      "340"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-cai-nay-da-hai-tram-sau-muoi-dong-phai-khong-a",
+      "vi": "Cái nầy giá hai trăm sáu mươi đồng, phải không?",
+      "en": "This one costs 260 piasters, doesn't it?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.47
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-cai-nay-da-hai-tram-sau-phai-khong-a",
+      "vi": "Cái nầy giá hai trăm sáu, phải không?",
+      "en": "This one costs 260, doesn't it?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.78
+     },
+     "tip": "The short form: a bare number straight after trăm counts tens, so this is 260, not 206."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-toi-co-sau-tram-chin-a",
+      "vi": "Tôi có sáu trăm chín.",
+      "en": "I have 690.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "question": "How much does the speaker have?",
+     "answer": "690",
+     "options": [
+      "690",
+      "609",
+      "960"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-ong-hai-muon-muon-bon-ngan-tam-tram-dong-a",
+      "vi": "Ông Hải muốn mượn bốn ngàn tám trăm đồng.",
+      "en": "Mr. Hai wants to borrow 4800 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.46
+     },
+     "tip": "Mượn is borrow."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-ong-hai-muon-muon-bon-ngan-tam-a",
+      "vi": "Ông Hải muốn mượn bốn ngàn tám.",
+      "en": "Mr. Hai wants to borrow 4800.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.82
+     },
+     "tip": "After ngàn, a bare number counts hundreds: 4800."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-mot-ngan-hai-a",
+      "vi": "một ngàn hai",
+      "en": "1200 (short form)",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.91
+     },
+     "question": "Which number is it?",
+     "answer": "1200",
+     "options": [
+      "1200",
+      "1002",
+      "2100"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p8-da-cai-do-bay-ngan-ruoi-a",
+      "vi": "Dạ cái đó bảy ngàn rưỡi.",
+      "en": "That one is 7500 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.47
+     },
+     "answer": "Dạ cái đó bảy ngàn rưỡi.",
+     "options": [
+      "Dạ cái đó bảy ngàn rưỡi.",
+      "Dạ cái nầy tám ngàn.",
+      "Tờ nầy giá một trăm rưỡi."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-tat-ca-ba-tram-ruoi-vay-thi-re-lam-a",
+      "vi": "Tất cả ba trăm rưỡi. Vậy thì rẻ lắm.",
+      "en": "Altogether three hundred fifty. In that case, it was cheap.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.35
+     },
+     "question": "What is the total?",
+     "answer": "350",
+     "options": [
+      "350",
+      "305",
+      "3500"
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Short prices",
+     "body": "With money, the word đồng is usually dropped, and a bare number after trăm or ngàn counts the next unit down: hai trăm sáu is 260 and hai ngàn sáu is 2600. A real zero is said with a separate word, which these lessons do not practise.",
+     "basis": "FSI Vietnamese Basic Course, lesson 8, grammar notes"
+    }
+   ],
+   "n": 5
+  },
+  {
+   "id": "at-the-shop",
+   "title": "At the shop",
+   "goal": "Follow a whole purchase: ask to look, agree a price, and find out where to pay.",
+   "steps": [
+    {
+     "type": "pair",
+     "same": false,
+     "a": {
+      "src": "t-t3-25-r1-06-lo",
+      "text": "lố",
+      "tone": 2,
+      "curve": [
+       0.0,
+       0.6,
+       1.8,
+       1.9,
+       3.1,
+       3.6,
+       4.5,
+       5.4,
+       5.7,
+       6.2,
+       6.8,
+       6.0
+      ]
+     },
+     "b": {
+      "src": "t-t3-25-r2-06-lo",
+      "text": "lộ",
+      "tone": 5,
+      "curve": [
+       -4.7,
+       -4.5,
+       -4.5,
+       -5.0,
+       -4.7,
+       -4.4,
+       -3.7,
+       -2.9,
+       -2.3,
+       -1.6,
+       -1.3,
+       -1.7
+      ]
+     }
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-34-r1-04-mo",
+      "text": "mở",
+      "tone": 3,
+      "curve": [
+       -3.8,
+       -3.1,
+       -3.5,
+       -3.6,
+       -3.5,
+       -3.1,
+       -2.3,
+       -0.8,
+       1.0,
+       2.1,
+       3.4,
+       2.7
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r2-05-le",
+      "text": "lệ",
+      "tone": 5,
+      "curve": [
+       -4.2,
+       -3.6,
+       -3.9,
+       -4.3,
+       -4.4,
+       -4.4,
+       -4.0,
+       -3.4,
+       -2.6,
+       -2.1,
+       -1.5,
+       -2.9
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-chao-ong-ong-muon-mua-gi-a",
+      "vi": "Chào ông. Ông muốn mua gì?",
+      "en": "Hello. May I help you?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.5
+     },
+     "tip": "Word for word: what do you want to buy?"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-da-o-day-xin-ong-cu-coi-a",
+      "vi": "Dạ ở đây. Xin ông cứ coi.",
+      "en": "Here they are. Please take a look.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "tip": "Coi is look. Xin ông cứ coi: please go ahead and look."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-ong-cho-toi-coi-a",
+      "vi": "Ông cho tôi coi.",
+      "en": "Let me see it.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.84
+     },
+     "tip": "Cho is give, or let. Cho tôi coi: let me look."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-da-day-a",
+      "vi": "Dạ đây.",
+      "en": "Here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.97
+     },
+     "tip": "Here you are."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p8-ong-cho-toi-coi-a",
+      "vi": "Ông cho tôi coi.",
+      "en": "Let me see it.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.84
+     },
+     "answer_clip": {
+      "src": "p8-da-day-a",
+      "vi": "Dạ đây.",
+      "en": "Here.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.97
+     },
+     "answer": "Dạ đây.",
+     "options": [
+      {
+       "vi": "Dạ đây.",
+       "en": "Here."
+      },
+      {
+       "vi": "Dạ không.",
+       "en": "No."
+      },
+      {
+       "vi": "Tất cả ba trăm.",
+       "en": "Altogether three hundred."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-thoi-duoc-toi-mua-cuon-nay-a",
+      "vi": "Thôi được. Tôi mua cuốn nầy.",
+      "en": "Well, O.K. I'll buy this one.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.51
+     },
+     "tip": "Thôi được: well, all right."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-thoi-duoc-ong-ban-cho-toi-tam-cai-di-a",
+      "vi": "Thôi được. Ông bán cho tôi tám cái đi!",
+      "en": "Well, okay. Sell me eight, will you?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.04
+     },
+     "tip": "Bán is sell. Bán cho tôi: sell to me. Đi at the end turns it into a friendly request."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-ca-hai-cuon-bao-nhieu-a",
+      "vi": "Cả hai cuốn bao nhiêu?",
+      "en": "How much were the two (lit. both)?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.23
+     },
+     "tip": "Cả hai: both."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-da-tat-ca-mot-ngan-hai-a",
+      "vi": "Dạ tất cả một ngàn hai.",
+      "en": "All together, 1200 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-ca-hai-cuon-bao-nhieu-da-tat-ca-mot-ngan-hai-a",
+      "vi": "Cả hai cuốn bao nhiêu? Dạ tất cả một ngàn hai.",
+      "en": "How much were the two (lit. both)? All together, 1200 piasters.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.64
+     },
+     "question": "How much for both?",
+     "answer": "1200",
+     "options": [
+      "1200",
+      "1002",
+      "200"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-ong-con-mua-gi-nua-khong-a",
+      "vi": "Ông còn mua gì nữa không?",
+      "en": "Are you (still) going to buy anything else?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "tip": "Còn … nữa: still … more. Anything else?"
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-da-khong-toi-tra-tien-o-dau-a",
+      "vi": "Dạ không. Tôi trả tiền ở đâu?",
+      "en": "No. Where do I pay?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.85
+     },
+     "tip": "Trả tiền is pay."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p8-da-o-dang-kia-a",
+      "vi": "Dạ ở đằng kia.",
+      "en": "Over there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.08
+     },
+     "tip": "Over there."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p8-ong-con-mua-gi-nua-khong-a",
+      "vi": "Ông còn mua gì nữa không?",
+      "en": "Are you (still) going to buy anything else?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.2
+     },
+     "answer_clip": {
+      "src": "p8-da-khong-toi-tra-tien-o-dau-a",
+      "vi": "Dạ không. Tôi trả tiền ở đâu?",
+      "en": "No. Where do I pay?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.85
+     },
+     "answer": "Dạ không. Tôi trả tiền ở đâu?",
+     "options": [
+      {
+       "vi": "Dạ không. Tôi trả tiền ở đâu?",
+       "en": "No. Where do I pay?"
+      },
+      {
+       "vi": "Dạ sáu trăm năm chục đồng.",
+       "en": "Six hundred and fifty piasters."
+      },
+      {
+       "vi": "Tôi có hai cái.",
+       "en": "I have two."
+      }
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p8-toi-tra-tien-o-dau-a",
+      "vi": "Tôi trả tiền ở đâu?",
+      "en": "Where do I pay?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "answer": [
+      "tôi",
+      "trả",
+      "tiền",
+      "ở",
+      "đâu"
+     ],
+     "tiles": [
+      "tôi",
+      "trả",
+      "tiền",
+      "ở",
+      "đâu",
+      "mua",
+      "giá"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p8-toi-tra-tien-o-dau-a",
+      "vi": "Tôi trả tiền ở đâu?",
+      "en": "Where do I pay?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.05
+     },
+     "answer_clip": {
+      "src": "p8-da-o-dang-kia-a",
+      "vi": "Dạ ở đằng kia.",
+      "en": "Over there.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.08
+     },
+     "answer": "Dạ ở đằng kia.",
+     "options": [
+      {
+       "vi": "Dạ ở đằng kia.",
+       "en": "Over there."
+      },
+      {
+       "vi": "Dạ tất cả một ngàn hai.",
+       "en": "All together, 1200 piasters."
+      },
+      {
+       "vi": "Dạ không.",
+       "en": "No."
+      }
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p7-chao-ong-ong-muon-mua-gi-a",
+      "vi": "Chào ông. Ông muốn mua gì?",
+      "en": "Hello. May I help you?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.5
+     },
+     "answer_clip": {
+      "src": "p7-toi-muon-mua-mot-cuon-tu-dien-a",
+      "vi": "Tôi muốn mua một cuốn tự điển.",
+      "en": "I want to buy a dictionary.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.79
+     },
+     "answer": "Tôi muốn mua một cuốn tự điển.",
+     "options": [
+      {
+       "vi": "Tôi muốn mua một cuốn tự điển.",
+       "en": "I want to buy a dictionary."
+      },
+      {
+       "vi": "Dạ ở đằng kia.",
+       "en": "Over there."
+      },
+      {
+       "vi": "Dạ tất cả một ngàn hai.",
+       "en": "All together, 1200 piasters."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-ong-con-mua-gi-nua-khong-da-khong-toi-tra-tien-o-dau-a",
+      "vi": "Ông còn mua gì nữa không? Dạ không. Tôi trả tiền ở đâu?",
+      "en": "Are you (still) going to buy anything else? No. Where do I pay?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.98
+     },
+     "question": "What does the customer want to know?",
+     "answer": "Where to pay",
+     "options": [
+      "Where to pay",
+      "The price",
+      "What else there is"
+     ]
+    }
+   ],
+   "n": 6
+  },
+  {
+   "id": "every-number",
+   "title": "Every number, on the clock",
+   "goal": "Hear each number from one to twelve clearly, including six and nine, in one fixed sentence.",
+   "steps": [
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p7-bay-do-may-do-roi-a",
+      "vi": "Bây giờ mấy giờ rồi?",
+      "en": "What time is it now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.01
+     },
+     "tip": "Bây giờ: now. Mấy giờ: what hour. Rồi: already. This sentence comes back at the next stop."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-mot-do-roi-a",
+      "vi": "Bây giờ một giờ rồi.",
+      "en": "It's one o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "tip": "Một giờ: one o'clock. Only the number changes in the sentences that follow."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-hai-do-roi-a",
+      "vi": "Bây giờ hai giờ rồi.",
+      "en": "It's two o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-ba-do-roi-a",
+      "vi": "Bây giờ ba giờ rồi.",
+      "en": "It's three o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-bay-do-hai-do-roi-a",
+      "vi": "Bây giờ hai giờ rồi.",
+      "en": "It's two o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "answer": "It's two o'clock.",
+     "options": [
+      "It's two o'clock.",
+      "It's one o'clock.",
+      "It's three o'clock."
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-bon-do-roi-a",
+      "vi": "Bây giờ bốn giờ rồi.",
+      "en": "It's four o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.4
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-nam-do-roi-a",
+      "vi": "Bây giờ năm giờ rồi.",
+      "en": "It's five o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-sau-do-roi-a",
+      "vi": "Bây giờ sáu giờ rồi.",
+      "en": "It's six o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "tip": "Sáu: six."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-nam-do-roi-a",
+      "vi": "Bây giờ năm giờ rồi.",
+      "en": "It's five o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     },
+     "question": "What time is it?",
+     "answer": "5 o'clock",
+     "options": [
+      "5 o'clock",
+      "4 o'clock",
+      "6 o'clock"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-bay-do-roi-a",
+      "vi": "Bây giờ bảy giờ rồi.",
+      "en": "It's seven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-tam-do-roi-a",
+      "vi": "Bây giờ tám giờ rồi.",
+      "en": "It's eight o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.37
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-chin-do-roi-a",
+      "vi": "Bây giờ chín giờ rồi.",
+      "en": "It's nine o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "tip": "Chín: nine."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-muoi-do-roi-a",
+      "vi": "Bây giờ mười giờ rồi.",
+      "en": "It's ten o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.45
+     }
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-bay-do-chin-do-roi-a",
+      "vi": "Bây giờ chín giờ rồi.",
+      "en": "It's nine o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "answer": "Bây giờ chín giờ rồi.",
+     "options": [
+      "Bây giờ chín giờ rồi.",
+      "Bây giờ sáu giờ rồi.",
+      "Bây giờ tám giờ rồi."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-bay-do-roi-a",
+      "vi": "Bây giờ bảy giờ rồi.",
+      "en": "It's seven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.42
+     },
+     "question": "What time is it?",
+     "answer": "7 o'clock",
+     "options": [
+      "7 o'clock",
+      "4 o'clock",
+      "8 o'clock"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-muoi-mot-do-roi-a",
+      "vi": "Bây giờ mười một giờ rồi.",
+      "en": "It's eleven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.57
+     },
+     "tip": "Ten one: eleven."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p4-bay-do-muoi-hai-do-roi-a",
+      "vi": "Bây giờ mười hai giờ rồi.",
+      "en": "It's twelve o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "tip": "Ten two: twelve."
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p7-bay-do-may-do-roi-a",
+      "vi": "Bây giờ mấy giờ rồi?",
+      "en": "What time is it now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.01
+     },
+     "answer_clip": {
+      "src": "p4-bay-do-sau-do-roi-a",
+      "vi": "Bây giờ sáu giờ rồi.",
+      "en": "It's six o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "answer": "Bây giờ sáu giờ rồi.",
+     "options": [
+      {
+       "vi": "Bây giờ sáu giờ rồi.",
+       "en": "It's six o'clock."
+      },
+      {
+       "vi": "Tôi có sáu cái.",
+       "en": "I have six."
+      },
+      {
+       "vi": "Tất cả chín trăm.",
+       "en": "Altogether nine hundred."
+      }
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-muoi-do-roi-a",
+      "vi": "Bây giờ mười giờ rồi.",
+      "en": "It's ten o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.45
+     },
+     "question": "What time is it?",
+     "answer": "10 o'clock",
+     "options": [
+      "10 o'clock",
+      "4 o'clock",
+      "12 o'clock"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-bay-do-chin-do-roi-a",
+      "vi": "Bây giờ chín giờ rồi.",
+      "en": "It's nine o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "answer": [
+      "bây",
+      "giờ",
+      "chín",
+      "giờ",
+      "rồi"
+     ],
+     "tiles": [
+      "bây",
+      "giờ",
+      "chín",
+      "giờ",
+      "rồi",
+      "sáu",
+      "mười"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-sau-do-roi-a",
+      "vi": "Bây giờ sáu giờ rồi.",
+      "en": "It's six o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.39
+     },
+     "question": "What time is it?",
+     "answer": "6 o'clock",
+     "options": [
+      "6 o'clock",
+      "9 o'clock",
+      "7 o'clock"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p4-bay-do-muoi-mot-do-roi-a",
+      "vi": "Bây giờ mười một giờ rồi.",
+      "en": "It's eleven o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 1.57
+     },
+     "question": "What time is it?",
+     "answer": "11 o'clock",
+     "options": [
+      "11 o'clock",
+      "1 o'clock",
+      "10 o'clock"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-bay-do-muoi-hai-do-roi-a",
+      "vi": "Bây giờ mười hai giờ rồi.",
+      "en": "It's twelve o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "answer": [
+      "bây",
+      "giờ",
+      "mười",
+      "hai",
+      "giờ",
+      "rồi"
+     ],
+     "tiles": [
+      "bây",
+      "giờ",
+      "mười",
+      "hai",
+      "giờ",
+      "rồi",
+      "một",
+      "ba"
+     ]
+    }
+   ],
+   "n": 7
+  },
+  {
+   "id": "how-old",
+   "title": "How old?",
+   "goal": "Ask a child's age and an adult's, and understand the answer.",
+   "steps": [
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-may-tuoi-a",
+      "vi": "mấy tuổi",
+      "en": "how many years of age?",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.77
+     },
+     "tip": "Tuổi: years of age. Mấy: how many, when you expect a small number."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-em-may-tuoi-roi-a",
+      "vi": "Em mấy tuổi rồi?",
+      "en": "How old are you? (to a child)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.94
+     },
+     "tip": "Em: you, said to a child."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-da-bon-tuoi-a",
+      "vi": "Dạ bốn tuổi.",
+      "en": "Four years.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.98
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-da-hai-tuoi-a",
+      "vi": "Dạ hai tuổi.",
+      "en": "Two years.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.98
+     }
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p14-da-bon-tuoi-a",
+      "vi": "Dạ bốn tuổi.",
+      "en": "Four years.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.98
+     },
+     "answer": "Four years.",
+     "options": [
+      "Four years.",
+      "Two years.",
+      "how many years of age?"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p14-em-may-tuoi-roi-a",
+      "vi": "Em mấy tuổi rồi?",
+      "en": "How old are you? (to a child)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.94
+     },
+     "answer_clip": {
+      "src": "p14-da-bon-tuoi-a",
+      "vi": "Dạ bốn tuổi.",
+      "en": "Four years.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.98
+     },
+     "answer": "Dạ bốn tuổi.",
+     "options": [
+      {
+       "vi": "Dạ bốn tuổi.",
+       "en": "Four years."
+      },
+      {
+       "vi": "Tôi có hai cái.",
+       "en": "I have two."
+      },
+      {
+       "vi": "Tất cả chín trăm.",
+       "en": "Altogether nine hundred."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-con-gai-ong-ay-may-tuoi-a",
+      "vi": "Con gái ông ấy mấy tuổi?",
+      "en": "How old is his daughter?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.26
+     },
+     "tip": "Con: child. Con gái: daughter. Ông ấy: he, his."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-dua-con-trai-thi-sau-tuoi-a",
+      "vi": "Đứa con trai thì sáu tuổi.",
+      "en": "If you're talking about the son, he's six years old.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.52
+     },
+     "tip": "Con trai: son. Đứa is the counting word for children. Thì: as for."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-dua-con-trai-thi-sau-tuoi-a",
+      "vi": "Đứa con trai thì sáu tuổi.",
+      "en": "If you're talking about the son, he's six years old.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.52
+     },
+     "question": "How old is the son?",
+     "answer": "6",
+     "options": [
+      "6",
+      "9",
+      "4"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-da-xin-loi-ong-bao-nhieu-tuoi-a",
+      "vi": "Dạ xin lỗi, ông bao nhiêu tuổi?",
+      "en": "Excuse me for asking, but how old are you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "tip": "Xin lỗi: excuse me. For an adult the question uses bao nhiêu, how much, the word you used for prices."
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-da-toi-bon-muoi-hai-tuoi-a",
+      "vi": "Dạ tôi bốn mươi hai tuổi.",
+      "en": "I'm 42.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.54
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-da-toi-bon-muoi-hai-tuoi-a",
+      "vi": "Dạ tôi bốn mươi hai tuổi.",
+      "en": "I'm 42.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.54
+     },
+     "question": "How old is the speaker?",
+     "answer": "42",
+     "options": [
+      "42",
+      "24",
+      "40"
+     ]
+    },
+    {
+     "type": "reply",
+     "clip": {
+      "src": "p14-da-xin-loi-ong-bao-nhieu-tuoi-a",
+      "vi": "Dạ xin lỗi, ông bao nhiêu tuổi?",
+      "en": "Excuse me for asking, but how old are you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "answer_clip": {
+      "src": "p14-da-toi-bon-muoi-hai-tuoi-a",
+      "vi": "Dạ tôi bốn mươi hai tuổi.",
+      "en": "I'm 42.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.54
+     },
+     "answer": "Dạ tôi bốn mươi hai tuổi.",
+     "options": [
+      {
+       "vi": "Dạ tôi bốn mươi hai tuổi.",
+       "en": "I'm 42."
+      },
+      {
+       "vi": "Dạ bốn tuổi.",
+       "en": "Four years."
+      },
+      {
+       "vi": "Tôi có hai cái.",
+       "en": "I have two."
+      }
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-me-ong-ay-bay-do-bao-nhieu-tuoi-a",
+      "vi": "Mẹ ông ấy bây giờ bao nhiêu tuổi?",
+      "en": "How old is his mother now?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.59
+     }
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-me-ong-ay-bay-do-bay-muoi-ba-tuoi-a",
+      "vi": "Mẹ ông ấy bây giờ bảy mươi ba tuổi.",
+      "en": "His mother is now 73 years old.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.71
+     }
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-me-ong-ay-bay-do-bay-muoi-ba-tuoi-a",
+      "vi": "Mẹ ông ấy bây giờ bảy mươi ba tuổi.",
+      "en": "His mother is now 73 years old.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.71
+     },
+     "question": "How old is his mother?",
+     "answer": "73",
+     "options": [
+      "73",
+      "37",
+      "70"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-da-no-nam-nay-muoi-sau-tuoi-roi-a",
+      "vi": "Dạ nó năm nay mười sáu tuổi rồi.",
+      "en": "He/she is 16 this year (already).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.48
+     },
+     "tip": "Nó: he or she, of a child. Năm nay: this year."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-da-no-nam-nay-muoi-sau-tuoi-roi-a",
+      "vi": "Dạ nó năm nay mười sáu tuổi rồi.",
+      "en": "He/she is 16 this year (already).",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.48
+     },
+     "question": "How old is the child?",
+     "answer": "16",
+     "options": [
+      "16",
+      "6",
+      "60"
+     ]
+    },
+    {
+     "type": "meet",
+     "clip": {
+      "src": "p14-anh-doan-nho-hon-anh-chau-bon-tuoi-a",
+      "vi": "Anh Đoàn nhỏ hơn anh Châu bốn tuổi.",
+      "en": "Doan is four years younger (lit. smaller) than Chau.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "tip": "Nhỏ hơn: smaller than, so younger than."
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-anh-doan-nho-hon-anh-chau-bon-tuoi-a",
+      "vi": "Anh Đoàn nhỏ hơn anh Châu bốn tuổi.",
+      "en": "Doan is four years younger (lit. smaller) than Chau.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "question": "Who is the younger one?",
+     "answer": "Đoàn",
+     "options": [
+      "Đoàn",
+      "Châu",
+      "They are the same age"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p14-da-toi-bon-muoi-hai-tuoi-a",
+      "vi": "Dạ tôi bốn mươi hai tuổi.",
+      "en": "I'm 42.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.54
+     },
+     "answer": [
+      "dạ",
+      "tôi",
+      "bốn",
+      "mươi",
+      "hai",
+      "tuổi"
+     ],
+     "tiles": [
+      "dạ",
+      "tôi",
+      "bốn",
+      "mươi",
+      "hai",
+      "tuổi",
+      "ba",
+      "sáu"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p14-da-xin-loi-ong-bao-nhieu-tuoi-a",
+      "vi": "Dạ xin lỗi, ông bao nhiêu tuổi?",
+      "en": "Excuse me for asking, but how old are you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.58
+     },
+     "answer": "Dạ xin lỗi, ông bao nhiêu tuổi?",
+     "options": [
+      "Dạ xin lỗi, ông bao nhiêu tuổi?",
+      "Em mấy tuổi rồi?",
+      "Con gái ông ấy mấy tuổi?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p14-em-may-tuoi-roi-a",
+      "vi": "Em mấy tuổi rồi?",
+      "en": "How old are you? (to a child)",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.94
+     },
+     "answer": [
+      "em",
+      "mấy",
+      "tuổi",
+      "rồi"
+     ],
+     "tiles": [
+      "em",
+      "mấy",
+      "tuổi",
+      "rồi",
+      "bao",
+      "nhiêu"
+     ]
+    }
+   ],
+   "n": 8
+  },
+  {
+   "id": "checkpoint",
+   "title": "Checkpoint",
+   "review": true,
+   "goal": "Review the whole stop: 27 questions on what you have met, and no new words.",
+   "steps": [
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r2-05-le",
+      "text": "lệ",
+      "tone": 5,
+      "curve": [
+       -4.2,
+       -3.6,
+       -3.9,
+       -4.3,
+       -4.4,
+       -4.4,
+       -4.0,
+       -3.4,
+       -2.6,
+       -2.1,
+       -1.5,
+       -2.9
+      ]
+     },
+     "answer": 5,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t3-35-r1-06-my",
+      "text": "mỹ",
+      "tone": 3,
+      "curve": [
+       -2.5,
+       -4.7,
+       -4.8,
+       -4.4,
+       -4.1,
+       -3.3,
+       -1.0,
+       0.8,
+       2.7,
+       4.7,
+       7.2,
+       7.7
+      ]
+     },
+     "answer": 3,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "tone",
+     "clip": {
+      "src": "t-t2-15-r1-04-mo",
+      "text": "mơ",
+      "tone": 1,
+      "curve": [
+       0.2,
+       -0.3,
+       -0.2,
+       -0.4,
+       -0.2,
+       -0.5,
+       -0.9,
+       -1.3,
+       -1.4,
+       -1.2,
+       -1.2,
+       -1.2
+      ]
+     },
+     "answer": 1,
+     "options": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-toi-muon-mua-muoi-cay-a",
+      "vi": "Tôi muốn mua mười cây.",
+      "en": "I want to buy ten.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.29
+     },
+     "question": "How many does the speaker want?",
+     "answer": "10",
+     "options": [
+      "10",
+      "4",
+      "2"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p7-ong-muon-mua-mot-cuon-sach-phai-khong-a",
+      "vi": "Ông muốn mua một cuốn sách, phải không?",
+      "en": "You want to buy one book, don't you?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.99
+     },
+     "answer": "Ông muốn mua một cuốn sách, phải không?",
+     "options": [
+      "Ông muốn mua một cuốn sách, phải không?",
+      "Ông muốn mua một tờ báo, phải không?",
+      "Tôi muốn mua một cuốn tự điển."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p14-anh-doan-nho-hon-anh-chau-bon-tuoi-a",
+      "vi": "Anh Đoàn nhỏ hơn anh Châu bốn tuổi.",
+      "en": "Doan is four years younger (lit. smaller) than Chau.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "question": "Who is the younger one?",
+     "answer": "Đoàn",
+     "options": [
+      "Đoàn",
+      "Châu",
+      "They are the same age"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p7-da-o-day-xin-ong-cu-coi-a",
+      "vi": "Dạ ở đây. Xin ông cứ coi.",
+      "en": "Here they are. Please take a look.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.86
+     },
+     "answer": "Dạ ở đây. Xin ông cứ coi.",
+     "options": [
+      "Dạ ở đây. Xin ông cứ coi.",
+      "Dạ xin lỗi, ông bao nhiêu tuổi?",
+      "Dạ không. Tôi trả tiền ở đâu?"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-toi-co-hai-muoi-bon-cai-a",
+      "vi": "Tôi có hai mươi bốn cái.",
+      "en": "I have twenty-four.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.43
+     },
+     "question": "How many does the speaker have?",
+     "answer": "24",
+     "options": [
+      "24",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p8-cai-nay-da-bao-nhieu-a",
+      "vi": "Cái nầy giá bao nhiêu?",
+      "en": "How much does this one cost?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.06
+     },
+     "answer": "Cái nầy giá bao nhiêu?",
+     "options": [
+      "Cái nầy giá bao nhiêu?",
+      "Còn cuốn đó giá bao nhiêu?",
+      "Cái nầy giá hai trăm sáu, phải không?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p8-da-tat-ca-mot-ngan-hai-a",
+      "vi": "Dạ tất cả một ngàn hai.",
+      "en": "All together, 1200 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     },
+     "answer": [
+      "dạ",
+      "tất",
+      "cả",
+      "một",
+      "ngàn",
+      "hai"
+     ],
+     "tiles": [
+      "dạ",
+      "tất",
+      "cả",
+      "một",
+      "ngàn",
+      "hai",
+      "cái",
+      "mua"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p8-toi-co-hai-cai-a",
+      "vi": "Tôi có hai cái.",
+      "en": "I have two.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.15
+     },
+     "answer": [
+      "tôi",
+      "có",
+      "hai",
+      "cái"
+     ],
+     "tiles": [
+      "tôi",
+      "có",
+      "hai",
+      "cái",
+      "ở",
+      "trả"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p14-con-gai-ong-ay-may-tuoi-a",
+      "vi": "Con gái ông ấy mấy tuổi?",
+      "en": "How old is his daughter?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.26
+     },
+     "answer": "How old is his daughter?",
+     "options": [
+      "How old is his daughter?",
+      "How old is his mother now?",
+      "His mother is now 73 years old."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p8-hai-muoi-bon-a",
+      "vi": "hai mươi bốn",
+      "en": "twenty-four",
+      "kind": "word",
+      "voice": "lower voice",
+      "check": "confirmed, tone spelled differently",
+      "seconds": 0.87
+     },
+     "answer": "twenty-four",
+     "options": [
+      "twenty-four",
+      "I'm 42.",
+      "This one costs twenty piasters."
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p7-to-nay-da-hai-muoi-dong-a",
+      "vi": "Tờ nầy giá hai mươi đồng.",
+      "en": "This one costs twenty piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "answer": [
+      "tờ",
+      "nầy",
+      "giá",
+      "hai",
+      "mươi",
+      "đồng"
+     ],
+     "tiles": [
+      "tờ",
+      "nầy",
+      "giá",
+      "hai",
+      "mươi",
+      "đồng",
+      "hải",
+      "cho"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p4-bay-do-chin-do-roi-a",
+      "vi": "Bây giờ chín giờ rồi.",
+      "en": "It's nine o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.41
+     },
+     "answer": "Bây giờ chín giờ rồi.",
+     "options": [
+      "Bây giờ chín giờ rồi.",
+      "Bây giờ tám giờ rồi.",
+      "Bây giờ ba giờ rồi."
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p8-sao-mac-vay-a",
+      "vi": "Sao mắc vậy?",
+      "en": "How come so expensive?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 0.87
+     },
+     "answer": "Sao mắc vậy?",
+     "options": [
+      "Sao mắc vậy?",
+      "Vậy thì tôi mua cái nầy.",
+      "Chiếc xe hơi đó mắc hơn chiếc nầy."
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p7-da-sau-tram-nam-chuc-dong-sao-mac-vay-ong-co-cuon-nao-re-hon-khong-a",
+      "vi": "Dạ sáu trăm năm chục đồng. Sao mắc vậy? Ông có cuốn nào rẻ hơn không?",
+      "en": "Six hundred and fifty piasters. Why so expensive? Do you have any that are cheaper?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 3.95
+     },
+     "question": "What does the customer think of the price?",
+     "answer": "Too high",
+     "options": [
+      "Too high",
+      "Very cheap",
+      "About right"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-tat-ca-ba-tram-ruoi-vay-thi-re-lam-a",
+      "vi": "Tất cả ba trăm rưỡi. Vậy thì rẻ lắm.",
+      "en": "Altogether three hundred fifty. In that case, it was cheap.",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.35
+     },
+     "question": "What is the total?",
+     "answer": "350",
+     "options": [
+      "350",
+      "305",
+      "3500"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p7-con-cuon-do-da-bao-nhieu-a",
+      "vi": "Còn cuốn đó giá bao nhiêu?",
+      "en": "And how much does that one cost?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.43
+     },
+     "answer": "And how much does that one cost?",
+     "options": [
+      "And how much does that one cost?",
+      "How much does this one cost?",
+      "How much were the two (lit. both)?"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p8-da-cai-do-bay-ngan-ruoi-a",
+      "vi": "Dạ cái đó bảy ngàn rưỡi.",
+      "en": "That one is 7500 piasters.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.47
+     },
+     "answer": [
+      "dạ",
+      "cái",
+      "đó",
+      "bảy",
+      "ngàn",
+      "rưỡi"
+     ],
+     "tiles": [
+      "dạ",
+      "cái",
+      "đó",
+      "bảy",
+      "ngàn",
+      "rưỡi",
+      "đằng",
+      "tốt"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p4-bay-do-ba-do-roi-a",
+      "vi": "Bây giờ ba giờ rồi.",
+      "en": "It's three o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.44
+     },
+     "answer": [
+      "bây",
+      "giờ",
+      "ba",
+      "giờ",
+      "rồi"
+     ],
+     "tiles": [
+      "bây",
+      "giờ",
+      "ba",
+      "giờ",
+      "rồi",
+      "được",
+      "thì"
+     ]
+    },
+    {
+     "type": "build",
+     "clip": {
+      "src": "p7-toi-muon-mua-nam-cuon-a",
+      "vi": "Tôi muốn mua năm cuốn.",
+      "en": "I want to buy five.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.46
+     },
+     "answer": [
+      "tôi",
+      "muốn",
+      "mua",
+      "năm",
+      "cuốn"
+     ],
+     "tiles": [
+      "tôi",
+      "muốn",
+      "mua",
+      "năm",
+      "cuốn",
+      "ba",
+      "bảy"
+     ]
+    },
+    {
+     "type": "ask",
+     "clip": {
+      "src": "p8-ong-con-mua-gi-nua-khong-da-khong-toi-tra-tien-o-dau-a",
+      "vi": "Ông còn mua gì nữa không? Dạ không. Tôi trả tiền ở đâu?",
+      "en": "Are you (still) going to buy anything else? No. Where do I pay?",
+      "kind": "line",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 2.98
+     },
+     "question": "What does the customer want to know?",
+     "answer": "Where to pay",
+     "options": [
+      "Where to pay",
+      "The price",
+      "What else there is"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p7-ong-co-cuon-nao-re-hon-khong-a",
+      "vi": "Ông có cuốn nào rẻ hơn không?",
+      "en": "Do you have any cheaper ones?",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.56
+     },
+     "answer": "Do you have any cheaper ones?",
+     "options": [
+      "Do you have any cheaper ones?",
+      "You want to buy one book, don't you?",
+      "You want to buy one newspaper, don't you?"
+     ]
+    },
+    {
+     "type": "choose_vi",
+     "clip": {
+      "src": "p14-me-ong-ay-bay-do-bay-muoi-ba-tuoi-a",
+      "vi": "Mẹ ông ấy bây giờ bảy mươi ba tuổi.",
+      "en": "His mother is now 73 years old.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed with a spelling variant",
+      "seconds": 1.71
+     },
+     "answer": "Mẹ ông ấy bây giờ bảy mươi ba tuổi.",
+     "options": [
+      "Mẹ ông ấy bây giờ bảy mươi ba tuổi.",
+      "Mẹ ông ấy bây giờ bao nhiêu tuổi?",
+      "Con gái ông ấy mấy tuổi?"
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p4-bay-do-muoi-hai-do-roi-a",
+      "vi": "Bây giờ mười hai giờ rồi.",
+      "en": "It's twelve o'clock.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.65
+     },
+     "answer": "It's twelve o'clock.",
+     "options": [
+      "It's twelve o'clock.",
+      "It's two o'clock.",
+      "It's ten o'clock."
+     ]
+    },
+    {
+     "type": "choose_en",
+     "clip": {
+      "src": "p7-to-nay-da-mot-tram-ruoi-a",
+      "vi": "Tờ nầy giá một trăm rưỡi.",
+      "en": "This one costs 150.",
+      "kind": "phrase",
+      "voice": "lower voice",
+      "check": "confirmed",
+      "seconds": 1.54
+     },
+     "answer": "This one costs 150.",
+     "options": [
+      "This one costs 150.",
+      "This one costs twenty piasters.",
+      "This newspaper costs two piasters."
+     ]
+    }
+   ],
+   "n": 9
+  }
+ ]
+}

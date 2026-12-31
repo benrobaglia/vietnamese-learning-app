@@ -1,0 +1,217 @@
+[
+ {
+  "vi": "đi nhà băng",
+  "en": "go banking",
+  "kind": "word"
+ },
+ {
+  "vi": "chưa",
+  "en": "yet",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông đi nhà băng chưa?",
+  "en": "Have you gone to the bank yet?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "một",
+  "en": "one",
+  "kind": "word"
+ },
+ {
+  "vi": "một giờ",
+  "en": "one o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "chừng một giờ",
+  "en": "about one o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "Dạ chưa. Chừng một giờ tôi mới đi.",
+  "en": "Not yet. I'm not going until about 1:00.",
+  "kind": "line"
+ },
+ {
+  "vi": "bây giờ",
+  "en": "now",
+  "kind": "word"
+ },
+ {
+  "vi": "mấy giờ",
+  "en": "what time?",
+  "kind": "word"
+ },
+ {
+  "vi": "rồi",
+  "en": "already",
+  "kind": "word"
+ },
+ {
+  "vi": "Bây giờ mấy giờ rồi?",
+  "en": "What time is it now?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "đồng-hồ",
+  "en": "watch or clock",
+  "kind": "word"
+ },
+ {
+  "vi": "có đồng-hồ",
+  "en": "there's a watch",
+  "kind": "word"
+ },
+ {
+  "vi": "không có đồng-hồ",
+  "en": "there isn't a watch",
+  "kind": "word"
+ },
+ {
+  "vi": "Tôi không có đồng-hồ.",
+  "en": "I don't have a watch.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "đằng kia kìa",
+  "en": "right over there",
+  "kind": "word"
+ },
+ {
+  "vi": "Có đồng-hồ đằng kia kìa.",
+  "en": "There's a clock right over there.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "thấy",
+  "en": "see",
+  "kind": "word"
+ },
+ {
+  "vi": "Ông thấy không?",
+  "en": "Do you see it?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "Dạ thấy.",
+  "en": "Yes, I see it.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "chà",
+  "en": "oh! (surprise)",
+  "kind": "word"
+ },
+ {
+  "vi": "mười",
+  "en": "ten",
+  "kind": "word"
+ },
+ {
+  "vi": "hai",
+  "en": "two",
+  "kind": "word"
+ },
+ {
+  "vi": "mười hai",
+  "en": "twelve",
+  "kind": "word"
+ },
+ {
+  "vi": "mười hai giờ",
+  "en": "twelve o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "mười hai giờ rưỡi",
+  "en": "twelve thirty",
+  "kind": "word"
+ },
+ {
+  "vi": "Chà, mười hai giờ rưỡi rồi.",
+  "en": "Oh! It's 12:30 already!",
+  "kind": "phrase"
+ },
+ {
+  "vi": "trở lại",
+  "en": "come back",
+  "kind": "word"
+ },
+ {
+  "vi": "Mấy giờ ông trở lại?",
+  "en": "What time are you coming back?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "sáu",
+  "en": "six",
+  "kind": "word"
+ },
+ {
+  "vi": "sáu giờ",
+  "en": "six o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "chừng sáu giờ",
+  "en": "about six o'clock",
+  "kind": "word"
+ },
+ {
+  "vi": "Chừng sáu giờ tôi mới trở lại.",
+  "en": "I won't be back until about 6:00.",
+  "kind": "phrase"
+ },
+ {
+  "vi": "lâu",
+  "en": "is long (of time)",
+  "kind": "word"
+ },
+ {
+  "vi": "đi lâu",
+  "en": "be gone long",
+  "kind": "word"
+ },
+ {
+  "vi": "đi lâu vậy",
+  "en": "be gone so long",
+  "kind": "word"
+ },
+ {
+  "vi": "Sao ông đi lâu vậy?",
+  "en": "How come you'll be gone so long?",
+  "kind": "phrase"
+ },
+ {
+  "vi": "mua",
+  "en": "buy",
+  "kind": "word"
+ },
+ {
+  "vi": "mua đồ",
+  "en": "buy things",
+  "kind": "word"
+ },
+ {
+  "vi": "đi mua đồ",
+  "en": "go shopping",
+  "kind": "word"
+ },
+ {
+  "vi": "tôi phải đi",
+  "en": "I must go",
+  "kind": "word"
+ },
+ {
+  "vi": "tôi còn phải đi mua đồ nữa",
+  "en": "I must also go shopping",
+  "kind": "word"
+ },
+ {
+  "vi": "Tại tôi còn phải đi mua đồ nữa.",
+  "en": "Because I have to go shopping too.",
+  "kind": "phrase"
+ }
+]
